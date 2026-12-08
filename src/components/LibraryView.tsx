@@ -5,18 +5,20 @@ import {
   AlertTriangle,
   BookOpen,
   CheckCircle2,
+  ExternalLink,
+  Globe,
   MessageSquareQuote,
   Sparkles,
   Volume2,
   VolumeX,
 } from 'lucide-react';
-import { GRAMMAR_GUIDES, IDIOM_GUIDE, LIBRARY_ARTICLES } from '@/data/library';
+import { GRAMMAR_GUIDES, IDIOM_GUIDE, LIBRARY_ARTICLES, TRUSTED_RESOURCES } from '@/data/library';
 import { VOCAB_MAP } from '@/data/vocab';
 import { LibraryArticle } from '@/types/learning';
 import { useGame } from '@/context/GameContext';
 import { stopSpeaking } from '@/lib/audio';
 
-type LibTab = 'articles' | 'idioms' | 'grammar';
+type LibTab = 'articles' | 'idioms' | 'grammar' | 'resources';
 
 export default function LibraryView() {
   const { progress, speak, sfx, completeArticle } = useGame();
@@ -66,7 +68,7 @@ export default function LibraryView() {
       <div className="card-surface p-5 sm:p-6 bg-gradient-to-r from-slate-900 to-slate-800 dark:from-slate-900 dark:to-indigo-950 text-white border-slate-800">
         <div className="inline-flex items-center gap-1.5 text-xs font-bold bg-white/15 px-3 py-1 rounded-full mb-2">
           <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-          Nguồn tham khảo: BBC Learning English • British Council • Oxford 3000/5000
+          Nguồn tham khảo: BBC Learning English • British Council • VOA • TED-Ed • ESL Lab • ELLLO • Oxford & Cambridge
         </div>
         <h2 className="text-2xl sm:text-3xl font-black tracking-tight">Thư Viện Tiếng Anh Chuẩn Quốc Tế</h2>
         <p className="text-sm text-slate-300 mt-1 max-w-2xl">
@@ -77,9 +79,10 @@ export default function LibraryView() {
       {/* Sub-tabs */}
       <div className="flex flex-wrap gap-2">
         {[
-          { id: 'articles' as const, label: '📰 6-Minute Reads', count: LIBRARY_ARTICLES.length },
-          { id: 'idioms' as const, label: '🔥 The English We Speak', count: IDIOM_GUIDE.length },
+          { id: 'articles' as const, label: '📰 Bài Đọc BBC / VOA / TED', count: LIBRARY_ARTICLES.length },
+          { id: 'idioms' as const, label: '🔥 Thành Ngữ Sống Động', count: IDIOM_GUIDE.length },
           { id: 'grammar' as const, label: '📐 Ngữ Pháp Trọng Tâm', count: GRAMMAR_GUIDES.length },
+          { id: 'resources' as const, label: '🌐 Nguồn Học Quốc Tế', count: TRUSTED_RESOURCES.length },
         ].map((item) => (
           <button
             key={item.id}
@@ -409,6 +412,60 @@ export default function LibraryView() {
               </div>
             </div>
           ))}
+        </div>
+      )}
+
+      {/* ================================================================= */}
+      {/* TAB 4: TRUSTED GLOBAL ENGLISH RESOURCES DIRECTORY                 */}
+      {/* ================================================================= */}
+      {tab === 'resources' && (
+        <div className="space-y-4">
+          <div className="rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 p-4 text-sm text-emerald-900 dark:text-emerald-200 flex items-start gap-2.5">
+            <Globe className="w-5 h-5 shrink-0 text-emerald-600 dark:text-emerald-400 mt-0.5" />
+            <div>
+              <strong>Bản đồ 10 website học tiếng Anh uy tín nhất thế giới</strong> — Nội dung các Journey và Thư viện trong LingoQuest đều được biên soạn theo chuẩn sư phạm của các nguồn này. Bạn có thể kết hợp luyện thêm trực tiếp tại trang gốc!
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {TRUSTED_RESOURCES.map((res) => (
+              <a
+                key={res.id}
+                href={res.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="card-surface p-5 hover:border-emerald-500 transition-all flex flex-col justify-between gap-3 group"
+              >
+                <div className="space-y-2">
+                  <div className="flex items-start justify-between gap-2">
+                    <div className="flex items-center gap-2.5">
+                      <span className="text-2xl">{res.emoji}</span>
+                      <div>
+                        <h3 className="font-extrabold text-base text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition">
+                          {res.name}
+                        </h3>
+                        <div className="text-[11px] font-bold text-slate-500 flex items-center gap-2">
+                          <span>{res.accent}</span>
+                          <span>•</span>
+                          <span className="text-indigo-600 dark:text-indigo-400">{res.levels}</span>
+                        </div>
+                      </div>
+                    </div>
+                    <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-emerald-500 shrink-0 mt-1" />
+                  </div>
+
+                  <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                    {res.bestFor}
+                  </p>
+                </div>
+
+                <div className="pt-2.5 border-t border-slate-100 dark:border-slate-800 text-[11px] text-slate-500 dark:text-slate-400">
+                  <span className="font-extrabold text-slate-700 dark:text-slate-200">Series nổi bật: </span>
+                  {res.signaturePrograms}
+                </div>
+              </a>
+            ))}
+          </div>
         </div>
       )}
     </div>

@@ -18,7 +18,30 @@ export interface VocabItem {
   usageTip: string;
   level: CEFRLevel;
   topic: string;
-  source: 'BBC Learning English' | 'British Council' | 'Oxford 3000' | 'Oxford 5000' | 'Cambridge English' | 'VOA Learning English';
+  source:
+    | 'BBC Learning English'
+    | 'British Council'
+    | 'Oxford 3000'
+    | 'Oxford 5000'
+    | 'Cambridge English'
+    | 'VOA Learning English'
+    | 'TED-Ed'
+    | 'ESL Lab'
+    | 'ELLLO'
+    | 'News in Levels'
+    | 'All Ears English';
+}
+
+export interface ResourceLink {
+  id: string;
+  name: string;
+  url: string;
+  accent: string;
+  levels: string;
+  category: string;
+  bestFor: string;
+  signaturePrograms: string;
+  emoji: string;
 }
 
 export interface ListeningItem {
