@@ -172,6 +172,47 @@ export interface DailyQuest {
   claimed: boolean;
 }
 
+export type ArcadeGameId = 'wordshake' | 'idiomDetective' | 'wordBomb';
+
+export interface PlacementQuestion {
+  id: string;
+  level: CEFRLevel;
+  skill: 'Vocabulary' | 'Grammar' | 'Listening';
+  audioText?: string;
+  question: string;
+  options: string[];
+  correctIndex: number;
+  explanation: string;
+}
+
+export interface RoadmapTier {
+  id: string;
+  tierNumber: number;
+  levelLabel: string;
+  targetLevel: CEFRLevel;
+  title: string;
+  subtitle: string;
+  theme: JourneyTheme;
+  emoji: string;
+  estimatedHours: string;
+  canDoStatements: string[];
+  journeyIds: string[];
+  recommendedArticleId: string;
+}
+
+export interface IdiomComedyItem {
+  id: string;
+  idiom: string;
+  emojiScene: string;
+  contextSentence: string;
+  literalTrap: string;
+  realMeaning: string;
+  distractors: string[];
+  funnyRoastOnTrap: string;
+  cheerOnSuccess: string;
+  level: CEFRLevel;
+}
+
 export interface UserProgress {
   xp: number;
   dailyXp: number;
@@ -181,6 +222,17 @@ export interface UserProgress {
   hearts: number;
   maxHearts: number;
   gems: number;
+  cefrLevel: CEFRLevel | null;
+  placementCompleted: boolean;
+  inventory: {
+    streakFreezes: number;
+    doubleXpUntil: number | null;
+  };
+  arcadeHighScores: {
+    wordshake: number;
+    idiomDetective: number;
+    wordBomb: number;
+  };
   completedStages: Record<string, { stars: number; bestScore: number; completedAt: number }>;
   completedArticles: string[];
   srsDeck: Record<string, SRSCard>;

@@ -60,6 +60,17 @@ export function createInitialProgress(): UserProgress {
     hearts: 5,
     maxHearts: 5,
     gems: 80,
+    cefrLevel: null,
+    placementCompleted: false,
+    inventory: {
+      streakFreezes: 0,
+      doubleXpUntil: null,
+    },
+    arcadeHighScores: {
+      wordshake: 0,
+      idiomDetective: 0,
+      wordBomb: 0,
+    },
     completedStages: {},
     completedArticles: [],
     srsDeck: {},
@@ -90,6 +101,16 @@ export function loadProgress(): UserProgress {
     const merged: UserProgress = {
       ...base,
       ...parsed,
+      cefrLevel: parsed.cefrLevel ?? null,
+      placementCompleted: Boolean(parsed.placementCompleted),
+      inventory: {
+        ...base.inventory,
+        ...(parsed.inventory || {}),
+      },
+      arcadeHighScores: {
+        ...base.arcadeHighScores,
+        ...(parsed.arcadeHighScores || {}),
+      },
       settings: {
         ...base.settings,
         ...(parsed.settings || {}),
@@ -110,7 +131,11 @@ export function loadProgress(): UserProgress {
 
     if (merged.lastActiveDate !== today) {
       if (merged.lastActiveDate === getYesterdayKey()) {
-        // Streak continues once user earns XP today (or keep current streak ready)
+        // Streak continues seamlessly!
+        merged.streak = Math.max(1, merged.streak + 1);
+      } else if (merged.inventory.streakFreezes > 0) {
+        // Streak Freeze saves the learner's streak!
+        merged.inventory.streakFreezes -= 1;
       } else {
         merged.streak = 1;
       }
@@ -178,9 +203,13 @@ export interface BadgeDef {
 
 export const BADGE_DEFS: BadgeDef[] = [
   { id: 'first-step', name: 'First Footprint', description: 'Hoàn thành chặng đầu tiên trên bản đồ Journey', emoji: '👣' },
+  { id: 'placement-pro', name: 'CEFR Compass', description: 'Hoàn thành bài kiểm tra định vị trình độ Placement Test', emoji: '🧭' },
   { id: 'vocab-collector', name: 'Oxford Collector', description: 'Thu thập 10+ từ vựng vào bộ thẻ SRS', emoji: '📚' },
   { id: 'boss-slayer', name: 'Boss Challenger', description: 'Đánh bại ít nhất 1 Boss cuối Journey', emoji: '🏆' },
   { id: 'bbc-reader', name: '6-Minute Scholar', description: 'Hoàn thành bài đọc chuẩn BBC trong Thư viện', emoji: '📰' },
+  { id: 'wordshake-ninja', name: 'Wordshake Ninja', description: 'Đạt 100+ điểm trong game Wordshake Blitz', emoji: '🔤' },
+  { id: 'comedy-detective', name: 'Idiom Detective', description: 'Phá án thành ngữ đạt 80+ điểm không sập bẫy nghĩa đen', emoji: '🕵️' },
+  { id: 'bomb-squad', name: 'Bomb Squad Legend', description: 'Gỡ thành công 5+ quả bom từ vựng trong Word Bomb', emoji: '💣' },
   { id: 'xp-500', name: 'XP Trailblazer', description: 'Chạm mốc 500 XP tích lũy', emoji: '⚡' },
   ...JOURNEYS.map((j) => ({
     id: `trophy-${j.id}`,

@@ -7,9 +7,12 @@ import {
   CheckCircle2,
   Compass,
   Flame,
+  Gamepad2,
   Gem,
   Heart,
+  Map,
   Moon,
+  Shield,
   Sun,
   Target,
   Trophy,
@@ -17,17 +20,19 @@ import {
 } from 'lucide-react';
 import { Journey, JourneyStage } from '@/types/learning';
 import { useGame } from '@/context/GameContext';
+import LearningPathView from '@/components/LearningPathView';
 import JourneyMap from '@/components/JourneyMap';
+import GameArcadeView from '@/components/GameArcadeView';
 import StageArena from '@/components/StageArena';
 import LibraryView from '@/components/LibraryView';
 import SrsReviewView from '@/components/SrsReviewView';
 import LeaderboardProfileView from '@/components/LeaderboardProfileView';
 
-type NavTab = 'journey' | 'library' | 'review' | 'leaderboard';
+type NavTab = 'path' | 'journey' | 'arcade' | 'library' | 'review' | 'leaderboard';
 
 export default function AppShell() {
-  const { progress, claimQuest, updateSettings, sfx } = useGame();
-  const [activeTab, setActiveTab] = useState<NavTab>('journey');
+  const { progress, isDoubleXp, claimQuest, updateSettings, sfx } = useGame();
+  const [activeTab, setActiveTab] = useState<NavTab>('path');
   const [playingSession, setPlayingSession] = useState<{
     journey: Journey;
     stage: JourneyStage;
@@ -47,17 +52,31 @@ export default function AppShell() {
     label: string;
     shortLabel: string;
     icon: React.ReactNode;
-    badge?: number;
+    badge?: number | string;
   }> = [
     {
+      id: 'path',
+      label: 'Lộ Trình Học CEFR',
+      shortLabel: 'Lộ trình',
+      icon: <Map className="w-5 h-5" />,
+      badge: progress.cefrLevel || undefined,
+    },
+    {
       id: 'journey',
-      label: 'Hành Trình Game',
+      label: 'Bản Đồ Journey',
       shortLabel: 'Journey',
       icon: <Compass className="w-5 h-5" />,
     },
     {
+      id: 'arcade',
+      label: 'Game Arcade Vui',
+      shortLabel: 'Arcade',
+      icon: <Gamepad2 className="w-5 h-5" />,
+      badge: 'HOT',
+    },
+    {
       id: 'library',
-      label: 'Thư Viện BBC',
+      label: 'Thư Viện Quốc Tế',
       shortLabel: 'Thư viện',
       icon: <BookOpen className="w-5 h-5" />,
     },
@@ -208,11 +227,21 @@ export default function AppShell() {
       {/* MAIN CONTENT AREA                                                 */}
       {/* ================================================================= */}
       <main className="flex-1 min-w-0 p-4 sm:p-6 lg:p-8 pb-24 lg:pb-10">
+        {activeTab === 'path' && (
+          <LearningPathView
+            onPlayStage={(journey, stage) => setPlayingSession({ journey, stage })}
+            onOpenJourneyMap={() => setActiveTab('journey')}
+            onOpenArcade={() => setActiveTab('arcade')}
+            onOpenReview={() => setActiveTab('review')}
+            onOpenLibrary={() => setActiveTab('library')}
+          />
+        )}
         {activeTab === 'journey' && (
           <JourneyMap
             onPlayStage={(journey, stage) => setPlayingSession({ journey, stage })}
           />
         )}
+        {activeTab === 'arcade' && <GameArcadeView />}
         {activeTab === 'library' && <LibraryView />}
         {activeTab === 'review' && <SrsReviewView />}
         {activeTab === 'leaderboard' && <LeaderboardProfileView />}
@@ -255,6 +284,22 @@ export default function AppShell() {
             </div>
           </div>
         </div>
+
+        {/* Active Boosts Banner */}
+        {(isDoubleXp || progress.inventory.streakFreezes > 0) && (
+          <div className="flex flex-wrap gap-2">
+            {isDoubleXp && (
+              <span className="flex-1 px-3 py-2 rounded-xl bg-amber-100 dark:bg-amber-950/60 border border-amber-300 dark:border-amber-800 text-amber-800 dark:text-amber-200 text-xs font-black flex items-center justify-center gap-1.5 animate-pulse">
+                <Zap className="w-3.5 h-3.5 fill-current" /> Đang bật X2 XP!
+              </span>
+            )}
+            {progress.inventory.streakFreezes > 0 && (
+              <span className="flex-1 px-3 py-2 rounded-xl bg-sky-100 dark:bg-sky-950/60 border border-sky-300 dark:border-sky-800 text-sky-800 dark:text-sky-200 text-xs font-black flex items-center justify-center gap-1.5">
+                <Shield className="w-3.5 h-3.5" /> {progress.inventory.streakFreezes} Khiên Streak
+              </span>
+            )}
+          </div>
+        )}
 
         {/* Daily Goal Card */}
         <div className="card-surface p-4 space-y-2.5">
@@ -339,7 +384,7 @@ export default function AppShell() {
       {/* ================================================================= */}
       <nav
         aria-label="Điều hướng di động"
-        className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white dark:bg-slate-900 border-t-2 border-slate-200 dark:border-slate-800 px-2 py-1.5 grid grid-cols-4 gap-1"
+        className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white dark:bg-slate-900 border-t-2 border-slate-200 dark:border-slate-800 px-1.5 py-1.5 grid grid-cols-6 gap-0.5"
       >
         {navItems.map((item) => {
           const active = activeTab === item.id;
@@ -350,16 +395,16 @@ export default function AppShell() {
                 sfx('click');
                 setActiveTab(item.id);
               }}
-              className={`relative flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-extrabold transition ${
+              className={`relative flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-extrabold transition ${
                 active
                   ? 'text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/50'
                   : 'text-slate-500 dark:text-slate-400'
               }`}
             >
               {item.icon}
-              <span className="mt-0.5">{item.shortLabel}</span>
-              {item.badge !== undefined && (
-                <span className="absolute top-1 right-4 px-1.5 rounded-full bg-rose-500 text-white text-[10px] font-black">
+              <span className="mt-0.5 truncate max-w-full px-0.5">{item.shortLabel}</span>
+              {item.badge !== undefined && typeof item.badge === 'number' && (
+                <span className="absolute top-0.5 right-2 px-1 rounded-full bg-rose-500 text-white text-[9px] font-black">
                   {item.badge}
                 </span>
               )}

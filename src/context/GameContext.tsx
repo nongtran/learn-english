@@ -1,7 +1,7 @@
 'use client';
 
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
-import { AccentCode, UserProgress } from '@/types/learning';
+import { AccentCode, ArcadeGameId, CEFRLevel, UserProgress } from '@/types/learning';
 import { JOURNEYS } from '@/data/journeys';
 import {
   createInitialProgress,
@@ -22,9 +22,12 @@ interface CompleteStagePayload {
   unlockedVocabIds?: string[];
 }
 
+export type ShopItemId = 'streakFreeze' | 'doubleXp' | 'refillHearts';
+
 interface GameContextValue {
   progress: UserProgress;
   hydrated: boolean;
+  isDoubleXp: boolean;
   completeStage: (payload: CompleteStagePayload) => void;
   loseHeart: () => void;
   refillHeartsWithGems: () => boolean;
@@ -33,6 +36,9 @@ interface GameContextValue {
   reviewSrsCard: (vocabId: string, remembered: boolean) => void;
   claimQuest: (questId: string) => void;
   completeArticle: (articleId: string, xpReward: number, vocabIds: string[]) => void;
+  setPlacementResult: (level: CEFRLevel, bonusXp?: number) => void;
+  recordArcadeScore: (game: ArcadeGameId, score: number, xpEarned: number, gemsEarned: number) => void;
+  buyShopItem: (item: ShopItemId) => { ok: boolean; message: string };
   updateSettings: (partial: Partial<UserProgress['settings']>) => void;
   resetProgress: () => void;
   speak: (text: string, overrideAccent?: AccentCode, overrideRate?: number) => void;
@@ -45,8 +51,12 @@ function computeBadges(p: UserProgress): string[] {
   const badges = new Set(p.badges);
   const completedIds = Object.keys(p.completedStages);
   if (completedIds.length >= 1) badges.add('first-step');
+  if (p.placementCompleted) badges.add('placement-pro');
   if (Object.keys(p.srsDeck).length >= 10) badges.add('vocab-collector');
   if (p.completedArticles.length >= 1) badges.add('bbc-reader');
+  if (p.arcadeHighScores.wordshake >= 100) badges.add('wordshake-ninja');
+  if (p.arcadeHighScores.idiomDetective >= 80) badges.add('comedy-detective');
+  if (p.arcadeHighScores.wordBomb >= 5) badges.add('bomb-squad');
   if (p.xp >= 500) badges.add('xp-500');
 
   for (const journey of JOURNEYS) {
@@ -118,8 +128,11 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
           }
         }
 
+        const mult =
+          prev.inventory.doubleXpUntil && prev.inventory.doubleXpUntil > Date.now() ? 2 : 1;
+        const effectiveXp = xpEarned * mult;
         const bonusGems = isBoss ? 35 : 10;
-        const nextDailyXp = prev.dailyXp + xpEarned;
+        const nextDailyXp = prev.dailyXp + effectiveXp;
 
         const nextQuests = prev.quests.items.map((q) => {
           if (q.id === 'quest-stage') {
@@ -133,7 +146,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
 
         return {
           ...prev,
-          xp: prev.xp + xpEarned,
+          xp: prev.xp + effectiveXp,
           dailyXp: nextDailyXp,
           gems: prev.gems + bonusGems,
           lastActiveDate: getTodayKey(),
@@ -301,6 +314,112 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     [updateAndSave]
   );
 
+  const setPlacementResult = useCallback(
+    (level: CEFRLevel, bonusXp = 45) => {
+      updateAndSave((prev) => {
+        const reward = prev.placementCompleted ? 10 : bonusXp;
+        const nextDailyXp = prev.dailyXp + reward;
+        const nextQuests = prev.quests.items.map((q) =>
+          q.id === 'quest-xp' ? { ...q, progress: Math.min(q.target, nextDailyXp) } : q
+        );
+        return {
+          ...prev,
+          cefrLevel: level,
+          placementCompleted: true,
+          xp: prev.xp + reward,
+          dailyXp: nextDailyXp,
+          gems: prev.gems + (prev.placementCompleted ? 0 : 25),
+          quests: { ...prev.quests, items: nextQuests },
+        };
+      });
+    },
+    [updateAndSave]
+  );
+
+  const recordArcadeScore = useCallback(
+    (game: ArcadeGameId, score: number, xpEarned: number, gemsEarned: number) => {
+      updateAndSave((prev) => {
+        const mult =
+          prev.inventory.doubleXpUntil && prev.inventory.doubleXpUntil > Date.now() ? 2 : 1;
+        const effectiveXp = xpEarned * mult;
+        const nextDailyXp = prev.dailyXp + effectiveXp;
+        const nextQuests = prev.quests.items.map((q) =>
+          q.id === 'quest-xp' ? { ...q, progress: Math.min(q.target, nextDailyXp) } : q
+        );
+        return {
+          ...prev,
+          xp: prev.xp + effectiveXp,
+          dailyXp: nextDailyXp,
+          gems: prev.gems + gemsEarned,
+          arcadeHighScores: {
+            ...prev.arcadeHighScores,
+            [game]: Math.max(prev.arcadeHighScores[game] || 0, score),
+          },
+          quests: { ...prev.quests, items: nextQuests },
+        };
+      });
+    },
+    [updateAndSave]
+  );
+
+  const buyShopItem = useCallback((item: ShopItemId): { ok: boolean; message: string } => {
+    let result = { ok: false, message: 'Không đủ Gems!' };
+    setProgress((prev) => {
+      if (item === 'streakFreeze') {
+        if (prev.gems < 40) {
+          result = { ok: false, message: 'Cần 40 Gems để mua Khiên Băng Streak!' };
+          return prev;
+        }
+        if (prev.inventory.streakFreezes >= 2) {
+          result = { ok: false, message: 'Bạn đã tích tối đa 2 Khiên Băng Streak rồi!' };
+          return prev;
+        }
+        result = { ok: true, message: 'Đã trang bị +1 Khiên Băng bảo vệ Streak! 🛡️' };
+        return {
+          ...prev,
+          gems: prev.gems - 40,
+          inventory: {
+            ...prev.inventory,
+            streakFreezes: prev.inventory.streakFreezes + 1,
+          },
+        };
+      }
+      if (item === 'doubleXp') {
+        if (prev.gems < 50) {
+          result = { ok: false, message: 'Cần 50 Gems để kích hoạt Thuốc X2 XP!' };
+          return prev;
+        }
+        result = { ok: true, message: 'Kích hoạt X2 XP trong 15 phút tới! ⚡' };
+        return {
+          ...prev,
+          gems: prev.gems - 50,
+          inventory: {
+            ...prev.inventory,
+            doubleXpUntil: Date.now() + 15 * 60 * 1000,
+          },
+        };
+      }
+      if (item === 'refillHearts') {
+        if (prev.hearts >= prev.maxHearts) {
+          result = { ok: false, message: 'Tim của bạn đang đầy 5/5 rồi!' };
+          return prev;
+        }
+        if (prev.gems < 30) {
+          result = { ok: false, message: 'Cần 30 Gems để hồi đầy 5 Tim!' };
+          return prev;
+        }
+        result = { ok: true, message: 'Đã hồi đầy 5/5 Tim năng lượng! ❤️' };
+        return {
+          ...prev,
+          gems: prev.gems - 30,
+          hearts: prev.maxHearts,
+        };
+      }
+      return prev;
+    });
+    return result;
+  }, []);
+
   const updateSettings = useCallback(
     (partial: Partial<UserProgress['settings']>) => {
       updateAndSave((prev) => ({
@@ -335,11 +454,16 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     [progress.settings.soundEnabled]
   );
 
+  const isDoubleXp = Boolean(
+    progress.inventory.doubleXpUntil && progress.inventory.doubleXpUntil > Date.now()
+  );
+
   return (
     <GameContext.Provider
       value={{
         progress,
         hydrated,
+        isDoubleXp,
         completeStage,
         loseHeart,
         refillHeartsWithGems,
@@ -348,6 +472,9 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
         reviewSrsCard,
         claimQuest,
         completeArticle,
+        setPlacementResult,
+        recordArcadeScore,
+        buyShopItem,
         updateSettings,
         resetProgress,
         speak,
