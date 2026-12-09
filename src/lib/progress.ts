@@ -80,6 +80,7 @@ export function createInitialProgress(): UserProgress {
       items: createDailyQuests(),
     },
     settings: {
+      uiLang: 'vi',
       accent: 'en-GB',
       speechRate: 1.0,
       soundEnabled: true,

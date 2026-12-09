@@ -87,6 +87,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     saveProgress(progress);
     if (typeof document !== 'undefined') {
       document.documentElement.classList.toggle('dark', progress.settings.darkMode);
+      document.documentElement.lang = progress.settings.uiLang || 'vi';
     }
   }, [progress, hydrated]);
 
@@ -363,18 +364,28 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
   );
 
   const buyShopItem = useCallback((item: ShopItemId): { ok: boolean; message: string } => {
-    let result = { ok: false, message: 'Không đủ Gems!' };
+    let result = { ok: false, message: 'Not enough Gems!' };
     setProgress((prev) => {
+      const en = prev.settings.uiLang === 'en';
       if (item === 'streakFreeze') {
         if (prev.gems < 40) {
-          result = { ok: false, message: 'Cần 40 Gems để mua Khiên Băng Streak!' };
+          result = {
+            ok: false,
+            message: en ? 'Need 40 Gems for a Streak Freeze!' : 'Cần 40 Gems để mua Khiên Băng Streak!',
+          };
           return prev;
         }
         if (prev.inventory.streakFreezes >= 2) {
-          result = { ok: false, message: 'Bạn đã tích tối đa 2 Khiên Băng Streak rồi!' };
+          result = {
+            ok: false,
+            message: en ? 'You already hold the max 2 Streak Freezes!' : 'Bạn đã tích tối đa 2 Khiên Băng Streak rồi!',
+          };
           return prev;
         }
-        result = { ok: true, message: 'Đã trang bị +1 Khiên Băng bảo vệ Streak! 🛡️' };
+        result = {
+          ok: true,
+          message: en ? 'Equipped +1 Streak Freeze Shield! 🛡️' : 'Đã trang bị +1 Khiên Băng bảo vệ Streak! 🛡️',
+        };
         return {
           ...prev,
           gems: prev.gems - 40,
@@ -386,10 +397,16 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       }
       if (item === 'doubleXp') {
         if (prev.gems < 50) {
-          result = { ok: false, message: 'Cần 50 Gems để kích hoạt Thuốc X2 XP!' };
+          result = {
+            ok: false,
+            message: en ? 'Need 50 Gems for 2x XP Potion!' : 'Cần 50 Gems để kích hoạt Thuốc X2 XP!',
+          };
           return prev;
         }
-        result = { ok: true, message: 'Kích hoạt X2 XP trong 15 phút tới! ⚡' };
+        result = {
+          ok: true,
+          message: en ? '2x XP Boost activated for 15 minutes! ⚡' : 'Kích hoạt X2 XP trong 15 phút tới! ⚡',
+        };
         return {
           ...prev,
           gems: prev.gems - 50,
@@ -401,14 +418,23 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       }
       if (item === 'refillHearts') {
         if (prev.hearts >= prev.maxHearts) {
-          result = { ok: false, message: 'Tim của bạn đang đầy 5/5 rồi!' };
+          result = {
+            ok: false,
+            message: en ? 'Your Hearts are already full (5/5)!' : 'Tim của bạn đang đầy 5/5 rồi!',
+          };
           return prev;
         }
         if (prev.gems < 30) {
-          result = { ok: false, message: 'Cần 30 Gems để hồi đầy 5 Tim!' };
+          result = {
+            ok: false,
+            message: en ? 'Need 30 Gems to refill 5 Hearts!' : 'Cần 30 Gems để hồi đầy 5 Tim!',
+          };
           return prev;
         }
-        result = { ok: true, message: 'Đã hồi đầy 5/5 Tim năng lượng! ❤️' };
+        result = {
+          ok: true,
+          message: en ? 'Refilled 5/5 Energy Hearts! ❤️' : 'Đã hồi đầy 5/5 Tim năng lượng! ❤️',
+        };
         return {
           ...prev,
           gems: prev.gems - 30,

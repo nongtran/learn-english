@@ -17,11 +17,13 @@ import { VOCAB_MAP } from '@/data/vocab';
 import { LibraryArticle } from '@/types/learning';
 import { useGame } from '@/context/GameContext';
 import { stopSpeaking } from '@/lib/audio';
+import { tr } from '@/lib/i18n';
 
 type LibTab = 'articles' | 'idioms' | 'grammar' | 'resources';
 
 export default function LibraryView() {
   const { progress, speak, sfx, completeArticle } = useGame();
+  const lang = progress.settings.uiLang || 'vi';
   const [tab, setTab] = useState<LibTab>('articles');
   const [selectedArticle, setSelectedArticle] = useState<LibraryArticle | null>(null);
   const [isReadingAloud, setIsReadingAloud] = useState(false);
@@ -64,25 +66,50 @@ export default function LibraryView() {
 
   return (
     <div className="space-y-6">
-      {/* Header */}
       <div className="card-surface p-5 sm:p-6 bg-gradient-to-r from-slate-900 to-slate-800 dark:from-slate-900 dark:to-indigo-950 text-white border-slate-800">
         <div className="inline-flex items-center gap-1.5 text-xs font-bold bg-white/15 px-3 py-1 rounded-full mb-2">
           <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-          Nguồn tham khảo: BBC Learning English • British Council • VOA • TED-Ed • ESL Lab • ELLLO • Oxford & Cambridge
+          {tr(
+            lang,
+            'Nguồn tham khảo: BBC Learning English • British Council • VOA • TED-Ed • ESL Lab • ELLLO • Oxford & Cambridge',
+            'Inspired by: BBC Learning English • British Council • VOA • TED-Ed • ESL Lab • ELLLO • Oxford & Cambridge'
+          )}
         </div>
-        <h2 className="text-2xl sm:text-3xl font-black tracking-tight">Thư Viện Tiếng Anh Chuẩn Quốc Tế</h2>
+        <h2 className="text-2xl sm:text-3xl font-black tracking-tight">
+          {tr(lang, 'Thư Viện Tiếng Anh Chuẩn Quốc Tế', 'Global English Reference Library')}
+        </h2>
         <p className="text-sm text-slate-300 mt-1 max-w-2xl">
-          Đọc bài 6-Minute English có giọng đọc bản xứ UK/US, học thành ngữ sống động từ &ldquo;The English We Speak&rdquo; và tra cứu ngữ pháp cô đọng kèm lỗi người Việt hay mắc.
+          {tr(
+            lang,
+            'Đọc bài 6-Minute English có giọng đọc bản xứ UK/US, học thành ngữ sống động từ "The English We Speak" và tra cứu ngữ pháp cô đọng kèm lỗi thường gặp.',
+            'Read 6-Minute style articles with UK/US read-aloud audio, explore authentic idioms from "The English We Speak", and master concise CEFR grammar guides.'
+          )}
         </p>
       </div>
 
       {/* Sub-tabs */}
       <div className="flex flex-wrap gap-2">
         {[
-          { id: 'articles' as const, label: '📰 Bài Đọc BBC / VOA / TED', count: LIBRARY_ARTICLES.length },
-          { id: 'idioms' as const, label: '🔥 Thành Ngữ Sống Động', count: IDIOM_GUIDE.length },
-          { id: 'grammar' as const, label: '📐 Ngữ Pháp Trọng Tâm', count: GRAMMAR_GUIDES.length },
-          { id: 'resources' as const, label: '🌐 Nguồn Học Quốc Tế', count: TRUSTED_RESOURCES.length },
+          {
+            id: 'articles' as const,
+            label: tr(lang, '📰 Bài Đọc BBC / VOA / TED', '📰 BBC / VOA / TED Reads'),
+            count: LIBRARY_ARTICLES.length,
+          },
+          {
+            id: 'idioms' as const,
+            label: tr(lang, '🔥 Thành Ngữ Sống Động', '🔥 Native Idioms'),
+            count: IDIOM_GUIDE.length,
+          },
+          {
+            id: 'grammar' as const,
+            label: tr(lang, '📐 Ngữ Pháp Trọng Tâm', '📐 Core Grammar'),
+            count: GRAMMAR_GUIDES.length,
+          },
+          {
+            id: 'resources' as const,
+            label: tr(lang, '🌐 Nguồn Học Quốc Tế', '🌐 Top Global Sites'),
+            count: TRUSTED_RESOURCES.length,
+          },
         ].map((item) => (
           <button
             key={item.id}
@@ -107,9 +134,7 @@ export default function LibraryView() {
         ))}
       </div>
 
-      {/* ================================================================= */}
-      {/* TAB 1: 6-MINUTE ARTICLES                                          */}
-      {/* ================================================================= */}
+      {/* TAB 1: ARTICLES */}
       {tab === 'articles' && !selectedArticle && (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {LIBRARY_ARTICLES.map((art) => {
@@ -127,18 +152,25 @@ export default function LibraryView() {
                     </span>
                     {done && (
                       <span className="inline-flex items-center gap-1 text-xs font-bold text-emerald-600 dark:text-emerald-400">
-                        <CheckCircle2 className="w-4 h-4" /> Đã đọc
+                        <CheckCircle2 className="w-4 h-4" />
+                        {tr(lang, 'Đã đọc', 'Completed')}
                       </span>
                     )}
                   </div>
                   <h3 className="font-extrabold text-lg text-slate-900 dark:text-white leading-snug">
                     {art.title}
                   </h3>
-                  <p className="text-xs text-slate-500 dark:text-slate-400 mt-1.5">{art.subtitle}</p>
+                  <p className="text-xs text-slate-500 dark:text-slate-400 mt-1.5">
+                    {lang === 'en' ? art.intro : art.subtitle}
+                  </p>
                 </div>
                 <div className="flex items-center justify-between pt-3 border-t border-slate-100 dark:border-slate-800 text-xs font-bold text-slate-500">
-                  <span>⏱ {art.readMinutes} phút đọc & nghe</span>
-                  <span className="text-emerald-600 dark:text-emerald-400">Đọc ngay (+40 XP) →</span>
+                  <span>
+                    ⏱ {art.readMinutes} {tr(lang, 'phút đọc & nghe', 'min read & audio')}
+                  </span>
+                  <span className="text-emerald-600 dark:text-emerald-400">
+                    {tr(lang, 'Đọc ngay (+40 XP) →', 'Read Now (+40 XP) →')}
+                  </span>
                 </div>
               </div>
             );
@@ -157,7 +189,7 @@ export default function LibraryView() {
               }}
               className="text-sm font-extrabold text-slate-500 hover:text-slate-900 dark:hover:text-white"
             >
-              ← Quay lại danh sách bài đọc
+              ← {tr(lang, 'Quay lại danh sách bài đọc', 'Back to Articles')}
             </button>
             <button
               onClick={() => handleReadArticle(selectedArticle)}
@@ -169,11 +201,14 @@ export default function LibraryView() {
             >
               {isReadingAloud ? (
                 <>
-                  <VolumeX className="w-4 h-4" /> Dừng đọc bài
+                  <VolumeX className="w-4 h-4" />
+                  {tr(lang, 'Dừng đọc bài', 'Stop Audio')}
                 </>
               ) : (
                 <>
-                  <Volume2 className="w-4 h-4" /> Nghe đọc cả bài ({progress.settings.accent === 'en-GB' ? 'UK' : 'US'})
+                  <Volume2 className="w-4 h-4" />
+                  {tr(lang, 'Nghe đọc cả bài', 'Listen Full Article')} (
+                  {progress.settings.accent === 'en-GB' ? 'UK' : 'US'})
                 </>
               )}
             </button>
@@ -186,7 +221,11 @@ export default function LibraryView() {
             <h3 className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mt-1">
               {selectedArticle.title}
             </h3>
-            <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">{selectedArticle.subtitle}</p>
+            {lang === 'vi' && (
+              <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
+                {selectedArticle.subtitle}
+              </p>
+            )}
           </div>
 
           <div className="space-y-4 text-base leading-relaxed text-slate-700 dark:text-slate-200">
@@ -199,7 +238,12 @@ export default function LibraryView() {
           {/* Key Vocab Interactive Chips */}
           <div className="rounded-2xl bg-slate-50 dark:bg-slate-800/60 p-4 sm:p-5 border border-slate-200 dark:border-slate-700 space-y-3">
             <div className="text-xs font-extrabold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 flex items-center gap-1.5">
-              <BookOpen className="w-4 h-4" /> Từ vựng nổi bật trong bài (Chạm để nghe & xem nghĩa)
+              <BookOpen className="w-4 h-4" />
+              {tr(
+                lang,
+                'Từ vựng nổi bật trong bài (Chạm để nghe & xem nghĩa)',
+                'Key Vocabulary (Tap to pronounce & inspect definition)'
+              )}
             </div>
             <div className="flex flex-wrap gap-2">
               {selectedArticle.keyVocabIds.map((vid) => {
@@ -234,10 +278,14 @@ export default function LibraryView() {
                   </span>
                 </div>
                 <div className="text-emerald-600 dark:text-emerald-400 font-bold mt-0.5">
-                  {VOCAB_MAP[selectedVocabId].meaningVi}
+                  {lang === 'en'
+                    ? VOCAB_MAP[selectedVocabId].definitionEn
+                    : VOCAB_MAP[selectedVocabId].meaningVi}
                 </div>
                 <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-                  💡 {VOCAB_MAP[selectedVocabId].usageTip}
+                  {lang === 'en'
+                    ? `Example: "${VOCAB_MAP[selectedVocabId].example}"`
+                    : `💡 ${VOCAB_MAP[selectedVocabId].usageTip}`}
                 </p>
               </div>
             )}
@@ -245,7 +293,13 @@ export default function LibraryView() {
 
           {/* Comprehension Quick Check */}
           <div className="space-y-4 pt-2 border-t-2 border-slate-100 dark:border-slate-800">
-            <h4 className="font-extrabold text-base">Kiểm tra đọc hiểu nhanh (+40 XP & Lưu từ vào SRS)</h4>
+            <h4 className="font-extrabold text-base">
+              {tr(
+                lang,
+                'Kiểm tra đọc hiểu nhanh (+40 XP & Lưu từ vào SRS)',
+                'Quick Comprehension Check (+40 XP & Save Key Words to SRS)'
+              )}
+            </h4>
             {selectedArticle.quiz.map((q, qIdx) => (
               <div key={q.id} className="space-y-2">
                 <p className="font-bold text-sm text-slate-800 dark:text-slate-100">
@@ -274,7 +328,7 @@ export default function LibraryView() {
                     );
                   })}
                 </div>
-                {quizSubmitted && (
+                {quizSubmitted && lang === 'vi' && (
                   <p className="text-xs text-slate-600 dark:text-slate-400">👉 {q.explanation}</p>
                 )}
               </div>
@@ -286,20 +340,23 @@ export default function LibraryView() {
                 onClick={() => handleSubmitArticleQuiz(selectedArticle)}
                 className="btn-3d px-6 py-3 rounded-xl bg-emerald-500 border-emerald-700 text-white font-extrabold text-sm disabled:opacity-40"
               >
-                Nộp bài & Nhận XP
+                {tr(lang, 'Nộp bài & Nhận XP', 'Submit Answers & Claim XP')}
               </button>
             ) : (
               <div className="p-3.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-300 dark:border-emerald-800 text-sm font-bold text-emerald-800 dark:text-emerald-200">
-                🎉 Hoàn thành bài đọc! Toàn bộ từ vựng nổi bật đã được thêm vào bộ ôn tập SRS của bạn.
+                🎉{' '}
+                {tr(
+                  lang,
+                  'Hoàn thành bài đọc! Toàn bộ từ vựng nổi bật đã được thêm vào bộ ôn tập SRS của bạn.',
+                  'Article completed! All highlighted vocabulary has been added to your SRS Review Deck.'
+                )}
               </div>
             )}
           </div>
         </div>
       )}
 
-      {/* ================================================================= */}
-      {/* TAB 2: THE ENGLISH WE SPEAK (IDIOMS)                              */}
-      {/* ================================================================= */}
+      {/* TAB 2: IDIOMS */}
       {tab === 'idioms' && (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {IDIOM_GUIDE.map((item) => (
@@ -316,7 +373,7 @@ export default function LibraryView() {
                 <button
                   onClick={() => speak(`${item.phrase}. ${item.example}`)}
                   className="p-2.5 rounded-xl bg-rose-50 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400 hover:bg-rose-100"
-                  aria-label={`Nghe ${item.phrase}`}
+                  aria-label={`Play ${item.phrase}`}
                 >
                   <Volume2 className="w-4 h-4" />
                 </button>
@@ -324,14 +381,17 @@ export default function LibraryView() {
 
               <div>
                 <div className="font-extrabold text-emerald-600 dark:text-emerald-400 text-sm">
-                  {item.meaningVi}
+                  {lang === 'en' ? item.meaningEn : item.meaningVi}
                 </div>
-                <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">{item.meaningEn}</p>
+                <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+                  {lang === 'en' ? `🇻🇳 ${item.meaningVi}` : item.meaningEn}
+                </p>
               </div>
 
               <div className="rounded-xl bg-slate-50 dark:bg-slate-800/60 p-3 space-y-1.5 text-xs">
                 <div className="font-extrabold text-slate-500 flex items-center gap-1">
-                  <MessageSquareQuote className="w-3.5 h-3.5" /> Hội thoại thực tế:
+                  <MessageSquareQuote className="w-3.5 h-3.5" />
+                  {tr(lang, 'Hội thoại thực tế:', 'Real-world dialogue:')}
                 </div>
                 {item.dialogue.map((line, i) => (
                   <p key={i} className="text-slate-700 dark:text-slate-200">
@@ -343,17 +403,21 @@ export default function LibraryView() {
                 ))}
               </div>
 
-              <p className="text-xs text-amber-800 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/40 p-2.5 rounded-xl">
-                📜 Nguồn gốc: {item.originNote}
-              </p>
+              {lang === 'vi' ? (
+                <p className="text-xs text-amber-800 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/40 p-2.5 rounded-xl">
+                  📜 Nguồn gốc: {item.originNote}
+                </p>
+              ) : (
+                <p className="text-xs text-amber-800 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/40 p-2.5 rounded-xl">
+                  💡 Example: &ldquo;{item.example}&rdquo;
+                </p>
+              )}
             </div>
           ))}
         </div>
       )}
 
-      {/* ================================================================= */}
-      {/* TAB 3: GRAMMAR GUIDES                                             */}
-      {/* ================================================================= */}
+      {/* TAB 3: GRAMMAR */}
       {tab === 'grammar' && (
         <div className="space-y-4">
           {GRAMMAR_GUIDES.map((g) => (
@@ -369,7 +433,9 @@ export default function LibraryView() {
                 </div>
               </div>
 
-              <p className="text-sm text-slate-600 dark:text-slate-300">{g.summary}</p>
+              {lang === 'vi' && (
+                <p className="text-sm text-slate-600 dark:text-slate-300">{g.summary}</p>
+              )}
 
               <div className="rounded-xl bg-slate-900 text-emerald-300 font-mono text-xs sm:text-sm p-3.5 overflow-x-auto">
                 {g.formula}
@@ -382,23 +448,28 @@ export default function LibraryView() {
                     className="rounded-xl bg-slate-50 dark:bg-slate-800/60 p-3.5 border border-slate-200 dark:border-slate-700 space-y-1"
                   >
                     <div className="flex items-start justify-between gap-2">
-                      <p className="text-sm font-bold text-slate-900 dark:text-white">{ex.en}</p>
+                      <p className="text-sm font-bold text-slate-900 dark:text-white">
+                        {lang === 'en' ? ex.en.split('(')[0].trim() : ex.en}
+                      </p>
                       <button
                         onClick={() => speak(ex.en.split('(')[0])}
                         className="shrink-0 p-1.5 rounded-lg bg-white dark:bg-slate-900 text-emerald-600 border border-slate-200 dark:border-slate-700"
-                        aria-label="Nghe ví dụ"
+                        aria-label="Play example"
                       >
                         <Volume2 className="w-3.5 h-3.5" />
                       </button>
                     </div>
-                    <p className="text-xs text-slate-500 dark:text-slate-400">{ex.vi}</p>
+                    {lang === 'vi' && (
+                      <p className="text-xs text-slate-500 dark:text-slate-400">{ex.vi}</p>
+                    )}
                   </div>
                 ))}
               </div>
 
               <div className="rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-900 p-4 space-y-1.5">
                 <div className="text-xs font-extrabold text-rose-700 dark:text-rose-300 flex items-center gap-1.5 uppercase">
-                  <AlertTriangle className="w-4 h-4" /> Lỗi người Việt hay gặp:
+                  <AlertTriangle className="w-4 h-4" />
+                  {tr(lang, 'Lỗi người Việt hay gặp:', 'Common Learner Mistake:')}
                 </div>
                 <div className="text-sm">
                   <span className="line-through text-rose-600 dark:text-rose-400 font-bold mr-3">
@@ -408,22 +479,26 @@ export default function LibraryView() {
                     ✓ {g.commonMistake.right}
                   </span>
                 </div>
-                <p className="text-xs text-slate-600 dark:text-slate-300">{g.commonMistake.why}</p>
+                {lang === 'vi' && (
+                  <p className="text-xs text-slate-600 dark:text-slate-300">{g.commonMistake.why}</p>
+                )}
               </div>
             </div>
           ))}
         </div>
       )}
 
-      {/* ================================================================= */}
-      {/* TAB 4: TRUSTED GLOBAL ENGLISH RESOURCES DIRECTORY                 */}
-      {/* ================================================================= */}
+      {/* TAB 4: TRUSTED GLOBAL RESOURCES */}
       {tab === 'resources' && (
         <div className="space-y-4">
           <div className="rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 p-4 text-sm text-emerald-900 dark:text-emerald-200 flex items-start gap-2.5">
             <Globe className="w-5 h-5 shrink-0 text-emerald-600 dark:text-emerald-400 mt-0.5" />
             <div>
-              <strong>Bản đồ 10 website học tiếng Anh uy tín nhất thế giới</strong> — Nội dung các Journey và Thư viện trong LingoQuest đều được biên soạn theo chuẩn sư phạm của các nguồn này. Bạn có thể kết hợp luyện thêm trực tiếp tại trang gốc!
+              {tr(
+                lang,
+                'Bản đồ 10 website học tiếng Anh uy tín nhất thế giới — Nội dung các Journey và Thư viện trong LingoQuest đều được biên soạn theo chuẩn sư phạm của các nguồn này.',
+                'Top 10 Most Trusted English Learning Websites Worldwide — All LingoQuest Journeys and Library modules are modelled after these gold-standard resources.'
+              )}
             </div>
           </div>
 
@@ -454,13 +529,17 @@ export default function LibraryView() {
                     <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-emerald-500 shrink-0 mt-1" />
                   </div>
 
-                  <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                    {res.bestFor}
-                  </p>
+                  {lang === 'vi' && (
+                    <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                      {res.bestFor}
+                    </p>
+                  )}
                 </div>
 
                 <div className="pt-2.5 border-t border-slate-100 dark:border-slate-800 text-[11px] text-slate-500 dark:text-slate-400">
-                  <span className="font-extrabold text-slate-700 dark:text-slate-200">Series nổi bật: </span>
+                  <span className="font-extrabold text-slate-700 dark:text-slate-200">
+                    {tr(lang, 'Series nổi bật: ', 'Signature Series: ')}
+                  </span>
                   {res.signaturePrograms}
                 </div>
               </a>

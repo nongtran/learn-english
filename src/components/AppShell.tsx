@@ -9,6 +9,7 @@ import {
   Flame,
   Gamepad2,
   Gem,
+  Globe,
   Heart,
   Map,
   Moon,
@@ -20,6 +21,7 @@ import {
 } from 'lucide-react';
 import { Journey, JourneyStage } from '@/types/learning';
 import { useGame } from '@/context/GameContext';
+import { QUEST_TITLES_EN, tr } from '@/lib/i18n';
 import LearningPathView from '@/components/LearningPathView';
 import JourneyMap from '@/components/JourneyMap';
 import GameArcadeView from '@/components/GameArcadeView';
@@ -38,6 +40,8 @@ export default function AppShell() {
     stage: JourneyStage;
   } | null>(null);
 
+  const lang = progress.settings.uiLang || 'vi';
+
   const dueSrsCount = Object.values(progress.srsDeck).filter(
     (c) => c.nextReviewAt <= Date.now()
   ).length;
@@ -46,6 +50,11 @@ export default function AppShell() {
     100,
     Math.round((progress.dailyXp / Math.max(1, progress.dailyGoal)) * 100)
   );
+
+  const toggleLanguage = () => {
+    sfx('click');
+    updateSettings({ uiLang: lang === 'vi' ? 'en' : 'vi' });
+  };
 
   const navItems: Array<{
     id: NavTab;
@@ -56,41 +65,41 @@ export default function AppShell() {
   }> = [
     {
       id: 'path',
-      label: 'Lộ Trình Học CEFR',
-      shortLabel: 'Lộ trình',
+      label: tr(lang, 'Lộ Trình Học CEFR', 'CEFR Learning Path'),
+      shortLabel: tr(lang, 'Lộ trình', 'Path'),
       icon: <Map className="w-5 h-5" />,
       badge: progress.cefrLevel || undefined,
     },
     {
       id: 'journey',
-      label: 'Bản Đồ Journey',
+      label: tr(lang, 'Bản Đồ Journey', 'Journey Map'),
       shortLabel: 'Journey',
       icon: <Compass className="w-5 h-5" />,
     },
     {
       id: 'arcade',
-      label: 'Game Arcade Vui',
+      label: tr(lang, 'Game Arcade Vui', 'Fun Game Arcade'),
       shortLabel: 'Arcade',
       icon: <Gamepad2 className="w-5 h-5" />,
       badge: 'HOT',
     },
     {
       id: 'library',
-      label: 'Thư Viện Quốc Tế',
-      shortLabel: 'Thư viện',
+      label: tr(lang, 'Thư Viện Quốc Tế', 'Global Library'),
+      shortLabel: tr(lang, 'Thư viện', 'Library'),
       icon: <BookOpen className="w-5 h-5" />,
     },
     {
       id: 'review',
-      label: 'Ôn Tập SRS',
-      shortLabel: 'Ôn SRS',
+      label: tr(lang, 'Ôn Tập SRS', 'SRS Review'),
+      shortLabel: tr(lang, 'Ôn SRS', 'SRS'),
       icon: <Brain className="w-5 h-5" />,
       badge: dueSrsCount > 0 ? dueSrsCount : undefined,
     },
     {
       id: 'leaderboard',
-      label: 'Xếp Hạng & Hồ Sơ',
-      shortLabel: 'Hồ sơ',
+      label: tr(lang, 'Xếp Hạng & Hồ Sơ', 'League & Profile'),
+      shortLabel: tr(lang, 'Hồ sơ', 'Profile'),
       icon: <Trophy className="w-5 h-5" />,
     },
   ];
@@ -131,7 +140,7 @@ export default function AppShell() {
           </div>
 
           {/* Nav Links */}
-          <nav className="space-y-1.5" aria-label="Điều hướng chính">
+          <nav className="space-y-1.5" aria-label={tr(lang, 'Điều hướng chính', 'Main navigation')}>
             {navItems.map((item) => {
               const active = activeTab === item.id;
               return (
@@ -162,8 +171,42 @@ export default function AppShell() {
           </nav>
         </div>
 
-        {/* Bottom quick toggles */}
+        {/* Bottom quick toggles: Display Language (VI/EN) + Voice Accent + Dark Mode */}
         <div className="space-y-2 pt-4 border-t border-slate-100 dark:border-slate-800">
+          {/* Display Language Switcher */}
+          <div className="p-1 rounded-xl bg-slate-100 dark:bg-slate-800 grid grid-cols-2 gap-1">
+            <button
+              onClick={() => {
+                if (lang !== 'vi') {
+                  sfx('click');
+                  updateSettings({ uiLang: 'vi' });
+                }
+              }}
+              className={`py-1.5 rounded-lg text-xs font-extrabold transition flex items-center justify-center gap-1 ${
+                lang === 'vi'
+                  ? 'bg-white dark:bg-slate-900 text-emerald-600 dark:text-emerald-400 shadow-sm'
+                  : 'text-slate-500 hover:text-slate-800 dark:text-slate-400'
+              }`}
+            >
+              🇻🇳 Tiếng Việt
+            </button>
+            <button
+              onClick={() => {
+                if (lang !== 'en') {
+                  sfx('click');
+                  updateSettings({ uiLang: 'en' });
+                }
+              }}
+              className={`py-1.5 rounded-lg text-xs font-extrabold transition flex items-center justify-center gap-1 ${
+                lang === 'en'
+                  ? 'bg-white dark:bg-slate-900 text-emerald-600 dark:text-emerald-400 shadow-sm'
+                  : 'text-slate-500 hover:text-slate-800 dark:text-slate-400'
+              }`}
+            >
+              🇬🇧 English
+            </button>
+          </div>
+
           <div className="flex gap-2">
             <button
               onClick={() => {
@@ -174,7 +217,9 @@ export default function AppShell() {
               }}
               className="flex-1 py-2 px-3 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-extrabold text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700"
             >
-              {progress.settings.accent === 'en-GB' ? '🇬🇧 Giọng UK' : '🇺🇸 Giọng US'}
+              {progress.settings.accent === 'en-GB'
+                ? tr(lang, '🇬🇧 Giọng UK', '🇬🇧 UK Voice')
+                : tr(lang, '🇺🇸 Giọng US', '🇺🇸 US Voice')}
             </button>
             <button
               onClick={() => {
@@ -182,7 +227,7 @@ export default function AppShell() {
                 updateSettings({ darkMode: !progress.settings.darkMode });
               }}
               className="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700"
-              aria-label="Đổi giao diện sáng/tối"
+              aria-label={tr(lang, 'Đổi giao diện sáng/tối', 'Toggle light/dark theme')}
             >
               {progress.settings.darkMode ? (
                 <Sun className="w-4 h-4 text-amber-400" />
@@ -192,7 +237,11 @@ export default function AppShell() {
             </button>
           </div>
           <p className="text-[11px] text-slate-400 text-center">
-            Chuẩn hóa theo BBC • British Council • Oxford
+            {tr(
+              lang,
+              'Chuẩn hóa theo BBC • British Council • Oxford',
+              'Inspired by BBC • British Council • Oxford'
+            )}
           </p>
         </div>
       </aside>
@@ -200,24 +249,29 @@ export default function AppShell() {
       {/* ================================================================= */}
       {/* MOBILE TOP HUD                                                    */}
       {/* ================================================================= */}
-      <header className="lg:hidden sticky top-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b-2 border-slate-200 dark:border-slate-800 px-4 py-2.5 flex items-center justify-between gap-2">
+      <header className="lg:hidden sticky top-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b-2 border-slate-200 dark:border-slate-800 px-3.5 py-2.5 flex items-center justify-between gap-2">
         <div className="flex items-center gap-2">
           <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-emerald-400 to-teal-600 text-white flex items-center justify-center font-black">
             L
           </div>
           <span className="font-black text-base tracking-tight">LingoQuest</span>
         </div>
-        <div className="flex items-center gap-2.5 text-xs font-extrabold">
-          <span className="flex items-center gap-1 text-orange-500">
+        <div className="flex items-center gap-2 text-xs font-extrabold">
+          <button
+            onClick={toggleLanguage}
+            className="px-2 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 flex items-center gap-1 border border-slate-200 dark:border-slate-700"
+            aria-label="Switch display language"
+          >
+            <Globe className="w-3.5 h-3.5 text-emerald-500" />
+            <span>{lang === 'vi' ? 'VI' : 'EN'}</span>
+          </button>
+          <span className="flex items-center gap-0.5 text-orange-500">
             <Flame className="w-4 h-4 fill-orange-500" /> {progress.streak}
           </span>
-          <span className="flex items-center gap-1 text-amber-500">
+          <span className="flex items-center gap-0.5 text-amber-500">
             <Zap className="w-4 h-4 fill-amber-400" /> {progress.xp}
           </span>
-          <span className="flex items-center gap-1 text-cyan-500">
-            <Gem className="w-4 h-4" /> {progress.gems}
-          </span>
-          <span className="flex items-center gap-1 text-rose-500">
+          <span className="flex items-center gap-0.5 text-rose-500">
             <Heart className="w-4 h-4 fill-rose-500" /> {progress.hearts}
           </span>
         </div>
@@ -256,15 +310,21 @@ export default function AppShell() {
           <div className="card-surface p-3 flex items-center gap-2.5">
             <Flame className="w-6 h-6 text-orange-500 fill-orange-500 shrink-0" />
             <div>
-              <div className="text-base font-black leading-none">{progress.streak} ngày</div>
-              <div className="text-[11px] font-bold text-slate-400 mt-0.5">Chuỗi Streak</div>
+              <div className="text-base font-black leading-none">
+                {progress.streak} {tr(lang, 'ngày', progress.streak === 1 ? 'day' : 'days')}
+              </div>
+              <div className="text-[11px] font-bold text-slate-400 mt-0.5">
+                {tr(lang, 'Chuỗi Streak', 'Daily Streak')}
+              </div>
             </div>
           </div>
           <div className="card-surface p-3 flex items-center gap-2.5">
             <Zap className="w-6 h-6 text-amber-500 fill-amber-400 shrink-0" />
             <div>
               <div className="text-base font-black leading-none">{progress.xp} XP</div>
-              <div className="text-[11px] font-bold text-slate-400 mt-0.5">Tổng kinh nghiệm</div>
+              <div className="text-[11px] font-bold text-slate-400 mt-0.5">
+                {tr(lang, 'Tổng kinh nghiệm', 'Total XP')}
+              </div>
             </div>
           </div>
           <div className="card-surface p-3 flex items-center gap-2.5">
@@ -273,14 +333,18 @@ export default function AppShell() {
               <div className="text-base font-black leading-none">
                 {progress.hearts}/{progress.maxHearts}
               </div>
-              <div className="text-[11px] font-bold text-slate-400 mt-0.5">Tim năng lượng</div>
+              <div className="text-[11px] font-bold text-slate-400 mt-0.5">
+                {tr(lang, 'Tim năng lượng', 'Energy Hearts')}
+              </div>
             </div>
           </div>
           <div className="card-surface p-3 flex items-center gap-2.5">
             <Gem className="w-6 h-6 text-cyan-500 shrink-0" />
             <div>
               <div className="text-base font-black leading-none">{progress.gems}</div>
-              <div className="text-[11px] font-bold text-slate-400 mt-0.5">Gems thưởng</div>
+              <div className="text-[11px] font-bold text-slate-400 mt-0.5">
+                {tr(lang, 'Gems thưởng', 'Bonus Gems')}
+              </div>
             </div>
           </div>
         </div>
@@ -290,12 +354,14 @@ export default function AppShell() {
           <div className="flex flex-wrap gap-2">
             {isDoubleXp && (
               <span className="flex-1 px-3 py-2 rounded-xl bg-amber-100 dark:bg-amber-950/60 border border-amber-300 dark:border-amber-800 text-amber-800 dark:text-amber-200 text-xs font-black flex items-center justify-center gap-1.5 animate-pulse">
-                <Zap className="w-3.5 h-3.5 fill-current" /> Đang bật X2 XP!
+                <Zap className="w-3.5 h-3.5 fill-current" />
+                {tr(lang, 'Đang bật X2 XP!', '2x XP Active!')}
               </span>
             )}
             {progress.inventory.streakFreezes > 0 && (
               <span className="flex-1 px-3 py-2 rounded-xl bg-sky-100 dark:bg-sky-950/60 border border-sky-300 dark:border-sky-800 text-sky-800 dark:text-sky-200 text-xs font-black flex items-center justify-center gap-1.5">
-                <Shield className="w-3.5 h-3.5" /> {progress.inventory.streakFreezes} Khiên Streak
+                <Shield className="w-3.5 h-3.5" /> {progress.inventory.streakFreezes}{' '}
+                {tr(lang, 'Khiên Streak', 'Streak Freeze')}
               </span>
             )}
           </div>
@@ -305,7 +371,8 @@ export default function AppShell() {
         <div className="card-surface p-4 space-y-2.5">
           <div className="flex items-center justify-between">
             <span className="text-xs font-extrabold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
-              <Target className="w-4 h-4 text-emerald-500" /> Mục tiêu hôm nay
+              <Target className="w-4 h-4 text-emerald-500" />
+              {tr(lang, 'Mục tiêu hôm nay', "Today's Goal")}
             </span>
             <span className="text-xs font-black text-emerald-600 dark:text-emerald-400">
               {progress.dailyXp}/{progress.dailyGoal} XP
@@ -319,20 +386,29 @@ export default function AppShell() {
           </div>
           <p className="text-[11px] text-slate-500">
             {dailyGoalPct >= 100
-              ? '🎉 Xuất sắc! Bạn đã hoàn thành mục tiêu hôm nay!'
-              : `Còn ${Math.max(0, progress.dailyGoal - progress.dailyXp)} XP nữa để giữ lửa streak!`}
+              ? tr(
+                  lang,
+                  '🎉 Xuất sắc! Bạn đã hoàn thành mục tiêu hôm nay!',
+                  '🎉 Awesome! You crushed your daily goal today!'
+                )
+              : tr(
+                  lang,
+                  `Còn ${Math.max(0, progress.dailyGoal - progress.dailyXp)} XP nữa để giữ lửa streak!`,
+                  `${Math.max(0, progress.dailyGoal - progress.dailyXp)} XP left to hit today's goal!`
+                )}
           </p>
         </div>
 
         {/* Daily Quests */}
         <div className="card-surface p-4 space-y-3">
           <h3 className="font-extrabold text-sm text-slate-900 dark:text-white">
-            🎯 Nhiệm Vụ Hằng Ngày
+            🎯 {tr(lang, 'Nhiệm Vụ Hằng Ngày', 'Daily Quests')}
           </h3>
           <div className="space-y-3">
             {progress.quests.items.map((q) => {
               const pct = Math.min(100, Math.round((q.progress / q.target) * 100));
               const canClaim = !q.claimed && q.progress >= q.target;
+              const title = lang === 'en' ? QUEST_TITLES_EN[q.id] || q.title : q.title;
               return (
                 <div
                   key={q.id}
@@ -340,7 +416,7 @@ export default function AppShell() {
                 >
                   <div className="flex items-start justify-between gap-2">
                     <span className="text-xs font-bold text-slate-700 dark:text-slate-200 leading-snug">
-                      {q.title}
+                      {title}
                     </span>
                     <span className="shrink-0 text-[11px] font-black text-cyan-600 dark:text-cyan-400">
                       +{q.gemReward} 💎
@@ -358,7 +434,8 @@ export default function AppShell() {
                     </span>
                     {q.claimed ? (
                       <span className="text-emerald-600 dark:text-emerald-400 font-extrabold inline-flex items-center gap-1">
-                        <CheckCircle2 className="w-3.5 h-3.5" /> Đã nhận
+                        <CheckCircle2 className="w-3.5 h-3.5" />
+                        {tr(lang, 'Đã nhận', 'Claimed')}
                       </span>
                     ) : canClaim ? (
                       <button
@@ -368,7 +445,7 @@ export default function AppShell() {
                         }}
                         className="px-2.5 py-0.5 rounded-lg bg-amber-400 text-slate-950 font-black hover:bg-amber-300 animate-pulse"
                       >
-                        Nhận thưởng!
+                        {tr(lang, 'Nhận thưởng!', 'Claim!')}
                       </button>
                     ) : null}
                   </div>
@@ -383,7 +460,7 @@ export default function AppShell() {
       {/* MOBILE BOTTOM NAVIGATION                                          */}
       {/* ================================================================= */}
       <nav
-        aria-label="Điều hướng di động"
+        aria-label={tr(lang, 'Điều hướng di động', 'Mobile navigation')}
         className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white dark:bg-slate-900 border-t-2 border-slate-200 dark:border-slate-800 px-1.5 py-1.5 grid grid-cols-6 gap-0.5"
       >
         {navItems.map((item) => {

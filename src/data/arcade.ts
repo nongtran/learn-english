@@ -226,6 +226,7 @@ export interface WordBombItem {
   word: string; // UPPERCASE A-Z only
   ipa: string;
   meaningVi: string;
+  definitionEn: string;
   level: string;
   hint: string;
 }
@@ -237,6 +238,7 @@ export const WORD_BOMB_BANK: WordBombItem[] = VOCAB_BANK.filter((v) =>
   word: v.word.trim().toUpperCase(),
   ipa: v.ipa,
   meaningVi: v.meaningVi,
+  definitionEn: v.definitionEn,
   level: v.level,
   hint: v.usageTip,
 }));

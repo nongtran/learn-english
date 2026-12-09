@@ -23,6 +23,12 @@ import { CEFRLevel, Journey, JourneyStage } from '@/types/learning';
 import { useGame } from '@/context/GameContext';
 import { getJourneyCompletion } from '@/lib/progress';
 import { JOURNEY_THEMES } from '@/lib/themes';
+import {
+  JOURNEY_EN_META,
+  MASCOT_QUOTES_EN,
+  ROADMAP_TIERS_EN,
+  tr,
+} from '@/lib/i18n';
 
 interface LearningPathViewProps {
   onPlayStage: (journey: Journey, stage: JourneyStage) => void;
@@ -32,6 +38,51 @@ interface LearningPathViewProps {
   onOpenLibrary: () => void;
 }
 
+const PLACEMENT_EN_Q: Record<
+  string,
+  { question: string; options?: string[]; explanation: string }
+> = {
+  'pq-1': {
+    question: 'Which is the most polite way to order tea in a London café?',
+    explanation: '"Could I have..., please?" is the gold standard for polite A1–A2 requests.',
+  },
+  'pq-2': {
+    question: 'Listen to the audio and pick the exact item the speaker requested:',
+    options: ['A recipe (cooking instructions)', 'A receipt (proof of payment)', 'A ticket', 'A menu'],
+    explanation: '"Receipt" is pronounced /rɪˈsiːt/ (silent p) and means proof of payment.',
+  },
+  'pq-3': {
+    question: '"We are running out of time, so let\'s ___ the meeting and share the notes."',
+    explanation: '"Wrap up" is an essential B1 workplace phrasal verb meaning to bring a meeting to a close.',
+  },
+  'pq-4': {
+    question: 'Choose the grammatically CORRECT sentence:',
+    explanation: 'In English, never pair "Although" with "but" in the same sentence.',
+  },
+  'pq-5': {
+    question: 'Calling generative AI "a double-edged sword" means:',
+    explanation: '"A double-edged sword" describes something with both strong benefits and serious drawbacks.',
+  },
+  'pq-6': {
+    question: 'Listen to the audio: What does "resonated deeply with" mean?',
+    options: [
+      'Caused an angry argument with the audience',
+      'Evoked strong shared emotion and connection in the audience',
+      'Made the audience fall asleep',
+      'Was strongly rejected by the audience',
+    ],
+    explanation: '"Resonate with someone" (B2) means creating a deep emotional connection with listeners.',
+  },
+  'pq-7': {
+    question: 'Complete the C1 negative inversion: "Not only ___ congestion, but the new metro line also cut emissions."',
+    explanation: 'Negative inversion with "Not only" at the start requires auxiliary + subject + base verb ("did it alleviate").',
+  },
+  'pq-8': {
+    question: 'Which sentence demonstrates appropriate C1 academic hedging?',
+    explanation: 'C1 academic writing avoids 100% absolutes, favouring cautious hedging like "may weaken" or "in some teams".',
+  },
+};
+
 export default function LearningPathView({
   onPlayStage,
   onOpenJourneyMap,
@@ -40,8 +91,8 @@ export default function LearningPathView({
   onOpenLibrary,
 }: LearningPathViewProps) {
   const { progress, isDoubleXp, setPlacementResult, speak, sfx } = useGame();
+  const lang = progress.settings.uiLang || 'vi';
 
-  // Placement test modal/inline flow state
   const [testing, setTesting] = useState(false);
   const [qIdx, setQIdx] = useState(0);
   const [pickedOpt, setPickedOpt] = useState<number | null>(null);
@@ -55,24 +106,21 @@ export default function LearningPathView({
   const [totalRight, setTotalRight] = useState(0);
   const [placementDoneLevel, setPlacementDoneLevel] = useState<CEFRLevel | null>(null);
 
-  const mascotQuote = useMemo(
-    () => MASCOT_QUOTES[(progress.streak + progress.completedArticles.length) % MASCOT_QUOTES.length],
-    [progress.streak, progress.completedArticles.length]
-  );
+  const mascotQuote = useMemo(() => {
+    const pool = lang === 'en' ? MASCOT_QUOTES_EN : MASCOT_QUOTES;
+    return pool[(progress.streak + progress.completedArticles.length) % pool.length];
+  }, [lang, progress.streak, progress.completedArticles.length]);
 
-  // Determine user's active target level (from placement test, or inferred from XP, defaulting to A2)
   const activeLevel: CEFRLevel =
     progress.cefrLevel ||
     (progress.xp >= 900 ? 'C1' : progress.xp >= 500 ? 'B2' : progress.xp >= 200 ? 'B1' : 'A2');
 
-  // Compute Smart 15-Minute Daily Routine items
   const dueSrsCount = useMemo(
     () => Object.values(progress.srsDeck).filter((c) => c.nextReviewAt <= Date.now()).length,
     [progress.srsDeck]
   );
 
   const nextRecommendedStage = useMemo(() => {
-    // Prioritize journeys matching activeLevel first, then any uncompleted stage
     const orderedJourneys = [
       ...JOURNEYS.filter((j) => j.primaryLevel === activeLevel),
       ...JOURNEYS.filter((j) => j.primaryLevel !== activeLevel),
@@ -97,7 +145,6 @@ export default function LearningPathView({
     );
   }, [activeLevel, progress.completedArticles]);
 
-  // Placement test handlers
   const startPlacement = () => {
     sfx('click');
     setTesting(true);
@@ -109,6 +156,10 @@ export default function LearningPathView({
   };
 
   const currentQuestion = PLACEMENT_QUESTIONS[qIdx];
+  const enQ = PLACEMENT_EN_Q[currentQuestion.id];
+  const displayQ = lang === 'en' && enQ ? enQ.question : currentQuestion.question;
+  const displayOpts = lang === 'en' && enQ?.options ? enQ.options : currentQuestion.options;
+  const displayExp = lang === 'en' && enQ ? enQ.explanation : currentQuestion.explanation;
 
   const handleSelectPlacementAnswer = (idx: number) => {
     if (pickedOpt !== null) return;
@@ -132,7 +183,6 @@ export default function LearningPathView({
       setQIdx((i) => i + 1);
       setPickedOpt(null);
     } else {
-      // Calculate recommended CEFR level
       let diagnosed: CEFRLevel = 'A2';
       if (totalRight >= 7 && scoreByLevel.C1 >= 1) diagnosed = 'C1';
       else if (totalRight >= 5 && (scoreByLevel.B2 >= 1 || scoreByLevel.C1 >= 1)) diagnosed = 'B2';
@@ -145,36 +195,58 @@ export default function LearningPathView({
     }
   };
 
-  // =========================================================================
-  // PLACEMENT TEST ACTIVE SCREEN
-  // =========================================================================
   if (testing) {
     if (placementDoneLevel) {
       const matchedTier =
         ROADMAP_TIERS.find((t) => t.targetLevel === placementDoneLevel) || ROADMAP_TIERS[0];
+      const tierTitle =
+        lang === 'en'
+          ? ROADMAP_TIERS_EN[matchedTier.id]?.title || matchedTier.title
+          : matchedTier.title;
       return (
         <div className="max-w-xl mx-auto py-6">
           <div className="card-surface p-8 text-center space-y-5 animate-pop">
             <div className="text-6xl">🦊🧭</div>
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 text-xs font-extrabold">
-              Kết quả chuẩn hóa CEFR ({totalRight}/{PLACEMENT_QUESTIONS.length} câu đúng)
+              {tr(
+                lang,
+                `Kết quả chuẩn hóa CEFR (${totalRight}/${PLACEMENT_QUESTIONS.length} câu đúng)`,
+                `CEFR Diagnostic Result (${totalRight}/${PLACEMENT_QUESTIONS.length} correct)`
+              )}
             </div>
             <h2 className="text-3xl font-black text-slate-900 dark:text-white">
-              Trình độ đề xuất: CEFR {placementDoneLevel}
+              {tr(
+                lang,
+                `Trình độ đề xuất: CEFR ${placementDoneLevel}`,
+                `Recommended Level: CEFR ${placementDoneLevel}`
+              )}
             </h2>
             <p className="text-sm text-slate-600 dark:text-slate-300">
-              Cáo Lingo đã thiết lập lộ trình tối ưu cho bạn bắt đầu từ{' '}
-              <strong className="text-emerald-600 dark:text-emerald-400">{matchedTier.title}</strong>!
-              Bạn vẫn có thể tự do khám phá mọi cấp độ từ A1 đến C1 bất cứ lúc nào.
+              {tr(
+                lang,
+                'Cáo Lingo đã thiết lập lộ trình tối ưu cho bạn bắt đầu từ ',
+                'Lingo the Fox has tailored your roadmap starting at '
+              )}
+              <strong className="text-emerald-600 dark:text-emerald-400">{tierTitle}</strong>!{' '}
+              {tr(
+                lang,
+                'Bạn vẫn có thể tự do khám phá mọi cấp độ từ A1 đến C1 bất cứ lúc nào.',
+                'You can still freely explore every level from A1 to C1 anytime.'
+              )}
             </p>
             <div className="rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 p-4 text-xs font-bold text-amber-800 dark:text-amber-200">
-              🎁 Phần thưởng định vị: Nhận huy hiệu CEFR Compass & XP khởi động!
+              🎁{' '}
+              {tr(
+                lang,
+                'Phần thưởng định vị: Nhận huy hiệu CEFR Compass & XP khởi động!',
+                'Placement Reward: Unlocked the CEFR Compass Badge & starter XP!'
+              )}
             </div>
             <button
               onClick={() => setTesting(false)}
               className="btn-3d w-full py-4 rounded-2xl bg-emerald-500 border-emerald-700 hover:bg-emerald-400 text-white font-extrabold text-base"
             >
-              Khám phá Lộ trình cá nhân hóa →
+              {tr(lang, 'Khám phá Lộ trình cá nhân hóa →', 'Explore My Personalised Path →')}
             </button>
           </div>
         </div>
@@ -188,10 +260,11 @@ export default function LearningPathView({
             onClick={() => setTesting(false)}
             className="text-sm font-extrabold text-slate-500 hover:text-slate-900 dark:hover:text-white"
           >
-            ← Thoát bài kiểm tra
+            ← {tr(lang, 'Thoát bài kiểm tra', 'Exit Placement Test')}
           </button>
           <span className="text-xs font-extrabold text-indigo-600 dark:text-indigo-400">
-            Câu {qIdx + 1} / {PLACEMENT_QUESTIONS.length} • Cấp độ {currentQuestion.level}
+            {tr(lang, 'Câu', 'Question')} {qIdx + 1} / {PLACEMENT_QUESTIONS.length} •{' '}
+            {tr(lang, 'Cấp độ', 'Level')} {currentQuestion.level}
           </span>
         </div>
 
@@ -215,20 +288,24 @@ export default function LearningPathView({
                 onClick={() => speak(currentQuestion.audioText!)}
                 className="btn-3d px-4 py-2.5 rounded-xl bg-sky-500 border-sky-700 hover:bg-sky-400 text-white font-extrabold text-xs flex items-center gap-2 shrink-0"
               >
-                <Volume2 className="w-4 h-4" /> Nghe câu nói
+                <Volume2 className="w-4 h-4" /> {tr(lang, 'Nghe câu nói', 'Play Audio')}
               </button>
               <span className="text-xs text-slate-600 dark:text-slate-300">
-                Nhấn để nghe phát âm tiếng Anh rồi chọn đáp án đúng bên dưới.
+                {tr(
+                  lang,
+                  'Nhấn để nghe phát âm tiếng Anh rồi chọn đáp án đúng bên dưới.',
+                  'Tap to listen to the spoken English sentence, then choose the right answer.'
+                )}
               </span>
             </div>
           )}
 
           <h3 className="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">
-            {currentQuestion.question}
+            {displayQ}
           </h3>
 
           <div className="space-y-2.5">
-            {currentQuestion.options.map((opt, idx) => {
+            {displayOpts.map((opt, idx) => {
               const isPicked = pickedOpt === idx;
               const isRight = idx === currentQuestion.correctIndex;
               let cls =
@@ -259,13 +336,15 @@ export default function LearningPathView({
           {pickedOpt !== null && (
             <div className="pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3 animate-pop">
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">
-                💡 {currentQuestion.explanation}
+                💡 {displayExp}
               </p>
               <button
                 onClick={handleNextPlacement}
                 className="btn-3d shrink-0 px-6 py-3 rounded-xl bg-emerald-500 border-emerald-700 hover:bg-emerald-400 text-white font-extrabold text-sm"
               >
-                {qIdx + 1 < PLACEMENT_QUESTIONS.length ? 'Câu tiếp theo →' : 'Xem kết quả CEFR!'}
+                {qIdx + 1 < PLACEMENT_QUESTIONS.length
+                  ? tr(lang, 'Câu tiếp theo →', 'Next Question →')
+                  : tr(lang, 'Xem kết quả CEFR!', 'Reveal CEFR Level!')}
               </button>
             </div>
           )}
@@ -274,9 +353,6 @@ export default function LearningPathView({
     );
   }
 
-  // =========================================================================
-  // MAIN LEARNING PATH VIEW
-  // =========================================================================
   return (
     <div className="space-y-7">
       {/* Mascot Hero + Placement Test Banner */}
@@ -289,21 +365,21 @@ export default function LearningPathView({
             <div className="space-y-1.5">
               <div className="flex flex-wrap items-center gap-2">
                 <span className="px-2.5 py-0.5 rounded-full bg-white/20 text-xs font-extrabold">
-                  Lộ trình chuẩn CEFR Quốc tế
+                  {tr(lang, 'Lộ trình chuẩn CEFR Quốc tế', 'International CEFR Roadmap')}
                 </span>
                 {progress.cefrLevel && (
                   <span className="px-2.5 py-0.5 rounded-full bg-amber-400 text-slate-950 text-xs font-black">
-                    Trình độ của bạn: {progress.cefrLevel}
+                    {tr(lang, `Trình độ của bạn: ${progress.cefrLevel}`, `Your Level: ${progress.cefrLevel}`)}
                   </span>
                 )}
                 {isDoubleXp && (
                   <span className="px-2.5 py-0.5 rounded-full bg-cyan-300 text-slate-950 text-xs font-black animate-pulse">
-                    ⚡ ĐANG BẬT X2 XP!
+                    ⚡ {tr(lang, 'ĐANG BẬT X2 XP!', '2X XP ACTIVE!')}
                   </span>
                 )}
               </div>
               <h1 className="text-2xl sm:text-3xl font-black tracking-tight">
-                Chào mừng trở lại LingoQuest!
+                {tr(lang, 'Chào mừng trở lại LingoQuest!', 'Welcome back to LingoQuest!')}
               </h1>
               <p className="text-xs sm:text-sm text-white/90 italic max-w-2xl">{mascotQuote}</p>
             </div>
@@ -315,23 +391,32 @@ export default function LearningPathView({
           >
             <Compass className="w-4 h-4" />
             {progress.placementCompleted
-              ? 'Kiểm tra lại trình độ (2p)'
-              : 'Test trình độ 2 phút (+45 XP)'}
+              ? tr(lang, 'Kiểm tra lại trình độ (2p)', 'Retake Placement (2m)')
+              : tr(lang, 'Test trình độ 2 phút (+45 XP)', '2-Min Placement Test (+45 XP)')}
           </button>
         </div>
       </div>
 
       {/* ================================================================= */}
-      {/* TODAY'S 15-MINUTE SMART ROUTINE (DUOLINGO + MEMRISE + BBC LOOP)   */}
+      {/* TODAY'S 15-MINUTE SMART ROUTINE                                   */}
       {/* ================================================================= */}
       <section className="space-y-3">
         <div className="flex items-center justify-between">
           <div>
             <h2 className="text-lg sm:text-xl font-black text-slate-900 dark:text-white flex items-center gap-2">
-              <Target className="w-5 h-5 text-emerald-500" /> Lộ Trình 15 Phút Hôm Nay (3 Bước Vàng)
+              <Target className="w-5 h-5 text-emerald-500" />
+              {tr(
+                lang,
+                'Lộ Trình 15 Phút Hôm Nay (3 Bước Vàng)',
+                "Today's 15-Minute Smart Routine (3 Golden Steps)"
+              )}
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Công thức khoa học kết hợp Khởi động não (Memrise) → Thực chiến (Busuu/Duolingo) → Nghe đọc thực tế (BBC/VOA).
+              {tr(
+                lang,
+                'Công thức khoa học kết hợp Khởi động não (Memrise) → Thực chiến (Busuu/Duolingo) → Nghe đọc thực tế (BBC/VOA).',
+                'Proven micro-learning loop: Brain Warm-up (Memrise) → Core Journey (Busuu/Duolingo) → Authentic Input (BBC/VOA).'
+              )}
             </p>
           </div>
         </div>
@@ -342,7 +427,7 @@ export default function LearningPathView({
             <div className="space-y-2">
               <div className="flex items-center justify-between">
                 <span className="px-2.5 py-0.5 rounded-lg bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 text-xs font-extrabold">
-                  Bước 1 • 2 phút
+                  {tr(lang, 'Bước 1 • 2 phút', 'Step 1 • 2 mins')}
                 </span>
                 {dueSrsCount > 0 ? (
                   <Brain className="w-5 h-5 text-indigo-500" />
@@ -352,13 +437,25 @@ export default function LearningPathView({
               </div>
               <h3 className="font-extrabold text-base text-slate-900 dark:text-white">
                 {dueSrsCount > 0
-                  ? `Ôn nhanh ${dueSrsCount} từ SRS đến hạn`
-                  : 'Khởi động não với Game Arcade'}
+                  ? tr(
+                      lang,
+                      `Ôn nhanh ${dueSrsCount} từ SRS đến hạn`,
+                      `Review ${dueSrsCount} due SRS cards`
+                    )
+                  : tr(lang, 'Khởi động não với Game Arcade', 'Brain Warm-up in Game Arcade')}
               </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400">
                 {dueSrsCount > 0
-                  ? 'Củng cố trí nhớ dài hạn Leitner Box trước khi nạp kiến thức mới.'
-                  : 'Chơi 1 ván Wordshake Blitz hoặc Gỡ Bom Từ Vựng để kích hoạt phản xạ tiếng Anh!'}
+                  ? tr(
+                      lang,
+                      'Củng cố trí nhớ dài hạn Leitner Box trước khi nạp kiến thức mới.',
+                      'Lock words into long-term memory with Leitner SRS before learning new ones.'
+                    )
+                  : tr(
+                      lang,
+                      'Chơi 1 ván Wordshake Blitz hoặc Gỡ Bom Từ Vựng để kích hoạt phản xạ tiếng Anh!',
+                      'Play a quick round of Wordshake Blitz or Word Bomb to activate fast English reflexes!'
+                    )}
               </p>
             </div>
             <button
@@ -369,7 +466,10 @@ export default function LearningPathView({
               }}
               className="btn-3d w-full py-2.5 rounded-xl bg-indigo-500 border-indigo-700 hover:bg-indigo-400 text-white font-extrabold text-xs flex items-center justify-center gap-1.5"
             >
-              {dueSrsCount > 0 ? 'Vào ôn SRS ngay' : 'Chơi Game Khởi Động'} <ArrowRight className="w-3.5 h-3.5" />
+              {dueSrsCount > 0
+                ? tr(lang, 'Vào ôn SRS ngay', 'Review SRS Now')
+                : tr(lang, 'Chơi Game Khởi Động', 'Launch Warm-up Game')}{' '}
+              <ArrowRight className="w-3.5 h-3.5" />
             </button>
           </div>
 
@@ -378,7 +478,7 @@ export default function LearningPathView({
             <div className="space-y-2">
               <div className="flex items-center justify-between">
                 <span className="px-2.5 py-0.5 rounded-lg bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 text-xs font-extrabold">
-                  Bước 2 Trọng tâm • 8 phút
+                  {tr(lang, 'Bước 2 Trọng tâm • 8 phút', 'Step 2 Core • 8 mins')}
                 </span>
                 <Zap className="w-5 h-5 text-amber-500 fill-amber-400" />
               </div>
@@ -386,7 +486,8 @@ export default function LearningPathView({
                 {nextRecommendedStage.journey.emoji} {nextRecommendedStage.stage.title}
               </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400">
-                Thuộc hành trình <strong>{nextRecommendedStage.journey.title}</strong> (
+                {tr(lang, 'Thuộc hành trình ', 'From journey ')}
+                <strong>{nextRecommendedStage.journey.title}</strong> (
                 {nextRecommendedStage.journey.levelRange}) • +{nextRecommendedStage.stage.xpReward} XP
               </p>
             </div>
@@ -397,7 +498,8 @@ export default function LearningPathView({
               }}
               className="btn-3d w-full py-2.5 rounded-xl bg-emerald-500 border-emerald-700 hover:bg-emerald-400 text-white font-extrabold text-xs flex items-center justify-center gap-1.5"
             >
-              <Play className="w-3.5 h-3.5 fill-current" /> Học chặng tiếp theo
+              <Play className="w-3.5 h-3.5 fill-current" />
+              {tr(lang, 'Học chặng tiếp theo', 'Start Next Stage')}
             </button>
           </div>
 
@@ -406,7 +508,7 @@ export default function LearningPathView({
             <div className="space-y-2">
               <div className="flex items-center justify-between">
                 <span className="px-2.5 py-0.5 rounded-lg bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300 text-xs font-extrabold">
-                  Bước 3 • 5 phút
+                  {tr(lang, 'Bước 3 • 5 phút', 'Step 3 • 5 mins')}
                 </span>
                 <BookOpen className="w-5 h-5 text-amber-500" />
               </div>
@@ -414,7 +516,7 @@ export default function LearningPathView({
                 {recommendedArticle.title}
               </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400 line-clamp-2">
-                {recommendedArticle.level} • {recommendedArticle.subtitle}
+                {recommendedArticle.level} • {tr(lang, recommendedArticle.subtitle, recommendedArticle.intro)}
               </p>
             </div>
             <button
@@ -424,7 +526,8 @@ export default function LearningPathView({
               }}
               className="btn-3d w-full py-2.5 rounded-xl bg-amber-500 border-amber-700 hover:bg-amber-400 text-white font-extrabold text-xs flex items-center justify-center gap-1.5"
             >
-              Đọc & Nghe chuẩn bản xứ <ArrowRight className="w-3.5 h-3.5" />
+              {tr(lang, 'Đọc & Nghe chuẩn bản xứ', 'Read & Listen Native Audio')}{' '}
+              <ArrowRight className="w-3.5 h-3.5" />
             </button>
           </div>
         </div>
@@ -437,10 +540,19 @@ export default function LearningPathView({
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="text-lg sm:text-xl font-black text-slate-900 dark:text-white flex items-center gap-2">
-              <Sparkles className="w-5 h-5 text-indigo-500" /> Bản Đồ Lộ Trình 4 Cấp Độ (A1 → C1)
+              <Sparkles className="w-5 h-5 text-indigo-500" />
+              {tr(
+                lang,
+                'Bản Đồ Lộ Trình 4 Cấp Độ (A1 → C1)',
+                '4-Tier CEFR Mastery Roadmap (A1 → C1)'
+              )}
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Mỗi cấp độ đi kèm mục tiêu thực tế &ldquo;Can-Do&rdquo; rõ ràng và các hành trình chủ đề tương ứng.
+              {tr(
+                lang,
+                'Mỗi cấp độ đi kèm mục tiêu thực tế "Can-Do" rõ ràng và các hành trình chủ đề tương ứng.',
+                'Each CEFR tier features clear real-world "Can-Do" outcomes and thematic interactive Journeys.'
+              )}
             </p>
           </div>
           <button
@@ -450,13 +562,14 @@ export default function LearningPathView({
             }}
             className="text-xs font-extrabold text-emerald-600 dark:text-emerald-400 hover:underline"
           >
-            Xem toàn bộ Bản đồ S-Curve →
+            {tr(lang, 'Xem toàn bộ Bản đồ S-Curve →', 'Open Full S-Curve Journey Map →')}
           </button>
         </div>
 
         <div className="space-y-5 relative">
           {ROADMAP_TIERS.map((tier) => {
             const theme = JOURNEY_THEMES[tier.theme];
+            const enTier = ROADMAP_TIERS_EN[tier.id];
             const tierJourneys = tier.journeyIds
               .map((id) => JOURNEYS.find((j) => j.id === id))
               .filter((j): j is Journey => Boolean(j));
@@ -468,6 +581,7 @@ export default function LearningPathView({
             );
             const tierPct = totalStages > 0 ? Math.round((completedStages / totalStages) * 100) : 0;
             const isRecommendedTier = tier.targetLevel === activeLevel;
+            const canDos = lang === 'en' && enTier ? enTier.canDoStatements : tier.canDoStatements;
 
             return (
               <div
@@ -478,7 +592,6 @@ export default function LearningPathView({
                     : ''
                 }`}
               >
-                {/* Tier Header */}
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
                   <div className="space-y-1">
                     <div className="flex flex-wrap items-center gap-2">
@@ -486,17 +599,18 @@ export default function LearningPathView({
                         CEFR {tier.levelLabel}
                       </span>
                       <span className="inline-flex items-center gap-1 text-xs font-bold text-slate-400">
-                        <Clock className="w-3.5 h-3.5" /> {tier.estimatedHours}
+                        <Clock className="w-3.5 h-3.5" />
+                        {lang === 'en' && enTier ? enTier.estimatedHours : tier.estimatedHours}
                       </span>
                       {isRecommendedTier && (
                         <span className="px-2.5 py-0.5 rounded-full bg-emerald-500 text-white text-[11px] font-black">
-                          ★ Chặng trọng tâm của bạn
+                          ★ {tr(lang, 'Chặng trọng tâm của bạn', 'Your Recommended Tier')}
                         </span>
                       )}
                     </div>
                     <h3 className="text-lg sm:text-xl font-black text-slate-900 dark:text-white flex items-center gap-2">
                       <span>{tier.emoji}</span>
-                      <span>{tier.title}</span>
+                      <span>{lang === 'en' && enTier ? enTier.title : tier.title}</span>
                     </h3>
                     <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">
                       {tier.subtitle}
@@ -505,7 +619,7 @@ export default function LearningPathView({
 
                   <div className="sm:text-right shrink-0 min-w-[140px]">
                     <div className="text-xs font-extrabold text-slate-500">
-                      Hoàn thành: {completedStages}/{totalStages} bài ({tierPct}%)
+                      {tr(lang, 'Hoàn thành', 'Completed')}: {completedStages}/{totalStages} ({tierPct}%)
                     </div>
                     <div className="h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden mt-1.5">
                       <div
@@ -519,10 +633,15 @@ export default function LearningPathView({
                 {/* Can-Do Outcomes */}
                 <div className={`mt-4 rounded-2xl p-4 ${theme.softBg} space-y-1.5`}>
                   <div className={`text-xs font-extrabold uppercase tracking-wider ${theme.textAccent}`}>
-                    🎯 Kết quả đạt được sau chặng này (Can-Do Milestones):
+                    🎯{' '}
+                    {tr(
+                      lang,
+                      'Kết quả đạt được sau chặng này (Can-Do Milestones):',
+                      'Real-World "Can-Do" Outcomes:'
+                    )}
                   </div>
                   <ul className="space-y-1">
-                    {tier.canDoStatements.map((stmt, idx) => (
+                    {canDos.map((stmt, idx) => (
                       <li
                         key={idx}
                         className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 flex items-start gap-2"
@@ -542,6 +661,7 @@ export default function LearningPathView({
                 <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
                   {tierJourneys.map((journey) => {
                     const jStats = getJourneyCompletion(journey, progress);
+                    const enMeta = JOURNEY_EN_META[journey.id];
                     const nextStage =
                       journey.stages.find((s) => !progress.completedStages[s.id]) ||
                       journey.stages[0];
@@ -563,14 +683,14 @@ export default function LearningPathView({
                             {journey.title}
                           </h4>
                           <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5 line-clamp-2">
-                            {journey.subtitle}
+                            {lang === 'en' && enMeta ? enMeta.subtitle : journey.subtitle}
                           </p>
                         </div>
 
                         <div className="space-y-2">
                           <div className="flex items-center justify-between text-[11px] font-bold text-slate-400">
                             <span>
-                              {jStats.completed}/{jStats.total} chặng
+                              {jStats.completed}/{jStats.total} {tr(lang, 'chặng', 'stages')}
                             </span>
                             <span>{jStats.percent}%</span>
                           </div>
@@ -583,10 +703,10 @@ export default function LearningPathView({
                           >
                             <Play className="w-3 h-3 fill-current" />
                             {jStats.completed === 0
-                              ? 'Bắt đầu Journey'
+                              ? tr(lang, 'Bắt đầu Journey', 'Start Journey')
                               : jStats.completed === jStats.total
-                              ? 'Ôn lại Journey'
-                              : `Tiếp: Chặng ${nextStage.order}`}
+                              ? tr(lang, 'Ôn lại Journey', 'Replay Journey')
+                              : tr(lang, `Tiếp: Chặng ${nextStage.order}`, `Next: Stage ${nextStage.order}`)}
                           </button>
                         </div>
                       </div>

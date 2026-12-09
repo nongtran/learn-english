@@ -31,6 +31,7 @@ import {
 import { VOCAB_MAP } from '@/data/vocab';
 import { useGame } from '@/context/GameContext';
 import { JOURNEY_THEMES } from '@/lib/themes';
+import { tr } from '@/lib/i18n';
 import {
   isSpeechRecognitionSupported,
   scorePronunciation,
@@ -69,9 +70,9 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
     speak,
     sfx,
   } = useGame();
+  const lang = progress.settings.uiLang || 'vi';
   const theme = JOURNEY_THEMES[journey.theme];
 
-  // Shared game metrics
   const [combo, setCombo] = useState(0);
   const [maxCombo, setMaxCombo] = useState(0);
   const [correctCount, setCorrectCount] = useState(0);
@@ -81,7 +82,6 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
   const [earnedStars, setEarnedStars] = useState(3);
   const [shakeWrong, setShakeWrong] = useState(false);
 
-  // Clean up speech on unmount
   useEffect(() => {
     return () => stopSpeaking();
   }, []);
@@ -110,7 +110,7 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
   }, [stage.type, vocabList]);
 
   // =========================================================================
-  // STEP-BASED ENGINE (Listening, Sentence, Speed Quiz, Boss)
+  // STEP-BASED ENGINE
   // =========================================================================
   const steps: ChallengeStep[] = useMemo(() => {
     if (stage.type === 'listening') {
@@ -136,24 +136,17 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
   const [stepIdx, setStepIdx] = useState(0);
   const currentStep = steps[stepIdx];
 
-  // Feedback state for current step
   const [feedback, setFeedback] = useState<{
     status: 'idle' | 'correct' | 'wrong';
     message: string;
     detail?: string;
   }>({ status: 'idle', message: '' });
 
-  // Listening / Quiz selected option
   const [selectedOpt, setSelectedOpt] = useState<string | number | null>(null);
-
-  // Sentence Builder state
   const [availableChunks, setAvailableChunks] = useState<{ id: string; text: string }[]>([]);
   const [chosenChunks, setChosenChunks] = useState<{ id: string; text: string }[]>([]);
-
-  // Speed Quiz timer
   const [timeLeft, setTimeLeft] = useState(18);
 
-  // Speaking state
   const [isRecording, setIsRecording] = useState(false);
   const [spokenTranscript, setSpokenTranscript] = useState('');
   const [speechError, setSpeechError] = useState('');
@@ -161,7 +154,6 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
   const stopRecRef = useRef<(() => void) | null>(null);
   const speechSupported = useMemo(() => isSpeechRecognitionSupported(), []);
 
-  // Reset per-step UI whenever stepIdx changes
   useEffect(() => {
     setFeedback({ status: 'idle', message: '' });
     setSelectedOpt(null);
@@ -230,7 +222,6 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
     [combo, loseHeart, sfx]
   );
 
-  // Speed Quiz countdown effect
   useEffect(() => {
     if (
       stage.type !== 'speed_quiz' ||
@@ -244,15 +235,17 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
       if (currentStep?.kind === 'quiz') {
         registerAnswer(
           false,
-          'Hết giờ mất rồi!',
-          `Đáp án đúng: "${currentStep.data.options[currentStep.data.correctIndex]}". ${currentStep.data.explanation}`
+          tr(lang, 'Hết giờ mất rồi!', "Time's up!"),
+          `${tr(lang, 'Đáp án đúng', 'Correct answer')}: "${
+            currentStep.data.options[currentStep.data.correctIndex]
+          }". ${lang === 'vi' ? currentStep.data.explanation : ''}`
         );
       }
       return;
     }
     const timer = setTimeout(() => setTimeLeft((t) => t - 1), 1000);
     return () => clearTimeout(timer);
-  }, [stage.type, finished, feedback.status, timeLeft, currentStep, registerAnswer, progress.hearts]);
+  }, [stage.type, finished, feedback.status, timeLeft, currentStep, registerAnswer, progress.hearts, lang]);
 
   const handleNextStep = () => {
     sfx('click');
@@ -263,9 +256,6 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
     }
   };
 
-  // =========================================================================
-  // HANDLERS FOR EACH MINI-GAME
-  // =========================================================================
   const handleMatchMeaning = (vocab: VocabItem) => {
     if (!selectedWordId || matchedIds.includes(vocab.id)) return;
     if (selectedWordId === vocab.id) {
@@ -301,8 +291,14 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
     const isCorrect = option.toLowerCase() === currentStep.data.blankWord.toLowerCase();
     registerAnswer(
       isCorrect,
-      isCorrect ? 'Chính xác tuyệt đối!' : `Chưa đúng — Đáp án là "${currentStep.data.blankWord}"`,
-      `Nghĩa: ${currentStep.data.meaningVi}`
+      isCorrect
+        ? tr(lang, 'Chính xác tuyệt đối!', 'Spot on! Brilliant listening!')
+        : tr(
+            lang,
+            `Chưa đúng — Đáp án là "${currentStep.data.blankWord}"`,
+            `Not quite — the missing word was "${currentStep.data.blankWord}"`
+          ),
+      lang === 'vi' ? `Nghĩa: ${currentStep.data.meaningVi}` : `Full sentence: "${currentStep.data.sentence}"`
     );
   };
 
@@ -314,10 +310,12 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
       isCorrect,
       isCorrect
         ? stage.type === 'speed_quiz' && timeLeft >= 10
-          ? 'Siêu tốc độ! +Bonus Combo ⚡'
-          : 'Chuẩn không cần chỉnh!'
-        : `Đáp án đúng: "${currentStep.data.options[currentStep.data.correctIndex]}"`,
-      currentStep.data.explanation
+          ? tr(lang, 'Siêu tốc độ! +Bonus Combo ⚡', 'Lightning fast! +Bonus Combo ⚡')
+          : tr(lang, 'Chuẩn không cần chỉnh!', 'Nailed it!')
+        : `${tr(lang, 'Đáp án đúng', 'Correct answer')}: "${
+            currentStep.data.options[currentStep.data.correctIndex]
+          }"`,
+      lang === 'vi' ? currentStep.data.explanation : undefined
     );
   };
 
@@ -329,8 +327,10 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
     speak(currentStep.data.targetSentence);
     registerAnswer(
       isCorrect,
-      isCorrect ? 'Cấu trúc câu quá mượt!' : `Câu chuẩn: "${currentStep.data.targetSentence}"`,
-      currentStep.data.grammarNote
+      isCorrect
+        ? tr(lang, 'Cấu trúc câu quá mượt!', 'Natural English word order!')
+        : `${tr(lang, 'Câu chuẩn', 'Target sentence')}: "${currentStep.data.targetSentence}"`,
+      lang === 'vi' ? currentStep.data.grammarNote : undefined
     );
   };
 
@@ -350,11 +350,21 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
         if (score >= 60) {
           registerAnswer(
             true,
-            `Phát âm tuyệt vời! Độ khớp ${score}% 🎙️`,
-            `Bạn đã đọc: "${transcript}"`
+            tr(
+              lang,
+              `Phát âm tuyệt vời! Độ khớp ${score}% 🎙️`,
+              `Great pronunciation! ${score}% match 🎙️`
+            ),
+            `${tr(lang, 'Bạn đã đọc', 'You said')}: "${transcript}"`
           );
         } else {
-          setSpeechError(`Độ khớp mới đạt ${score}% ("${transcript}"). Thử đọc lại chậm và rõ hơn nhé!`);
+          setSpeechError(
+            tr(
+              lang,
+              `Độ khớp mới đạt ${score}% ("${transcript}"). Thử đọc lại chậm và rõ hơn nhé!`,
+              `Match reached ${score}% ("${transcript}"). Try speaking a little clearer!`
+            )
+          );
           sfx('wrong');
         }
       },
@@ -372,12 +382,11 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
     speak(currentStep.data.targetPhrase);
     registerAnswer(
       true,
-      'Đã ghi nhận luyện nghe mẫu!',
-      `Câu mẫu: "${currentStep.data.targetPhrase}" (${currentStep.data.ipa})`
+      tr(lang, 'Đã ghi nhận luyện nghe mẫu!', 'Audio shadowing practice recorded!'),
+      `"${currentStep.data.targetPhrase}" (${currentStep.data.ipa})`
     );
   };
 
-  // Progress bar percentage
   const progressPercent =
     stage.type === 'flashcards'
       ? flashPhase === 'learn'
@@ -385,7 +394,6 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
         : 50 + Math.round((matchedIds.length / Math.max(1, vocabList.length)) * 50)
       : Math.round(((stepIdx + (feedback.status !== 'idle' ? 1 : 0)) / Math.max(1, steps.length)) * 100);
 
-  // Boss HP Calculation
   const bossHpPercent =
     stage.type === 'boss'
       ? Math.max(0, Math.round(((steps.length - correctCount) / Math.max(1, steps.length)) * 100))
@@ -401,9 +409,15 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
           <div className="w-20 h-20 rounded-full bg-rose-100 dark:bg-rose-950/60 text-rose-500 flex items-center justify-center mx-auto">
             <ShieldAlert className="w-10 h-10" />
           </div>
-          <h2 className="text-2xl font-extrabold">Bạn đã hết Tim rồi!</h2>
+          <h2 className="text-2xl font-extrabold">
+            {tr(lang, 'Bạn đã hết Tim rồi!', 'You ran out of Hearts!')}
+          </h2>
           <p className="text-sm text-slate-600 dark:text-slate-400">
-            Đừng lo, sai là cách nhanh nhất để nhớ lâu! Bạn có thể nạp đầy 5 tim bằng 30 Gems hoặc nhận ngay +1 Tim miễn phí để tiếp tục chinh phục chặng này.
+            {tr(
+              lang,
+              'Đừng lo, sai là cách nhanh nhất để nhớ lâu! Bạn có thể nạp đầy 5 tim bằng 30 Gems hoặc nhận ngay +1 Tim miễn phí để tiếp tục chinh phục chặng này.',
+              'Mistakes are how your brain learns fastest! Refill all 5 Hearts for 30 Gems or grab +1 free Practice Heart to keep going.'
+            )}
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center pt-2">
             <button
@@ -417,7 +431,8 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
               disabled={progress.gems < 30}
               className="btn-3d px-5 py-3 rounded-2xl font-extrabold text-white bg-cyan-500 border-cyan-700 hover:bg-cyan-400 disabled:opacity-40 flex items-center justify-center gap-2"
             >
-              <Gem className="w-4 h-4" /> Nạp đầy Tim (30 Gems)
+              <Gem className="w-4 h-4" />
+              {tr(lang, 'Nạp đầy Tim (30 Gems)', 'Refill Full Hearts (30 Gems)')}
             </button>
             <button
               onClick={() => {
@@ -426,14 +441,15 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
               }}
               className="btn-3d px-5 py-3 rounded-2xl font-extrabold text-white bg-emerald-500 border-emerald-700 hover:bg-emerald-400 flex items-center justify-center gap-2"
             >
-              <Heart className="w-4 h-4 fill-current" /> Hồi +1 Tim miễn phí
+              <Heart className="w-4 h-4 fill-current" />
+              {tr(lang, 'Hồi +1 Tim miễn phí', 'Free +1 Practice Heart')}
             </button>
           </div>
           <button
             onClick={onExit}
             className="text-sm font-bold text-slate-500 hover:text-slate-800 dark:hover:text-slate-200"
           >
-            Quay về Bản đồ Journey
+            {tr(lang, 'Quay về Bản đồ Journey', 'Back to Journey Map')}
           </button>
         </div>
       </div>
@@ -460,12 +476,19 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
             </h2>
             <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
               {stage.type === 'boss'
-                ? `Bạn đã hạ gục ${stage.bossName} và mở khóa cúp ${journey.trophyName}!`
-                : 'Tuyệt vời! Các từ vựng mới đã được lưu vào bộ ôn tập SRS của bạn.'}
+                ? tr(
+                    lang,
+                    `Bạn đã hạ gục ${stage.bossName} và mở khóa cúp ${journey.trophyName}!`,
+                    `You defeated ${stage.bossName} and unlocked the ${journey.trophyName} trophy!`
+                  )
+                : tr(
+                    lang,
+                    'Tuyệt vời! Các từ vựng mới đã được lưu vào bộ ôn tập SRS của bạn.',
+                    'Awesome work! New vocabulary has been added to your SRS Review Deck.'
+                  )}
             </p>
           </div>
 
-          {/* Stars */}
           <div className="flex items-center justify-center gap-2">
             {[1, 2, 3].map((s) => (
               <Star
@@ -479,20 +502,25 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
             ))}
           </div>
 
-          {/* Rewards Grid */}
           <div className="grid grid-cols-3 gap-3 pt-2">
             <div className="rounded-2xl bg-amber-50 dark:bg-amber-950/40 border-2 border-amber-200 dark:border-amber-800 p-3">
-              <div className="text-[11px] font-bold text-amber-700 dark:text-amber-300 uppercase">XP Nhận Được</div>
+              <div className="text-[11px] font-bold text-amber-700 dark:text-amber-300 uppercase">
+                {tr(lang, 'XP Nhận Được', 'XP Earned')}
+              </div>
               <div className="text-xl font-black text-amber-600 dark:text-amber-400 mt-0.5">+{earnedXp}</div>
             </div>
             <div className="rounded-2xl bg-cyan-50 dark:bg-cyan-950/40 border-2 border-cyan-200 dark:border-cyan-800 p-3">
-              <div className="text-[11px] font-bold text-cyan-700 dark:text-cyan-300 uppercase">Gems Thưởng</div>
+              <div className="text-[11px] font-bold text-cyan-700 dark:text-cyan-300 uppercase">
+                {tr(lang, 'Gems Thưởng', 'Bonus Gems')}
+              </div>
               <div className="text-xl font-black text-cyan-600 dark:text-cyan-400 mt-0.5">
                 +{stage.type === 'boss' ? 35 : 10}
               </div>
             </div>
             <div className="rounded-2xl bg-orange-50 dark:bg-orange-950/40 border-2 border-orange-200 dark:border-orange-800 p-3">
-              <div className="text-[11px] font-bold text-orange-700 dark:text-orange-300 uppercase">Max Combo</div>
+              <div className="text-[11px] font-bold text-orange-700 dark:text-orange-300 uppercase">
+                Max Combo
+              </div>
               <div className="text-xl font-black text-orange-600 dark:text-orange-400 mt-0.5">x{Math.max(1, maxCombo)}</div>
             </div>
           </div>
@@ -504,7 +532,7 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
             }}
             className="btn-3d w-full py-4 rounded-2xl bg-emerald-500 border-emerald-700 hover:bg-emerald-400 text-white font-extrabold text-base shadow-md"
           >
-            Tiếp tục Hành Trình →
+            {tr(lang, 'Tiếp tục Hành Trình →', 'Continue Journey →')}
           </button>
         </div>
       </div>
@@ -516,7 +544,6 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
   // =========================================================================
   return (
     <div className={`max-w-2xl mx-auto space-y-5 ${shakeWrong ? 'animate-shake' : ''}`}>
-      {/* Arena Top HUD */}
       <div className="flex items-center gap-3 sm:gap-4">
         <button
           onClick={() => {
@@ -525,12 +552,11 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
             onExit();
           }}
           className="p-2.5 rounded-xl bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-slate-400"
-          aria-label="Thoát chặng"
+          aria-label={tr(lang, 'Thoát chặng', 'Exit stage')}
         >
           <ArrowLeft className="w-5 h-5" />
         </button>
 
-        {/* Progress Bar */}
         <div className="flex-1 h-4 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden p-0.5">
           <div
             className={`h-full rounded-full transition-all duration-300 ${theme.progressBar}`}
@@ -538,7 +564,6 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
           />
         </div>
 
-        {/* Combo pill */}
         {combo >= 2 && (
           <div className="flex items-center gap-1 px-2.5 py-1 rounded-xl bg-orange-100 dark:bg-orange-950/60 text-orange-600 dark:text-orange-400 font-extrabold text-xs animate-pop">
             <Flame className="w-4 h-4 fill-orange-500" />
@@ -546,7 +571,6 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
           </div>
         )}
 
-        {/* Hearts */}
         <div className="flex items-center gap-1 px-3 py-1.5 rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-900 text-rose-600 dark:text-rose-400 font-extrabold text-sm">
           <Heart className="w-4 h-4 fill-rose-500" />
           <span>{progress.hearts}</span>
@@ -571,7 +595,9 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
             </span>
           )}
         </div>
-        <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1">{stage.storyIntro}</p>
+        {lang === 'vi' && (
+          <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1">{stage.storyIntro}</p>
+        )}
       </div>
 
       {/* BOSS HP BAR */}
@@ -617,7 +643,7 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
               >
                 <div className="flex items-center justify-between">
                   <span className="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-bold text-slate-600 dark:text-slate-300">
-                    Thẻ {cardIdx + 1} / {vocabList.length} • {card.source}
+                    {tr(lang, 'Thẻ', 'Card')} {cardIdx + 1} / {vocabList.length} • {card.source}
                   </span>
                   <span className={`px-2.5 py-1 rounded-lg text-xs font-extrabold ${theme.badgeBg}`}>
                     {card.level} • {card.partOfSpeech}
@@ -639,7 +665,7 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
                         speak(card.word);
                       }}
                       className="p-2 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-200 transition"
-                      aria-label={`Phát âm ${card.word}`}
+                      aria-label={`Pronounce ${card.word}`}
                     >
                       <Volume2 className="w-4 h-4" />
                     </button>
@@ -649,10 +675,10 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
                     <div className="pt-4 mt-4 border-t-2 border-dashed border-slate-200 dark:border-slate-800 space-y-3 text-left animate-pop">
                       <div className="text-center">
                         <div className="text-lg font-extrabold text-emerald-600 dark:text-emerald-400">
-                          {card.meaningVi}
+                          {lang === 'en' ? card.definitionEn : card.meaningVi}
                         </div>
                         <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-                          {card.definitionEn}
+                          {lang === 'en' ? `🇻🇳 ${card.meaningVi}` : card.definitionEn}
                         </p>
                       </div>
                       <div className="rounded-xl bg-slate-50 dark:bg-slate-800/70 p-3.5 space-y-1">
@@ -667,21 +693,29 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
                               speak(card.example);
                             }}
                             className="shrink-0 p-1.5 rounded-lg bg-white dark:bg-slate-900 text-emerald-600 border border-slate-200 dark:border-slate-700"
-                            aria-label="Nghe câu ví dụ"
+                            aria-label="Play example"
                           >
                             <Volume2 className="w-3.5 h-3.5" />
                           </button>
                         </div>
-                        <p className="text-xs text-slate-500 dark:text-slate-400">{card.exampleVi}</p>
+                        {lang === 'vi' && (
+                          <p className="text-xs text-slate-500 dark:text-slate-400">{card.exampleVi}</p>
+                        )}
                       </div>
-                      <div className="rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 p-3 text-xs text-amber-900 dark:text-amber-200 flex items-start gap-2">
-                        <Sparkles className="w-4 h-4 shrink-0 text-amber-500 mt-0.5" />
-                        <span>{card.usageTip}</span>
-                      </div>
+                      {lang === 'vi' && (
+                        <div className="rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 p-3 text-xs text-amber-900 dark:text-amber-200 flex items-start gap-2">
+                          <Sparkles className="w-4 h-4 shrink-0 text-amber-500 mt-0.5" />
+                          <span>{card.usageTip}</span>
+                        </div>
+                      )}
                     </div>
                   ) : (
                     <p className="text-xs font-bold text-slate-400 pt-6">
-                      Chạm vào thẻ để lật xem nghĩa, ví dụ & mẹo chuẩn BBC/Oxford
+                      {tr(
+                        lang,
+                        'Chạm vào thẻ để lật xem nghĩa, ví dụ & mẹo chuẩn BBC/Oxford',
+                        'Tap the card to flip for definition & authentic example sentence'
+                      )}
                     </p>
                   )}
                 </div>
@@ -698,7 +732,7 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
                     }}
                     className="px-4 py-2.5 rounded-xl font-bold text-sm border-2 border-slate-200 dark:border-slate-700 disabled:opacity-40"
                   >
-                    ← Thẻ trước
+                    ← {tr(lang, 'Thẻ trước', 'Previous')}
                   </button>
 
                   {cardIdx + 1 < vocabList.length ? (
@@ -712,7 +746,7 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
                       }}
                       className="btn-3d px-6 py-2.5 rounded-xl font-extrabold text-sm bg-emerald-500 border-emerald-700 text-white hover:bg-emerald-400"
                     >
-                      Thẻ tiếp theo →
+                      {tr(lang, 'Thẻ tiếp theo →', 'Next Card →')}
                     </button>
                   ) : (
                     <button
@@ -724,7 +758,7 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
                       }}
                       className="btn-3d px-6 py-2.5 rounded-xl font-extrabold text-sm bg-indigo-500 border-indigo-700 text-white hover:bg-indigo-400"
                     >
-                      Chơi Mini-game Ghép Thẻ! ⚡
+                      {tr(lang, 'Chơi Mini-game Ghép Thẻ! ⚡', 'Play Card Match Mini-Game! ⚡')}
                     </button>
                   )}
                 </div>
@@ -737,9 +771,15 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
       {stage.type === 'flashcards' && flashPhase === 'match' && (
         <div className="card-surface p-6 space-y-4">
           <div className="text-center">
-            <h3 className="text-lg font-extrabold">Ghép Từ Với Nghĩa Tiếng Việt</h3>
+            <h3 className="text-lg font-extrabold">
+              {tr(lang, 'Ghép Từ Với Nghĩa Tiếng Việt', 'Match Words With Their Definitions')}
+            </h3>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Chọn 1 từ tiếng Anh ở cột trái rồi chọn nghĩa tương ứng ở cột phải!
+              {tr(
+                lang,
+                'Chọn 1 từ tiếng Anh ở cột trái rồi chọn nghĩa tương ứng ở cột phải!',
+                'Select an English word on the left, then tap its matching definition on the right!'
+              )}
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -779,7 +819,7 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
                     key={v.id}
                     disabled={isMatched || !selectedWordId}
                     onClick={() => handleMatchMeaning(v)}
-                    className={`w-full p-3.5 rounded-xl border-2 text-sm font-bold text-left transition-all ${
+                    className={`w-full p-3.5 rounded-xl border-2 text-xs sm:text-sm font-bold text-left transition-all ${
                       isMatched
                         ? 'bg-emerald-50 dark:bg-emerald-950/30 border-emerald-300 dark:border-emerald-800 text-emerald-600 opacity-55'
                         : isError
@@ -789,7 +829,7 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
                         : 'bg-slate-50 dark:bg-slate-900/50 border-slate-200 dark:border-slate-800 opacity-75'
                     }`}
                   >
-                    {v.meaningVi}
+                    {lang === 'en' ? v.definitionEn : v.meaningVi}
                   </button>
                 );
               })}
@@ -805,30 +845,28 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
         <div className="card-surface p-6 space-y-5">
           <div className="flex items-center justify-between">
             <span className="text-xs font-extrabold uppercase tracking-wider text-sky-600 dark:text-sky-400">
-              🎧 Nghe & Điền Từ ({currentStep.data.speaker})
+              🎧 {tr(lang, 'Nghe & Điền Từ', 'Listen & Fill the Blank')} ({currentStep.data.speaker})
             </span>
             <span className="text-xs font-bold text-slate-400">
-              Câu {stepIdx + 1}/{steps.length}
+              {tr(lang, 'Câu', 'Item')} {stepIdx + 1}/{steps.length}
             </span>
           </div>
 
-          {/* Audio Play Controls */}
           <div className="flex flex-wrap items-center justify-center gap-3 py-3">
             <button
               onClick={() => speak(currentStep.data.sentence, currentStep.data.accent, 1.0)}
               className="btn-3d px-6 py-3.5 rounded-2xl bg-sky-500 border-sky-700 hover:bg-sky-400 text-white font-extrabold flex items-center gap-2 shadow-md"
             >
-              <Volume2 className="w-5 h-5" /> Nghe chuẩn (1.0x)
+              <Volume2 className="w-5 h-5" /> {tr(lang, 'Nghe chuẩn (1.0x)', 'Play Normal (1.0x)')}
             </button>
             <button
               onClick={() => speak(currentStep.data.sentence, currentStep.data.accent, 0.72)}
               className="btn-3d px-4 py-3.5 rounded-2xl bg-slate-100 dark:bg-slate-800 border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-bold text-sm"
             >
-              🐢 Nghe chậm (0.75x)
+              🐢 {tr(lang, 'Nghe chậm (0.75x)', 'Play Slow (0.75x)')}
             </button>
           </div>
 
-          {/* Sentence with blank */}
           <div className="rounded-2xl bg-slate-50 dark:bg-slate-800/60 p-5 text-center border-2 border-slate-200 dark:border-slate-700">
             <p className="text-lg sm:text-xl font-extrabold leading-relaxed text-slate-900 dark:text-white">
               {currentStep.data.sentence
@@ -852,12 +890,13 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
                   )
                 )}
             </p>
-            <p className="text-xs text-slate-500 dark:text-slate-400 mt-2">
-              Gợi ý: {currentStep.data.hint}
-            </p>
+            {lang === 'vi' && (
+              <p className="text-xs text-slate-500 dark:text-slate-400 mt-2">
+                Gợi ý: {currentStep.data.hint}
+              </p>
+            )}
           </div>
 
-          {/* Options */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {currentStep.data.options.map((opt) => {
               const isSelected = selectedOpt === opt;
@@ -893,27 +932,46 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
         <div className="card-surface p-6 space-y-5">
           <div className="flex items-center justify-between">
             <span className="text-xs font-extrabold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
-              🧩 Ghép Câu Hoàn Chỉnh
+              🧩 {tr(lang, 'Ghép Câu Hoàn Chỉnh', 'Sentence Builder')}
             </span>
             <span className="text-xs font-bold text-slate-400">
-              Câu {stepIdx + 1}/{steps.length}
+              {tr(lang, 'Câu', 'Item')} {stepIdx + 1}/{steps.length}
             </span>
           </div>
 
           <div className="rounded-2xl bg-indigo-50/70 dark:bg-indigo-950/40 p-4 border border-indigo-200 dark:border-indigo-900">
             <div className="text-xs font-bold text-indigo-600 dark:text-indigo-400 uppercase mb-1">
-              Dịch sang tiếng Anh tự nhiên:
+              {tr(
+                lang,
+                'Dịch sang tiếng Anh tự nhiên:',
+                'Listen or read the cue & assemble the natural English sentence:'
+              )}
             </div>
-            <div className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
-              {currentStep.data.promptVi}
+            <div className="flex items-center justify-between gap-3">
+              <div className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+                {lang === 'vi'
+                  ? currentStep.data.promptVi
+                  : `🇻🇳 Meaning cue: "${currentStep.data.promptVi}"`}
+              </div>
+              {lang === 'en' && (
+                <button
+                  onClick={() => speak(currentStep.data.targetSentence)}
+                  className="shrink-0 px-3 py-1.5 rounded-xl bg-indigo-500 text-white text-xs font-extrabold flex items-center gap-1.5"
+                >
+                  <Volume2 className="w-3.5 h-3.5" /> Audio Clue
+                </button>
+              )}
             </div>
           </div>
 
-          {/* Answer Tray */}
           <div className="min-h-[76px] rounded-2xl border-2 border-dashed border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/60 p-3 flex flex-wrap items-center gap-2">
             {chosenChunks.length === 0 ? (
               <span className="text-xs font-semibold text-slate-400 mx-auto">
-                Chạm vào các mảnh từ bên dưới để ghép câu...
+                {tr(
+                  lang,
+                  'Chạm vào các mảnh từ bên dưới để ghép câu...',
+                  'Tap the phrase tiles below to assemble the sentence...'
+                )}
               </span>
             ) : (
               chosenChunks.map((chunk) => (
@@ -933,7 +991,6 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
             )}
           </div>
 
-          {/* Word Bank */}
           <div className="flex flex-wrap gap-2 justify-center">
             {availableChunks.map((chunk) => (
               <button
@@ -961,14 +1018,14 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
                 }}
                 className="text-xs font-bold text-slate-500 hover:text-slate-800 flex items-center gap-1"
               >
-                <RotateCcw className="w-3.5 h-3.5" /> Xếp lại
+                <RotateCcw className="w-3.5 h-3.5" /> {tr(lang, 'Xếp lại', 'Reset tiles')}
               </button>
               <button
                 disabled={chosenChunks.length === 0}
                 onClick={handleCheckSentence}
                 className="btn-3d px-6 py-3 rounded-2xl bg-emerald-500 border-emerald-700 hover:bg-emerald-400 text-white font-extrabold text-sm disabled:opacity-40"
               >
-                Kiểm tra câu
+                {tr(lang, 'Kiểm tra câu', 'Check Sentence')}
               </button>
             </div>
           )}
@@ -985,7 +1042,7 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
               ⚡ {currentStep.data.category}
             </span>
             <span className="text-xs font-bold text-slate-400">
-              Câu {stepIdx + 1}/{steps.length}
+              {tr(lang, 'Câu', 'Question')} {stepIdx + 1}/{steps.length}
             </span>
           </div>
 
@@ -1025,21 +1082,23 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
       )}
 
       {/* ===================================================================== */}
-      {/* GAME MODE 5: SPEAKING / PRONUNCIATION CHECK (IN BOSS)                 */}
+      {/* GAME MODE 5: SPEAKING / PRONUNCIATION CHECK                           */}
       {/* ===================================================================== */}
       {currentStep?.kind === 'speaking' && (
         <div className="card-surface p-6 space-y-5 text-center">
           <div className="flex items-center justify-between">
             <span className="text-xs font-extrabold uppercase tracking-wider text-rose-600 dark:text-rose-400">
-              🎙️ Đòn Quyết Định: Luyện Phát Âm
+              🎙️ {tr(lang, 'Đòn Quyết Định: Luyện Phát Âm', 'Final Blow: Pronunciation Check')}
             </span>
             <span className="text-xs font-bold text-slate-400">
-              Chặng cuối {stepIdx + 1}/{steps.length}
+              {stepIdx + 1}/{steps.length}
             </span>
           </div>
 
           <p className="text-sm font-bold text-slate-600 dark:text-slate-300">
-            {currentStep.data.promptVi}
+            {lang === 'vi'
+              ? currentStep.data.promptVi
+              : 'Read the target phrase aloud clearly into your microphone:'}
           </p>
 
           <div className="rounded-2xl bg-slate-50 dark:bg-slate-800/70 p-5 border-2 border-slate-200 dark:border-slate-700 space-y-2">
@@ -1047,9 +1106,11 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
               &ldquo;{currentStep.data.targetPhrase}&rdquo;
             </p>
             <p className="text-xs font-mono text-slate-500">{currentStep.data.ipa}</p>
-            <p className="text-xs text-amber-700 dark:text-amber-300 pt-1">
-              💡 Mẹo: {currentStep.data.tip}
-            </p>
+            {lang === 'vi' && (
+              <p className="text-xs text-amber-700 dark:text-amber-300 pt-1">
+                💡 Mẹo: {currentStep.data.tip}
+              </p>
+            )}
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-3">
@@ -1057,7 +1118,7 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
               onClick={() => speak(currentStep.data.targetPhrase)}
               className="btn-3d px-4 py-3 rounded-2xl bg-slate-100 dark:bg-slate-800 border-slate-300 dark:border-slate-700 font-bold text-sm flex items-center gap-2"
             >
-              <Volume2 className="w-4 h-4" /> Nghe mẫu trước
+              <Volume2 className="w-4 h-4" /> {tr(lang, 'Nghe mẫu trước', 'Listen First')}
             </button>
 
             {feedback.status === 'idle' && (
@@ -1071,11 +1132,13 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
               >
                 {isRecording ? (
                   <>
-                    <MicOff className="w-5 h-5" /> Đang nghe... (Nhấn dừng)
+                    <MicOff className="w-5 h-5" />
+                    {tr(lang, 'Đang nghe... (Nhấn dừng)', 'Listening... (Tap to stop)')}
                   </>
                 ) : (
                   <>
-                    <Mic className="w-5 h-5" /> Nhấn để đọc to
+                    <Mic className="w-5 h-5" />
+                    {tr(lang, 'Nhấn để đọc to', 'Tap to Speak Aloud')}
                   </>
                 )}
               </button>
@@ -1084,8 +1147,9 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
 
           {spokenTranscript && (
             <div className="text-xs text-slate-600 dark:text-slate-300">
-              Hệ thống nghe được: <span className="font-bold">&ldquo;{spokenTranscript}&rdquo;</span>
-              {speechScore !== null && ` • Độ khớp: ${speechScore}%`}
+              {tr(lang, 'Hệ thống nghe được', 'Heard')}:{' '}
+              <span className="font-bold">&ldquo;{spokenTranscript}&rdquo;</span>
+              {speechScore !== null && ` • ${tr(lang, 'Độ khớp', 'Match')}: ${speechScore}%`}
             </div>
           )}
 
@@ -1099,8 +1163,16 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
               className="text-xs font-bold text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 underline underline-offset-4"
             >
               {speechSupported
-                ? 'Đang ở nơi yên tĩnh? Chuyển sang chế độ nghe mẫu để hoàn thành'
-                : 'Trình duyệt không có mic — Nhấn để nghe mẫu và hoàn thành'}
+                ? tr(
+                    lang,
+                    'Đang ở nơi yên tĩnh? Chuyển sang chế độ nghe mẫu để hoàn thành',
+                    "Can't speak right now? Tap to complete via audio shadowing"
+                  )
+                : tr(
+                    lang,
+                    'Trình duyệt không có mic — Nhấn để nghe mẫu và hoàn thành',
+                    'Mic unavailable in this browser — Tap to listen & complete'
+                  )}
             </button>
           )}
         </div>
@@ -1149,7 +1221,9 @@ export default function StageArena({ journey, stage, onExit }: StageArenaProps) 
                 : 'bg-rose-500 border-rose-700 hover:bg-rose-400'
             }`}
           >
-            {stepIdx + 1 < steps.length ? 'Tiếp tục →' : 'Hoàn thành chặng!'}
+            {stepIdx + 1 < steps.length
+              ? tr(lang, 'Tiếp tục →', 'Continue →')
+              : tr(lang, 'Hoàn thành chặng!', 'Finish Stage!')}
           </button>
         </div>
       )}

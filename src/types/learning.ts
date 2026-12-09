@@ -2,6 +2,8 @@ export type CEFRLevel = 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
 
 export type AccentCode = 'en-GB' | 'en-US';
 
+export type DisplayLanguage = 'vi' | 'en';
+
 export type JourneyTheme = 'emerald' | 'indigo' | 'sky' | 'amber' | 'rose' | 'violet';
 
 export type StageType = 'flashcards' | 'listening' | 'sentence' | 'speed_quiz' | 'boss';
@@ -242,6 +244,7 @@ export interface UserProgress {
     items: DailyQuest[];
   };
   settings: {
+    uiLang: DisplayLanguage;
     accent: AccentCode;
     speechRate: number;
     soundEnabled: boolean;

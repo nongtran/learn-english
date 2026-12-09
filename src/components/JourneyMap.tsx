@@ -20,6 +20,7 @@ import { CEFRLevel, Journey, JourneyStage, StageType } from '@/types/learning';
 import { useGame } from '@/context/GameContext';
 import { getJourneyCompletion, isStageUnlocked } from '@/lib/progress';
 import { JOURNEY_THEMES } from '@/lib/themes';
+import { JOURNEY_EN_META, tr } from '@/lib/i18n';
 
 interface JourneyMapProps {
   onPlayStage: (journey: Journey, stage: JourneyStage) => void;
@@ -41,21 +42,27 @@ const STAGE_LABEL: Record<StageType, string> = {
   boss: 'Boss Challenge',
 };
 
-const LEVEL_FILTERS: Array<{ id: 'ALL' | CEFRLevel; label: string }> = [
-  { id: 'ALL', label: 'Tất cả (A1–C1)' },
-  { id: 'A2', label: 'A1–A2 Cơ bản' },
-  { id: 'B1', label: 'B1 Trung cấp' },
-  { id: 'B2', label: 'B2 Khá' },
-  { id: 'C1', label: 'C1 Nâng cao' },
+const NODE_OFFSETS = [
+  'translate-x-0',
+  'translate-x-10 sm:translate-x-16',
+  '-translate-x-8 sm:-translate-x-14',
+  'translate-x-8 sm:translate-x-14',
+  'translate-x-0',
 ];
-
-// Winding S-curve horizontal offsets for desktop & mobile visual appeal
-const NODE_OFFSETS = ['translate-x-0', 'translate-x-10 sm:translate-x-16', '-translate-x-8 sm:-translate-x-14', 'translate-x-8 sm:translate-x-14', 'translate-x-0'];
 
 export default function JourneyMap({ onPlayStage }: JourneyMapProps) {
   const { progress, updateSettings, sfx } = useGame();
+  const lang = progress.settings.uiLang || 'vi';
   const [selectedLevel, setSelectedLevel] = useState<'ALL' | CEFRLevel>('ALL');
   const [activeJourneyId, setActiveJourneyId] = useState<string>(JOURNEYS[0].id);
+
+  const levelFilters: Array<{ id: 'ALL' | CEFRLevel; label: string }> = [
+    { id: 'ALL', label: tr(lang, 'Tất cả (A1–C1)', 'All Levels (A1–C1)') },
+    { id: 'A2', label: tr(lang, 'A1–A2 Cơ bản', 'A1–A2 Foundation') },
+    { id: 'B1', label: tr(lang, 'B1 Trung cấp', 'B1 Intermediate') },
+    { id: 'B2', label: tr(lang, 'B2 Khá', 'B2 Upper-Int') },
+    { id: 'C1', label: tr(lang, 'C1 Nâng cao', 'C1 Advanced') },
+  ];
 
   const filteredJourneys =
     selectedLevel === 'ALL'
@@ -64,6 +71,7 @@ export default function JourneyMap({ onPlayStage }: JourneyMapProps) {
 
   const activeJourney =
     filteredJourneys.find((j) => j.id === activeJourneyId) || filteredJourneys[0] || JOURNEYS[0];
+  const activeEnMeta = JOURNEY_EN_META[activeJourney.id];
   const theme = JOURNEY_THEMES[activeJourney.theme];
   const stats = getJourneyCompletion(activeJourney, progress);
 
@@ -72,7 +80,7 @@ export default function JourneyMap({ onPlayStage }: JourneyMapProps) {
       {/* Top Level Filter + Free Explore Toggle */}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-wrap items-center gap-2">
-          {LEVEL_FILTERS.map((f) => {
+          {levelFilters.map((f) => {
             const active = selectedLevel === f.id;
             return (
               <button
@@ -103,7 +111,11 @@ export default function JourneyMap({ onPlayStage }: JourneyMapProps) {
               ? 'bg-amber-100 border-amber-400 text-amber-900 dark:bg-amber-950/60 dark:border-amber-700 dark:text-amber-300'
               : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-500 hover:text-slate-800 dark:text-slate-400'
           }`}
-          title="Mở khóa tự do mọi chặng để trải nghiệm ngay"
+          title={tr(
+            lang,
+            'Mở khóa tự do mọi chặng để trải nghiệm ngay',
+            'Unlock all stages freely to jump anywhere'
+          )}
         >
           {progress.settings.freeExplore ? (
             <>
@@ -111,7 +123,7 @@ export default function JourneyMap({ onPlayStage }: JourneyMapProps) {
             </>
           ) : (
             <>
-              <Lock className="w-3.5 h-3.5" /> Chế độ Hành Trình
+              <Lock className="w-3.5 h-3.5" /> {tr(lang, 'Chế độ Hành Trình', 'Guided Progression')}
             </>
           )}
         </button>
@@ -122,6 +134,7 @@ export default function JourneyMap({ onPlayStage }: JourneyMapProps) {
         {filteredJourneys.map((journey) => {
           const jStats = getJourneyCompletion(journey, progress);
           const jTheme = JOURNEY_THEMES[journey.theme];
+          const jEn = JOURNEY_EN_META[journey.id];
           const isSelected = journey.id === activeJourney.id;
           return (
             <button
@@ -146,12 +159,12 @@ export default function JourneyMap({ onPlayStage }: JourneyMapProps) {
                 {journey.title}
               </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 line-clamp-2">
-                {journey.subtitle}
+                {lang === 'en' && jEn ? jEn.subtitle : journey.subtitle}
               </p>
               <div className="mt-3">
                 <div className="flex items-center justify-between text-[11px] font-bold text-slate-500 dark:text-slate-400 mb-1">
                   <span>
-                    {jStats.completed}/{jStats.total} chặng
+                    {jStats.completed}/{jStats.total} {tr(lang, 'chặng', 'stages')}
                   </span>
                   <span className="flex items-center gap-0.5 text-amber-500">
                     <Star className="w-3 h-3 fill-amber-400" />
@@ -186,11 +199,13 @@ export default function JourneyMap({ onPlayStage }: JourneyMapProps) {
               </span>
             </h2>
             <p className="text-sm sm:text-base text-white/90 max-w-2xl">
-              {activeJourney.description}
+              {lang === 'en' && activeEnMeta ? activeEnMeta.description : activeJourney.description}
             </p>
           </div>
           <div className="shrink-0 bg-black/20 backdrop-blur-sm rounded-2xl p-3.5 text-center min-w-[130px]">
-            <div className="text-xs font-semibold text-white/80 uppercase tracking-wider">Tiến độ</div>
+            <div className="text-xs font-semibold text-white/80 uppercase tracking-wider">
+              {tr(lang, 'Tiến độ', 'Progress')}
+            </div>
             <div className="text-2xl font-black mt-0.5">{stats.percent}%</div>
             <div className="text-xs text-white/85 flex items-center justify-center gap-1 mt-0.5">
               <Crown className="w-3.5 h-3.5 text-amber-300" />
@@ -201,14 +216,15 @@ export default function JourneyMap({ onPlayStage }: JourneyMapProps) {
 
         <div className="mt-4 pt-3 border-t border-white/20 text-xs sm:text-sm text-white/90 flex items-center gap-2">
           <Sparkles className="w-4 h-4 shrink-0 text-amber-200" />
-          <span className="italic">{activeJourney.storySetting}</span>
+          <span className="italic">
+            {lang === 'en' && activeEnMeta ? activeEnMeta.storySetting : activeJourney.storySetting}
+          </span>
         </div>
       </div>
 
       {/* Interactive Winding Journey Path */}
       <div className="card-surface p-6 sm:p-10 relative overflow-hidden">
         <div className="max-w-lg mx-auto relative">
-          {/* Vertical dashed guide spine */}
           <div
             aria-hidden="true"
             className="absolute left-1/2 top-10 bottom-10 -translate-x-1/2 w-1.5 rounded-full bg-gradient-to-b from-slate-200 via-slate-300 to-slate-200 dark:from-slate-800 dark:via-slate-700 dark:to-slate-800"
@@ -232,19 +248,18 @@ export default function JourneyMap({ onPlayStage }: JourneyMapProps) {
                 <div key={stage.id} className={`flex flex-col items-center ${offsetClass}`}>
                   {isNextCurrent && (
                     <div className="mb-2 px-3 py-1 rounded-full bg-amber-400 text-slate-950 text-xs font-extrabold uppercase tracking-wider shadow-md animate-bounce">
-                      Chặng tiếp theo!
+                      {tr(lang, 'Chặng tiếp theo!', 'Next Stage!')}
                     </div>
                   )}
 
                   <div className="flex items-center gap-4 sm:gap-5 w-full max-w-md justify-center">
-                    {/* Node Button */}
                     <button
                       disabled={!unlocked}
                       onClick={() => {
                         sfx('click');
                         onPlayStage(activeJourney, stage);
                       }}
-                      aria-label={`Chơi ${stage.title}`}
+                      aria-label={`Play ${stage.title}`}
                       className={`relative shrink-0 rounded-full flex items-center justify-center transition-all duration-150 ${
                         isBoss ? 'w-24 h-24' : 'w-20 h-20'
                       } ${
@@ -265,13 +280,11 @@ export default function JourneyMap({ onPlayStage }: JourneyMapProps) {
                         <Lock className="w-6 h-6" />
                       )}
 
-                      {/* Stage order badge */}
                       <span className="absolute -top-1 -right-1 w-7 h-7 rounded-full bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 text-xs font-extrabold flex items-center justify-center shadow-sm">
                         {isBoss ? '👑' : stage.order}
                       </span>
                     </button>
 
-                    {/* Stage Info Card */}
                     <div
                       onClick={() => {
                         if (!unlocked) return;
@@ -296,11 +309,12 @@ export default function JourneyMap({ onPlayStage }: JourneyMapProps) {
                         {stage.title}
                       </h4>
                       <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-                        {stage.subtitle}
+                        {lang === 'en'
+                          ? `${STAGE_LABEL[stage.type]} • ~${stage.estimatedMinutes} min`
+                          : stage.subtitle}
                       </p>
 
                       <div className="mt-2.5 flex items-center justify-between">
-                        {/* Stars */}
                         <div className="flex items-center gap-0.5">
                           {[1, 2, 3].map((starNum) => (
                             <Star
@@ -317,7 +331,7 @@ export default function JourneyMap({ onPlayStage }: JourneyMapProps) {
                         {unlocked && (
                           <span className="inline-flex items-center gap-1 text-xs font-extrabold text-emerald-600 dark:text-emerald-400">
                             <Play className="w-3.5 h-3.5 fill-current" />
-                            {isCompleted ? 'Chơi lại' : 'Bắt đầu'}
+                            {isCompleted ? tr(lang, 'Chơi lại', 'Replay') : tr(lang, 'Bắt đầu', 'Start')}
                           </span>
                         )}
                       </div>

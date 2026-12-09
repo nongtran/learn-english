@@ -25,7 +25,8 @@ import {
   WORDSHAKE_DICTIONARY,
 } from '@/data/arcade';
 import { useGame } from '@/context/GameContext';
-import { IdiomComedyItem } from '@/types/learning';
+import { DisplayLanguage, IdiomComedyItem } from '@/types/learning';
+import { IDIOM_COMEDY_EN, tr } from '@/lib/i18n';
 
 type ActiveArcade = 'hub' | 'wordshake' | 'idiomDetective' | 'wordBomb';
 
@@ -40,6 +41,7 @@ function shuffle<T>(arr: T[]): T[] {
 
 export default function GameArcadeView() {
   const { progress, isDoubleXp, recordArcadeScore, buyShopItem, speak, sfx } = useGame();
+  const lang = progress.settings.uiLang || 'vi';
   const [mode, setMode] = useState<ActiveArcade>('hub');
   const [shopToast, setShopToast] = useState<string | null>(null);
 
@@ -53,6 +55,7 @@ export default function GameArcadeView() {
   if (mode === 'wordshake') {
     return (
       <WordshakeGame
+        lang={lang}
         onFinish={(score, xp, gems) => {
           recordArcadeScore('wordshake', score, xp, gems);
         }}
@@ -64,6 +67,7 @@ export default function GameArcadeView() {
   if (mode === 'idiomDetective') {
     return (
       <IdiomDetectiveGame
+        lang={lang}
         onFinish={(score, xp, gems) => {
           recordArcadeScore('idiomDetective', score, xp, gems);
         }}
@@ -75,6 +79,7 @@ export default function GameArcadeView() {
   if (mode === 'wordBomb') {
     return (
       <WordBombGame
+        lang={lang}
         onFinish={(defused, xp, gems) => {
           recordArcadeScore('wordBomb', defused, xp, gems);
         }}
@@ -83,9 +88,6 @@ export default function GameArcadeView() {
     );
   }
 
-  // =========================================================================
-  // ARCADE HUB + GEM SHOP
-  // =========================================================================
   return (
     <div className="space-y-7">
       {/* Hero Banner */}
@@ -93,17 +95,28 @@ export default function GameArcadeView() {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div className="space-y-1.5">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 text-xs font-extrabold">
-              <Gamepad2 className="w-3.5 h-3.5" /> Học mà chơi • Cười sảng khoái • Nhớ từ siêu tốc
+              <Gamepad2 className="w-3.5 h-3.5" />
+              {tr(
+                lang,
+                'Học mà chơi • Cười sảng khoái • Nhớ từ siêu tốc',
+                'Play & Learn • Laugh Out Loud • Memorise Faster'
+              )}
             </div>
             <h1 className="text-2xl sm:text-3xl font-black tracking-tight">
-              Khu Giải Trí English Arcade 🎮
+              {tr(lang, 'Khu Giải Trí English Arcade 🎮', 'Fun English Game Arcade 🎮')}
             </h1>
             <p className="text-xs sm:text-sm text-white/90 max-w-2xl">
-              Kết hợp game huyền thoại <strong>Wordshake</strong> (British Council), <strong>Thám Tử Thành Ngữ</strong> (né bẫy dịch nghĩa đen cười ra nước mắt) và <strong>Gỡ Bom Từ Vựng</strong> (Memrise Speed)!
+              {tr(
+                lang,
+                'Kết hợp game huyền thoại Wordshake (British Council), Thám Tử Thành Ngữ (né bẫy dịch nghĩa đen cười ra nước mắt) và Gỡ Bom Từ Vựng (Memrise Speed)!',
+                'Featuring British Council’s classic Wordshake, Idiom Detective (dodge hilarious literal-translation traps), and Word Bomb Defusal (Memrise Speed)!'
+              )}
             </p>
           </div>
           <div className="shrink-0 bg-black/20 backdrop-blur rounded-2xl px-4 py-3 text-center">
-            <div className="text-xs font-bold text-white/80">Kho Gems của bạn</div>
+            <div className="text-xs font-bold text-white/80">
+              {tr(lang, 'Kho Gems của bạn', 'Your Gems')}
+            </div>
             <div className="text-2xl font-black flex items-center justify-center gap-1 mt-0.5">
               <Gem className="w-5 h-5 text-cyan-200" /> {progress.gems}
             </div>
@@ -113,7 +126,6 @@ export default function GameArcadeView() {
 
       {/* 3 Funny Arcade Games Cards */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-        {/* Game 1: Wordshake Blitz */}
         <div className="card-surface p-5 flex flex-col justify-between gap-4 hover:border-indigo-400 transition">
           <div className="space-y-2.5">
             <div className="flex items-center justify-between">
@@ -124,14 +136,20 @@ export default function GameArcadeView() {
             </div>
             <h2 className="text-xl font-black text-slate-900 dark:text-white">Wordshake Blitz</h2>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">
-              75 giây lắc bàn cờ 16 chữ cái để ghép càng nhiều từ tiếng Anh càng tốt! Ghép trúng từ vựng Oxford/BBC được <strong>nhân đôi điểm</strong>!
+              {tr(
+                lang,
+                '75 giây lắc bàn cờ 16 chữ cái để ghép càng nhiều từ tiếng Anh càng tốt! Ghép trúng từ vựng Oxford/BBC được nhân đôi điểm!',
+                '75 seconds on a 4×4 letter grid to forge as many English words as you can! Hit Oxford/BBC words for 2x bonus points!'
+              )}
             </p>
           </div>
 
           <div className="space-y-3 pt-2 border-t border-slate-100 dark:border-slate-800">
             <div className="flex items-center justify-between text-xs font-bold text-slate-500">
               <span className="flex items-center gap-1">
-                <Trophy className="w-3.5 h-3.5 text-amber-500" /> Kỷ lục: {progress.arcadeHighScores.wordshake} đ
+                <Trophy className="w-3.5 h-3.5 text-amber-500" />
+                {tr(lang, 'Kỷ lục', 'Best')}: {progress.arcadeHighScores.wordshake}{' '}
+                {tr(lang, 'đ', 'pts')}
               </span>
               <span className="text-emerald-600 dark:text-emerald-400">+XP & +Gems</span>
             </div>
@@ -142,12 +160,11 @@ export default function GameArcadeView() {
               }}
               className="btn-3d w-full py-3 rounded-2xl bg-indigo-500 border-indigo-700 hover:bg-indigo-400 text-white font-extrabold text-sm"
             >
-              Vào Lắc Chữ Ngay! 🎲
+              {tr(lang, 'Vào Lắc Chữ Ngay! 🎲', 'Shake & Spell Now! 🎲')}
             </button>
           </div>
         </div>
 
-        {/* Game 2: Idiom Detective */}
         <div className="card-surface p-5 flex flex-col justify-between gap-4 hover:border-rose-400 transition">
           <div className="space-y-2.5">
             <div className="flex items-center justify-between">
@@ -157,17 +174,23 @@ export default function GameArcadeView() {
               </span>
             </div>
             <h2 className="text-xl font-black text-slate-900 dark:text-white">
-              Thám Tử Thành Ngữ
+              {tr(lang, 'Thám Tử Thành Ngữ', 'Idiom Detective')}
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">
-              &ldquo;Đốt dầu nửa đêm để chiên phồng tôm?&rdquo; Né ngay những cú lừa dịch từng chữ (literal traps) siêu lầy lội từ Cáo Lingo!
+              {tr(
+                lang,
+                '“Đốt dầu nửa đêm để chiên phồng tôm?” Né ngay những cú lừa dịch từng chữ (literal traps) siêu lầy lội từ Cáo Lingo!',
+                '“Set cooking oil on fire at midnight?” Dodge hilarious literal-meaning traps and crack the real native idioms!'
+              )}
             </p>
           </div>
 
           <div className="space-y-3 pt-2 border-t border-slate-100 dark:border-slate-800">
             <div className="flex items-center justify-between text-xs font-bold text-slate-500">
               <span className="flex items-center gap-1">
-                <Trophy className="w-3.5 h-3.5 text-amber-500" /> Kỷ lục: {progress.arcadeHighScores.idiomDetective} đ
+                <Trophy className="w-3.5 h-3.5 text-amber-500" />
+                {tr(lang, 'Kỷ lục', 'Best')}: {progress.arcadeHighScores.idiomDetective}{' '}
+                {tr(lang, 'đ', 'pts')}
               </span>
               <span className="text-emerald-600 dark:text-emerald-400">+XP & +Gems</span>
             </div>
@@ -178,12 +201,11 @@ export default function GameArcadeView() {
               }}
               className="btn-3d w-full py-3 rounded-2xl bg-rose-500 border-rose-700 hover:bg-rose-400 text-white font-extrabold text-sm"
             >
-              Phá Án Thành Ngữ! 🔍
+              {tr(lang, 'Phá Án Thành Ngữ! 🔍', 'Crack the Idioms! 🔍')}
             </button>
           </div>
         </div>
 
-        {/* Game 3: Word Bomb Defusal */}
         <div className="card-surface p-5 flex flex-col justify-between gap-4 hover:border-amber-400 transition">
           <div className="space-y-2.5">
             <div className="flex items-center justify-between">
@@ -193,17 +215,23 @@ export default function GameArcadeView() {
               </span>
             </div>
             <h2 className="text-xl font-black text-slate-900 dark:text-white">
-              Gỡ Bom Từ Vựng
+              {tr(lang, 'Gỡ Bom Từ Vựng', 'Word Bomb Defusal')}
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">
-              Dây cháy chậm đang xèo xèo! Bấm đúng thứ tự chữ cái của từ vựng trước khi <em>BÙM</em>. Càng gỡ nhiều, bom càng nhanh!
+              {tr(
+                lang,
+                'Dây cháy chậm đang xèo xèo! Bấm đúng thứ tự chữ cái của từ vựng trước khi BÙM. Càng gỡ nhiều, bom càng nhanh!',
+                'The fuse is sizzling! Tap the scrambled letters in order before BOOM! Every defusal speeds up the next fuse!'
+              )}
             </p>
           </div>
 
           <div className="space-y-3 pt-2 border-t border-slate-100 dark:border-slate-800">
             <div className="flex items-center justify-between text-xs font-bold text-slate-500">
               <span className="flex items-center gap-1">
-                <Bomb className="w-3.5 h-3.5 text-rose-500" /> Kỷ lục: {progress.arcadeHighScores.wordBomb} quả
+                <Bomb className="w-3.5 h-3.5 text-rose-500" />
+                {tr(lang, 'Kỷ lục', 'Best')}: {progress.arcadeHighScores.wordBomb}{' '}
+                {tr(lang, 'quả', 'bombs')}
               </span>
               <span className="text-emerald-600 dark:text-emerald-400">+XP & +Gems</span>
             </div>
@@ -214,23 +242,26 @@ export default function GameArcadeView() {
               }}
               className="btn-3d w-full py-3 rounded-2xl bg-amber-500 border-amber-700 hover:bg-amber-400 text-white font-extrabold text-sm"
             >
-              Vào Đội Gỡ Bom! ✂️
+              {tr(lang, 'Vào Đội Gỡ Bom! ✂️', 'Join the Bomb Squad! ✂️')}
             </button>
           </div>
         </div>
       </div>
 
-      {/* ================================================================= */}
-      {/* GEM SHOP (DUOLINGO-STYLE REWARD STORE)                            */}
-      {/* ================================================================= */}
+      {/* GEM SHOP */}
       <section className="card-surface p-6 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="text-xl font-black text-slate-900 dark:text-white flex items-center gap-2">
-              <ShoppingBag className="w-5 h-5 text-cyan-500" /> Cửa Hàng Đạo Cụ Cáo Lingo
+              <ShoppingBag className="w-5 h-5 text-cyan-500" />
+              {tr(lang, 'Cửa Hàng Đạo Cụ Cáo Lingo', "Lingo's Power-Up Gem Shop")}
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Dùng Gems kiếm được từ Journey & Arcade để mua vật phẩm bảo vệ Streak và bứt tốc XP!
+              {tr(
+                lang,
+                'Dùng Gems kiếm được từ Journey & Arcade để mua vật phẩm bảo vệ Streak và bứt tốc XP!',
+                'Spend Gems earned from Journeys & Arcade games on Streak protection and 2x XP boosts!'
+              )}
             </p>
           </div>
           {shopToast && (
@@ -241,7 +272,6 @@ export default function GameArcadeView() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {/* Item 1: Streak Freeze */}
           <div className="rounded-2xl border-2 border-slate-200 dark:border-slate-800 p-4 flex flex-col justify-between gap-3">
             <div className="flex items-start gap-3">
               <div className="w-12 h-12 rounded-2xl bg-sky-100 dark:bg-sky-950 text-sky-600 dark:text-sky-400 flex items-center justify-center shrink-0">
@@ -249,10 +279,14 @@ export default function GameArcadeView() {
               </div>
               <div>
                 <div className="font-extrabold text-sm text-slate-900 dark:text-white">
-                  Khiên Băng Streak ({progress.inventory.streakFreezes}/2)
+                  {tr(lang, 'Khiên Băng Streak', 'Streak Freeze Shield')} ({progress.inventory.streakFreezes}/2)
                 </div>
                 <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-                  Tự động bảo vệ chuỗi ngày học nếu bạn lỡ bận nghỉ 1 ngày.
+                  {tr(
+                    lang,
+                    'Tự động bảo vệ chuỗi ngày học nếu bạn lỡ bận nghỉ 1 ngày.',
+                    'Automatically protects your daily streak if you miss a day.'
+                  )}
                 </p>
               </div>
             </div>
@@ -262,11 +296,12 @@ export default function GameArcadeView() {
               className="btn-3d w-full py-2.5 rounded-xl bg-sky-500 border-sky-700 hover:bg-sky-400 disabled:opacity-40 text-white font-extrabold text-xs flex items-center justify-center gap-1.5"
             >
               <Gem className="w-3.5 h-3.5" />
-              {progress.inventory.streakFreezes >= 2 ? 'Đã đầy túi (2/2)' : 'Mua ngay (40 Gems)'}
+              {progress.inventory.streakFreezes >= 2
+                ? tr(lang, 'Đã đầy túi (2/2)', 'Maxed Out (2/2)')
+                : tr(lang, 'Mua ngay (40 Gems)', 'Equip (40 Gems)')}
             </button>
           </div>
 
-          {/* Item 2: Double XP Potion */}
           <div className="rounded-2xl border-2 border-slate-200 dark:border-slate-800 p-4 flex flex-col justify-between gap-3">
             <div className="flex items-start gap-3">
               <div className="w-12 h-12 rounded-2xl bg-amber-100 dark:bg-amber-950 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
@@ -274,10 +309,14 @@ export default function GameArcadeView() {
               </div>
               <div>
                 <div className="font-extrabold text-sm text-slate-900 dark:text-white">
-                  Thuốc X2 XP (15 Phút)
+                  {tr(lang, 'Thuốc X2 XP (15 Phút)', '2x XP Potion (15 Mins)')}
                 </div>
                 <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-                  Nhân đôi toàn bộ XP kiếm được từ Journey & Arcade để leo hạng thần tốc!
+                  {tr(
+                    lang,
+                    'Nhân đôi toàn bộ XP kiếm được từ Journey & Arcade để leo hạng thần tốc!',
+                    'Doubles all XP earned across Journeys & Arcade games for fast league climbing!'
+                  )}
                 </p>
               </div>
             </div>
@@ -286,11 +325,12 @@ export default function GameArcadeView() {
               className="btn-3d w-full py-2.5 rounded-xl bg-amber-500 border-amber-700 hover:bg-amber-400 text-white font-extrabold text-xs flex items-center justify-center gap-1.5"
             >
               <Gem className="w-3.5 h-3.5" />
-              {isDoubleXp ? '⚡ Đang kích hoạt (Gia hạn 50 Gems)' : 'Kích hoạt (50 Gems)'}
+              {isDoubleXp
+                ? tr(lang, '⚡ Đang kích hoạt (Gia hạn 50 Gems)', '⚡ Active (Extend 50 Gems)')
+                : tr(lang, 'Kích hoạt (50 Gems)', 'Activate (50 Gems)')}
             </button>
           </div>
 
-          {/* Item 3: Full Hearts */}
           <div className="rounded-2xl border-2 border-slate-200 dark:border-slate-800 p-4 flex flex-col justify-between gap-3">
             <div className="flex items-start gap-3">
               <div className="w-12 h-12 rounded-2xl bg-rose-100 dark:bg-rose-950 text-rose-600 dark:text-rose-400 flex items-center justify-center shrink-0">
@@ -298,10 +338,14 @@ export default function GameArcadeView() {
               </div>
               <div>
                 <div className="font-extrabold text-sm text-slate-900 dark:text-white">
-                  Bình Nạp Đầy Tim ({progress.hearts}/{progress.maxHearts})
+                  {tr(lang, 'Bình Nạp Đầy Tim', 'Full Heart Refill')} ({progress.hearts}/{progress.maxHearts})
                 </div>
                 <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-                  Hồi phục ngay lập tức 5/5 Tim để chinh phục các màn Boss khó nhằn.
+                  {tr(
+                    lang,
+                    'Hồi phục ngay lập tức 5/5 Tim để chinh phục các màn Boss khó nhằn.',
+                    'Instantly restores 5/5 Hearts so you can conquer tough Boss stages.'
+                  )}
                 </p>
               </div>
             </div>
@@ -311,20 +355,28 @@ export default function GameArcadeView() {
               className="btn-3d w-full py-2.5 rounded-xl bg-rose-500 border-rose-700 hover:bg-rose-400 disabled:opacity-40 text-white font-extrabold text-xs flex items-center justify-center gap-1.5"
             >
               <Gem className="w-3.5 h-3.5" />
-              {progress.hearts >= progress.maxHearts ? 'Tim đang đầy 5/5' : 'Nạp đầy (30 Gems)'}
+              {progress.hearts >= progress.maxHearts
+                ? tr(lang, 'Tim đang đầy 5/5', 'Hearts Full (5/5)')
+                : tr(lang, 'Nạp đầy (30 Gems)', 'Refill (30 Gems)')}
             </button>
           </div>
         </div>
       </section>
 
-      {/* Speak sample teaser */}
       <div className="text-center text-xs text-slate-400">
-        💡 Mẹo: Bật âm thanh game (SFX) để trải nghiệm hiệu ứng lắc chữ và gỡ bom cực đã tai! (Đang dùng giọng{' '}
+        💡{' '}
+        {tr(
+          lang,
+          'Mẹo: Bật âm thanh game (SFX) để trải nghiệm hiệu ứng lắc chữ và gỡ bom cực đã tai! ',
+          'Tip: Keep game SFX enabled for tactile letter-shake & bomb-defusal chimes! '
+        )}
+        (
         <button
           onClick={() => speak('Let us play some awesome English games!')}
           className="underline font-bold text-emerald-600 dark:text-emerald-400"
         >
-          {progress.settings.accent === 'en-GB' ? 'Anh-Anh 🇬🇧' : 'Anh-Mỹ 🇺🇸'} — nghe thử
+          {progress.settings.accent === 'en-GB' ? 'UK Voice 🇬🇧' : 'US Voice 🇺🇸'} —{' '}
+          {tr(lang, 'nghe thử', 'test voice')}
         </button>
         )
       </div>
@@ -333,12 +385,14 @@ export default function GameArcadeView() {
 }
 
 // ============================================================================
-// SUB-COMPONENT 1: WORDSHAKE BLITZ (4x4 LETTER GRID, 75s)
+// SUB-COMPONENT 1: WORDSHAKE BLITZ
 // ============================================================================
 function WordshakeGame({
+  lang,
   onFinish,
   onExit,
 }: {
+  lang: DisplayLanguage;
   onFinish: (score: number, xp: number, gems: number) => void;
   onExit: () => void;
 }) {
@@ -348,7 +402,13 @@ function WordshakeGame({
   const [foundWords, setFoundWords] = useState<Array<{ word: string; pts: number; bonus: boolean }>>([]);
   const [score, setScore] = useState(0);
   const [timeLeft, setTimeLeft] = useState(75);
-  const [statusMsg, setStatusMsg] = useState<string>('Chạm các ô chữ cái bất kỳ để ghép từ (tối thiểu 3 chữ)!');
+  const [statusMsg, setStatusMsg] = useState<string>(() =>
+    tr(
+      lang,
+      'Chạm các ô chữ cái bất kỳ để ghép từ (tối thiểu 3 chữ)!',
+      'Tap any letter tiles to spell English words (3+ letters)!'
+    )
+  );
   const [done, setDone] = useState(false);
 
   const endGame = useCallback(
@@ -377,7 +437,6 @@ function WordshakeGame({
   const handleToggleTile = (idx: number) => {
     sfx('click');
     if (selectedIndices.includes(idx)) {
-      // If clicking the last selected tile, pop it; otherwise trim from that position
       const pos = selectedIndices.indexOf(idx);
       setSelectedIndices((prev) => prev.slice(0, pos));
     } else {
@@ -390,18 +449,32 @@ function WordshakeGame({
     const lower = currentWord.toLowerCase();
     if (lower.length < 3) {
       sfx('wrong');
-      setStatusMsg('Từ phải dài ít nhất 3 chữ cái nhé!');
+      setStatusMsg(
+        tr(lang, 'Từ phải dài ít nhất 3 chữ cái nhé!', 'Words must be at least 3 letters long!')
+      );
       return;
     }
     if (foundWords.some((f) => f.word === lower)) {
       sfx('wrong');
-      setStatusMsg(`Bạn đã ghép từ "${currentWord}" rồi! Thử từ khác nào!`);
+      setStatusMsg(
+        tr(
+          lang,
+          `Bạn đã ghép từ "${currentWord}" rồi! Thử từ khác nào!`,
+          `You already found "${currentWord}"! Try another!`
+        )
+      );
       setSelectedIndices([]);
       return;
     }
     if (!WORDSHAKE_DICTIONARY.has(lower)) {
       sfx('wrong');
-      setStatusMsg(`Hmm... Cáo Lingo chưa tìm thấy "${currentWord}" trong từ điển!`);
+      setStatusMsg(
+        tr(
+          lang,
+          `Hmm... Cáo Lingo chưa tìm thấy "${currentWord}" trong từ điển!`,
+          `Hmm... Lingo couldn't find "${currentWord}" in the dictionary!`
+        )
+      );
       setSelectedIndices([]);
       return;
     }
@@ -417,8 +490,12 @@ function WordshakeGame({
     sfx(isOxfordBonus ? 'combo' : 'correct', isOxfordBonus ? 3 : 1);
     setStatusMsg(
       isOxfordBonus
-        ? `🌟 SIÊU TỪ VỰNG "${currentWord}"! Nhân đôi +${pts} điểm! Oxford vỗ tay rần rần!`
-        : `✨ Chuẩn! "${currentWord}" +${pts} điểm!`
+        ? tr(
+            lang,
+            `🌟 SIÊU TỪ VỰNG "${currentWord}"! Nhân đôi +${pts} điểm!`,
+            `🌟 OXFORD BONUS "${currentWord}"! Double +${pts} pts!`
+          )
+        : `✨ "${currentWord}" +${pts} ${tr(lang, 'điểm!', 'pts!')}`
     );
   };
 
@@ -426,18 +503,18 @@ function WordshakeGame({
     sfx('click');
     setSelectedIndices([]);
     setGrid(generateWordshakeGrid());
-    setStatusMsg('🎲 Đã lắc bàn cờ chữ mới tinh!');
+    setStatusMsg(tr(lang, '🎲 Đã lắc bàn cờ chữ mới tinh!', '🎲 Fresh 4×4 letter grid shaken!'));
   };
 
   if (done) {
     const rank =
       score >= 160
-        ? '🥷 Ninja Từ Điển Oxford'
+        ? tr(lang, '🥷 Ninja Từ Điển Oxford', '🥷 Oxford Dictionary Ninja')
         : score >= 100
-        ? '🧙‍♂️ Phù Thủy Wordshake'
+        ? tr(lang, '🧙‍♂️ Phù Thủy Wordshake', '🧙‍♂️ Wordshake Wizard')
         : score >= 50
-        ? '🦊 Thợ Săn Chữ Cái'
-        : '🐣 Khách Du Lịch Bảng Chữ';
+        ? tr(lang, '🦊 Thợ Săn Chữ Cái', '🦊 Lexical Hunter')
+        : tr(lang, '🐣 Khách Du Lịch Bảng Chữ', '🐣 Alphabet Tourist');
     const xp = Math.max(15, Math.min(90, Math.round(score * 0.45)));
     const gems = score >= 100 ? 20 : score >= 50 ? 12 : 6;
 
@@ -446,11 +523,17 @@ function WordshakeGame({
         <div className="card-surface p-8 text-center space-y-5 animate-pop">
           <div className="text-6xl">🔤🏆</div>
           <div className="inline-block px-3 py-1 rounded-full bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 text-xs font-black">
-            Danh hiệu: {rank}
+            {tr(lang, 'Danh hiệu', 'Rank')}: {rank}
           </div>
-          <h2 className="text-3xl font-black">{score} Điểm!</h2>
+          <h2 className="text-3xl font-black">
+            {score} {tr(lang, 'Điểm!', 'Points!')}
+          </h2>
           <p className="text-sm text-slate-500">
-            Bạn đã ghép thành công <strong>{foundWords.length} từ tiếng Anh</strong> trong 75 giây!
+            {tr(
+              lang,
+              `Bạn đã ghép thành công ${foundWords.length} từ tiếng Anh trong 75 giây!`,
+              `You forged ${foundWords.length} valid English words in 75 seconds!`
+            )}
           </p>
           <div className="grid grid-cols-2 gap-3">
             <div className="rounded-2xl bg-amber-50 dark:bg-amber-950/40 p-3 font-black text-amber-600">
@@ -465,7 +548,7 @@ function WordshakeGame({
               onClick={onExit}
               className="flex-1 py-3.5 rounded-2xl border-2 border-slate-200 dark:border-slate-700 font-extrabold text-sm"
             >
-              Về Khu Arcade
+              {tr(lang, 'Về Khu Arcade', 'Back to Arcade')}
             </button>
             <button
               onClick={() => {
@@ -478,7 +561,7 @@ function WordshakeGame({
               }}
               className="btn-3d flex-1 py-3.5 rounded-2xl bg-indigo-500 border-indigo-700 text-white font-extrabold text-sm"
             >
-              Lắc ván mới! 🎲
+              {tr(lang, 'Lắc ván mới! 🎲', 'Play Again! 🎲')}
             </button>
           </div>
         </div>
@@ -488,12 +571,11 @@ function WordshakeGame({
 
   return (
     <div className="max-w-2xl mx-auto space-y-5">
-      {/* Top Bar */}
       <div className="flex items-center justify-between gap-3">
         <button
           onClick={onExit}
           className="p-2.5 rounded-xl bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-800"
-          aria-label="Quay lại"
+          aria-label="Back"
         >
           <ArrowLeft className="w-5 h-5" />
         </button>
@@ -508,30 +590,31 @@ function WordshakeGame({
             <Timer className="w-4 h-4" /> {timeLeft}s
           </span>
           <span className="px-3.5 py-1.5 rounded-xl bg-amber-100 dark:bg-amber-950 text-amber-700 dark:text-amber-300 font-black text-sm">
-            {score} đ
+            {score} {tr(lang, 'đ', 'pts')}
           </span>
         </div>
       </div>
 
-      {/* Status Toast */}
       <div className="rounded-2xl bg-indigo-50 dark:bg-indigo-950/50 border border-indigo-200 dark:border-indigo-800 p-3.5 text-center text-xs sm:text-sm font-bold text-indigo-900 dark:text-indigo-200">
         {statusMsg}
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-5 gap-5">
-        {/* 4x4 Letter Grid */}
         <div className="md:col-span-3 card-surface p-5 space-y-4">
-          {/* Current Word Display */}
           <div className="h-14 rounded-2xl bg-slate-100 dark:bg-slate-800 flex items-center justify-between px-4">
             <span className="text-2xl font-black tracking-widest text-slate-900 dark:text-white">
-              {currentWord || <span className="text-sm font-semibold text-slate-400 tracking-normal">Chọn chữ bên dưới...</span>}
+              {currentWord || (
+                <span className="text-sm font-semibold text-slate-400 tracking-normal">
+                  {tr(lang, 'Chọn chữ bên dưới...', 'Tap letters below...')}
+                </span>
+              )}
             </span>
             {currentWord && (
               <button
                 onClick={() => setSelectedIndices([])}
                 className="text-xs font-extrabold text-rose-500 hover:underline"
               >
-                Xóa
+                {tr(lang, 'Xóa', 'Clear')}
               </button>
             )}
           </div>
@@ -566,28 +649,31 @@ function WordshakeGame({
               onClick={handleShake}
               className="btn-3d px-4 py-3 rounded-xl bg-amber-100 dark:bg-amber-950/60 border-2 border-amber-300 dark:border-amber-800 text-amber-900 dark:text-amber-200 font-extrabold text-xs flex items-center gap-1.5"
             >
-              <RefreshCw className="w-4 h-4" /> Lắc Chữ Mới
+              <RefreshCw className="w-4 h-4" /> {tr(lang, 'Lắc Chữ Mới', 'Shake Grid')}
             </button>
             <button
               disabled={currentWord.length < 3}
               onClick={handleSubmitWord}
               className="btn-3d flex-1 py-3 rounded-xl bg-emerald-500 border-emerald-700 hover:bg-emerald-400 disabled:opacity-40 text-white font-extrabold text-sm"
             >
-              Chốt Từ! (+Điểm)
+              {tr(lang, 'Chốt Từ! (+Điểm)', 'Submit Word!')}
             </button>
           </div>
         </div>
 
-        {/* Found Words Feed */}
         <div className="md:col-span-2 card-surface p-4 flex flex-col justify-between">
           <div>
             <h3 className="font-extrabold text-sm text-slate-700 dark:text-slate-200 pb-2 border-b border-slate-100 dark:border-slate-800">
-              Từ đã ghép ({foundWords.length})
+              {tr(lang, 'Từ đã ghép', 'Found Words')} ({foundWords.length})
             </h3>
             <div className="mt-2.5 space-y-1.5 max-h-[260px] overflow-y-auto pr-1">
               {foundWords.length === 0 ? (
                 <p className="text-xs text-slate-400 italic py-6 text-center">
-                  Chưa có từ nào — hãy săn các từ 3–7 chữ cái nhé!
+                  {tr(
+                    lang,
+                    'Chưa có từ nào — hãy săn các từ 3–7 chữ cái nhé!',
+                    'No words yet — hunt for 3–7 letter words!'
+                  )}
                 </p>
               ) : (
                 foundWords.map((item) => (
@@ -609,7 +695,7 @@ function WordshakeGame({
             onClick={() => endGame(score)}
             className="mt-4 text-xs font-bold text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 underline"
           >
-            Kết thúc sớm & Nhận thưởng
+            {tr(lang, 'Kết thúc sớm & Nhận thưởng', 'Finish Early & Claim Rewards')}
           </button>
         </div>
       </div>
@@ -618,12 +704,14 @@ function WordshakeGame({
 }
 
 // ============================================================================
-// SUB-COMPONENT 2: IDIOM DETECTIVE (LITERAL TRAP VS REAL MEANING)
+// SUB-COMPONENT 2: IDIOM DETECTIVE
 // ============================================================================
 function IdiomDetectiveGame({
+  lang,
   onFinish,
   onExit,
 }: {
+  lang: DisplayLanguage;
   onFinish: (score: number, xp: number, gems: number) => void;
   onExit: () => void;
 }) {
@@ -636,16 +724,27 @@ function IdiomDetectiveGame({
   const [done, setDone] = useState(false);
 
   const current: IdiomComedyItem = questions[idx];
+  const enData = IDIOM_COMEDY_EN[current.id];
+
+  const realText = lang === 'en' && enData ? enData.realMeaning : current.realMeaning;
+  const trapText = lang === 'en' && enData ? enData.literalTrap : current.literalTrap;
+  const distText =
+    lang === 'en' && enData ? [enData.distractor] : current.distractors;
+  const roastText =
+    lang === 'en' && enData ? enData.funnyRoastOnTrap : current.funnyRoastOnTrap;
+  const cheerText =
+    lang === 'en' && enData ? enData.cheerOnSuccess : current.cheerOnSuccess;
 
   const options = useMemo(
-    () => shuffle([current.realMeaning, current.literalTrap, ...current.distractors]),
-    [current]
+    () => shuffle([realText, trapText, ...distText]),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [current.id, lang]
   );
 
   const handlePick = (opt: string) => {
     if (picked !== null) return;
     setPicked(opt);
-    const isRight = opt === current.realMeaning;
+    const isRight = opt === realText;
     speak(current.idiom);
     if (isRight) {
       const nextCombo = combo + 1;
@@ -679,11 +778,21 @@ function IdiomDetectiveGame({
       <div className="max-w-lg mx-auto py-8">
         <div className="card-surface p-8 text-center space-y-5 animate-pop">
           <div className="text-6xl">🕵️‍♂️🎉</div>
-          <h2 className="text-3xl font-black">Phá Án Hoàn Tất: {score} Điểm!</h2>
+          <h2 className="text-3xl font-black">
+            {tr(lang, `Phá Án Hoàn Tất: ${score} Điểm!`, `Case Closed: ${score} Points!`)}
+          </h2>
           <p className="text-sm text-slate-500">
             {score >= 100
-              ? 'Sherlock Holmes gọi bạn bằng cụ! Không một cú lừa dịch nghĩa đen nào bẫy được bạn!'
-              : 'Cười bể bụng với những pha dịch từng chữ nhưng giờ thì nhớ thành ngữ suốt đời rồi nhé!'}
+              ? tr(
+                  lang,
+                  'Sherlock Holmes gọi bạn bằng cụ! Không một cú lừa dịch nghĩa đen nào bẫy được bạn!',
+                  'Sherlock Holmes salutes you! Not a single literal-meaning trap fooled you!'
+                )
+              : tr(
+                  lang,
+                  'Cười bể bụng với những pha dịch từng chữ nhưng giờ thì nhớ thành ngữ suốt đời rồi nhé!',
+                  'Those hilarious literal traps are unforgettable — now the real idioms will stick forever!'
+                )}
           </p>
           <div className="grid grid-cols-2 gap-3">
             <div className="rounded-2xl bg-amber-50 dark:bg-amber-950/40 p-3 font-black text-amber-600">
@@ -697,7 +806,7 @@ function IdiomDetectiveGame({
             onClick={onExit}
             className="btn-3d w-full py-3.5 rounded-2xl bg-rose-500 border-rose-700 text-white font-extrabold text-sm"
           >
-            Quay về Khu Arcade
+            {tr(lang, 'Quay về Khu Arcade', 'Back to Arcade')}
           </button>
         </div>
       </div>
@@ -720,7 +829,8 @@ function IdiomDetectiveGame({
             </span>
           )}
           <span className="px-3.5 py-1.5 rounded-xl bg-rose-100 dark:bg-rose-950 text-rose-700 dark:text-rose-300 font-black text-sm">
-            Vụ án {idx + 1}/{questions.length} • {score} đ
+            {tr(lang, 'Vụ án', 'Case')} {idx + 1}/{questions.length} • {score}{' '}
+            {tr(lang, 'đ', 'pts')}
           </span>
         </div>
       </div>
@@ -735,20 +845,20 @@ function IdiomDetectiveGame({
             <button
               onClick={() => speak(current.contextSentence)}
               className="p-2 rounded-full bg-rose-100 dark:bg-rose-950 text-rose-600 dark:text-rose-300"
-              aria-label="Nghe câu ví dụ"
+              aria-label="Play context sentence"
             >
               <Volume2 className="w-4 h-4" />
             </button>
           </div>
           <p className="text-sm italic text-slate-600 dark:text-slate-300">
-            Ngữ cảnh: &ldquo;{current.contextSentence}&rdquo;
+            {tr(lang, 'Ngữ cảnh', 'Context')}: &ldquo;{current.contextSentence}&rdquo;
           </p>
         </div>
 
         <div className="space-y-2.5">
           {options.map((opt) => {
             const isPicked = picked === opt;
-            const isRight = opt === current.realMeaning;
+            const isRight = opt === realText;
             let cls =
               'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 hover:border-rose-400';
             if (picked !== null) {
@@ -774,24 +884,30 @@ function IdiomDetectiveGame({
         {picked !== null && (
           <div
             className={`rounded-2xl p-4 border-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3 animate-pop ${
-              picked === current.realMeaning
+              picked === realText
                 ? 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-400'
                 : 'bg-amber-50 dark:bg-amber-950/40 border-amber-400'
             }`}
           >
             <p className="text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-100">
               🦊{' '}
-              {picked === current.realMeaning
-                ? current.cheerOnSuccess
-                : picked === current.literalTrap
-                ? current.funnyRoastOnTrap
-                : `Chưa chuẩn rồi! Nghĩa thật là: "${current.realMeaning}" nhé!`}
+              {picked === realText
+                ? cheerText
+                : picked === trapText
+                ? roastText
+                : tr(
+                    lang,
+                    `Chưa chuẩn rồi! Nghĩa thật là: "${realText}" nhé!`,
+                    `Not quite! The true meaning is: "${realText}"!`
+                  )}
             </p>
             <button
               onClick={handleNext}
               className="btn-3d shrink-0 px-5 py-2.5 rounded-xl bg-slate-900 dark:bg-emerald-500 border-slate-700 dark:border-emerald-700 text-white dark:text-slate-950 font-extrabold text-xs"
             >
-              {idx + 1 < questions.length ? 'Vụ tiếp theo →' : 'Tổng kết điểm!'}
+              {idx + 1 < questions.length
+                ? tr(lang, 'Vụ tiếp theo →', 'Next Case →')
+                : tr(lang, 'Tổng kết điểm!', 'See Final Score!')}
             </button>
           </div>
         )}
@@ -801,12 +917,14 @@ function IdiomDetectiveGame({
 }
 
 // ============================================================================
-// SUB-COMPONENT 3: WORD BOMB DEFUSAL (TICKING FUSE SPELLING GAME)
+// SUB-COMPONENT 3: WORD BOMB DEFUSAL
 // ============================================================================
 function WordBombGame({
+  lang,
   onFinish,
   onExit,
 }: {
+  lang: DisplayLanguage;
   onFinish: (defused: number, xp: number, gems: number) => void;
   onExit: () => void;
 }) {
@@ -870,7 +988,6 @@ function WordBombGame({
       setTiles((prev) => prev.map((t) => (t.id === tileId ? { ...t, used: true } : t)));
 
       if (nextTyped === currentBomb.word) {
-        // Bomb defused!
         const nextDefused = defusedCount + 1;
         setDefusedCount(nextDefused);
         sfx('combo', nextDefused);
@@ -884,7 +1001,6 @@ function WordBombGame({
         sfx('click');
       }
     } else {
-      // Wrong wire! Fuse burns faster by 2s!
       sfx('wrong');
       setSparkShake(true);
       setFuseTime((f) => Math.max(0, f - 2));
@@ -900,11 +1016,21 @@ function WordBombGame({
         <div className="card-surface p-8 text-center space-y-5 animate-pop">
           <div className="text-6xl">💥🦊💨</div>
           <h2 className="text-3xl font-black">
-            BÙM! Tóc Cáo Lingo dựng đứng rồi!
+            {tr(
+              lang,
+              'BÙM! Tóc Cáo Lingo dựng đứng rồi!',
+              "KABOOM! Lingo's fur is standing on end!"
+            )}
           </h2>
           <p className="text-sm text-slate-600 dark:text-slate-300">
-            Quả bom cuối cùng là từ <strong className="text-emerald-600">{currentBomb.word}</strong> ({currentBomb.meaningVi}).
-            Bạn đã xuất sắc gỡ thành công <strong>{defusedCount} quả bom</strong> liên tiếp!
+            {tr(lang, 'Quả bom cuối cùng là từ ', 'The final bomb word was ')}
+            <strong className="text-emerald-600">{currentBomb.word}</strong> (
+            {lang === 'en' ? currentBomb.definitionEn : currentBomb.meaningVi}).{' '}
+            {tr(
+              lang,
+              `Bạn đã xuất sắc gỡ thành công ${defusedCount} quả bom liên tiếp!`,
+              `You heroically defused ${defusedCount} bombs in a row!`
+            )}
           </p>
           <div className="grid grid-cols-2 gap-3">
             <div className="rounded-2xl bg-amber-50 dark:bg-amber-950/40 p-3 font-black text-amber-600">
@@ -919,7 +1045,7 @@ function WordBombGame({
               onClick={onExit}
               className="flex-1 py-3.5 rounded-2xl border-2 border-slate-200 dark:border-slate-700 font-extrabold text-sm"
             >
-              Về Khu Arcade
+              {tr(lang, 'Về Khu Arcade', 'Back to Arcade')}
             </button>
             <button
               onClick={() => {
@@ -930,7 +1056,7 @@ function WordBombGame({
               }}
               className="btn-3d flex-1 py-3.5 rounded-2xl bg-amber-500 border-amber-700 text-white font-extrabold text-sm"
             >
-              Gỡ lại phục thù! ✂️
+              {tr(lang, 'Gỡ lại phục thù! ✂️', 'Rematch Bomb! ✂️')}
             </button>
           </div>
         </div>
@@ -951,19 +1077,25 @@ function WordBombGame({
         </button>
         <div className="flex items-center gap-2">
           <span className="px-3.5 py-1.5 rounded-xl bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 font-black text-sm">
-            💣 Đã gỡ: {defusedCount}
+            💣 {tr(lang, 'Đã gỡ', 'Defused')}: {defusedCount}
           </span>
         </div>
       </div>
 
       <div className="card-surface p-6 sm:p-8 space-y-6 text-center">
-        {/* Ticking Bomb Visual + Fuse Bar */}
         <div className="space-y-2">
           <div className={`text-6xl inline-block ${fuseTime <= 5 ? 'animate-bounce' : ''}`}>
             💣
           </div>
           <div className="flex items-center justify-between text-xs font-black">
-            <span className="text-rose-500">🔥 Dây cháy chậm (-2s nếu bấm nhầm dây!)</span>
+            <span className="text-rose-500">
+              🔥{' '}
+              {tr(
+                lang,
+                'Dây cháy chậm (-2s nếu bấm nhầm dây!)',
+                'Burning Fuse (-2s penalty on wrong letter!)'
+              )}
+            </span>
             <span className={fuseTime <= 5 ? 'text-rose-600 text-base animate-pulse' : ''}>
               {fuseTime}s
             </span>
@@ -978,7 +1110,6 @@ function WordBombGame({
           </div>
         </div>
 
-        {/* Clue Box */}
         <div className="rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 p-4 space-y-1.5">
           <div className="flex items-center justify-center gap-2">
             <span className="px-2 py-0.5 rounded bg-amber-200 dark:bg-amber-900 text-amber-900 dark:text-amber-200 text-[11px] font-black">
@@ -989,15 +1120,15 @@ function WordBombGame({
               onClick={() => speak(currentBomb.word.toLowerCase())}
               className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg bg-white dark:bg-slate-900 border border-amber-300 dark:border-amber-700 text-xs font-extrabold text-amber-700 dark:text-amber-300"
             >
-              <Volume2 className="w-3.5 h-3.5" /> Gợi ý âm thanh
+              <Volume2 className="w-3.5 h-3.5" /> {tr(lang, 'Gợi ý âm thanh', 'Audio Hint')}
             </button>
           </div>
-          <div className="text-lg font-extrabold text-slate-900 dark:text-white">
-            Nghĩa: &ldquo;{currentBomb.meaningVi}&rdquo;
+          <div className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+            {tr(lang, 'Nghĩa', 'Clue')}: &ldquo;
+            {lang === 'en' ? currentBomb.definitionEn : currentBomb.meaningVi}&rdquo;
           </div>
         </div>
 
-        {/* Slots for target letters */}
         <div className="flex flex-wrap items-center justify-center gap-1.5">
           {currentBomb.word.split('').map((_, i) => {
             const filled = typed[i];
@@ -1016,7 +1147,6 @@ function WordBombGame({
           })}
         </div>
 
-        {/* Scrambled Wire Letter Buttons */}
         <div className="flex flex-wrap gap-2 justify-center pt-2">
           {tiles.map((t) => (
             <button
