@@ -1,0 +1,315 @@
+{
+  "meta": {
+    "sourceFile": "Orderings - Payment methods",
+    "generatedAt": "2026-12-15T15:12:34.723Z"
+  },
+  "vocab": [
+    {
+      "id": "v-orderings-paym-1-order",
+      "word": "order",
+      "ipa": "/ˈɔːrdər/",
+      "partOfSpeech": "noun/verb",
+      "meaningVi": "đơn đặt hàng / đặt hàng",
+      "definitionEn": "a request to buy something",
+      "example": "I would like to place an order for a new laptop.",
+      "exampleVi": "Tôi muốn đặt một chiếc máy tính xách tay mới.",
+      "usageTip": "Dùng 'place an order' để nói về việc thực hiện một đơn hàng.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "Orderings - Payment methods"
+    },
+    {
+      "id": "v-orderings-paym-5-track",
+      "word": "track",
+      "ipa": "/træk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "theo dõi",
+      "definitionEn": "to follow the progress or location of something",
+      "example": "The customer wants to track their package online.",
+      "exampleVi": "Khách hàng muốn theo dõi gói hàng của họ trực tuyến.",
+      "usageTip": "Thường dùng trong ngữ cảnh theo dõi đơn hàng (tracking number).",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "Orderings - Payment methods"
+    }
+  ],
+  "journey": {
+    "id": "journey-orderings-payment-methods",
+    "slug": "orderings-payment-methods",
+    "title": "Mastering Orders and Payments",
+    "subtitle": "Làm chủ quy trình đặt hàng và thanh toán chuyên nghiệp",
+    "levelRange": "A2",
+    "primaryLevel": "A2",
+    "theme": "emerald",
+    "emoji": "📦",
+    "sourceInspiration": "Orderings - Payment methods",
+    "description": "Học cách đặt hàng, theo dõi đơn hàng và xử lý các vấn đề thanh toán trong môi trường kinh doanh.",
+    "storySetting": "Bạn đang quản lý việc đặt hàng cho một chuyến đi công tác quan trọng.",
+    "trophyName": "Order Expert",
+    "stages": [
+      {
+        "id": "orderings-payment-methods-1",
+        "journeyId": "journey-orderings-payment-methods",
+        "order": 1,
+        "title": "Mastering Orders and Payments Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Orderings - Payment methods.",
+        "vocabIds": [
+          "v-orderings-paym-1-order",
+          "v-business-resul-1-supplier",
+          "v-business-resul-4-shipment",
+          "v-business-resul-3-quote",
+          "v-orderings-paym-5-track"
+        ]
+      },
+      {
+        "id": "orderings-payment-methods-2",
+        "journeyId": "journey-orderings-payment-methods",
+        "order": 2,
+        "title": "Mastering Orders and Payments Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-orderings-paym-1",
+            "sentence": "I would like to order a new laptop online.",
+            "meaningVi": "Tôi muốn đặt một chiếc máy tính xách tay mới trực tuyến.",
+            "speaker": "Customer",
+            "accent": "en-US",
+            "blankWord": "order",
+            "options": [
+              "order",
+              "track",
+              "quote",
+              "shipment"
+            ],
+            "hint": "Đây là hành động yêu cầu mua hàng."
+          },
+          {
+            "id": "l-orderings-paym-2",
+            "sentence": "The customer wants to track their package online.",
+            "meaningVi": "Khách hàng muốn theo dõi gói hàng của họ trực tuyến.",
+            "speaker": "Manager",
+            "accent": "en-US",
+            "blankWord": "track",
+            "options": [
+              "track",
+              "order",
+              "deliver",
+              "enquire"
+            ],
+            "hint": "Hành động kiểm tra vị trí của hàng hóa."
+          },
+          {
+            "id": "l-orderings-paym-3",
+            "sentence": "The supplier will send the products tomorrow.",
+            "meaningVi": "Nhà cung cấp sẽ gửi sản phẩm vào ngày mai.",
+            "speaker": "Colleague",
+            "accent": "en-US",
+            "blankWord": "supplier",
+            "options": [
+              "supplier",
+              "customer",
+              "buyer",
+              "manager"
+            ],
+            "hint": "Người cung cấp sản phẩm cho bạn."
+          }
+        ]
+      },
+      {
+        "id": "orderings-payment-methods-3",
+        "journeyId": "journey-orderings-payment-methods",
+        "order": 3,
+        "title": "Mastering Orders and Payments Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-orderings-paym-1",
+            "promptVi": "Sắp xếp các từ để tạo thành câu yêu cầu báo giá.",
+            "targetSentence": "Could you give me a quote?",
+            "chunks": [
+              "Could you",
+              "give me",
+              "a quote?"
+            ],
+            "grammarNote": "Sử dụng 'Could you' để đưa ra yêu cầu một cách lịch sự."
+          },
+          {
+            "id": "s-orderings-paym-2",
+            "promptVi": "Sắp xếp câu về việc theo dõi đơn hàng.",
+            "targetSentence": "I want to track my order.",
+            "chunks": [
+              "I want",
+              "to track",
+              "my order."
+            ],
+            "grammarNote": "Cấu trúc 'want to + V' diễn đạt mong muốn."
+          },
+          {
+            "id": "s-orderings-paym-3",
+            "promptVi": "Sắp xếp câu về thời gian giao hàng.",
+            "targetSentence": "The shipment will arrive tomorrow.",
+            "chunks": [
+              "The shipment",
+              "will arrive",
+              "tomorrow."
+            ],
+            "grammarNote": "Thì tương lai đơn với 'will' để nói về lịch trình."
+          }
+        ]
+      },
+      {
+        "id": "orderings-payment-methods-4",
+        "journeyId": "journey-orderings-payment-methods",
+        "order": 4,
+        "title": "Mastering Orders and Payments Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-orderings-paym-1",
+            "question": "Từ nào có nghĩa là 'nhà cung cấp'?",
+            "options": [
+              "Customer",
+              "Supplier",
+              "Buyer",
+              "Passenger"
+            ],
+            "correctIndex": 1,
+            "explanation": "Supplier là người hoặc công ty cung cấp sản phẩm.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-orderings-paym-2",
+            "question": "Câu nào sau đây ở dạng bị động?",
+            "options": [
+              "The supplier sends the goods.",
+              "The order is processed by the supplier.",
+              "The customer places an order.",
+              "I track the package."
+            ],
+            "correctIndex": 1,
+            "explanation": "Dạng bị động sử dụng 'be + V3/ed'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-orderings-paym-3",
+            "question": "Khi bạn muốn biết giá của một sản phẩm, bạn sẽ hỏi gì?",
+            "options": [
+              "Can you track it?",
+              "Can you quote the price?",
+              "Can you deliver it?",
+              "Can you order it?"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Quote the price' nghĩa là báo giá.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-orderings-paym-4",
+            "question": "Từ nào dùng để chỉ hàng hóa đang được vận chuyển?",
+            "options": [
+              "Stock",
+              "Shipment",
+              "Payment",
+              "Discount"
+            ],
+            "correctIndex": 1,
+            "explanation": "Shipment là lô hàng đang trên đường vận chuyển.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "orderings-payment-methods-5",
+        "journeyId": "journey-orderings-payment-methods",
+        "order": 5,
+        "title": "Boss: Logistics Manager",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Order Expert!",
+        "bossName": "Logistics Manager",
+        "bossRole": "Quản lý vận chuyển",
+        "bossEmoji": "👔",
+        "bossTaunt": "Can you handle this complex order process?",
+        "listeningItems": [
+          {
+            "id": "b-orderings-paym-l1",
+            "sentence": "The estimated delivery date is Friday.",
+            "meaningVi": "Ngày giao hàng dự kiến là thứ Sáu.",
+            "speaker": "Manager",
+            "accent": "en-US",
+            "blankWord": "delivery",
+            "options": [
+              "delivery",
+              "payment",
+              "order",
+              "shipment"
+            ],
+            "hint": "Từ chỉ việc giao hàng."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-orderings-paym-s1",
+            "promptVi": "Sắp xếp câu bị động cho việc xử lý đơn hàng.",
+            "targetSentence": "The order is processed by the supplier.",
+            "chunks": [
+              "The order",
+              "is processed",
+              "by the supplier."
+            ],
+            "grammarNote": "Cấu trúc bị động: S + be + V3 + by + O."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-orderings-paym-q1",
+            "question": "Nếu một sản phẩm không có sẵn trong kho, bạn nói gì?",
+            "options": [
+              "It is in stock.",
+              "It is out of stock.",
+              "It is a shipment.",
+              "It is a quote."
+            ],
+            "correctIndex": 1,
+            "explanation": "'Out of stock' nghĩa là hết hàng.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-orderings-paym-1",
+            "promptVi": "Yêu cầu kiểm tra đơn hàng.",
+            "targetPhrase": "Could you check this for me?",
+            "ipa": "/kʊd juː tʃek ðɪs fɔːr miː/",
+            "tip": "Nói liền mạch 'check this' để nghe tự nhiên hơn."
+          },
+          {
+            "id": "sp-orderings-paym-2",
+            "promptVi": "Nói về vấn đề đơn hàng.",
+            "targetPhrase": "There seems to be a problem with my booking.",
+            "ipa": "/ðer siːmz tuː biː ə ˈprɒbləm wɪð maɪ ˈbʊkɪŋ/",
+            "tip": "Nhấn mạnh từ 'problem' để người nghe chú ý."
+          }
+        ]
+      }
+    ]
+  }
+}

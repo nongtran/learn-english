@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "sourceFile": "Global Culture & Globalization",
+    "generatedAt": "2026-12-15T15:11:39.104Z"
+  },
+  "vocab": [
+    {
+      "id": "v-global-culture-1-globalizatio",
+      "word": "Globalization",
+      "ipa": "/ˌɡloʊbəlaɪˈzeɪʃən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Toàn cầu hóa",
+      "definitionEn": "The process by which businesses or other organizations develop international influence.",
+      "example": "Rapid globalization allows people to share ideas across borders.",
+      "exampleVi": "Toàn cầu hóa nhanh chóng cho phép mọi người chia sẻ ý tưởng qua biên giới.",
+      "usageTip": "Nhấn âm thứ tư '-za-'.",
+      "level": "B2",
+      "topic": "Global Culture & Globalization",
+      "source": "Global Culture & Globalization"
+    },
+    {
+      "id": "v-global-culture-2-multicultura",
+      "word": "Multicultural",
+      "ipa": "/ˌmʌltiˈkʌltʃərəl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "Đa văn hóa",
+      "definitionEn": "Relating to or constituting several cultural or ethnic groups.",
+      "example": "Living in a multicultural city gives you the chance to experience diverse traditions.",
+      "exampleVi": "Sống ở một thành phố đa văn hóa cho bạn cơ hội trải nghiệm nhiều truyền thống khác nhau.",
+      "usageTip": "Dùng để mô tả xã hội hoặc môi trường.",
+      "level": "B2",
+      "topic": "Global Culture & Globalization",
+      "source": "Global Culture & Globalization"
+    },
+    {
+      "id": "v-global-culture-3-heritage",
+      "word": "Heritage",
+      "ipa": "/ˈherɪtɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Di sản",
+      "definitionEn": "Valued traditions and cultural customs passed down from previous generations.",
+      "example": "Preserving historical architecture protects our shared global cultural heritage.",
+      "exampleVi": "Việc bảo tồn kiến trúc lịch sử bảo vệ di sản văn hóa toàn cầu chung của chúng ta.",
+      "usageTip": "Thường đi với 'cultural' hoặc 'national'.",
+      "level": "B2",
+      "topic": "Global Culture & Globalization",
+      "source": "Global Culture & Globalization"
+    },
+    {
+      "id": "v-global-culture-4-interconnect",
+      "word": "Interconnected",
+      "ipa": "/ˌɪntərkəˈnektɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "Kết nối với nhau",
+      "definitionEn": "Having all parts linked or connected with one another.",
+      "example": "Social media keeps our modern world deeply interconnected.",
+      "exampleVi": "Mạng xã hội giữ cho thế giới hiện đại của chúng ta kết nối sâu sắc với nhau.",
+      "usageTip": "Dùng để nói về mạng lưới hoặc thế giới.",
+      "level": "B2",
+      "topic": "Global Culture & Globalization",
+      "source": "Global Culture & Globalization"
+    },
+    {
+      "id": "v-global-culture-5-cosmopolitan",
+      "word": "Cosmopolitan",
+      "ipa": "/ˌkɑːzməˈpɑːlɪtən/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "Mang tính quốc tế/thế giới",
+      "definitionEn": "Familiar with and at ease in many different countries and cultures.",
+      "example": "London and New York are vibrant cosmopolitan hubs.",
+      "exampleVi": "London và New York là những trung tâm quốc tế sôi động.",
+      "usageTip": "Dùng để mô tả thành phố hoặc con người.",
+      "level": "B2",
+      "topic": "Global Culture & Globalization",
+      "source": "Global Culture & Globalization"
+    }
+  ],
+  "journey": {
+    "id": "journey-global-culture-globalization",
+    "slug": "global-culture-globalization",
+    "title": "Global Culture and Globalization Journey",
+    "subtitle": "Khám phá thế giới kết nối và sự đa dạng văn hóa",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "🌍",
+    "sourceInspiration": "Global Culture & Globalization",
+    "description": "Khám phá cách toàn cầu hóa định hình xã hội hiện đại và cách chúng ta kết nối trong một thế giới đa văn hóa.",
+    "storySetting": "Bạn đang tham gia một hội thảo quốc tế về văn hóa tại một thành phố lớn.",
+    "trophyName": "Global Culture Explorer",
+    "stages": [
+      {
+        "id": "global-culture-globalization-1",
+        "journeyId": "journey-global-culture-globalization",
+        "order": 1,
+        "title": "Global Culture and Globalization Journey Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Global Culture & Globalization.",
+        "vocabIds": [
+          "v-global-culture-1-globalizatio",
+          "v-global-culture-2-multicultura",
+          "v-global-culture-3-heritage",
+          "v-global-culture-4-interconnect",
+          "v-global-culture-5-cosmopolitan"
+        ]
+      },
+      {
+        "id": "global-culture-globalization-2",
+        "journeyId": "journey-global-culture-globalization",
+        "order": 2,
+        "title": "Global Culture and Globalization Journey Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-global-culture-1",
+            "sentence": "Rapid globalization allows people to share ideas across borders.",
+            "meaningVi": "Toàn cầu hóa nhanh chóng cho phép mọi người chia sẻ ý tưởng qua biên giới.",
+            "speaker": "Lecturer",
+            "accent": "en-US",
+            "blankWord": "globalization",
+            "options": [
+              "globalization",
+              "migration",
+              "integration",
+              "assimilation"
+            ],
+            "hint": "Quá trình kết nối quốc tế."
+          },
+          {
+            "id": "l-global-culture-2",
+            "sentence": "Living in a multicultural city gives you the chance to experience diverse traditions.",
+            "meaningVi": "Sống ở một thành phố đa văn hóa cho bạn cơ hội trải nghiệm nhiều truyền thống khác nhau.",
+            "speaker": "Student",
+            "accent": "en-US",
+            "blankWord": "multicultural",
+            "options": [
+              "multicultural",
+              "transnational",
+              "cosmopolitan",
+              "interconnected"
+            ],
+            "hint": "Nhiều nền văn hóa cùng tồn tại."
+          },
+          {
+            "id": "l-global-culture-3",
+            "sentence": "Social media keeps our modern world deeply interconnected across different continents.",
+            "meaningVi": "Mạng xã hội giữ cho thế giới hiện đại của chúng ta kết nối sâu sắc giữa các châu lục.",
+            "speaker": "Expert",
+            "accent": "en-US",
+            "blankWord": "interconnected",
+            "options": [
+              "interconnected",
+              "homogenized",
+              "traditional",
+              "urbanized"
+            ],
+            "hint": "Được liên kết với nhau."
+          }
+        ]
+      },
+      {
+        "id": "global-culture-globalization-3",
+        "journeyId": "journey-global-culture-globalization",
+        "order": 3,
+        "title": "Global Culture and Globalization Journey Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-global-culture-1",
+            "promptVi": "Toàn cầu hóa giúp tạo ra một thế giới đa dạng và kết nối hơn.",
+            "targetSentence": "Rapid globalization helps create a more interconnected and diverse world.",
+            "chunks": [
+              "Rapid globalization",
+              "helps create",
+              "a more interconnected",
+              "and diverse world."
+            ],
+            "grammarNote": "Cấu trúc 'help + verb' diễn tả sự hỗ trợ."
+          },
+          {
+            "id": "s-global-culture-2",
+            "promptVi": "Các chương trình trao đổi văn hóa giúp học sinh tìm hiểu về di sản quốc tế.",
+            "targetSentence": "Through cultural exchange programs students learn about international heritage.",
+            "chunks": [
+              "Through cultural exchange programs",
+              "students learn",
+              "about international",
+              "heritage."
+            ],
+            "grammarNote": "Dùng 'through' để chỉ phương tiện hoặc cách thức."
+          },
+          {
+            "id": "s-global-culture-3",
+            "promptVi": "Hành tinh của chúng ta giống như một ngôi làng toàn cầu duy nhất.",
+            "targetSentence": "Our planet feels like a single global village.",
+            "chunks": [
+              "Our planet",
+              "feels like",
+              "a single",
+              "global village."
+            ],
+            "grammarNote": "Cụm 'global village' là thuật ngữ chỉ thế giới phẳng."
+          }
+        ]
+      },
+      {
+        "id": "global-culture-globalization-4",
+        "journeyId": "journey-global-culture-globalization",
+        "order": 4,
+        "title": "Global Culture and Globalization Journey Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-global-culture-1",
+            "question": "Từ nào mô tả một người thoải mái với nhiều nền văn hóa khác nhau?",
+            "options": [
+              "Cosmopolitan",
+              "Homogenized",
+              "Rural",
+              "Transnational"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cosmopolitan dùng để chỉ người hoặc nơi mang tính quốc tế.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-global-culture-2",
+            "question": "Điều gì xảy ra khi các nền văn hóa trở nên giống nhau?",
+            "options": [
+              "Diversity",
+              "Assimilation",
+              "Homogenization",
+              "Integration"
+            ],
+            "correctIndex": 2,
+            "explanation": "Homogenization là quá trình làm cho mọi thứ trở nên đồng nhất.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-global-culture-3",
+            "question": "Chọn từ phù hợp: 'Effective communication requires strong ___ understanding.'",
+            "options": [
+              "cross-cultural",
+              "urbanization",
+              "diaspora",
+              "migration"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cross-cultural dùng để chỉ sự giao thoa giữa các nền văn hóa.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-global-culture-4",
+            "question": "Cấu trúc nào đúng để nói về việc bảo tồn truyền thống?",
+            "options": [
+              "Preserving heritage",
+              "Migration heritage",
+              "Urbanization heritage",
+              "Diaspora heritage"
+            ],
+            "correctIndex": 0,
+            "explanation": "Preserving heritage là cụm từ cố định (collocation) phổ biến.",
+            "category": "Collocation"
+          }
+        ]
+      },
+      {
+        "id": "global-culture-globalization-5",
+        "journeyId": "journey-global-culture-globalization",
+        "order": 5,
+        "title": "Boss: Global Ambassador",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Global Culture Explorer!",
+        "bossName": "Global Ambassador",
+        "bossRole": "Đại sứ văn hóa toàn cầu",
+        "bossEmoji": "🎓",
+        "bossTaunt": "Can you prove your understanding of our interconnected world?",
+        "listeningItems": [
+          {
+            "id": "b-global-culture-l1",
+            "sentence": "Modern technology has turned our planet into an interconnected global village.",
+            "meaningVi": "Công nghệ hiện đại đã biến hành tinh của chúng ta thành một ngôi làng toàn cầu kết nối.",
+            "speaker": "Ambassador",
+            "accent": "en-US",
+            "blankWord": "global village",
+            "options": [
+              "global village",
+              "cultural exchange",
+              "transnational corporation",
+              "urbanization process"
+            ],
+            "hint": "Thế giới như một cộng đồng nhỏ."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-global-culture-s1",
+            "promptVi": "Giao tiếp đa văn hóa tốt là điều cần thiết cho các công dân toàn cầu.",
+            "targetSentence": "Good cross-cultural communication is vital for modern global citizens.",
+            "chunks": [
+              "Good cross-cultural communication",
+              "is vital",
+              "for modern",
+              "global citizens."
+            ],
+            "grammarNote": "Sử dụng tính từ 'vital' để nhấn mạnh tầm quan trọng."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-global-culture-q1",
+            "question": "Tại sao 'homogenization' thường bị chỉ trích trong văn hóa?",
+            "options": [
+              "Vì nó tạo ra sự đa dạng",
+              "Vì nó làm mất đi bản sắc địa phương",
+              "Vì nó giúp kinh tế phát triển",
+              "Vì nó khuyến khích du lịch"
+            ],
+            "correctIndex": 1,
+            "explanation": "Homogenization làm mất đi sự độc đáo của các truyền thống địa phương.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-global-culture-1",
+            "promptVi": "Hãy nói: Tôi tin rằng toàn cầu hóa mang lại nhiều cơ hội.",
+            "targetPhrase": "I believe that globalization brings many opportunities.",
+            "ipa": "/aɪ bɪˈliːv ðæt ˌɡloʊbəlaɪˈzeɪʃən brɪŋz ˈmeni ˌɒpərˈtuːnɪtiz/",
+            "tip": "Nhấn mạnh vào từ 'believe' và 'opportunities'."
+          },
+          {
+            "id": "sp-global-culture-2",
+            "promptVi": "Hãy nói: Chúng ta nên tôn trọng di sản văn hóa của nhau.",
+            "targetPhrase": "We should respect each other's cultural heritage.",
+            "ipa": "/wi ʃʊd rɪˈspekt iːtʃ ˈʌðərz ˈkʌltʃərəl ˈherɪtɪdʒ/",
+            "tip": "Đọc nối âm 'each other's' một cách tự nhiên."
+          }
+        ]
+      }
+    ]
+  }
+}

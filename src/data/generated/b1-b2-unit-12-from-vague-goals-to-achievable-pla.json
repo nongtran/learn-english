@@ -1,0 +1,359 @@
+{
+  "meta": {
+    "sourceFile": "B1-B2 Unit 12 From Vague Goals to Achievable Plans",
+    "generatedAt": "2026-12-15T15:10:07.061Z"
+  },
+  "vocab": [
+    {
+      "id": "v-b1-b2-unit-12--1-achievable",
+      "word": "Achievable",
+      "ipa": "/əˈtʃiːvəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "Có thể đạt được",
+      "definitionEn": "Able to be reached or attained successfully.",
+      "example": "Set an achievable goal to stay motivated.",
+      "exampleVi": "Hãy đặt mục tiêu có thể đạt được để duy trì động lực.",
+      "usageTip": "Dùng để mô tả mục tiêu thực tế, không quá xa vời.",
+      "level": "B2",
+      "topic": "Personal Development",
+      "source": "B1-B2 Unit 12 From Vague Goals to Achievable Plans"
+    },
+    {
+      "id": "v-b1-b2-unit-12--2-procrastinat",
+      "word": "Procrastination",
+      "ipa": "/prəˌkræstɪˈneɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Sự trì hoãn",
+      "definitionEn": "The action of delaying or postponing something.",
+      "example": "Procrastination is the enemy of success.",
+      "exampleVi": "Sự trì hoãn là kẻ thù của thành công.",
+      "usageTip": "Nhấn mạnh vào âm tiết thứ ba 'ti'.",
+      "level": "B2",
+      "topic": "Personal Development",
+      "source": "B1-B2 Unit 12 From Vague Goals to Achievable Plans"
+    },
+    {
+      "id": "v-b1-b2-unit-12--3-prioritize",
+      "word": "Prioritize",
+      "ipa": "/praɪˈɔːrətaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "Ưu tiên",
+      "definitionEn": "To treat something as being more important than other things.",
+      "example": "You need to prioritize your tasks.",
+      "exampleVi": "Bạn cần ưu tiên các công việc của mình.",
+      "usageTip": "Thường dùng trong quản lý thời gian.",
+      "level": "B2",
+      "topic": "Personal Development",
+      "source": "B1-B2 Unit 12 From Vague Goals to Achievable Plans"
+    },
+    {
+      "id": "v-b1-b2-unit-12--4-consistency",
+      "word": "Consistency",
+      "ipa": "/kənˈsɪstənsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Tính kiên trì",
+      "definitionEn": "Acting or done in the same way over time.",
+      "example": "Consistency is key to learning a language.",
+      "exampleVi": "Sự kiên trì là chìa khóa để học ngôn ngữ.",
+      "usageTip": "Dùng để nói về việc duy trì thói quen.",
+      "level": "B2",
+      "topic": "Personal Development",
+      "source": "B1-B2 Unit 12 From Vague Goals to Achievable Plans"
+    }
+  ],
+  "journey": {
+    "id": "journey-b1-b2-unit-12-from-vague-goals-to-achievable-pla",
+    "slug": "b1-b2-unit-12-from-vague-goals-to-achievable-pla",
+    "title": "Mastering Achievable Goal Setting",
+    "subtitle": "Chuyển đổi mục tiêu mơ hồ thành kế hoạch hành động cụ thể",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "🎯",
+    "sourceInspiration": "B1-B2 Unit 12 From Vague Goals to Achievable Plans",
+    "description": "Học cách thiết lập mục tiêu theo tiêu chuẩn SMART và xây dựng kế hoạch hành động hiệu quả để đạt được thành công.",
+    "storySetting": "Bạn đang ngồi trong một buổi hội thảo phát triển bản thân để lên kế hoạch cho tương lai.",
+    "trophyName": "Goal Setting Pro",
+    "stages": [
+      {
+        "id": "b1-b2-unit-12-from-vague-goals-to-achievable-pla-1",
+        "journeyId": "journey-b1-b2-unit-12-from-vague-goals-to-achievable-pla",
+        "order": 1,
+        "title": "Mastering Achievable Goal Setting Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ B1-B2 Unit 12 From Vague Goals to Achievable Plans.",
+        "vocabIds": [
+          "v-b1-b2-unit-12--1-achievable",
+          "v-b1-b2-unit-12--2-procrastinat",
+          "v-b1-b2-unit-12--3-prioritize",
+          "v-b1-b2-unit-12--4-consistency",
+          "v-business-resul-6-deadline"
+        ]
+      },
+      {
+        "id": "b1-b2-unit-12-from-vague-goals-to-achievable-pla-2",
+        "journeyId": "journey-b1-b2-unit-12-from-vague-goals-to-achievable-pla",
+        "order": 2,
+        "title": "Mastering Achievable Goal Setting Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-b1-b2-unit-12--1",
+            "sentence": "Setting an achievable goal helps you stay focused.",
+            "meaningVi": "Việc đặt một mục tiêu có thể đạt được giúp bạn giữ sự tập trung.",
+            "speaker": "Coach (US)",
+            "accent": "en-US",
+            "blankWord": "achievable",
+            "options": [
+              "achievable",
+              "achieve",
+              "achieved",
+              "achiever"
+            ],
+            "hint": "Tính từ mô tả mục tiêu có thể thực hiện được."
+          },
+          {
+            "id": "l-b1-b2-unit-12--2",
+            "sentence": "You must avoid procrastination to finish on time.",
+            "meaningVi": "Bạn phải tránh sự trì hoãn để hoàn thành đúng hạn.",
+            "speaker": "Mentor (US)",
+            "accent": "en-US",
+            "blankWord": "procrastination",
+            "options": [
+              "procrastination",
+              "procrastinate",
+              "procrastinating",
+              "procrastinated"
+            ],
+            "hint": "Danh từ chỉ hành động trì hoãn công việc."
+          },
+          {
+            "id": "l-b1-b2-unit-12--3",
+            "sentence": "Consistency is essential for long-term success.",
+            "meaningVi": "Sự kiên trì là yếu tố cần thiết cho thành công lâu dài.",
+            "speaker": "Coach (US)",
+            "accent": "en-US",
+            "blankWord": "consistency",
+            "options": [
+              "consistency",
+              "consistent",
+              "consistently",
+              "consist"
+            ],
+            "hint": "Danh từ chỉ việc làm đều đặn."
+          }
+        ]
+      },
+      {
+        "id": "b1-b2-unit-12-from-vague-goals-to-achievable-pla-3",
+        "journeyId": "journey-b1-b2-unit-12-from-vague-goals-to-achievable-pla",
+        "order": 3,
+        "title": "Mastering Achievable Goal Setting Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-b1-b2-unit-12--1",
+            "promptVi": "Hãy ưu tiên những nhiệm vụ quan trọng nhất của bạn.",
+            "targetSentence": "You should prioritize your most important tasks.",
+            "chunks": [
+              "You should",
+              "prioritize",
+              "your most",
+              "important tasks."
+            ],
+            "distractors": [
+              "prioritizing",
+              "important task"
+            ],
+            "grammarNote": "Cấu trúc 'should + verb' dùng để đưa ra lời khuyên."
+          },
+          {
+            "id": "s-b1-b2-unit-12--2",
+            "promptVi": "Bạn cần đặt thời hạn cho mọi mục tiêu.",
+            "targetSentence": "You need to set a deadline for every goal.",
+            "chunks": [
+              "You need",
+              "to set",
+              "a deadline",
+              "for every goal."
+            ],
+            "distractors": [
+              "setting",
+              "deadlines"
+            ],
+            "grammarNote": "Cấu trúc 'need to + verb' chỉ sự cần thiết."
+          },
+          {
+            "id": "s-b1-b2-unit-12--3",
+            "promptVi": "Sự kiên trì giúp bạn đạt được tiến bộ.",
+            "targetSentence": "Consistency helps you make progress.",
+            "chunks": [
+              "Consistency",
+              "helps you",
+              "make",
+              "progress."
+            ],
+            "distractors": [
+              "making",
+              "consistent"
+            ],
+            "grammarNote": "Help + object + verb (nguyên thể) là cấu trúc phổ biến."
+          }
+        ]
+      },
+      {
+        "id": "b1-b2-unit-12-from-vague-goals-to-achievable-pla-4",
+        "journeyId": "journey-b1-b2-unit-12-from-vague-goals-to-achievable-pla",
+        "order": 4,
+        "title": "Mastering Achievable Goal Setting Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-b1-b2-unit-12--1",
+            "question": "Mục tiêu nào sau đây là 'Specific' (cụ thể) theo tiêu chuẩn SMART?",
+            "options": [
+              "Tôi muốn giàu hơn.",
+              "Tôi muốn học tiếng Anh tốt hơn.",
+              "Tôi sẽ học tiếng Anh 30 phút mỗi ngày.",
+              "Tôi muốn thành công."
+            ],
+            "correctIndex": 2,
+            "explanation": "Mục tiêu cụ thể cần có hành động và thời gian rõ ràng.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-b1-b2-unit-12--2",
+            "question": "Từ nào trái nghĩa với 'Consistency'?",
+            "options": [
+              "Persistence",
+              "Irregularity",
+              "Steadiness",
+              "Continuity"
+            ],
+            "correctIndex": 1,
+            "explanation": "Irregularity nghĩa là sự không đều đặn, trái ngược với sự kiên trì.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-b1-b2-unit-12--3",
+            "question": "Cấu trúc nào đúng để nói về mục tiêu?",
+            "options": [
+              "I want achieve a goal.",
+              "I want to achieve a goal.",
+              "I want achieving a goal.",
+              "I want achieved a goal."
+            ],
+            "correctIndex": 1,
+            "explanation": "Sau 'want' ta dùng 'to + verb'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-b1-b2-unit-12--4",
+            "question": "Tại sao cần đặt 'Deadline' cho mục tiêu?",
+            "options": [
+              "Để làm việc nhanh hơn.",
+              "Để tạo áp lực không cần thiết.",
+              "Để theo dõi tiến độ và tránh trì hoãn.",
+              "Để làm việc ít đi."
+            ],
+            "correctIndex": 2,
+            "explanation": "Deadline giúp quản lý thời gian và tạo động lực hoàn thành.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "b1-b2-unit-12-from-vague-goals-to-achievable-pla-5",
+        "journeyId": "journey-b1-b2-unit-12-from-vague-goals-to-achievable-pla",
+        "order": 5,
+        "title": "Boss: Goal Master",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Goal Setting Pro!",
+        "bossName": "Goal Master",
+        "bossRole": "Chuyên gia hoạch định",
+        "bossEmoji": "👑",
+        "bossTaunt": "Can you turn these vague dreams into a concrete plan?",
+        "listeningItems": [
+          {
+            "id": "b-b1-b2-unit-12--l1",
+            "sentence": "We must prioritize our tasks to meet the deadline.",
+            "meaningVi": "Chúng ta phải ưu tiên công việc để kịp thời hạn.",
+            "speaker": "Boss (US)",
+            "accent": "en-US",
+            "blankWord": "prioritize",
+            "options": [
+              "prioritize",
+              "priority",
+              "prioritized",
+              "prioritizing"
+            ],
+            "hint": "Động từ chỉ việc sắp xếp thứ tự quan trọng."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-b1-b2-unit-12--s1",
+            "promptVi": "Bạn phải chia nhỏ mục tiêu để dễ thực hiện.",
+            "targetSentence": "You must break down your goals.",
+            "chunks": [
+              "You must",
+              "break down",
+              "your",
+              "goals."
+            ],
+            "grammarNote": "Break down là cụm động từ chỉ việc chia nhỏ."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-b1-b2-unit-12--q1",
+            "question": "Chữ 'A' trong SMART goal viết tắt cho từ nào?",
+            "options": [
+              "Active",
+              "Achievable",
+              "Action",
+              "Always"
+            ],
+            "correctIndex": 1,
+            "explanation": "A trong SMART là Achievable (có thể đạt được).",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-b1-b2-unit-12--1",
+            "promptVi": "Nói: Tôi sẽ ưu tiên mục tiêu này.",
+            "targetPhrase": "I will prioritize this goal.",
+            "ipa": "/aɪ wɪl praɪˈɔːrətaɪz ðɪs ɡoʊl/",
+            "tip": "Nhấn mạnh vào từ 'prioritize' để thể hiện sự quyết tâm."
+          },
+          {
+            "id": "sp-b1-b2-unit-12--2",
+            "promptVi": "Nói: Tôi cần đặt thời hạn cho nó.",
+            "targetPhrase": "I need to set a deadline for it.",
+            "ipa": "/aɪ niːd tuː set ə ˈdedlaɪn fɔːr ɪt/",
+            "tip": "Nối âm 'set a' để nghe tự nhiên hơn."
+          }
+        ]
+      }
+    ]
+  }
+}

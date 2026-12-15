@@ -1,0 +1,360 @@
+{
+  "meta": {
+    "sourceFile": "Selling and Advertising Vocabulary Masterclass",
+    "generatedAt": "2026-12-15T15:12:44.320Z"
+  },
+  "vocab": [
+    {
+      "id": "v-selling-and-ad-1-target-audie",
+      "word": "Target Audience",
+      "ipa": "/ˈtɑːɡɪt ˈɔːdiəns/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "Khán giả mục tiêu",
+      "definitionEn": "The specific group a product or advertisement is designed for.",
+      "example": "We need to define our target audience before launching the campaign.",
+      "exampleVi": "Chúng ta cần xác định đối tượng mục tiêu trước khi tung ra chiến dịch.",
+      "usageTip": "Thường dùng trong ngữ cảnh lập kế hoạch kinh doanh.",
+      "level": "B2",
+      "topic": "Business Marketing",
+      "source": "Selling and Advertising Vocabulary Masterclass"
+    },
+    {
+      "id": "v-selling-and-ad-2-go-viral",
+      "word": "Go Viral",
+      "ipa": "/ɡəʊ ˈvaɪrəl/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "Lan truyền nhanh chóng",
+      "definitionEn": "To become extremely popular online in a short time.",
+      "example": "The funny video went viral within hours of being posted.",
+      "exampleVi": "Video hài hước đó đã lan truyền nhanh chóng chỉ trong vài giờ sau khi đăng.",
+      "usageTip": "Dùng để chỉ sự phổ biến đột biến trên mạng xã hội.",
+      "level": "B2",
+      "topic": "Business Marketing",
+      "source": "Selling and Advertising Vocabulary Masterclass"
+    },
+    {
+      "id": "v-selling-and-ad-3-boost-sales",
+      "word": "Boost Sales",
+      "ipa": "/buːst seɪlz/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "Tăng cường doanh số",
+      "definitionEn": "To increase the quantity or value of products sold.",
+      "example": "Offering discounts is a great way to boost sales.",
+      "exampleVi": "Cung cấp giảm giá là một cách tuyệt vời để tăng doanh số.",
+      "usageTip": "Từ 'boost' mang nghĩa đẩy mạnh, thúc đẩy.",
+      "level": "B2",
+      "topic": "Business Marketing",
+      "source": "Selling and Advertising Vocabulary Masterclass"
+    },
+    {
+      "id": "v-selling-and-ad-4-word-of-mout",
+      "word": "Word of Mouth",
+      "ipa": "/ˌwɜːd əv ˈmaʊθ/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "Truyền miệng",
+      "definitionEn": "Recommendations passed directly between people.",
+      "example": "Our business grew mainly through word of mouth.",
+      "exampleVi": "Doanh nghiệp của chúng tôi phát triển chủ yếu nhờ truyền miệng.",
+      "usageTip": "Đây là hình thức quảng cáo tự nhiên và đáng tin cậy nhất.",
+      "level": "B2",
+      "topic": "Business Marketing",
+      "source": "Selling and Advertising Vocabulary Masterclass"
+    },
+    {
+      "id": "v-selling-and-ad-5-raise-awaren",
+      "word": "Raise Awareness",
+      "ipa": "/reɪz əˈweənəs/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "Nâng cao nhận thức",
+      "definitionEn": "To make more people know about a brand or product.",
+      "example": "The campaign aims to raise awareness about our new eco-friendly line.",
+      "exampleVi": "Chiến dịch nhằm mục đích nâng cao nhận thức về dòng sản phẩm thân thiện với môi trường mới của chúng tôi.",
+      "usageTip": "Thường đi kèm với giới từ 'about'.",
+      "level": "B2",
+      "topic": "Business Marketing",
+      "source": "Selling and Advertising Vocabulary Masterclass"
+    }
+  ],
+  "journey": {
+    "id": "journey-selling-and-advertising-vocabulary-masterclass",
+    "slug": "selling-and-advertising-vocabulary-masterclass",
+    "title": "Mastering Selling and Advertising",
+    "subtitle": "Làm chủ từ vựng và chiến lược quảng cáo chuyên nghiệp",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "📢",
+    "sourceInspiration": "Selling and Advertising Vocabulary Masterclass",
+    "description": "Khám phá các thuật ngữ cốt lõi trong ngành quảng cáo và cách xây dựng chiến dịch marketing hiệu quả.",
+    "storySetting": "Bạn đang là chuyên viên marketing tại một công ty khởi nghiệp đầy tham vọng.",
+    "trophyName": "Marketing Guru",
+    "stages": [
+      {
+        "id": "selling-and-advertising-vocabulary-masterclass-1",
+        "journeyId": "journey-selling-and-advertising-vocabulary-masterclass",
+        "order": 1,
+        "title": "Mastering Selling and Advertising Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Selling and Advertising Vocabulary Masterclass.",
+        "vocabIds": [
+          "v-selling-and-ad-1-target-audie",
+          "v-selling-and-ad-2-go-viral",
+          "v-selling-and-ad-3-boost-sales",
+          "v-selling-and-ad-4-word-of-mout",
+          "v-selling-and-ad-5-raise-awaren"
+        ]
+      },
+      {
+        "id": "selling-and-advertising-vocabulary-masterclass-2",
+        "journeyId": "journey-selling-and-advertising-vocabulary-masterclass",
+        "order": 2,
+        "title": "Mastering Selling and Advertising Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-selling-and-ad-1",
+            "sentence": "Our main goal is to reach the right target audience for this product.",
+            "meaningVi": "Mục tiêu chính của chúng ta là tiếp cận đúng đối tượng mục tiêu cho sản phẩm này.",
+            "speaker": "Marketing Manager",
+            "accent": "en-US",
+            "blankWord": "target audience",
+            "options": [
+              "target audience",
+              "target market",
+              "target group",
+              "target people"
+            ],
+            "hint": "Nhóm khách hàng cụ thể mà sản phẩm hướng tới."
+          },
+          {
+            "id": "l-selling-and-ad-2",
+            "sentence": "If the video is funny enough, it might go viral on social media.",
+            "meaningVi": "Nếu video đủ hài hước, nó có thể lan truyền nhanh chóng trên mạng xã hội.",
+            "speaker": "Social Media Manager",
+            "accent": "en-US",
+            "blankWord": "go viral",
+            "options": [
+              "go viral",
+              "go fast",
+              "go popular",
+              "go public"
+            ],
+            "hint": "Trở nên nổi tiếng cực nhanh trên internet."
+          },
+          {
+            "id": "l-selling-and-ad-3",
+            "sentence": "We rely on word of mouth to build trust with our new customers.",
+            "meaningVi": "Chúng tôi dựa vào truyền miệng để xây dựng niềm tin với khách hàng mới.",
+            "speaker": "CEO",
+            "accent": "en-US",
+            "blankWord": "word of mouth",
+            "options": [
+              "word of mouth",
+              "word of talk",
+              "word of speech",
+              "word of news"
+            ],
+            "hint": "Sự giới thiệu từ người này sang người khác."
+          }
+        ]
+      },
+      {
+        "id": "selling-and-advertising-vocabulary-masterclass-3",
+        "journeyId": "journey-selling-and-advertising-vocabulary-masterclass",
+        "order": 3,
+        "title": "Mastering Selling and Advertising Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-selling-and-ad-1",
+            "promptVi": "Chúng ta cần nâng cao nhận thức về thương hiệu mới.",
+            "targetSentence": "We need to raise awareness about the new brand.",
+            "chunks": [
+              "We need to",
+              "raise awareness about",
+              "the new brand."
+            ],
+            "grammarNote": "Cấu trúc 'raise awareness' thường đi với 'about' để chỉ chủ đề được nhắc đến."
+          },
+          {
+            "id": "s-selling-and-ad-2",
+            "promptVi": "Chiến dịch này sẽ giúp tăng doanh số đáng kể.",
+            "targetSentence": "This campaign will help boost sales significantly.",
+            "chunks": [
+              "This campaign",
+              "will help",
+              "boost sales",
+              "significantly."
+            ],
+            "grammarNote": "Boost sales là cụm từ cố định để chỉ việc tăng doanh thu."
+          },
+          {
+            "id": "s-selling-and-ad-3",
+            "promptVi": "Bạn có được phép sử dụng logo này không?",
+            "targetSentence": "Are you allowed to use this logo?",
+            "chunks": [
+              "Are you",
+              "allowed to",
+              "use this",
+              "logo?"
+            ],
+            "grammarNote": "Sử dụng 'be allowed to' để hỏi về sự cho phép."
+          }
+        ]
+      },
+      {
+        "id": "selling-and-advertising-vocabulary-masterclass-4",
+        "journeyId": "journey-selling-and-advertising-vocabulary-masterclass",
+        "order": 4,
+        "title": "Mastering Selling and Advertising Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-selling-and-ad-1",
+            "question": "Từ nào mô tả tốt nhất việc khách hàng tự giới thiệu sản phẩm cho nhau?",
+            "options": [
+              "Publicity",
+              "Word of mouth",
+              "Endorsement",
+              "Advertising"
+            ],
+            "correctIndex": 1,
+            "explanation": "Word of mouth (truyền miệng) là hình thức khách hàng chia sẻ trải nghiệm với người khác.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-selling-and-ad-2",
+            "question": "Chọn từ phù hợp để điền vào chỗ trống: 'We must ___ a new campaign next month.'",
+            "options": [
+              "launch",
+              "reach",
+              "boost",
+              "consume"
+            ],
+            "correctIndex": 0,
+            "explanation": "Launch a campaign là cụm từ đi cùng nhau (collocation) phổ biến trong marketing.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-selling-and-ad-3",
+            "question": "Cấu trúc nào diễn tả sự bắt buộc?",
+            "options": [
+              "Don't have to",
+              "Can",
+              "Must",
+              "Can't"
+            ],
+            "correctIndex": 2,
+            "explanation": "Must diễn tả nghĩa vụ hoặc sự bắt buộc phải làm.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-selling-and-ad-4",
+            "question": "Màu sắc nào thường được liên kết với sự chuyên nghiệp và tin cậy?",
+            "options": [
+              "Red",
+              "Blue",
+              "Yellow",
+              "Green"
+            ],
+            "correctIndex": 1,
+            "explanation": "Trong tâm lý học màu sắc, màu xanh dương (Blue) tượng trưng cho sự an toàn và tin cậy.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "selling-and-advertising-vocabulary-masterclass-5",
+        "journeyId": "journey-selling-and-advertising-vocabulary-masterclass",
+        "order": 5,
+        "title": "Boss: Marketing Director",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Marketing Guru!",
+        "bossName": "Marketing Director",
+        "bossRole": "Giám đốc Marketing",
+        "bossEmoji": "👔",
+        "bossTaunt": "Show me you can handle a real campaign strategy!",
+        "listeningItems": [
+          {
+            "id": "b-selling-and-ad-l1",
+            "sentence": "Our goal is to boost sales by reaching a wider audience.",
+            "meaningVi": "Mục tiêu của chúng ta là tăng doanh số bằng cách tiếp cận nhiều khán giả hơn.",
+            "speaker": "Director",
+            "accent": "en-US",
+            "blankWord": "boost sales",
+            "options": [
+              "boost sales",
+              "raise sales",
+              "grow sales",
+              "make sales"
+            ],
+            "hint": "Cụm từ chỉ việc tăng số lượng sản phẩm bán ra."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-selling-and-ad-s1",
+            "promptVi": "Chúng ta phải nâng cao nhận thức về sản phẩm này.",
+            "targetSentence": "We must raise awareness about this product.",
+            "chunks": [
+              "We must",
+              "raise awareness",
+              "about this",
+              "product."
+            ],
+            "grammarNote": "Sử dụng 'must' để nhấn mạnh tính cấp thiết."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-selling-and-ad-q1",
+            "question": "Điều gì khiến một nội dung trở nên 'shareable'?",
+            "options": [
+              "Nó quá dài",
+              "Nó khó hiểu",
+              "Nó dễ dàng và đáng để chia sẻ",
+              "Nó không có hình ảnh"
+            ],
+            "correctIndex": 2,
+            "explanation": "Shareable có nghĩa là nội dung đó đủ hấp dẫn để người dùng muốn chia sẻ với bạn bè.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-selling-and-ad-1",
+            "promptVi": "Hãy nói: Chúng ta cần tăng doanh số.",
+            "targetPhrase": "We need to boost sales.",
+            "ipa": "/wiː niːd tuː buːst seɪlz/",
+            "tip": "Nhấn mạnh vào từ 'boost' để thể hiện sự quyết tâm."
+          },
+          {
+            "id": "sp-selling-and-ad-2",
+            "promptVi": "Hãy nói: Chiến dịch này sẽ lan truyền nhanh chóng.",
+            "targetPhrase": "This campaign will go viral.",
+            "ipa": "/ðɪs kæmˈpeɪn wɪl ɡəʊ ˈvaɪrəl/",
+            "tip": "Đọc nối âm 'will go' một cách tự nhiên."
+          }
+        ]
+      }
+    ]
+  }
+}

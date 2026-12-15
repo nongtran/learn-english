@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "sourceFile": "9 Types of Intelligence Vocabulary",
+    "generatedAt": "2026-12-15T15:09:25.608Z"
+  },
+  "vocab": [
+    {
+      "id": "v-9-types-of-int-2-analytical",
+      "word": "analytical",
+      "ipa": "/ˌæn.əlˈɪt.ɪ.kəl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "Có tính phân tích",
+      "definitionEn": "Using a logical method of thinking about or explaining something.",
+      "example": "He has an analytical mind for solving problems.",
+      "exampleVi": "Anh ấy có tư duy phân tích để giải quyết vấn đề.",
+      "usageTip": "Thường dùng để mô tả những người giỏi về logic hoặc toán học.",
+      "level": "B2",
+      "topic": "Psychology and Intelligence",
+      "source": "9 Types of Intelligence Vocabulary"
+    },
+    {
+      "id": "v-9-types-of-int-3-visualize",
+      "word": "visualize",
+      "ipa": "/ˈvɪʒ.u.əl.aɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "Hình dung, mô phỏng trong đầu",
+      "definitionEn": "To form a picture of someone or something in your mind.",
+      "example": "Architects visualize 3D structures easily.",
+      "exampleVi": "Các kiến trúc sư hình dung các cấu trúc 3D một cách dễ dàng.",
+      "usageTip": "Nhấn mạnh vào khả năng tưởng tượng hình ảnh.",
+      "level": "B2",
+      "topic": "Psychology and Intelligence",
+      "source": "9 Types of Intelligence Vocabulary"
+    },
+    {
+      "id": "v-9-types-of-int-4-empathy",
+      "word": "empathy",
+      "ipa": "/ˈem.pə.θi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Sự đồng cảm, thấu cảm",
+      "definitionEn": "The ability to understand and share the feelings of another.",
+      "example": "Leaders need empathy to connect with their team.",
+      "exampleVi": "Các nhà lãnh đạo cần sự thấu cảm để kết nối với đội ngũ.",
+      "usageTip": "Phân biệt với 'sympathy' (thông cảm/thương hại).",
+      "level": "B2",
+      "topic": "Psychology and Intelligence",
+      "source": "9 Types of Intelligence Vocabulary"
+    },
+    {
+      "id": "v-9-types-of-int-5-introspectio",
+      "word": "introspection",
+      "ipa": "/ˌɪn.trəˈspek.ʃən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Sự tự soi rọi nội tâm",
+      "definitionEn": "The examination of one's own conscious thoughts and feelings.",
+      "example": "Deep introspection helps in personal growth.",
+      "exampleVi": "Sự tự soi rọi nội tâm sâu sắc giúp phát triển bản thân.",
+      "usageTip": "Dùng để chỉ việc suy ngẫm về chính mình.",
+      "level": "B2",
+      "topic": "Psychology and Intelligence",
+      "source": "9 Types of Intelligence Vocabulary"
+    }
+  ],
+  "journey": {
+    "id": "journey-9-types-of-intelligence-vocabulary",
+    "slug": "9-types-of-intelligence-vocabulary",
+    "title": "Mastering the 9 Intelligences",
+    "subtitle": "Khám phá và làm chủ từ vựng về các loại hình trí thông minh",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "🧠",
+    "sourceInspiration": "9 Types of Intelligence Vocabulary",
+    "description": "Khám phá 9 loại hình trí thông minh của Howard Gardner và học cách sử dụng từ vựng chuyên sâu để mô tả năng lực con người.",
+    "storySetting": "Bạn đang tham gia một hội thảo chuyên đề về tâm lý học phát triển tại một trường đại học danh tiếng.",
+    "trophyName": "Intelligence Expert",
+    "stages": [
+      {
+        "id": "9-types-of-intelligence-vocabulary-1",
+        "journeyId": "journey-9-types-of-intelligence-vocabulary",
+        "order": 1,
+        "title": "Mastering the 9 Intelligences Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ 9 Types of Intelligence Vocabulary.",
+        "vocabIds": [
+          "v-articulate",
+          "v-9-types-of-int-2-analytical",
+          "v-9-types-of-int-3-visualize",
+          "v-9-types-of-int-4-empathy",
+          "v-9-types-of-int-5-introspectio"
+        ]
+      },
+      {
+        "id": "9-types-of-intelligence-vocabulary-2",
+        "journeyId": "journey-9-types-of-intelligence-vocabulary",
+        "order": 2,
+        "title": "Mastering the 9 Intelligences Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-9-types-of-int-1",
+            "sentence": "She is highly articulate and excels at persuasive storytelling.",
+            "meaningVi": "Cô ấy diễn đạt rất lưu loát và giỏi kể chuyện đầy tính thuyết phục.",
+            "speaker": "Professor",
+            "accent": "en-US",
+            "blankWord": "articulate",
+            "options": [
+              "articulate",
+              "analytical",
+              "visualize",
+              "empathy"
+            ],
+            "hint": "Tính từ mô tả người nói năng lưu loát."
+          },
+          {
+            "id": "l-9-types-of-int-2",
+            "sentence": "He excels at analyzing complex data patterns and formulating testable hypotheses.",
+            "meaningVi": "Anh ấy xuất sắc trong việc phân tích các mô hình dữ liệu phức tạp và xây dựng các giả thuyết có thể kiểm chứng.",
+            "speaker": "Researcher",
+            "accent": "en-US",
+            "blankWord": "hypotheses",
+            "options": [
+              "hypotheses",
+              "rhythm",
+              "stamina",
+              "diplomacy"
+            ],
+            "hint": "Số nhiều của giả thuyết khoa học."
+          },
+          {
+            "id": "l-9-types-of-int-3",
+            "sentence": "Outstanding leaders build strong rapport using empathy and effective diplomacy.",
+            "meaningVi": "Những nhà lãnh đạo xuất sắc xây dựng mối quan hệ tốt bằng sự thấu cảm và ngoại giao hiệu quả.",
+            "speaker": "Coach",
+            "accent": "en-US",
+            "blankWord": "empathy",
+            "options": [
+              "empathy",
+              "autonomy",
+              "rhetoric",
+              "dexterity"
+            ],
+            "hint": "Khả năng thấu hiểu cảm xúc người khác."
+          }
+        ]
+      },
+      {
+        "id": "9-types-of-intelligence-vocabulary-3",
+        "journeyId": "journey-9-types-of-intelligence-vocabulary",
+        "order": 3,
+        "title": "Mastering the 9 Intelligences Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-9-types-of-int-1",
+            "promptVi": "Kiến trúc sư có thể hình dung các cấu trúc 3D phức tạp.",
+            "targetSentence": "The architect can visualize complex 3D structures.",
+            "chunks": [
+              "The architect",
+              "can visualize",
+              "complex 3D",
+              "structures."
+            ],
+            "grammarNote": "Sử dụng động từ khuyết thiếu 'can' để chỉ khả năng."
+          },
+          {
+            "id": "s-9-types-of-int-2",
+            "promptVi": "Sự tự soi rọi nội tâm giúp cô ấy phát triển sự kiên cường.",
+            "targetSentence": "Introspection helps her develop emotional resilience.",
+            "chunks": [
+              "Introspection",
+              "helps her",
+              "develop",
+              "emotional resilience."
+            ],
+            "grammarNote": "Cấu trúc 'help + someone + (to) verb'."
+          },
+          {
+            "id": "s-9-types-of-int-3",
+            "promptVi": "Họ làm việc không mệt mỏi vì bảo tồn động vật hoang dã.",
+            "targetSentence": "They work tirelessly for wildlife conservation.",
+            "chunks": [
+              "They work",
+              "tirelessly",
+              "for",
+              "wildlife conservation."
+            ],
+            "grammarNote": "Trạng từ 'tirelessly' bổ nghĩa cho động từ 'work'."
+          }
+        ]
+      },
+      {
+        "id": "9-types-of-intelligence-vocabulary-4",
+        "journeyId": "journey-9-types-of-intelligence-vocabulary",
+        "order": 4,
+        "title": "Mastering the 9 Intelligences Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-9-types-of-int-1",
+            "question": "Từ nào mô tả tốt nhất khả năng 'khéo tay'?",
+            "options": [
+              "dexterity",
+              "rhetoric",
+              "stamina",
+              "tempo"
+            ],
+            "correctIndex": 0,
+            "explanation": "Dexterity nghĩa là sự khéo léo, đặc biệt là đôi tay.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-9-types-of-int-2",
+            "question": "Chọn từ phù hợp: 'She has a great sense of ___ for music.'",
+            "options": [
+              "rhythm",
+              "taxonomy",
+              "botany",
+              "dimension"
+            ],
+            "correctIndex": 0,
+            "explanation": "Sense of rhythm là cụm từ cố định chỉ cảm nhận về nhịp điệu.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-9-types-of-int-3",
+            "question": "Đâu là danh từ chỉ 'sự tự chủ'?",
+            "options": [
+              "autonomy",
+              "diplomacy",
+              "resonance",
+              "reflex"
+            ],
+            "correctIndex": 0,
+            "explanation": "Autonomy là sự tự chủ, độc lập trong hành động.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-9-types-of-int-4",
+            "question": "Cấu trúc nào đúng để nói về khả năng?",
+            "options": [
+              "He is good at analyze",
+              "He is good at analyzing",
+              "He is good to analyze",
+              "He is good for analyzing"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sau giới từ 'at' phải là V-ing.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "9-types-of-intelligence-vocabulary-5",
+        "journeyId": "journey-9-types-of-intelligence-vocabulary",
+        "order": 5,
+        "title": "Boss: Dr. Gardner",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Intelligence Expert!",
+        "bossName": "Dr. Gardner",
+        "bossRole": "Giáo sư Tâm lý học",
+        "bossEmoji": "👨‍🏫",
+        "bossTaunt": "Can you articulate the essence of these intelligences?",
+        "listeningItems": [
+          {
+            "id": "b-9-types-of-int-l1",
+            "sentence": "Naturalists work tirelessly for wildlife conservation and preserving biodiversity.",
+            "meaningVi": "Các nhà tự nhiên học làm việc không mệt mỏi vì bảo tồn động vật hoang dã và duy trì đa dạng sinh học.",
+            "speaker": "Professor",
+            "accent": "en-US",
+            "blankWord": "biodiversity",
+            "options": [
+              "biodiversity",
+              "architecture",
+              "diplomacy",
+              "rhetoric"
+            ],
+            "hint": "Sự đa dạng của các loài sinh vật."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-9-types-of-int-s1",
+            "promptVi": "Cô ấy tham gia vào việc chiêm nghiệm sâu sắc về sự tồn tại.",
+            "targetSentence": "She engages in deep contemplation regarding existence.",
+            "chunks": [
+              "She engages",
+              "in deep",
+              "contemplation",
+              "regarding existence."
+            ],
+            "grammarNote": "Sử dụng 'engage in' để chỉ việc tham gia vào một hoạt động."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-9-types-of-int-q1",
+            "question": "Từ nào trái nghĩa với 'sociable'?",
+            "options": [
+              "reserved",
+              "eloquent",
+              "agile",
+              "rational"
+            ],
+            "correctIndex": 0,
+            "explanation": "Sociable là hòa đồng, reserved là kín đáo, ít giao tiếp.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-9-types-of-int-1",
+            "promptVi": "Hãy nói: 'Tôi có tư duy phân tích tốt.'",
+            "targetPhrase": "I have strong analytical thinking.",
+            "ipa": "/aɪ hæv strɒŋ ˌæn.əlˈɪt.ɪ.kəl ˈθɪŋ.kɪŋ/",
+            "tip": "Nhấn mạnh vào từ 'analytical' để thể hiện sự tự tin."
+          },
+          {
+            "id": "sp-9-types-of-int-2",
+            "promptVi": "Hãy nói: 'Tôi rất thấu cảm với người khác.'",
+            "targetPhrase": "I have great empathy for others.",
+            "ipa": "/aɪ hæv ɡreɪt ˈem.pə.θi fɔːr ˈʌð.ərz/",
+            "tip": "Đọc từ 'empathy' với âm 'em' nhấn mạnh."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "sourceFile": "B2-C1 LEVEL UNIT 2 Stock and Investment",
+    "generatedAt": "2026-12-15T15:11:24.094Z"
+  },
+  "vocab": [
+    {
+      "id": "v-b2-c1-level-un-1-invest",
+      "word": "invest",
+      "ipa": "/ɪnˈvest/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đầu tư",
+      "definitionEn": "To put money into something to make a profit.",
+      "example": "She invests part of her salary every month.",
+      "exampleVi": "Cô ấy đầu tư một phần lương mỗi tháng.",
+      "usageTip": "Thường đi với giới từ 'in' (invest in something).",
+      "level": "C1",
+      "topic": "Financial Literacy",
+      "source": "B2-C1 LEVEL UNIT 2 Stock and Investment"
+    },
+    {
+      "id": "v-b2-c1-level-un-3-diversify",
+      "word": "diversify",
+      "ipa": "/daɪˈvɜːrsɪfaɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đa dạng hóa",
+      "definitionEn": "To invest in different things to reduce risk.",
+      "example": "Investors should diversify their portfolios.",
+      "exampleVi": "Các nhà đầu tư nên đa dạng hóa danh mục của họ.",
+      "usageTip": "Đây là chiến lược quan trọng để giảm thiểu rủi ro.",
+      "level": "C1",
+      "topic": "Financial Literacy",
+      "source": "B2-C1 LEVEL UNIT 2 Stock and Investment"
+    },
+    {
+      "id": "v-b2-c1-level-un-4-return",
+      "word": "return",
+      "ipa": "/rɪˈtɜːrn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lợi nhuận, khoản thu về",
+      "definitionEn": "Money gained from an investment.",
+      "example": "The investment gave him a 10% return.",
+      "exampleVi": "Khoản đầu tư mang lại cho anh ấy 10% lợi nhuận.",
+      "usageTip": "Khác với 'profit', 'return' thường chỉ tỷ lệ thu hồi vốn.",
+      "level": "C1",
+      "topic": "Financial Literacy",
+      "source": "B2-C1 LEVEL UNIT 2 Stock and Investment"
+    },
+    {
+      "id": "v-b2-c1-level-un-5-risk",
+      "word": "risk",
+      "ipa": "/rɪsk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "rủi ro",
+      "definitionEn": "The possibility of losing money or having a bad result.",
+      "example": "Investing always involves some risk.",
+      "exampleVi": "Đầu tư luôn đi kèm với rủi ro.",
+      "usageTip": "Cụm từ phổ biến: 'take a risk' (chấp nhận rủi ro).",
+      "level": "C1",
+      "topic": "Financial Literacy",
+      "source": "B2-C1 LEVEL UNIT 2 Stock and Investment"
+    }
+  ],
+  "journey": {
+    "id": "journey-b2-c1-level-unit-2-stock-and-investment",
+    "slug": "b2-c1-level-unit-2-stock-and-investment",
+    "title": "Mastering Stock and Investment",
+    "subtitle": "Nắm vững thuật ngữ tài chính và tư duy đầu tư",
+    "levelRange": "C1",
+    "primaryLevel": "C1",
+    "theme": "violet",
+    "emoji": "📈",
+    "sourceInspiration": "B2-C1 LEVEL UNIT 2 Stock and Investment",
+    "description": "Khám phá thế giới đầu tư, từ việc quản lý danh mục đến đánh giá rủi ro tài chính.",
+    "storySetting": "Bạn đang tham gia một buổi hội thảo tài chính cao cấp để lập kế hoạch cho tương lai.",
+    "trophyName": "Financial Strategist",
+    "stages": [
+      {
+        "id": "b2-c1-level-unit-2-stock-and-investment-1",
+        "journeyId": "journey-b2-c1-level-unit-2-stock-and-investment",
+        "order": 1,
+        "title": "Mastering Stock and Investment Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ B2-C1 LEVEL UNIT 2 Stock and Investment.",
+        "vocabIds": [
+          "v-b2-c1-level-un-1-invest",
+          "v-business-resul-3-portfolio",
+          "v-b2-c1-level-un-3-diversify",
+          "v-b2-c1-level-un-4-return",
+          "v-b2-c1-level-un-5-risk"
+        ]
+      },
+      {
+        "id": "b2-c1-level-unit-2-stock-and-investment-2",
+        "journeyId": "journey-b2-c1-level-unit-2-stock-and-investment",
+        "order": 2,
+        "title": "Mastering Stock and Investment Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-b2-c1-level-un-1",
+            "sentence": "Many investors are interested in technology companies.",
+            "meaningVi": "Nhiều nhà đầu tư quan tâm đến các công ty công nghệ.",
+            "speaker": "Financial Analyst",
+            "accent": "en-US",
+            "blankWord": "investors",
+            "options": [
+              "investors",
+              "investments",
+              "investing",
+              "invested"
+            ],
+            "hint": "Chỉ người thực hiện hành động đầu tư."
+          },
+          {
+            "id": "l-b2-c1-level-un-2",
+            "sentence": "The stock market can be unpredictable.",
+            "meaningVi": "Thị trường chứng khoán có thể không thể dự đoán trước.",
+            "speaker": "Market Reporter",
+            "accent": "en-US",
+            "blankWord": "market",
+            "options": [
+              "market",
+              "money",
+              "margin",
+              "manager"
+            ],
+            "hint": "Nơi diễn ra việc mua bán cổ phiếu."
+          },
+          {
+            "id": "l-b2-c1-level-un-3",
+            "sentence": "She made a large profit from her shares.",
+            "meaningVi": "Cô ấy đã kiếm được khoản lợi nhuận lớn từ cổ phiếu của mình.",
+            "speaker": "Investor",
+            "accent": "en-US",
+            "blankWord": "profit",
+            "options": [
+              "profit",
+              "loss",
+              "return",
+              "wealth"
+            ],
+            "hint": "Số tiền kiếm được sau khi trừ chi phí."
+          }
+        ]
+      },
+      {
+        "id": "b2-c1-level-unit-2-stock-and-investment-3",
+        "journeyId": "journey-b2-c1-level-unit-2-stock-and-investment",
+        "order": 3,
+        "title": "Mastering Stock and Investment Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-b2-c1-level-un-1",
+            "promptVi": "Bạn nên đa dạng hóa danh mục đầu tư của mình.",
+            "targetSentence": "You should diversify your investment portfolio.",
+            "chunks": [
+              "You should",
+              "diversify",
+              "your investment",
+              "portfolio."
+            ],
+            "grammarNote": "Cấu trúc lời khuyên với 'should'."
+          },
+          {
+            "id": "s-b2-c1-level-un-2",
+            "promptVi": "Đầu tư luôn đi kèm với một số rủi ro.",
+            "targetSentence": "Investing always involves some risk.",
+            "chunks": [
+              "Investing",
+              "always",
+              "involves",
+              "some risk."
+            ],
+            "grammarNote": "Danh động từ (Gerund) làm chủ ngữ."
+          },
+          {
+            "id": "s-b2-c1-level-un-3",
+            "promptVi": "Anh ấy đã kiếm được lợi nhuận bằng cách bán cổ phiếu.",
+            "targetSentence": "He made a profit by selling shares.",
+            "chunks": [
+              "He made",
+              "a profit",
+              "by selling",
+              "shares."
+            ],
+            "grammarNote": "Cách diễn đạt kết quả tài chính."
+          }
+        ]
+      },
+      {
+        "id": "b2-c1-level-unit-2-stock-and-investment-4",
+        "journeyId": "journey-b2-c1-level-unit-2-stock-and-investment",
+        "order": 4,
+        "title": "Mastering Stock and Investment Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-b2-c1-level-un-1",
+            "question": "Nếu bạn đặt tiền vào một công ty vì kỳ vọng kiếm lời, bạn đang ______ vào công ty đó.",
+            "options": [
+              "borrow",
+              "invest",
+              "waste",
+              "donate"
+            ],
+            "correctIndex": 1,
+            "explanation": "Invest là từ chính xác để chỉ việc bỏ vốn vào kinh doanh.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-b2-c1-level-un-2",
+            "question": "Việc đầu tư vào nhiều lĩnh vực khác nhau giúp bạn ______ rủi ro.",
+            "options": [
+              "increase",
+              "diversify",
+              "ignore",
+              "suffer"
+            ],
+            "correctIndex": 1,
+            "explanation": "Diversify (đa dạng hóa) là cách để giảm thiểu rủi ro.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-b2-c1-level-un-3",
+            "question": "Nếu một khoản đầu tư mất giá, bạn có thể phải chịu một khoản ______.",
+            "options": [
+              "return",
+              "profit",
+              "loss",
+              "salary"
+            ],
+            "correctIndex": 2,
+            "explanation": "Loss (thua lỗ) là kết quả đối nghịch với profit.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-b2-c1-level-un-4",
+            "question": "Người muốn xây dựng tài sản trong nhiều năm thường chọn đầu tư ______.",
+            "options": [
+              "long-term",
+              "temporary",
+              "daily",
+              "immediate"
+            ],
+            "correctIndex": 0,
+            "explanation": "Long-term (dài hạn) phù hợp với mục tiêu tích lũy tài sản.",
+            "category": "Collocation"
+          }
+        ]
+      },
+      {
+        "id": "b2-c1-level-unit-2-stock-and-investment-5",
+        "journeyId": "journey-b2-c1-level-unit-2-stock-and-investment",
+        "order": 5,
+        "title": "Boss: Market Master",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Financial Strategist!",
+        "bossName": "Market Master",
+        "bossRole": "Chuyên gia tài chính",
+        "bossEmoji": "👔",
+        "bossTaunt": "Can you handle the volatility of the market?",
+        "listeningItems": [
+          {
+            "id": "b-b2-c1-level-un-l1",
+            "sentence": "Young investors may be more willing to take risks.",
+            "meaningVi": "Các nhà đầu tư trẻ có thể sẵn sàng chấp nhận rủi ro hơn.",
+            "speaker": "Expert",
+            "accent": "en-US",
+            "blankWord": "risks",
+            "options": [
+              "risks",
+              "returns",
+              "profits",
+              "losses"
+            ],
+            "hint": "Điều mà nhà đầu tư phải đối mặt khi muốn lợi nhuận cao."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-b2-c1-level-un-s1",
+            "promptVi": "Mục tiêu tài chính chính của tôi là mua một ngôi nhà.",
+            "targetSentence": "My main financial goal is buying a house.",
+            "chunks": [
+              "My main",
+              "financial goal",
+              "is buying",
+              "a house."
+            ],
+            "grammarNote": "Sử dụng danh động từ sau động từ to-be."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-b2-c1-level-un-q1",
+            "question": "Cụm từ nào mô tả việc bạn làm khi muốn giảm thiểu rủi ro?",
+            "options": [
+              "suffer a loss",
+              "reduce the risk",
+              "lose your savings",
+              "make a profit"
+            ],
+            "correctIndex": 1,
+            "explanation": "Reduce the risk là cụm từ đúng để nói về quản trị rủi ro.",
+            "category": "Collocation"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-b2-c1-level-un-1",
+            "promptVi": "Tôi muốn đa dạng hóa danh mục đầu tư.",
+            "targetPhrase": "I want to diversify my portfolio.",
+            "ipa": "/aɪ wɒnt tuː daɪˈvɜːrsɪfaɪ maɪ pɔːrtˈfoʊlioʊ/",
+            "tip": "Nhấn mạnh vào từ 'diversify' để thể hiện chiến lược."
+          },
+          {
+            "id": "sp-b2-c1-level-un-2",
+            "promptVi": "Đầu tư luôn đi kèm với rủi ro.",
+            "targetPhrase": "Investing always involves some risk.",
+            "ipa": "/ɪnˈvestɪŋ ˈɔːlweɪz ɪnˈvɒlvz sʌm rɪsk/",
+            "tip": "Ngắt nghỉ sau 'always' để tạo điểm nhấn."
+          }
+        ]
+      }
+    ]
+  }
+}

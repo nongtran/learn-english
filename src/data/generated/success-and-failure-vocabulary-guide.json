@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "sourceFile": "Success and Failure Vocabulary Guide",
+    "generatedAt": "2026-12-15T15:16:17.038Z"
+  },
+  "vocab": [
+    {
+      "id": "v-success-and-fa-1-achievement",
+      "word": "achievement",
+      "ipa": "/əˈtʃiːv.mənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thành tựu",
+      "definitionEn": "something very good and difficult that you have succeeded in doing",
+      "example": "Graduating was a great achievement.",
+      "exampleVi": "Tốt nghiệp là một thành tựu lớn.",
+      "usageTip": "Dùng để chỉ những kết quả đáng tự hào sau nỗ lực.",
+      "level": "B1",
+      "topic": "Personal Development",
+      "source": "Success and Failure Vocabulary Guide"
+    },
+    {
+      "id": "v-success-and-fa-2-overcome",
+      "word": "overcome",
+      "ipa": "/ˌəʊ.vəˈkʌm/",
+      "partOfSpeech": "verb",
+      "meaningVi": "vượt qua",
+      "definitionEn": "to defeat or succeed in controlling or dealing with something",
+      "example": "He overcame many difficulties.",
+      "exampleVi": "Anh ấy đã vượt qua nhiều khó khăn.",
+      "usageTip": "Thường đi với các danh từ như 'difficulties' hoặc 'obstacles'.",
+      "level": "B1",
+      "topic": "Personal Development",
+      "source": "Success and Failure Vocabulary Guide"
+    },
+    {
+      "id": "v-success-and-fa-3-setback",
+      "word": "setback",
+      "ipa": "/ˈset.bæk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bước lùi, trở ngại",
+      "definitionEn": "a problem that makes something happen more slowly or makes a situation worse",
+      "example": "The injury was a major setback.",
+      "exampleVi": "Chấn thương là một bước lùi lớn.",
+      "usageTip": "Dùng để chỉ một sự cố tạm thời làm chậm tiến độ.",
+      "level": "B1",
+      "topic": "Personal Development",
+      "source": "Success and Failure Vocabulary Guide"
+    },
+    {
+      "id": "v-success-and-fa-4-resilient",
+      "word": "resilient",
+      "ipa": "/rɪˈzɪliənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "kiên cường",
+      "definitionEn": "able to be happy or successful again after something difficult or bad has happened",
+      "example": "She is a resilient leader.",
+      "exampleVi": "Cô ấy là một nhà lãnh đạo kiên cường.",
+      "usageTip": "Từ này rất hay để mô tả khả năng phục hồi sau thất bại.",
+      "level": "B1",
+      "topic": "Personal Development",
+      "source": "Success and Failure Vocabulary Guide"
+    },
+    {
+      "id": "v-success-and-fa-5-persevere",
+      "word": "persevere",
+      "ipa": "/ˌpɜː.sɪˈvɪər/",
+      "partOfSpeech": "verb",
+      "meaningVi": "kiên trì",
+      "definitionEn": "to continue trying to do something in a determined way despite difficulties",
+      "example": "You must persevere to reach your goal.",
+      "exampleVi": "Bạn phải kiên trì để đạt được mục tiêu.",
+      "usageTip": "Nhấn mạnh sự bền bỉ bất chấp khó khăn.",
+      "level": "B1",
+      "topic": "Personal Development",
+      "source": "Success and Failure Vocabulary Guide"
+    }
+  ],
+  "journey": {
+    "id": "journey-success-and-failure-vocabulary-guide",
+    "slug": "success-and-failure-vocabulary-guide",
+    "title": "Mastering Success and Personal Growth",
+    "subtitle": "Làm chủ từ vựng về thành công và thất bại",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "🚀",
+    "sourceInspiration": "Success and Failure Vocabulary Guide",
+    "description": "Khám phá các từ vựng và cụm từ quan trọng để diễn đạt về sự thành công, thất bại và cách vượt qua thử thách trong cuộc sống.",
+    "storySetting": "Bạn đang tham gia một buổi hội thảo về phát triển bản thân để chuẩn bị cho những dự án lớn sắp tới.",
+    "trophyName": "Growth Mindset Master",
+    "stages": [
+      {
+        "id": "success-and-failure-vocabulary-guide-1",
+        "journeyId": "journey-success-and-failure-vocabulary-guide",
+        "order": 1,
+        "title": "Mastering Success and Personal Growth Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Success and Failure Vocabulary Guide.",
+        "vocabIds": [
+          "v-success-and-fa-1-achievement",
+          "v-success-and-fa-2-overcome",
+          "v-success-and-fa-3-setback",
+          "v-success-and-fa-4-resilient",
+          "v-success-and-fa-5-persevere"
+        ]
+      },
+      {
+        "id": "success-and-failure-vocabulary-guide-2",
+        "journeyId": "journey-success-and-failure-vocabulary-guide",
+        "order": 2,
+        "title": "Mastering Success and Personal Growth Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-success-and-fa-1",
+            "sentence": "Graduating was a great achievement.",
+            "meaningVi": "Tốt nghiệp là một thành tựu lớn.",
+            "speaker": "Mentor",
+            "accent": "en-US",
+            "blankWord": "achievement",
+            "options": [
+              "achievement",
+              "improvement",
+              "opportunity",
+              "victory"
+            ],
+            "hint": "Đây là danh từ chỉ kết quả của sự nỗ lực."
+          },
+          {
+            "id": "l-success-and-fa-2",
+            "sentence": "He overcame many difficulties.",
+            "meaningVi": "Anh ấy đã vượt qua nhiều khó khăn.",
+            "speaker": "Coach",
+            "accent": "en-US",
+            "blankWord": "overcome",
+            "options": [
+              "overcome",
+              "accomplish",
+              "succeed",
+              "achieve"
+            ],
+            "hint": "Động từ này có nghĩa là chiến thắng hoặc xử lý được vấn đề."
+          },
+          {
+            "id": "l-success-and-fa-3",
+            "sentence": "The injury was a major setback.",
+            "meaningVi": "Chấn thương là một bước lùi lớn.",
+            "speaker": "Doctor",
+            "accent": "en-US",
+            "blankWord": "setback",
+            "options": [
+              "setback",
+              "obstacle",
+              "failure",
+              "defeat"
+            ],
+            "hint": "Một vấn đề làm chậm tiến độ của bạn."
+          }
+        ]
+      },
+      {
+        "id": "success-and-failure-vocabulary-guide-3",
+        "journeyId": "journey-success-and-failure-vocabulary-guide",
+        "order": 3,
+        "title": "Mastering Success and Personal Growth Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-success-and-fa-1",
+            "promptVi": "Sắp xếp các từ để tạo thành câu: 'Bạn cần kiên trì để đạt được mục tiêu của mình.'",
+            "targetSentence": "You must persevere to reach your goal",
+            "chunks": [
+              "You must",
+              "persevere",
+              "to reach",
+              "your goal"
+            ],
+            "grammarNote": "Cấu trúc 'must + verb' diễn tả sự cần thiết."
+          },
+          {
+            "id": "s-success-and-fa-2",
+            "promptVi": "Sắp xếp các từ để tạo thành câu: 'Thất bại là một phần của thành công.'",
+            "targetSentence": "Failure is part of success",
+            "chunks": [
+              "Failure",
+              "is",
+              "part of",
+              "success"
+            ],
+            "grammarNote": "Câu này là một chân lý, dùng thì hiện tại đơn."
+          },
+          {
+            "id": "s-success-and-fa-3",
+            "promptVi": "Sắp xếp các từ để tạo thành câu: 'Đừng bao giờ từ bỏ ước mơ của bạn.'",
+            "targetSentence": "Never give up on your dreams",
+            "chunks": [
+              "Never",
+              "give up",
+              "on",
+              "your dreams"
+            ],
+            "grammarNote": "Cụm động từ 'give up on' có nghĩa là từ bỏ hy vọng vào ai/cái gì."
+          }
+        ]
+      },
+      {
+        "id": "success-and-failure-vocabulary-guide-4",
+        "journeyId": "journey-success-and-failure-vocabulary-guide",
+        "order": 4,
+        "title": "Mastering Success and Personal Growth Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-success-and-fa-1",
+            "question": "Từ nào trái nghĩa với 'optimistic' (lạc quan)?",
+            "options": [
+              "determined",
+              "pessimistic",
+              "resilient",
+              "confident"
+            ],
+            "correctIndex": 1,
+            "explanation": "Pessimistic có nghĩa là bi quan, trái ngược với lạc quan.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-success-and-fa-2",
+            "question": "Chọn cụm từ đúng để nói về việc vượt qua khó khăn:",
+            "options": [
+              "make failure",
+              "overcome obstacles",
+              "give failure",
+              "win obstacles"
+            ],
+            "correctIndex": 1,
+            "explanation": "Collocation đúng là 'overcome obstacles'.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-success-and-fa-3",
+            "question": "Câu nào diễn tả sự kiên trì?",
+            "options": [
+              "I quit my job.",
+              "I gave up easily.",
+              "I kept trying despite the problems.",
+              "I made a mistake."
+            ],
+            "correctIndex": 2,
+            "explanation": "Giữ vững ý chí dù gặp vấn đề là định nghĩa của sự kiên trì.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-success-and-fa-4",
+            "question": "Chọn từ phù hợp: 'She has great ____ to become a CEO.'",
+            "options": [
+              "potential",
+              "failure",
+              "setback",
+              "defeat"
+            ],
+            "correctIndex": 0,
+            "explanation": "Potential (tiềm năng) là từ phù hợp nhất trong ngữ cảnh này.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "success-and-failure-vocabulary-guide-5",
+        "journeyId": "journey-success-and-failure-vocabulary-guide",
+        "order": 5,
+        "title": "Boss: The Challenger",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Growth Mindset Master!",
+        "bossName": "The Challenger",
+        "bossRole": "Người thách thức",
+        "bossEmoji": "🏆",
+        "bossTaunt": "Do you have the resilience to finish this final challenge?",
+        "listeningItems": [
+          {
+            "id": "b-success-and-fa-l1",
+            "sentence": "Success doesn't happen overnight.",
+            "meaningVi": "Thành công không đến sau một đêm.",
+            "speaker": "Mentor",
+            "accent": "en-US",
+            "blankWord": "overnight",
+            "options": [
+              "overnight",
+              "everyday",
+              "always",
+              "forward"
+            ],
+            "hint": "Từ này chỉ thời gian ngắn ngủi."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-success-and-fa-s1",
+            "promptVi": "Sắp xếp câu: 'Biến thất bại thành thành công là một kỹ năng quan trọng.'",
+            "targetSentence": "Turning failure into success is an important skill",
+            "chunks": [
+              "Turning failure",
+              "into success",
+              "is an",
+              "important skill"
+            ],
+            "grammarNote": "Gerund phrase (Turning...) làm chủ ngữ cho câu."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-success-and-fa-q1",
+            "question": "Cụm từ nào có nghĩa là 'tích lũy kinh nghiệm'?",
+            "options": [
+              "gain experience",
+              "make experience",
+              "take experience",
+              "do experience"
+            ],
+            "correctIndex": 0,
+            "explanation": "Gain experience là cụm từ cố định (collocation) chuẩn.",
+            "category": "Collocation"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-success-and-fa-1",
+            "promptVi": "Nói câu: 'Đừng bao giờ từ bỏ.'",
+            "targetPhrase": "Never give up.",
+            "ipa": "/ˈnev.ər ɡɪv ʌp/",
+            "tip": "Nhấn mạnh vào từ 'Never' để thể hiện sự quyết tâm."
+          },
+          {
+            "id": "sp-success-and-fa-2",
+            "promptVi": "Nói câu: 'Hãy tin vào chính mình.'",
+            "targetPhrase": "Believe in yourself.",
+            "ipa": "/bɪˈliːv ɪn jɔːˈself/",
+            "tip": "Nối âm giữa 'Believe' và 'in'."
+          }
+        ]
+      }
+    ]
+  }
+}

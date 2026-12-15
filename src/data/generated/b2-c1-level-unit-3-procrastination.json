@@ -1,0 +1,333 @@
+{
+  "meta": {
+    "sourceFile": "B2 - C1 LEVEL UNIT 3 Procrastination",
+    "generatedAt": "2026-12-15T15:10:17.607Z"
+  },
+  "vocab": [
+    {
+      "id": "v-b2-c1-level-un-1-procrastinat",
+      "word": "procrastinate",
+      "ipa": "/prəˈkræstɪneɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "trì hoãn",
+      "definitionEn": "to delay or postpone action; put off doing something",
+      "example": "He tends to procrastinate when faced with difficult tasks.",
+      "exampleVi": "Anh ấy thường có xu hướng trì hoãn khi đối mặt với những nhiệm vụ khó khăn.",
+      "usageTip": "Nhấn âm tiết thứ hai: pro-CRAS-ti-nate.",
+      "level": "C1",
+      "topic": "Time Management",
+      "source": "B2 - C1 LEVEL UNIT 3 Procrastination"
+    },
+    {
+      "id": "v-b2-c1-level-un-2-perfectionis",
+      "word": "perfectionism",
+      "ipa": "/pərˈfekʃənɪzəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chủ nghĩa hoàn hảo",
+      "definitionEn": "refusal to accept any standard short of perfection",
+      "example": "His perfectionism often prevents him from finishing projects on time.",
+      "exampleVi": "Chủ nghĩa hoàn hảo của anh ấy thường ngăn cản anh ấy hoàn thành dự án đúng hạn.",
+      "usageTip": "Thường được dùng với nghĩa tiêu cực trong ngữ cảnh trì hoãn.",
+      "level": "C1",
+      "topic": "Time Management",
+      "source": "B2 - C1 LEVEL UNIT 3 Procrastination"
+    },
+    {
+      "id": "v-b2-c1-level-un-3-self-discipl",
+      "word": "self-discipline",
+      "ipa": "/ˌself ˈdɪsəplɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tự kỷ luật",
+      "definitionEn": "the ability to control one's feelings and overcome one's weaknesses",
+      "example": "Success requires a high level of self-discipline.",
+      "exampleVi": "Thành công đòi hỏi mức độ tự kỷ luật cao.",
+      "usageTip": "Đọc nhấn mạnh vào từ 'self'.",
+      "level": "C1",
+      "topic": "Time Management",
+      "source": "B2 - C1 LEVEL UNIT 3 Procrastination"
+    }
+  ],
+  "journey": {
+    "id": "journey-b2-c1-level-unit-3-procrastination",
+    "slug": "b2-c1-level-unit-3-procrastination",
+    "title": "Mastering Time and Overcoming Procrastination",
+    "subtitle": "Làm chủ thời gian và vượt qua trì hoãn",
+    "levelRange": "C1",
+    "primaryLevel": "C1",
+    "theme": "violet",
+    "emoji": "⏳",
+    "sourceInspiration": "B2 - C1 LEVEL UNIT 3 Procrastination",
+    "description": "Khám phá nguyên nhân sâu xa của việc trì hoãn và rèn luyện tư duy kỷ luật để đạt hiệu suất cao trong công việc và học tập.",
+    "storySetting": "Bạn đang ngồi tại bàn làm việc, đối mặt với một danh sách công việc dài và cần tìm cách vượt qua sự trì hoãn để hoàn thành mục tiêu.",
+    "trophyName": "Productivity Master",
+    "stages": [
+      {
+        "id": "b2-c1-level-unit-3-procrastination-1",
+        "journeyId": "journey-b2-c1-level-unit-3-procrastination",
+        "order": 1,
+        "title": "Mastering Time and Overcoming Procrastination Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ B2 - C1 LEVEL UNIT 3 Procrastination.",
+        "vocabIds": [
+          "v-b2-c1-level-un-1-procrastinat",
+          "v-b2-c1-level-un-2-perfectionis",
+          "v-b2-c1-level-un-3-self-discipl",
+          "v-b1-b2-unit-12--3-prioritize",
+          "v-ec-3-full-vers-6-distraction"
+        ]
+      },
+      {
+        "id": "b2-c1-level-unit-3-procrastination-2",
+        "journeyId": "journey-b2-c1-level-unit-3-procrastination",
+        "order": 2,
+        "title": "Mastering Time and Overcoming Procrastination Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-b2-c1-level-un-1",
+            "sentence": "Tom always procrastinate when he has to do his homework.",
+            "meaningVi": "Tom luôn trì hoãn khi anh ấy phải làm bài tập về nhà.",
+            "speaker": "Teacher",
+            "accent": "en-US",
+            "blankWord": "procrastinate",
+            "options": [
+              "procrastinate",
+              "postpone",
+              "hesitate",
+              "neglect"
+            ],
+            "hint": "Từ này có nghĩa là trì hoãn công việc."
+          },
+          {
+            "id": "l-b2-c1-level-un-2",
+            "sentence": "Too many phone notifications can become a serious distraction when you are studying.",
+            "meaningVi": "Quá nhiều thông báo điện thoại có thể trở thành sự xao nhãng nghiêm trọng khi bạn đang học.",
+            "speaker": "Student",
+            "accent": "en-US",
+            "blankWord": "distraction",
+            "options": [
+              "distraction",
+              "temptation",
+              "exhaustion",
+              "perfectionism"
+            ],
+            "hint": "Thứ gì đó làm bạn mất tập trung."
+          },
+          {
+            "id": "l-b2-c1-level-un-3",
+            "sentence": "You should prioritize tasks by doing the most important ones first.",
+            "meaningVi": "Bạn nên ưu tiên các nhiệm vụ bằng cách làm những việc quan trọng nhất trước.",
+            "speaker": "Manager",
+            "accent": "en-US",
+            "blankWord": "prioritize",
+            "options": [
+              "prioritize",
+              "allocate",
+              "neglect",
+              "postpone"
+            ],
+            "hint": "Sắp xếp theo thứ tự quan trọng."
+          }
+        ]
+      },
+      {
+        "id": "b2-c1-level-unit-3-procrastination-3",
+        "journeyId": "journey-b2-c1-level-unit-3-procrastination",
+        "order": 3,
+        "title": "Mastering Time and Overcoming Procrastination Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-b2-c1-level-un-1",
+            "promptVi": "Bạn cần phải tự kỷ luật để đạt được mục tiêu của mình.",
+            "targetSentence": "You need self-discipline to achieve your goals.",
+            "chunks": [
+              "You need",
+              "self-discipline",
+              "to achieve",
+              "your goals."
+            ],
+            "grammarNote": "Cấu trúc 'need + noun' để diễn đạt nhu cầu."
+          },
+          {
+            "id": "s-b2-c1-level-un-2",
+            "promptVi": "Cô ấy đã quyết định hoãn cuộc họp vì cô ấy bị ốm.",
+            "targetSentence": "She decided to postpone her meeting because she was sick.",
+            "chunks": [
+              "She decided",
+              "to postpone",
+              "her meeting",
+              "because she was sick."
+            ],
+            "grammarNote": "Sử dụng 'postpone' cho việc dời lịch."
+          },
+          {
+            "id": "s-b2-c1-level-un-3",
+            "promptVi": "Sự xao nhãng ngăn cản bạn hoàn thành công việc.",
+            "targetSentence": "Distractions prevent you from finishing your work.",
+            "chunks": [
+              "Distractions",
+              "prevent you",
+              "from finishing",
+              "your work."
+            ],
+            "grammarNote": "Cấu trúc 'prevent someone from doing something'."
+          }
+        ]
+      },
+      {
+        "id": "b2-c1-level-unit-3-procrastination-4",
+        "journeyId": "journey-b2-c1-level-unit-3-procrastination",
+        "order": 4,
+        "title": "Mastering Time and Overcoming Procrastination Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-b2-c1-level-un-1",
+            "question": "Từ nào đồng nghĩa với 'put off'?",
+            "options": [
+              "Prioritize",
+              "Postpone",
+              "Achieve",
+              "Commit"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cả 'put off' và 'postpone' đều có nghĩa là trì hoãn.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-b2-c1-level-un-2",
+            "question": "Chọn từ phù hợp: 'His ______ often makes him redo his work many times.'",
+            "options": [
+              "perfectionism",
+              "distraction",
+              "hesitation",
+              "exhaustion"
+            ],
+            "correctIndex": 0,
+            "explanation": "Chủ nghĩa hoàn hảo khiến người ta làm đi làm lại công việc.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-b2-c1-level-un-3",
+            "question": "Cấu trúc nào đúng để nói về việc dời lịch?",
+            "options": [
+              "Delay to do",
+              "Postpone doing",
+              "Hesitate doing",
+              "Prioritize to do"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sau 'postpone' ta dùng V-ing.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-b2-c1-level-un-4",
+            "question": "Điều gì giúp bạn kiểm soát bản thân tốt hơn?",
+            "options": [
+              "Perfectionism",
+              "Self-discipline",
+              "Distraction",
+              "Mental exhaustion"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tự kỷ luật là khả năng kiểm soát bản thân.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "b2-c1-level-unit-3-procrastination-5",
+        "journeyId": "journey-b2-c1-level-unit-3-procrastination",
+        "order": 5,
+        "title": "Boss: The Time Architect",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Productivity Master!",
+        "bossName": "The Time Architect",
+        "bossRole": "Chuyên gia quản lý thời gian",
+        "bossEmoji": "⏱️",
+        "bossTaunt": "Can you prove that you have the discipline to beat the clock?",
+        "listeningItems": [
+          {
+            "id": "b-b2-c1-level-un-l1",
+            "sentence": "If you want to achieve your goals, you need self-discipline.",
+            "meaningVi": "Nếu bạn muốn đạt được mục tiêu, bạn cần sự tự kỷ luật.",
+            "speaker": "Mentor",
+            "accent": "en-US",
+            "blankWord": "self-discipline",
+            "options": [
+              "self-discipline",
+              "perfectionism",
+              "motivation",
+              "distraction"
+            ],
+            "hint": "Khả năng kiểm soát bản thân."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-b2-c1-level-un-s1",
+            "promptVi": "Đừng để sự xao nhãng ngăn cản bạn hoàn thành mục tiêu.",
+            "targetSentence": "Do not let distractions prevent you from achieving your goals.",
+            "chunks": [
+              "Do not let",
+              "distractions",
+              "prevent you",
+              "from achieving your goals."
+            ],
+            "grammarNote": "Cấu trúc mệnh lệnh phủ định kết hợp với 'prevent from'."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-b2-c1-level-un-q1",
+            "question": "Tại sao người ta lại trì hoãn dù biết hậu quả tiêu cực?",
+            "options": [
+              "Vì họ quá bận rộn",
+              "Vì thiếu sự tự kỷ luật hoặc sợ thất bại",
+              "Vì họ không có mục tiêu",
+              "Vì công việc quá dễ dàng"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sợ thất bại và thiếu kỷ luật là nguyên nhân chính gây trì hoãn.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-b2-c1-level-un-1",
+            "promptVi": "Tôi đang cố gắng cải thiện sự tự kỷ luật của mình.",
+            "targetPhrase": "I am trying to improve my self-discipline.",
+            "ipa": "/aɪ æm ˈtraɪɪŋ tuː ɪmˈpruːv maɪ ˈself ˈdɪsəplɪn/",
+            "tip": "Nhấn mạnh vào từ 'improve' và 'self-discipline'."
+          },
+          {
+            "id": "sp-b2-c1-level-un-2",
+            "promptVi": "Tôi thường ưu tiên các nhiệm vụ quan trọng nhất.",
+            "targetPhrase": "I usually prioritize the most important tasks.",
+            "ipa": "/aɪ ˈjuːʒuəli praɪˈɔːrətaɪz ðə məʊst ɪmˈpɔːrtənt tæsks/",
+            "tip": "Nối âm 'most' và 'important'."
+          }
+        ]
+      }
+    ]
+  }
+}

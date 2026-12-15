@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "sourceFile": "culture globalization vocab",
+    "generatedAt": "2026-12-15T15:16:36.774Z"
+  },
+  "vocab": [
+    {
+      "id": "v-culture-global-1-cultural-ide",
+      "word": "Cultural identity",
+      "ipa": "/ˈkʌl.tʃə r.əl aɪˈden.tə.ti/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "Bản sắc văn hóa",
+      "definitionEn": "The sense of belonging to a particular culture or ethnic group.",
+      "example": "Preserving our cultural identity is essential in a globalized world.",
+      "exampleVi": "Việc gìn giữ bản sắc văn hóa là rất cần thiết trong một thế giới toàn cầu hóa.",
+      "usageTip": "Thường dùng với động từ 'preserve' (gìn giữ) hoặc 'lose' (đánh mất).",
+      "level": "B2",
+      "topic": "Globalization and Culture",
+      "source": "culture globalization vocab"
+    },
+    {
+      "id": "v-culture-global-2-cultural-div",
+      "word": "Cultural diversity",
+      "ipa": "/ˈkʌl.tʃə r.əl daɪˈvɜːr.sə.ti/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "Sự đa dạng văn hóa",
+      "definitionEn": "The existence of a variety of cultural or ethnic groups within a society.",
+      "example": "Our city celebrates cultural diversity through annual festivals.",
+      "exampleVi": "Thành phố của chúng tôi tôn vinh sự đa dạng văn hóa thông qua các lễ hội hàng năm.",
+      "usageTip": "Nhấn mạnh vào sự phong phú và khác biệt giữa các nền văn hóa.",
+      "level": "B2",
+      "topic": "Globalization and Culture",
+      "source": "culture globalization vocab"
+    },
+    {
+      "id": "v-culture-global-4-broaden-one-",
+      "word": "Broaden one's horizons",
+      "ipa": "/ˈbrɔː.dən wʌnz həˈraɪ.zənz/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "Mở rộng tầm mắt/hiểu biết",
+      "definitionEn": "To increase the range of one's knowledge, understanding, or experience.",
+      "example": "Traveling to new countries helps to broaden one's horizons.",
+      "exampleVi": "Đi du lịch đến các quốc gia mới giúp mở rộng tầm mắt của một người.",
+      "usageTip": "Đây là cụm từ rất hay dùng trong bài viết IELTS Writing Task 2.",
+      "level": "B2",
+      "topic": "Globalization and Culture",
+      "source": "culture globalization vocab"
+    },
+    {
+      "id": "v-culture-global-5-cultural-hom",
+      "word": "Cultural homogenization",
+      "ipa": "/ˈkʌl.tʃə r.əl həˌmɑː.dʒə.nəˈzeɪ.ʃən/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "Sự đồng nhất hóa văn hóa",
+      "definitionEn": "The process by which local cultures are transformed or absorbed by a dominant outside culture.",
+      "example": "Many fear that globalization leads to cultural homogenization.",
+      "exampleVi": "Nhiều người lo ngại rằng toàn cầu hóa dẫn đến sự đồng nhất hóa văn hóa.",
+      "usageTip": "Mang nghĩa tiêu cực, chỉ sự mất đi nét độc đáo riêng biệt.",
+      "level": "B2",
+      "topic": "Globalization and Culture",
+      "source": "culture globalization vocab"
+    }
+  ],
+  "journey": {
+    "id": "journey-culture-globalization-vocab",
+    "slug": "culture-globalization-vocab",
+    "title": "Exploring Culture and Globalization",
+    "subtitle": "Làm chủ từ vựng về văn hóa và toàn cầu hóa",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "🌍",
+    "sourceInspiration": "culture globalization vocab",
+    "description": "Khám phá các khái niệm về bản sắc văn hóa, sự đa dạng và tác động của toàn cầu hóa trong thế giới hiện đại.",
+    "storySetting": "Bạn đang tham gia một hội thảo quốc tế về bảo tồn văn hóa trong kỷ nguyên số.",
+    "trophyName": "Global Cultural Expert",
+    "stages": [
+      {
+        "id": "culture-globalization-vocab-1",
+        "journeyId": "journey-culture-globalization-vocab",
+        "order": 1,
+        "title": "Exploring Culture and Globalization Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ culture globalization vocab.",
+        "vocabIds": [
+          "v-culture-global-1-cultural-ide",
+          "v-culture-global-2-cultural-div",
+          "v-global-culture-1-globalizatio",
+          "v-culture-global-4-broaden-one-",
+          "v-culture-global-5-cultural-hom"
+        ]
+      },
+      {
+        "id": "culture-globalization-vocab-2",
+        "journeyId": "journey-culture-globalization-vocab",
+        "order": 2,
+        "title": "Exploring Culture and Globalization Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-culture-global-1",
+            "sentence": "We must work together to preserve our cultural identity for future generations.",
+            "meaningVi": "Chúng ta phải làm việc cùng nhau để gìn giữ bản sắc văn hóa cho các thế hệ tương lai.",
+            "speaker": "Professor",
+            "accent": "en-US",
+            "blankWord": "cultural identity",
+            "options": [
+              "cultural identity",
+              "cultural diversity",
+              "cultural heritage",
+              "cultural influence"
+            ],
+            "hint": "Cụm từ chỉ bản sắc riêng của một nền văn hóa."
+          },
+          {
+            "id": "l-culture-global-2",
+            "sentence": "Studying abroad is a great way to broaden one's horizons and learn new perspectives.",
+            "meaningVi": "Du học là một cách tuyệt vời để mở rộng tầm mắt và học hỏi những quan điểm mới.",
+            "speaker": "Student",
+            "accent": "en-US",
+            "blankWord": "broaden one's horizons",
+            "options": [
+              "broaden one's horizons",
+              "embrace diversity",
+              "preserve traditions",
+              "adapt to change"
+            ],
+            "hint": "Cụm từ chỉ việc mở mang kiến thức và trải nghiệm."
+          },
+          {
+            "id": "l-culture-global-3",
+            "sentence": "The rapid pace of globalization has both positive and negative effects on local communities.",
+            "meaningVi": "Tốc độ nhanh chóng của toàn cầu hóa có cả tác động tích cực và tiêu cực đến các cộng đồng địa phương.",
+            "speaker": "Expert",
+            "accent": "en-US",
+            "blankWord": "globalization",
+            "options": [
+              "globalization",
+              "migration",
+              "multiculturalism",
+              "westernization"
+            ],
+            "hint": "Quá trình kết nối thế giới trên quy mô toàn cầu."
+          }
+        ]
+      },
+      {
+        "id": "culture-globalization-vocab-3",
+        "journeyId": "journey-culture-globalization-vocab",
+        "order": 3,
+        "title": "Exploring Culture and Globalization Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-culture-global-1",
+            "promptVi": "Chúng ta nên tôn trọng sự khác biệt của các nền văn hóa khác nhau.",
+            "targetSentence": "We should respect differences between various cultures.",
+            "chunks": [
+              "We should",
+              "respect differences",
+              "between",
+              "various cultures."
+            ],
+            "grammarNote": "Sử dụng 'between' khi nói về sự khác biệt giữa hai hoặc nhiều đối tượng cụ thể."
+          },
+          {
+            "id": "s-culture-global-2",
+            "promptVi": "Đón nhận sự đa dạng giúp xã hội trở nên phong phú hơn.",
+            "targetSentence": "Embracing diversity makes society richer.",
+            "chunks": [
+              "Embracing diversity",
+              "makes",
+              "society",
+              "richer."
+            ],
+            "grammarNote": "Dùng V-ing (Embracing) làm chủ ngữ cho câu."
+          },
+          {
+            "id": "s-culture-global-3",
+            "promptVi": "Giao lưu văn hóa thúc đẩy sự hiểu biết lẫn nhau.",
+            "targetSentence": "Cultural exchange promotes mutual understanding.",
+            "chunks": [
+              "Cultural exchange",
+              "promotes",
+              "mutual",
+              "understanding."
+            ],
+            "grammarNote": "Mutual understanding là cụm từ cố định (collocation) rất phổ biến."
+          }
+        ]
+      },
+      {
+        "id": "culture-globalization-vocab-4",
+        "journeyId": "journey-culture-globalization-vocab",
+        "order": 4,
+        "title": "Exploring Culture and Globalization Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-culture-global-1",
+            "question": "Từ nào mô tả quá trình các nền văn hóa trở nên giống nhau do ảnh hưởng bên ngoài?",
+            "options": [
+              "Cultural diversity",
+              "Cultural homogenization",
+              "Cultural exchange",
+              "Cultural identity"
+            ],
+            "correctIndex": 1,
+            "explanation": "Homogenization có nghĩa là làm cho đồng nhất, giống nhau.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-culture-global-2",
+            "question": "Cụm từ nào phù hợp nhất để nói về việc học hỏi từ các nền văn hóa khác?",
+            "options": [
+              "Lose one's identity",
+              "Learn from other cultures",
+              "Cultural appropriation",
+              "Westernization"
+            ],
+            "correctIndex": 1,
+            "explanation": "Đây là cụm từ trực tiếp chỉ việc tiếp thu kiến thức từ văn hóa khác.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-culture-global-3",
+            "question": "Chọn từ đúng: 'Globalization often leads to the ___ of local traditions.'",
+            "options": [
+              "preservation",
+              "promotion",
+              "erosion",
+              "celebration"
+            ],
+            "correctIndex": 2,
+            "explanation": "Erosion (sự xói mòn) thường đi với truyền thống trong ngữ cảnh tiêu cực của toàn cầu hóa.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-culture-global-4",
+            "question": "Cụm từ 'Broaden one's horizons' có nghĩa là gì?",
+            "options": [
+              "Giới hạn kiến thức",
+              "Mở rộng tầm hiểu biết",
+              "Bảo tồn di sản",
+              "Di cư quốc tế"
+            ],
+            "correctIndex": 1,
+            "explanation": "Nghĩa bóng của cụm từ này là mở mang kiến thức và trải nghiệm.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "culture-globalization-vocab-5",
+        "journeyId": "journey-culture-globalization-vocab",
+        "order": 5,
+        "title": "Boss: Dr. Globalist",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Global Cultural Expert!",
+        "bossName": "Dr. Globalist",
+        "bossRole": "Chuyên gia Văn hóa Quốc tế",
+        "bossEmoji": "👨‍🏫",
+        "bossTaunt": "Can you prove your mastery of cultural concepts before the deadline?",
+        "listeningItems": [
+          {
+            "id": "b-culture-global-l1",
+            "sentence": "We must embrace diversity to build a more inclusive global society.",
+            "meaningVi": "Chúng ta phải đón nhận sự đa dạng để xây dựng một xã hội toàn cầu hòa nhập hơn.",
+            "speaker": "Dr. Globalist",
+            "accent": "en-US",
+            "blankWord": "embrace diversity",
+            "options": [
+              "embrace diversity",
+              "preserve identity",
+              "promote understanding",
+              "adapt to change"
+            ],
+            "hint": "Cụm từ chỉ việc chấp nhận và trân trọng sự khác biệt."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-culture-global-s1",
+            "promptVi": "Việc hiểu về các nền văn hóa khác giúp chúng ta thích nghi với sự thay đổi.",
+            "targetSentence": "Understanding other cultures helps us adapt to change.",
+            "chunks": [
+              "Understanding other cultures",
+              "helps us",
+              "adapt to",
+              "change."
+            ],
+            "grammarNote": "Cấu trúc 'help someone do something' hoặc 'help someone to do something'."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-culture-global-q1",
+            "question": "Từ nào sau đây mang nghĩa tiêu cực khi nói về việc sử dụng biểu tượng văn hóa khác?",
+            "options": [
+              "Cultural exchange",
+              "Cultural appropriation",
+              "Cultural diversity",
+              "Cultural heritage"
+            ],
+            "correctIndex": 1,
+            "explanation": "Appropriation (chiếm dụng) mang nghĩa tiêu cực, trái ngược với exchange (giao lưu).",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-culture-global-1",
+            "promptVi": "Hãy nói: 'Tôi tin vào tầm quan trọng của việc bảo tồn bản sắc văn hóa.'",
+            "targetPhrase": "I believe in the importance of preserving cultural identity.",
+            "ipa": "/aɪ bɪˈliːv ɪn ðə ɪmˈpɔːr.təns əv prɪˈzɜːrvɪŋ ˈkʌl.tʃə r.əl aɪˈden.tə.ti/",
+            "tip": "Nhấn mạnh vào các từ khóa 'believe', 'importance', và 'preserving'."
+          },
+          {
+            "id": "sp-culture-global-2",
+            "promptVi": "Hãy nói: 'Chúng ta cần thúc đẩy sự hiểu biết lẫn nhau giữa các quốc gia.'",
+            "targetPhrase": "We need to promote mutual understanding between nations.",
+            "ipa": "/wiː niːd tuː prəˈmoʊt ˈmjuː.tʃu.əl ˌʌn.dɚˈstæn.dɪŋ bɪˈtwiːn ˈnæʃ.ənz/",
+            "tip": "Nối âm giữa 'promote' và 'mutual' để câu nói trôi chảy hơn."
+          }
+        ]
+      }
+    ]
+  }
+}

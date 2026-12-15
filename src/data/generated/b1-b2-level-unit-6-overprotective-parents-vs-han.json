@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "sourceFile": "B1-B2 LEVEL UNIT 6 OVERPROTECTIVE PARENTS VS HANDOFF PARENTS",
+    "generatedAt": "2026-12-15T15:09:38.271Z"
+  },
+  "vocab": [
+    {
+      "id": "v-b1-b2-level-un-1-nurture",
+      "word": "nurture",
+      "ipa": "/ˈnɜːrtʃər/",
+      "partOfSpeech": "verb",
+      "meaningVi": "nuôi dưỡng, chăm sóc",
+      "definitionEn": "To care for and encourage the growth or development of someone.",
+      "example": "Parents should nurture their children's talents.",
+      "exampleVi": "Cha mẹ nên nuôi dưỡng tài năng của con cái.",
+      "usageTip": "Thường dùng với tài năng (talents) hoặc sự phát triển (development).",
+      "level": "B2",
+      "topic": "Parenting Styles",
+      "source": "B1-B2 LEVEL UNIT 6 OVERPROTECTIVE PARENTS VS HANDOFF PARENTS"
+    },
+    {
+      "id": "v-b1-b2-level-un-2-independence",
+      "word": "independence",
+      "ipa": "/ˌɪndɪˈpendəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự độc lập",
+      "definitionEn": "The ability to do things without depending on other people.",
+      "example": "Hands-off parents encourage independence in their children.",
+      "exampleVi": "Cha mẹ theo phong cách tự lập khuyến khích sự độc lập ở con cái.",
+      "usageTip": "Nhấn âm tiết thứ hai: in-DE-pen-dence.",
+      "level": "B2",
+      "topic": "Parenting Styles",
+      "source": "B1-B2 LEVEL UNIT 6 OVERPROTECTIVE PARENTS VS HANDOFF PARENTS"
+    },
+    {
+      "id": "v-b1-b2-level-un-3-emotional-su",
+      "word": "emotional support",
+      "ipa": "/ɪˈmoʊʃənl səˈpɔːrt/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "hỗ trợ tinh thần",
+      "definitionEn": "Helping someone feel supported when they are sad, worried, or stressed.",
+      "example": "Children need emotional support to cope with difficulties.",
+      "exampleVi": "Trẻ em cần sự hỗ trợ tinh thần để đối phó với khó khăn.",
+      "usageTip": "Cụm từ quan trọng trong giao tiếp về tâm lý.",
+      "level": "B2",
+      "topic": "Parenting Styles",
+      "source": "B1-B2 LEVEL UNIT 6 OVERPROTECTIVE PARENTS VS HANDOFF PARENTS"
+    },
+    {
+      "id": "v-b1-b2-level-un-4-role-model",
+      "word": "role model",
+      "ipa": "/roʊl ˈmɑːdl/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "hình mẫu lý tưởng",
+      "definitionEn": "A person whose behavior others admire and want to copy.",
+      "example": "Children often look up to their parents as role models.",
+      "exampleVi": "Trẻ em thường ngưỡng mộ cha mẹ như những hình mẫu lý tưởng.",
+      "usageTip": "Dùng để chỉ người truyền cảm hứng tích cực.",
+      "level": "B2",
+      "topic": "Parenting Styles",
+      "source": "B1-B2 LEVEL UNIT 6 OVERPROTECTIVE PARENTS VS HANDOFF PARENTS"
+    },
+    {
+      "id": "v-b1-b2-level-un-5-discipline",
+      "word": "discipline",
+      "ipa": "/ˈdɪsəplɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "kỷ luật",
+      "definitionEn": "Teaching children to follow rules and behave appropriately.",
+      "example": "A lack of discipline can lead to behavioral problems.",
+      "exampleVi": "Thiếu kỷ luật có thể dẫn đến các vấn đề về hành vi.",
+      "usageTip": "Phát âm là /ˈdɪs.ə.plɪn/, không đọc âm 'p' quá rõ.",
+      "level": "B2",
+      "topic": "Parenting Styles",
+      "source": "B1-B2 LEVEL UNIT 6 OVERPROTECTIVE PARENTS VS HANDOFF PARENTS"
+    }
+  ],
+  "journey": {
+    "id": "journey-b1-b2-level-unit-6-overprotective-parents-vs-han",
+    "slug": "b1-b2-level-unit-6-overprotective-parents-vs-han",
+    "title": "Navigating Modern Parenting Styles",
+    "subtitle": "Làm chủ từ vựng và tư duy về các phong cách nuôi dạy con",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "👪",
+    "sourceInspiration": "B1-B2 LEVEL UNIT 6 OVERPROTECTIVE PARENTS VS HANDOFF PARENTS",
+    "description": "Khám phá sự khác biệt giữa phong cách nuôi dạy con bảo bọc và tự lập, đồng thời học cách xây dựng sự tự tin cho trẻ.",
+    "storySetting": "Bạn đang tham gia một buổi hội thảo chuyên đề về tâm lý học gia đình hiện đại.",
+    "trophyName": "Parenting Wisdom Expert",
+    "stages": [
+      {
+        "id": "b1-b2-level-unit-6-overprotective-parents-vs-han-1",
+        "journeyId": "journey-b1-b2-level-unit-6-overprotective-parents-vs-han",
+        "order": 1,
+        "title": "Navigating Modern Parenting Styles Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ B1-B2 LEVEL UNIT 6 OVERPROTECTIVE PARENTS VS HANDOFF PARENTS.",
+        "vocabIds": [
+          "v-b1-b2-level-un-1-nurture",
+          "v-b1-b2-level-un-2-independence",
+          "v-b1-b2-level-un-3-emotional-su",
+          "v-b1-b2-level-un-4-role-model",
+          "v-b1-b2-level-un-5-discipline"
+        ]
+      },
+      {
+        "id": "b1-b2-level-unit-6-overprotective-parents-vs-han-2",
+        "journeyId": "journey-b1-b2-level-unit-6-overprotective-parents-vs-han",
+        "order": 2,
+        "title": "Navigating Modern Parenting Styles Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-b1-b2-level-un-1",
+            "sentence": "Parents should nurture their children's talents instead of forcing them.",
+            "meaningVi": "Cha mẹ nên nuôi dưỡng tài năng của con thay vì ép buộc chúng.",
+            "speaker": "Expert",
+            "accent": "en-US",
+            "blankWord": "nurture",
+            "options": [
+              "nurture",
+              "nature",
+              "nurtured",
+              "nurturing"
+            ],
+            "hint": "Từ này có nghĩa là chăm sóc và phát triển."
+          },
+          {
+            "id": "l-b1-b2-level-un-2",
+            "sentence": "Children need emotional support to cope with difficult situations.",
+            "meaningVi": "Trẻ em cần hỗ trợ tinh thần để đối phó với các tình huống khó khăn.",
+            "speaker": "Psychologist",
+            "accent": "en-US",
+            "blankWord": "emotional support",
+            "options": [
+              "emotional support",
+              "emotional stress",
+              "mental support",
+              "physical support"
+            ],
+            "hint": "Cụm từ chỉ sự giúp đỡ về mặt cảm xúc."
+          },
+          {
+            "id": "l-b1-b2-level-un-3",
+            "sentence": "Giving children freedom without guidance may lead to a lack of discipline.",
+            "meaningVi": "Cho trẻ tự do mà không có hướng dẫn có thể dẫn đến thiếu kỷ luật.",
+            "speaker": "Teacher",
+            "accent": "en-US",
+            "blankWord": "discipline",
+            "options": [
+              "discipline",
+              "disciples",
+              "disciplined",
+              "disciplining"
+            ],
+            "hint": "Từ này chỉ việc tuân thủ quy tắc."
+          }
+        ]
+      },
+      {
+        "id": "b1-b2-level-unit-6-overprotective-parents-vs-han-3",
+        "journeyId": "journey-b1-b2-level-unit-6-overprotective-parents-vs-han",
+        "order": 3,
+        "title": "Navigating Modern Parenting Styles Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-b1-b2-level-un-1",
+            "promptVi": "Cha mẹ nên đặt ra giới hạn trong khi cho phép trẻ khám phá thế giới.",
+            "targetSentence": "Parents should set boundaries while allowing children to explore the world.",
+            "chunks": [
+              "Parents should",
+              "set boundaries",
+              "while allowing children",
+              "to explore the world."
+            ],
+            "grammarNote": "Cấu trúc 'while + V-ing' dùng để diễn tả hai hành động xảy ra song song."
+          },
+          {
+            "id": "s-b1-b2-level-un-2",
+            "promptVi": "Cha mẹ bảo bọc thường theo dõi sát sao các hoạt động của con.",
+            "targetSentence": "Protective parents often keep a close eye on their children's activities.",
+            "chunks": [
+              "Protective parents",
+              "often keep a close eye on",
+              "their children's",
+              "activities."
+            ],
+            "grammarNote": "Cụm từ 'keep a close eye on' nghĩa là theo dõi sát sao."
+          },
+          {
+            "id": "s-b1-b2-level-un-3",
+            "promptVi": "Cha mẹ theo phong cách tự lập khuyến khích con tự đứng trên đôi chân mình.",
+            "targetSentence": "Hands-off parents encourage their children to stand on their own two feet.",
+            "chunks": [
+              "Hands-off parents",
+              "encourage their children",
+              "to stand on",
+              "their own two feet."
+            ],
+            "grammarNote": "Thành ngữ 'stand on one's own two feet' nghĩa là tự lập."
+          }
+        ]
+      },
+      {
+        "id": "b1-b2-level-unit-6-overprotective-parents-vs-han-4",
+        "journeyId": "journey-b1-b2-level-unit-6-overprotective-parents-vs-han",
+        "order": 4,
+        "title": "Navigating Modern Parenting Styles Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-b1-b2-level-un-1",
+            "question": "Điều gì mô tả tốt nhất phong cách 'Hands-off parenting'?",
+            "options": [
+              "Kiểm soát mọi quyết định",
+              "Cho phép trẻ tự giải quyết vấn đề",
+              "Luôn trừng phạt khi trẻ sai",
+              "Không quan tâm đến con cái"
+            ],
+            "correctIndex": 1,
+            "explanation": "Hands-off parenting tập trung vào việc cho trẻ không gian để tự lập.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-b1-b2-level-un-2",
+            "question": "Từ nào trái nghĩa với 'independence'?",
+            "options": [
+              "Freedom",
+              "Autonomy",
+              "Dependence",
+              "Self-reliance"
+            ],
+            "correctIndex": 2,
+            "explanation": "Dependence có nghĩa là sự phụ thuộc, trái ngược với sự độc lập.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-b1-b2-level-un-3",
+            "question": "Chọn từ đúng: 'Parents should ______ their children's self-confidence through encouragement.'",
+            "options": [
+              "build up",
+              "break down",
+              "interfere",
+              "ignore"
+            ],
+            "correctIndex": 0,
+            "explanation": "Build up self-confidence là cụm từ cố định (collocation) mang nghĩa xây dựng sự tự tin.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-b1-b2-level-un-4",
+            "question": "Tại sao cha mẹ không nên can thiệp quá sâu vào quyết định cá nhân của con?",
+            "options": [
+              "Để con không có kỷ luật",
+              "Để con phát triển sự tự tin và khả năng tự quyết",
+              "Để con không cần cha mẹ nữa",
+              "Để con làm sai nhiều hơn"
+            ],
+            "correctIndex": 1,
+            "explanation": "Việc để trẻ tự quyết định giúp trẻ học hỏi từ sai lầm và tự tin hơn.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "b1-b2-level-unit-6-overprotective-parents-vs-han-5",
+        "journeyId": "journey-b1-b2-level-unit-6-overprotective-parents-vs-han",
+        "order": 5,
+        "title": "Boss: The Wise Mentor",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Parenting Wisdom Expert!",
+        "bossName": "The Wise Mentor",
+        "bossRole": "Chuyên gia tâm lý giáo dục",
+        "bossEmoji": "🦉",
+        "bossTaunt": "Can you master the balance between protection and independence?",
+        "listeningItems": [
+          {
+            "id": "b-b1-b2-level-un-l1",
+            "sentence": "Children often look up to their parents as role models.",
+            "meaningVi": "Trẻ em thường ngưỡng mộ cha mẹ như những hình mẫu lý tưởng.",
+            "speaker": "Mentor",
+            "accent": "en-US",
+            "blankWord": "role models",
+            "options": [
+              "role models",
+              "real models",
+              "role plays",
+              "rule models"
+            ],
+            "hint": "Người mà trẻ muốn noi theo."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-b1-b2-level-un-s1",
+            "promptVi": "Cha mẹ bảo bọc đôi khi đưa ra quyết định thay cho con cái, điều này ngăn cản chúng phát triển sự độc lập.",
+            "targetSentence": "Overprotective parents sometimes make decisions for their children, which prevents them from developing independence.",
+            "chunks": [
+              "Overprotective parents sometimes",
+              "make decisions for their children,",
+              "which prevents them",
+              "from developing independence."
+            ],
+            "grammarNote": "Mệnh đề quan hệ 'which' bổ nghĩa cho cả hành động phía trước."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-b1-b2-level-un-q1",
+            "question": "Cụm từ 'stand on your own two feet' có nghĩa là gì?",
+            "options": [
+              "Đứng bằng hai chân",
+              "Tự lập",
+              "Ngồi yên một chỗ",
+              "Đi bộ"
+            ],
+            "correctIndex": 1,
+            "explanation": "Đây là thành ngữ chỉ sự tự chủ, không dựa dẫm vào người khác.",
+            "category": "Idiom"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-b1-b2-level-un-1",
+            "promptVi": "Tôi nghĩ đây là phong cách nuôi dạy cân bằng vì...",
+            "targetPhrase": "I think this is a balanced approach because...",
+            "ipa": "/aɪ θɪŋk ðɪs ɪz ə ˈbælənst əˈproʊtʃ bɪˈkəz/",
+            "tip": "Nhấn mạnh vào từ 'balanced' để thể hiện sự trung lập."
+          },
+          {
+            "id": "sp-b1-b2-level-un-2",
+            "promptVi": "Mặc dù cha mẹ muốn bảo vệ con cái, họ nên...",
+            "targetPhrase": "Although parents want to protect their children, they should...",
+            "ipa": "/ɔːlˈðoʊ ˈperənts wɑːnt tu prəˈtekt ðer ˈtʃɪldrən, ðeɪ ʃʊd/",
+            "tip": "Ngắt nghỉ nhẹ sau dấu phẩy để câu văn tự nhiên hơn."
+          }
+        ]
+      }
+    ]
+  }
+}

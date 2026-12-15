@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "sourceFile": "B2-C1 LEVEL UNIT 1 Crime safety",
+    "generatedAt": "2026-12-15T15:10:37.399Z"
+  },
+  "vocab": [
+    {
+      "id": "v-b2-c1-level-un-1-vandalism",
+      "word": "vandalism",
+      "ipa": "/ˈvændəlɪzəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hành vi phá hoại tài sản công cộng",
+      "definitionEn": "deliberately damaging public or private property",
+      "example": "The city spent thousands to clean up the vandalism in the park.",
+      "exampleVi": "Thành phố đã chi hàng ngàn đô la để dọn dẹp các vết phá hoại trong công viên.",
+      "usageTip": "Thường dùng cho việc vẽ bậy hoặc đập phá tài sản.",
+      "level": "C1",
+      "topic": "Social Safety & Justice",
+      "source": "B2-C1 LEVEL UNIT 1 Crime safety"
+    },
+    {
+      "id": "v-b2-c1-level-un-2-surveillance",
+      "word": "surveillance",
+      "ipa": "/sərˈveɪləns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự giám sát",
+      "definitionEn": "watching or monitoring people or places",
+      "example": "The area is under 24-hour surveillance to ensure safety.",
+      "exampleVi": "Khu vực này được giám sát 24/24 để đảm bảo an toàn.",
+      "usageTip": "Nhấn âm tiết thứ hai: sur-VEIL-lance.",
+      "level": "C1",
+      "topic": "Social Safety & Justice",
+      "source": "B2-C1 LEVEL UNIT 1 Crime safety"
+    },
+    {
+      "id": "v-b2-c1-level-un-3-rehabilitati",
+      "word": "rehabilitation",
+      "ipa": "/ˌriːəˌbɪlɪˈteɪʃən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự cải tạo, phục hồi nhân phẩm",
+      "definitionEn": "helping criminals change their behavior",
+      "example": "The prison system focuses on rehabilitation rather than just punishment.",
+      "exampleVi": "Hệ thống nhà tù tập trung vào việc cải tạo thay vì chỉ trừng phạt.",
+      "usageTip": "Dùng trong ngữ cảnh tư pháp để chỉ việc giúp phạm nhân tái hòa nhập.",
+      "level": "C1",
+      "topic": "Social Safety & Justice",
+      "source": "B2-C1 LEVEL UNIT 1 Crime safety"
+    },
+    {
+      "id": "v-b2-c1-level-un-4-fraud",
+      "word": "fraud",
+      "ipa": "/frɔːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự gian lận, lừa đảo",
+      "definitionEn": "cheating someone for money or personal gain",
+      "example": "He was arrested for credit card fraud.",
+      "exampleVi": "Anh ta đã bị bắt vì tội gian lận thẻ tín dụng.",
+      "usageTip": "Phân biệt với 'robbery' (cướp có dùng vũ lực).",
+      "level": "C1",
+      "topic": "Social Safety & Justice",
+      "source": "B2-C1 LEVEL UNIT 1 Crime safety"
+    },
+    {
+      "id": "v-b2-c1-level-un-5-witness",
+      "word": "witness",
+      "ipa": "/ˈwɪtnəs/",
+      "partOfSpeech": "verb/noun",
+      "meaningVi": "chứng kiến / nhân chứng",
+      "definitionEn": "someone who sees a crime happen",
+      "example": "Did you witness the accident this morning?",
+      "exampleVi": "Bạn có chứng kiến vụ tai nạn sáng nay không?",
+      "usageTip": "Có thể làm cả danh từ và động từ.",
+      "level": "C1",
+      "topic": "Social Safety & Justice",
+      "source": "B2-C1 LEVEL UNIT 1 Crime safety"
+    }
+  ],
+  "journey": {
+    "id": "journey-b2-c1-level-unit-1-crime-safety",
+    "slug": "b2-c1-level-unit-1-crime-safety",
+    "title": "Mastering Crime and Public Safety",
+    "subtitle": "Nâng cao từ vựng và tư duy phản biện về an ninh xã hội",
+    "levelRange": "C1",
+    "primaryLevel": "C1",
+    "theme": "violet",
+    "emoji": "⚖️",
+    "sourceInspiration": "B2-C1 LEVEL UNIT 1 Crime safety",
+    "description": "Khám phá các thuật ngữ chuyên sâu về tội phạm, an ninh công cộng và thảo luận về các giải pháp ngăn chặn tội phạm trong xã hội hiện đại.",
+    "storySetting": "Bạn đang tham gia một hội thảo chuyên đề về an ninh đô thị để thảo luận về các chiến lược bảo vệ cộng đồng.",
+    "trophyName": "Security Expert Badge",
+    "stages": [
+      {
+        "id": "b2-c1-level-unit-1-crime-safety-1",
+        "journeyId": "journey-b2-c1-level-unit-1-crime-safety",
+        "order": 1,
+        "title": "Mastering Crime and Public Safety Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ B2-C1 LEVEL UNIT 1 Crime safety.",
+        "vocabIds": [
+          "v-b2-c1-level-un-1-vandalism",
+          "v-b2-c1-level-un-2-surveillance",
+          "v-b2-c1-level-un-3-rehabilitati",
+          "v-b2-c1-level-un-4-fraud",
+          "v-b2-c1-level-un-5-witness"
+        ]
+      },
+      {
+        "id": "b2-c1-level-unit-1-crime-safety-2",
+        "journeyId": "journey-b2-c1-level-unit-1-crime-safety",
+        "order": 2,
+        "title": "Mastering Crime and Public Safety Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-b2-c1-level-un-1",
+            "sentence": "The police asked the witness to describe what happened.",
+            "meaningVi": "Cảnh sát yêu cầu nhân chứng mô tả những gì đã xảy ra.",
+            "speaker": "Police Officer (US)",
+            "accent": "en-US",
+            "blankWord": "witness",
+            "options": [
+              "victim",
+              "witness",
+              "criminal",
+              "guard"
+            ],
+            "hint": "Người đã tận mắt nhìn thấy vụ việc."
+          },
+          {
+            "id": "l-b2-c1-level-un-2",
+            "sentence": "The store has several CCTV cameras installed for security.",
+            "meaningVi": "Cửa hàng có lắp đặt vài camera CCTV để đảm bảo an ninh.",
+            "speaker": "Store Manager (UK)",
+            "accent": "en-US",
+            "blankWord": "CCTV",
+            "options": [
+              "CCTV",
+              "fraud",
+              "theft",
+              "patrol"
+            ],
+            "hint": "Viết tắt của hệ thống camera giám sát."
+          },
+          {
+            "id": "l-b2-c1-level-un-3",
+            "sentence": "He had to pay a large fine for speeding.",
+            "meaningVi": "Anh ta phải trả một khoản tiền phạt lớn vì chạy quá tốc độ.",
+            "speaker": "Traffic Officer (US)",
+            "accent": "en-US",
+            "blankWord": "fine",
+            "options": [
+              "fine",
+              "sentence",
+              "prison",
+              "theft"
+            ],
+            "hint": "Khoản tiền phải nộp khi vi phạm luật."
+          }
+        ]
+      },
+      {
+        "id": "b2-c1-level-unit-1-crime-safety-3",
+        "journeyId": "journey-b2-c1-level-unit-1-crime-safety",
+        "order": 3,
+        "title": "Mastering Crime and Public Safety Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-b2-c1-level-un-1",
+            "promptVi": "Cảnh sát đang điều tra vụ trộm xảy ra tối qua.",
+            "targetSentence": "The police are investigating a burglary that happened last night.",
+            "chunks": [
+              "The police",
+              "are investigating",
+              "a burglary",
+              "that happened",
+              "last night."
+            ],
+            "grammarNote": "Sử dụng thì hiện tại tiếp diễn để chỉ hành động đang diễn ra."
+          },
+          {
+            "id": "s-b2-c1-level-un-2",
+            "promptVi": "Người dân nên báo cáo các hành vi nghi vấn cho cảnh sát.",
+            "targetSentence": "People should report suspicious activity to the police.",
+            "chunks": [
+              "People should",
+              "report",
+              "suspicious activity",
+              "to the police."
+            ],
+            "grammarNote": "Cấu trúc 'should + verb' dùng để đưa ra lời khuyên."
+          },
+          {
+            "id": "s-b2-c1-level-un-3",
+            "promptVi": "Việc cải tạo quan trọng hơn là trừng phạt.",
+            "targetSentence": "Rehabilitation is more effective than punishment.",
+            "chunks": [
+              "Rehabilitation",
+              "is more effective",
+              "than",
+              "punishment."
+            ],
+            "grammarNote": "So sánh hơn với tính từ dài 'effective'."
+          }
+        ]
+      },
+      {
+        "id": "b2-c1-level-unit-1-crime-safety-4",
+        "journeyId": "journey-b2-c1-level-unit-1-crime-safety",
+        "order": 4,
+        "title": "Mastering Crime and Public Safety Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-b2-c1-level-un-1",
+            "question": "Which term describes stealing goods from a store?",
+            "options": [
+              "Burglary",
+              "Shoplifting",
+              "Vandalism",
+              "Assault"
+            ],
+            "correctIndex": 1,
+            "explanation": "Shoplifting là hành vi trộm cắp hàng hóa trong cửa hàng.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-b2-c1-level-un-2",
+            "question": "What is a person who suffers because of a crime called?",
+            "options": [
+              "Witness",
+              "Criminal",
+              "Victim",
+              "Offender"
+            ],
+            "correctIndex": 2,
+            "explanation": "Victim là nạn nhân của tội phạm.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-b2-c1-level-un-3",
+            "question": "Which of these is NOT a form of property crime?",
+            "options": [
+              "Burglary",
+              "Vandalism",
+              "Assault",
+              "Theft"
+            ],
+            "correctIndex": 2,
+            "explanation": "Assault là hành vi tấn công người khác, không phải tội phạm tài sản.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-b2-c1-level-un-4",
+            "question": "The police use _____ to monitor public areas.",
+            "options": [
+              "surveillance",
+              "rehabilitation",
+              "fraud",
+              "fine"
+            ],
+            "correctIndex": 0,
+            "explanation": "Surveillance là sự giám sát để đảm bảo an ninh.",
+            "category": "Collocation"
+          }
+        ]
+      },
+      {
+        "id": "b2-c1-level-unit-1-crime-safety-5",
+        "journeyId": "journey-b2-c1-level-unit-1-crime-safety",
+        "order": 5,
+        "title": "Boss: Chief Inspector Miller",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Security Expert Badge!",
+        "bossName": "Chief Inspector Miller",
+        "bossRole": "Cảnh sát trưởng",
+        "bossEmoji": "👮",
+        "bossTaunt": "Can you handle the pressure of solving this case?",
+        "listeningItems": [
+          {
+            "id": "b-b2-c1-level-un-l1",
+            "sentence": "Online fraud has become increasingly common in recent years.",
+            "meaningVi": "Lừa đảo trực tuyến đã trở nên phổ biến hơn trong những năm gần đây.",
+            "speaker": "Detective (US)",
+            "accent": "en-US",
+            "blankWord": "fraud",
+            "options": [
+              "fraud",
+              "theft",
+              "burglary",
+              "vandalism"
+            ],
+            "hint": "Hành vi lừa đảo qua mạng."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-b2-c1-level-un-s1",
+            "promptVi": "Chúng ta cần ngăn chặn tội phạm bằng cách tăng cường tuần tra.",
+            "targetSentence": "We need to prevent crime by increasing patrols.",
+            "chunks": [
+              "We need to",
+              "prevent crime",
+              "by",
+              "increasing patrols."
+            ],
+            "grammarNote": "Cấu trúc 'by + V-ing' chỉ phương thức thực hiện."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-b2-c1-level-un-q1",
+            "question": "What is the main goal of rehabilitation?",
+            "options": [
+              "To punish the criminal",
+              "To change criminal behavior",
+              "To increase prison time",
+              "To ignore the crime"
+            ],
+            "correctIndex": 1,
+            "explanation": "Rehabilitation tập trung vào việc thay đổi hành vi của tội phạm.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-b2-c1-level-un-1",
+            "promptVi": "Tôi muốn báo cáo một vụ trộm.",
+            "targetPhrase": "I would like to report a burglary.",
+            "ipa": "/aɪ wʊd laɪk tuː rɪˈpɔːrt ə ˈbɜːrɡləri/",
+            "tip": "Nhấn mạnh vào từ 'report' và 'burglary' để rõ ý."
+          },
+          {
+            "id": "sp-b2-c1-level-un-2",
+            "promptVi": "Bạn có thấy ai khả nghi không?",
+            "targetPhrase": "Did you see anyone suspicious?",
+            "ipa": "/dɪd juː siː ˈeniwʌn səˈspɪʃəs/",
+            "tip": "Lên giọng ở cuối câu hỏi Yes/No."
+          }
+        ]
+      }
+    ]
+  }
+}

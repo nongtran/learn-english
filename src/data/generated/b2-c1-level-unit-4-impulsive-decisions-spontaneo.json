@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "sourceFile": "B2 - C1 LEVEL UNIT 4 IMPULSIVE DECISIONS - SPONTANEOUS DECISONS",
+    "generatedAt": "2026-12-15T15:10:28.962Z"
+  },
+  "vocab": [
+    {
+      "id": "v-b2-c1-level-un-1-impulsive",
+      "word": "impulsive",
+      "ipa": "/ɪmˈpʌlsɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bốc đồng",
+      "definitionEn": "Acting suddenly without thinking carefully about the consequences.",
+      "example": "He made an impulsive decision to quit his job.",
+      "exampleVi": "Anh ấy đã đưa ra quyết định bốc đồng là bỏ việc.",
+      "usageTip": "Thường mang nghĩa tiêu cực vì thiếu sự suy nghĩ kỹ lưỡng.",
+      "level": "C1",
+      "topic": "Decision Making",
+      "source": "B2 - C1 LEVEL UNIT 4 IMPULSIVE DECISIONS - SPONTANEOUS DECISONS"
+    },
+    {
+      "id": "v-b2-c1-level-un-2-spontaneous",
+      "word": "spontaneous",
+      "ipa": "/spɒnˈteɪniəs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tự phát, tự nhiên",
+      "definitionEn": "Doing things naturally without planning, often in a positive way.",
+      "example": "We made a spontaneous decision to visit Da Lat.",
+      "exampleVi": "Chúng tôi đã có một quyết định tự phát là đi thăm Đà Lạt.",
+      "usageTip": "Thường mang nghĩa tích cực, thể hiện sự linh hoạt.",
+      "level": "C1",
+      "topic": "Decision Making",
+      "source": "B2 - C1 LEVEL UNIT 4 IMPULSIVE DECISIONS - SPONTANEOUS DECISONS"
+    },
+    {
+      "id": "v-b2-c1-level-un-4-temptation",
+      "word": "temptation",
+      "ipa": "/tempˈteɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự cám dỗ",
+      "definitionEn": "The desire to do something, especially something wrong or unwise.",
+      "example": "Don't give in to the temptation of buying things you don't need.",
+      "exampleVi": "Đừng đầu hàng trước sự cám dỗ của việc mua những thứ bạn không cần.",
+      "usageTip": "Thường dùng với cụm 'give in to'.",
+      "level": "C1",
+      "topic": "Decision Making",
+      "source": "B2 - C1 LEVEL UNIT 4 IMPULSIVE DECISIONS - SPONTANEOUS DECISONS"
+    },
+    {
+      "id": "v-b2-c1-level-un-5-hesitant",
+      "word": "hesitant",
+      "ipa": "/ˈhezɪtənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "do dự",
+      "definitionEn": "Not sure or slow to act because of fear or lack of confidence.",
+      "example": "He was hesitant to speak in front of the audience.",
+      "exampleVi": "Anh ấy đã do dự khi phát biểu trước khán giả.",
+      "usageTip": "Dùng để mô tả trạng thái lưỡng lự.",
+      "level": "C1",
+      "topic": "Decision Making",
+      "source": "B2 - C1 LEVEL UNIT 4 IMPULSIVE DECISIONS - SPONTANEOUS DECISONS"
+    }
+  ],
+  "journey": {
+    "id": "journey-b2-c1-level-unit-4-impulsive-decisions-spontaneo",
+    "slug": "b2-c1-level-unit-4-impulsive-decisions-spontaneo",
+    "title": "Mastering Impulsive and Spontaneous Decisions",
+    "subtitle": "Phân biệt quyết định bốc đồng và quyết định tự phát",
+    "levelRange": "C1",
+    "primaryLevel": "C1",
+    "theme": "violet",
+    "emoji": "🧠",
+    "sourceInspiration": "B2 - C1 LEVEL UNIT 4 IMPULSIVE DECISIONS - SPONTANEOUS DECISONS",
+    "description": "Khám phá sự khác biệt giữa hành động bốc đồng và tự phát, đồng thời học cách đưa ra quyết định sáng suốt hơn trong cuộc sống.",
+    "storySetting": "Bạn đang đứng trước một ngã rẽ quan trọng và cần quyết định xem nên hành động theo cảm xúc hay lý trí.",
+    "trophyName": "Decision Master",
+    "stages": [
+      {
+        "id": "b2-c1-level-unit-4-impulsive-decisions-spontaneo-1",
+        "journeyId": "journey-b2-c1-level-unit-4-impulsive-decisions-spontaneo",
+        "order": 1,
+        "title": "Mastering Impulsive and Spontaneous Decisions Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ B2 - C1 LEVEL UNIT 4 IMPULSIVE DECISIONS - SPONTANEOUS DECISONS.",
+        "vocabIds": [
+          "v-b2-c1-level-un-1-impulsive",
+          "v-b2-c1-level-un-2-spontaneous",
+          "v-ec-3-full-vers-4-consequence",
+          "v-b2-c1-level-un-4-temptation",
+          "v-b2-c1-level-un-5-hesitant"
+        ]
+      },
+      {
+        "id": "b2-c1-level-unit-4-impulsive-decisions-spontaneo-2",
+        "journeyId": "journey-b2-c1-level-unit-4-impulsive-decisions-spontaneo",
+        "order": 2,
+        "title": "Mastering Impulsive and Spontaneous Decisions Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-b2-c1-level-un-1",
+            "sentence": "I made an impulsive decision and bought a new phone without comparing prices.",
+            "meaningVi": "Tôi đã đưa ra một quyết định bốc đồng và mua điện thoại mới mà không so sánh giá.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "impulsive",
+            "options": [
+              "impulsive",
+              "spontaneous",
+              "hesitant",
+              "reckless"
+            ],
+            "hint": "Tính từ chỉ hành động thiếu suy nghĩ."
+          },
+          {
+            "id": "l-b2-c1-level-un-2",
+            "sentence": "Before accepting the job offer, you should consider the consequences.",
+            "meaningVi": "Trước khi chấp nhận lời mời làm việc, bạn nên cân nhắc các hậu quả.",
+            "speaker": "Manager (UK)",
+            "accent": "en-US",
+            "blankWord": "consequences",
+            "options": [
+              "consequences",
+              "opportunities",
+              "temptations",
+              "decisions"
+            ],
+            "hint": "Kết quả của một hành động."
+          },
+          {
+            "id": "l-b2-c1-level-un-3",
+            "sentence": "Don't give in to the temptation of buying things you don't need.",
+            "meaningVi": "Đừng đầu hàng trước sự cám dỗ của việc mua những thứ bạn không cần.",
+            "speaker": "Friend (US)",
+            "accent": "en-US",
+            "blankWord": "temptation",
+            "options": [
+              "temptation",
+              "hesitation",
+              "regret",
+              "risk"
+            ],
+            "hint": "Sự thôi thúc làm điều gì đó không nên."
+          }
+        ]
+      },
+      {
+        "id": "b2-c1-level-unit-4-impulsive-decisions-spontaneo-3",
+        "journeyId": "journey-b2-c1-level-unit-4-impulsive-decisions-spontaneo",
+        "order": 3,
+        "title": "Mastering Impulsive and Spontaneous Decisions Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-b2-c1-level-un-1",
+            "promptVi": "Bạn nên cân nhắc ưu và nhược điểm trước khi quyết định.",
+            "targetSentence": "You should weigh up the pros and cons before deciding.",
+            "chunks": [
+              "You should",
+              "weigh up",
+              "the pros and cons",
+              "before deciding."
+            ],
+            "grammarNote": "Cụm 'weigh up the pros and cons' là cách diễn đạt tự nhiên cho việc cân nhắc kỹ lưỡng."
+          },
+          {
+            "id": "s-b2-c1-level-un-2",
+            "promptVi": "Tôi cảm thấy hối hận sau khi mua sắm bốc đồng.",
+            "targetSentence": "I felt a lot of regret after making an impulsive purchase.",
+            "chunks": [
+              "I felt",
+              "a lot of regret",
+              "after making",
+              "an impulsive purchase."
+            ],
+            "grammarNote": "Sử dụng 'after + V-ing' để chỉ hành động xảy ra sau một sự kiện khác."
+          },
+          {
+            "id": "s-b2-c1-level-un-3",
+            "promptVi": "Đôi khi hành động tự phát dẫn đến cơ hội tuyệt vời.",
+            "targetSentence": "Sometimes taking a spontaneous action can lead to great opportunities.",
+            "chunks": [
+              "Sometimes",
+              "taking a spontaneous action",
+              "can lead to",
+              "great opportunities."
+            ],
+            "grammarNote": "Cấu trúc 'lead to' dùng để chỉ kết quả của một hành động."
+          }
+        ]
+      },
+      {
+        "id": "b2-c1-level-unit-4-impulsive-decisions-spontaneo-4",
+        "journeyId": "journey-b2-c1-level-unit-4-impulsive-decisions-spontaneo",
+        "order": 4,
+        "title": "Mastering Impulsive and Spontaneous Decisions Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-b2-c1-level-un-1",
+            "question": "Từ nào mô tả một người bình tĩnh và suy nghĩ sáng suốt?",
+            "options": [
+              "Reckless",
+              "Level-headed",
+              "Impulsive",
+              "Hesitant"
+            ],
+            "correctIndex": 1,
+            "explanation": "Level-headed nghĩa là điềm tĩnh và sáng suốt.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-b2-c1-level-un-2",
+            "question": "Sự khác biệt chính giữa 'impulsive' và 'spontaneous' là gì?",
+            "options": [
+              "Không có sự khác biệt",
+              "Impulsive thường tiêu cực, spontaneous thường tích cực",
+              "Spontaneous là xấu, impulsive là tốt",
+              "Cả hai đều chỉ sự chậm trễ"
+            ],
+            "correctIndex": 1,
+            "explanation": "Impulsive thường ám chỉ sự thiếu suy nghĩ gây hậu quả, còn spontaneous mang tính tự nhiên, linh hoạt.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-b2-c1-level-un-3",
+            "question": "Chọn từ phù hợp: 'He was too ____ to make a choice.'",
+            "options": [
+              "hesitant",
+              "decisive",
+              "spontaneous",
+              "impulsive"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hesitant (do dự) phù hợp với ngữ cảnh không thể đưa ra lựa chọn.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-b2-c1-level-un-4",
+            "question": "Cụm từ nào có nghĩa là 'suy nghĩ kỹ'?",
+            "options": [
+              "Act on impulse",
+              "Think twice",
+              "Give in to temptation",
+              "Miss an opportunity"
+            ],
+            "correctIndex": 1,
+            "explanation": "Think twice nghĩa là suy nghĩ kỹ trước khi làm gì.",
+            "category": "Idiom"
+          }
+        ]
+      },
+      {
+        "id": "b2-c1-level-unit-4-impulsive-decisions-spontaneo-5",
+        "journeyId": "journey-b2-c1-level-unit-4-impulsive-decisions-spontaneo",
+        "order": 5,
+        "title": "Boss: The Decision Guru",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Decision Master!",
+        "bossName": "The Decision Guru",
+        "bossRole": "Chuyên gia tâm lý học hành vi",
+        "bossEmoji": "🧙‍♂️",
+        "bossTaunt": "Can you prove your logic is sharper than your impulses?",
+        "listeningItems": [
+          {
+            "id": "b-b2-c1-level-un-l1",
+            "sentence": "After a short moment of hesitation, I decided to speak in front of the audience.",
+            "meaningVi": "Sau một khoảnh khắc do dự, tôi đã quyết định phát biểu trước khán giả.",
+            "speaker": "Mentor",
+            "accent": "en-US",
+            "blankWord": "hesitation",
+            "options": [
+              "hesitation",
+              "temptation",
+              "consequence",
+              "opportunity"
+            ],
+            "hint": "Trạng thái lưỡng lự trước khi hành động."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-b2-c1-level-un-s1",
+            "promptVi": "Nếu tôi ở trong tình huống đó, tôi sẽ suy nghĩ kỹ.",
+            "targetSentence": "If I were in that situation, I would think twice.",
+            "chunks": [
+              "If I were",
+              "in that situation,",
+              "I would",
+              "think twice."
+            ],
+            "grammarNote": "Sử dụng câu điều kiện loại 2 để nói về tình huống giả định."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-b2-c1-level-un-q1",
+            "question": "Khi nào bạn nên 'sleep on it'?",
+            "options": [
+              "Khi bạn muốn mua đồ ngay lập tức",
+              "Khi bạn cần thêm thời gian để suy nghĩ về một quyết định quan trọng",
+              "Khi bạn muốn từ chối ai đó",
+              "Khi bạn đang rất tức giận"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Sleep on it' nghĩa là để sang ngày hôm sau mới quyết định để suy nghĩ kỹ hơn.",
+            "category": "Idiom"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-b2-c1-level-un-1",
+            "promptVi": "Hãy nói: 'Tôi cần cân nhắc ưu và nhược điểm.'",
+            "targetPhrase": "I need to weigh up the pros and cons.",
+            "ipa": "/aɪ niːd tuː weɪ ʌp ðə prəʊz ænd kɒnz/",
+            "tip": "Nhấn mạnh vào từ 'weigh' và 'pros/cons' để thể hiện sự nghiêm túc."
+          },
+          {
+            "id": "sp-b2-c1-level-un-2",
+            "promptVi": "Hãy nói: 'Đừng hành động bốc đồng.'",
+            "targetPhrase": "Don't act on impulse.",
+            "ipa": "/dəʊnt ækt ɒn ˈɪmpʌls/",
+            "tip": "Nói dứt khoát để thể hiện lời khuyên chân thành."
+          }
+        ]
+      }
+    ]
+  }
+}

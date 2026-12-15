@@ -1,0 +1,360 @@
+{
+  "meta": {
+    "sourceFile": "B1-B2 LEVEL UNIT 8 WEALTH INEQUALITY",
+    "generatedAt": "2026-12-15T15:09:59.170Z"
+  },
+  "vocab": [
+    {
+      "id": "v-b1-b2-level-un-1-wealth-inequ",
+      "word": "Wealth inequality",
+      "ipa": "/welθ ˌɪnɪˈkwɒləti/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "Bất bình đẳng tài sản",
+      "definitionEn": "The unequal distribution of assets and income among people in a society.",
+      "example": "Wealth inequality is a major concern for many modern governments.",
+      "exampleVi": "Bất bình đẳng tài sản là mối quan tâm lớn của nhiều chính phủ hiện đại.",
+      "usageTip": "Thường dùng trong các ngữ cảnh học thuật hoặc thảo luận chính sách.",
+      "level": "B2",
+      "topic": "Wealth Inequality",
+      "source": "B1-B2 LEVEL UNIT 8 WEALTH INEQUALITY"
+    },
+    {
+      "id": "v-b1-b2-level-un-2-inheritance",
+      "word": "Inheritance",
+      "ipa": "/ɪnˈherɪtəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Tài sản thừa kế",
+      "definitionEn": "Money or property received from someone after they have died.",
+      "example": "She used her inheritance to start a new business.",
+      "exampleVi": "Cô ấy đã dùng số tiền thừa kế để bắt đầu kinh doanh.",
+      "usageTip": "Nhấn mạnh vào âm tiết thứ hai: in-HER-i-tance.",
+      "level": "B2",
+      "topic": "Wealth Inequality",
+      "source": "B1-B2 LEVEL UNIT 8 WEALTH INEQUALITY"
+    },
+    {
+      "id": "v-b1-b2-level-un-3-social-mobil",
+      "word": "Social mobility",
+      "ipa": "/ˈsəʊʃl məʊˈbɪləti/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "Khả năng dịch chuyển vị thế xã hội",
+      "definitionEn": "The ability of individuals to move between different social or economic levels.",
+      "example": "Education is often seen as the key to social mobility.",
+      "exampleVi": "Giáo dục thường được xem là chìa khóa để thay đổi vị thế xã hội.",
+      "usageTip": "Cụm từ này rất phổ biến khi nói về giáo dục và cơ hội nghề nghiệp.",
+      "level": "B2",
+      "topic": "Wealth Inequality",
+      "source": "B1-B2 LEVEL UNIT 8 WEALTH INEQUALITY"
+    },
+    {
+      "id": "v-b1-b2-level-un-4-financial-st",
+      "word": "Financial stability",
+      "ipa": "/faɪˈnænʃl stəˈbɪləti/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "Sự ổn định tài chính",
+      "definitionEn": "The state of having enough money to cover expenses and handle unexpected costs.",
+      "example": "Saving money regularly helps you achieve financial stability.",
+      "exampleVi": "Tiết kiệm tiền đều đặn giúp bạn đạt được sự ổn định tài chính.",
+      "usageTip": "Thường đi với động từ 'achieve' hoặc 'maintain'.",
+      "level": "B2",
+      "topic": "Wealth Inequality",
+      "source": "B1-B2 LEVEL UNIT 8 WEALTH INEQUALITY"
+    },
+    {
+      "id": "v-b1-b2-level-un-5-cost-of-livi",
+      "word": "Cost of living",
+      "ipa": "/kɒst əv ˈlɪvɪŋ/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "Chi phí sinh hoạt",
+      "definitionEn": "The amount of money needed to pay for basic necessities like food, rent, and transport.",
+      "example": "The rising cost of living makes it hard for families to save.",
+      "exampleVi": "Chi phí sinh hoạt tăng cao khiến các gia đình khó tiết kiệm.",
+      "usageTip": "Dùng để nói về lạm phát hoặc giá cả hàng hóa.",
+      "level": "B2",
+      "topic": "Wealth Inequality",
+      "source": "B1-B2 LEVEL UNIT 8 WEALTH INEQUALITY"
+    }
+  ],
+  "journey": {
+    "id": "journey-b1-b2-level-unit-8-wealth-inequality",
+    "slug": "b1-b2-level-unit-8-wealth-inequality",
+    "title": "Understanding Wealth and Inequality",
+    "subtitle": "Làm chủ từ vựng và tư duy về bất bình đẳng tài chính",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "💰",
+    "sourceInspiration": "B1-B2 LEVEL UNIT 8 WEALTH INEQUALITY",
+    "description": "Khám phá các nguyên nhân gây ra bất bình đẳng giàu nghèo và cách thảo luận về các vấn đề kinh tế xã hội bằng tiếng Anh.",
+    "storySetting": "Bạn đang tham gia một buổi hội thảo kinh tế để thảo luận về cách thu hẹp khoảng cách giàu nghèo trong xã hội.",
+    "trophyName": "Economic Insight Master",
+    "stages": [
+      {
+        "id": "b1-b2-level-unit-8-wealth-inequality-1",
+        "journeyId": "journey-b1-b2-level-unit-8-wealth-inequality",
+        "order": 1,
+        "title": "Understanding Wealth and Inequality Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ B1-B2 LEVEL UNIT 8 WEALTH INEQUALITY.",
+        "vocabIds": [
+          "v-b1-b2-level-un-1-wealth-inequ",
+          "v-b1-b2-level-un-2-inheritance",
+          "v-b1-b2-level-un-3-social-mobil",
+          "v-b1-b2-level-un-4-financial-st",
+          "v-b1-b2-level-un-5-cost-of-livi"
+        ]
+      },
+      {
+        "id": "b1-b2-level-unit-8-wealth-inequality-2",
+        "journeyId": "journey-b1-b2-level-unit-8-wealth-inequality",
+        "order": 2,
+        "title": "Understanding Wealth and Inequality Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-b1-b2-level-un-1",
+            "sentence": "The gap between rich and poor is known as wealth inequality.",
+            "meaningVi": "Khoảng cách giữa người giàu và người nghèo được gọi là bất bình đẳng tài sản.",
+            "speaker": "Economist",
+            "accent": "en-US",
+            "blankWord": "wealth inequality",
+            "options": [
+              "wealth inequality",
+              "social mobility",
+              "financial stability",
+              "cost of living"
+            ],
+            "hint": "Cụm từ chỉ sự chênh lệch giàu nghèo."
+          },
+          {
+            "id": "l-b1-b2-level-un-2",
+            "sentence": "She received a large inheritance from her grandfather.",
+            "meaningVi": "Cô ấy đã nhận được một khoản thừa kế lớn từ ông của mình.",
+            "speaker": "Friend",
+            "accent": "en-US",
+            "blankWord": "inheritance",
+            "options": [
+              "inheritance",
+              "income",
+              "wage",
+              "poverty"
+            ],
+            "hint": "Tài sản nhận được sau khi người thân qua đời."
+          },
+          {
+            "id": "l-b1-b2-level-un-3",
+            "sentence": "Education is essential for social mobility.",
+            "meaningVi": "Giáo dục là thiết yếu cho sự dịch chuyển vị thế xã hội.",
+            "speaker": "Teacher",
+            "accent": "en-US",
+            "blankWord": "social mobility",
+            "options": [
+              "social mobility",
+              "financial stability",
+              "economic growth",
+              "minimum wage"
+            ],
+            "hint": "Khả năng thay đổi tầng lớp xã hội."
+          }
+        ]
+      },
+      {
+        "id": "b1-b2-level-unit-8-wealth-inequality-3",
+        "journeyId": "journey-b1-b2-level-unit-8-wealth-inequality",
+        "order": 3,
+        "title": "Understanding Wealth and Inequality Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-b1-b2-level-un-1",
+            "promptVi": "Chi phí sinh hoạt đang tăng lên.",
+            "targetSentence": "The cost of living is increasing.",
+            "chunks": [
+              "The cost of living",
+              "is",
+              "increasing."
+            ],
+            "grammarNote": "Sử dụng thì hiện tại tiếp diễn để diễn tả một xu hướng đang xảy ra."
+          },
+          {
+            "id": "s-b1-b2-level-un-2",
+            "promptVi": "Giáo dục giúp mọi người đạt được sự ổn định tài chính.",
+            "targetSentence": "Education helps people achieve financial stability.",
+            "chunks": [
+              "Education",
+              "helps people",
+              "achieve",
+              "financial stability."
+            ],
+            "grammarNote": "Động từ 'achieve' thường đi với 'financial stability'."
+          },
+          {
+            "id": "s-b1-b2-level-un-3",
+            "promptVi": "Bất bình đẳng tài sản là một vấn đề xã hội nghiêm trọng.",
+            "targetSentence": "Wealth inequality is a serious social issue.",
+            "chunks": [
+              "Wealth inequality",
+              "is",
+              "a serious",
+              "social issue."
+            ],
+            "grammarNote": "Cấu trúc danh từ + to be + tính từ + danh từ."
+          }
+        ]
+      },
+      {
+        "id": "b1-b2-level-unit-8-wealth-inequality-4",
+        "journeyId": "journey-b1-b2-level-unit-8-wealth-inequality",
+        "order": 4,
+        "title": "Understanding Wealth and Inequality Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-b1-b2-level-un-1",
+            "question": "What does 'financial stability' mean?",
+            "options": [
+              "Having a lot of debt",
+              "Having enough money for expenses",
+              "Being very rich",
+              "Losing your job"
+            ],
+            "correctIndex": 1,
+            "explanation": "Financial stability nghĩa là có đủ tiền để chi trả các chi phí và dự phòng.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-b1-b2-level-un-2",
+            "question": "Which word describes money received from a deceased relative?",
+            "options": [
+              "Income",
+              "Wage",
+              "Inheritance",
+              "Debt"
+            ],
+            "correctIndex": 2,
+            "explanation": "Inheritance là tài sản thừa kế từ người thân đã mất.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-b1-b2-level-un-3",
+            "question": "Choose the correct phrase: 'The ____ is getting higher in this city.'",
+            "options": [
+              "social mobility",
+              "cost of living",
+              "inheritance",
+              "poverty"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cost of living (chi phí sinh hoạt) thường được dùng với 'higher' hoặc 'increasing'.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-b1-b2-level-un-4",
+            "question": "What is the main goal of social mobility?",
+            "options": [
+              "To stay in the same class",
+              "To move between social levels",
+              "To pay more taxes",
+              "To reduce education"
+            ],
+            "correctIndex": 1,
+            "explanation": "Social mobility là sự dịch chuyển giữa các tầng lớp xã hội.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "b1-b2-level-unit-8-wealth-inequality-5",
+        "journeyId": "journey-b1-b2-level-unit-8-wealth-inequality",
+        "order": 5,
+        "title": "Boss: Professor Wealth",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Economic Insight Master!",
+        "bossName": "Professor Wealth",
+        "bossRole": "Chuyên gia kinh tế",
+        "bossEmoji": "👨‍🏫",
+        "bossTaunt": "Can you prove that you understand the complexities of modern economics?",
+        "listeningItems": [
+          {
+            "id": "b-b1-b2-level-un-l1",
+            "sentence": "We must address wealth inequality to ensure a fair society.",
+            "meaningVi": "Chúng ta phải giải quyết bất bình đẳng tài sản để đảm bảo một xã hội công bằng.",
+            "speaker": "Professor",
+            "accent": "en-US",
+            "blankWord": "wealth inequality",
+            "options": [
+              "wealth inequality",
+              "social mobility",
+              "financial burden",
+              "economic growth"
+            ],
+            "hint": "Vấn đề chính của bài học."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-b1-b2-level-un-s1",
+            "promptVi": "Giáo dục là chìa khóa để cải thiện mức sống.",
+            "targetSentence": "Education is the key to improving living standards.",
+            "chunks": [
+              "Education",
+              "is the key",
+              "to improving",
+              "living standards."
+            ],
+            "grammarNote": "Cấu trúc 'the key to + V-ing' rất hữu ích để diễn đạt giải pháp."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-b1-b2-level-un-q1",
+            "question": "Which of these is NOT a cause of wealth inequality?",
+            "options": [
+              "Inheritance",
+              "Access to education",
+              "Hard work",
+              "Discrimination"
+            ],
+            "correctIndex": 2,
+            "explanation": "Hard work thường được coi là yếu tố giúp giảm bất bình đẳng, không phải là nguyên nhân gây ra nó.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-b1-b2-level-un-1",
+            "promptVi": "Nói: 'Theo quan điểm của tôi, giáo dục là yếu tố quan trọng nhất.'",
+            "targetPhrase": "From my perspective, education is the most important factor.",
+            "ipa": "/frɒm maɪ pəˈspektɪv, ˌedʒuˈkeɪʃn ɪz ðə məʊst ɪmˈpɔːtnt ˈfæktə/",
+            "tip": "Nhấn mạnh vào 'perspective' và 'important' để thể hiện sự tự tin."
+          },
+          {
+            "id": "sp-b1-b2-level-un-2",
+            "promptVi": "Nói: 'Kết quả là, khoảng cách giàu nghèo ngày càng lớn.'",
+            "targetPhrase": "As a result, the wealth gap is becoming wider.",
+            "ipa": "/æz ə rɪˈzʌlt, ðə welθ ɡæp ɪz bɪˈkʌmɪŋ ˈwaɪdə/",
+            "tip": "Ngắt nghỉ sau 'As a result' để người nghe dễ theo dõi."
+          }
+        ]
+      }
+    ]
+  }
+}

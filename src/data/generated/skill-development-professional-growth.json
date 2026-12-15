@@ -1,0 +1,346 @@
+{
+  "meta": {
+    "sourceFile": "Skill Development & Professional Growth",
+    "generatedAt": "2026-12-15T15:13:55.239Z"
+  },
+  "vocab": [
+    {
+      "id": "v-skill-developm-1-proficiency",
+      "word": "Proficiency",
+      "ipa": "/prəˈfɪʃənsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Sự thành thạo, năng lực",
+      "definitionEn": "A high degree of competence or skill in a particular task or field.",
+      "example": "Demonstrating high proficiency in digital tools improved her efficiency.",
+      "exampleVi": "Việc thể hiện sự thành thạo cao với các công cụ kỹ thuật số đã cải thiện hiệu suất của cô ấy.",
+      "usageTip": "Thường đi với giới từ 'in' (proficiency in something).",
+      "level": "B2",
+      "topic": "Professional Development",
+      "source": "Skill Development & Professional Growth"
+    },
+    {
+      "id": "v-skill-developm-2-upskill",
+      "word": "Upskill",
+      "ipa": "/ˌʌpˈskɪl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "Nâng cao kỹ năng",
+      "definitionEn": "To learn new advanced skills to remain competitive.",
+      "example": "Many professionals choose to upskill by enrolling in specialized courses.",
+      "exampleVi": "Nhiều chuyên gia chọn cách nâng cao kỹ năng bằng cách đăng ký các khóa học chuyên sâu.",
+      "usageTip": "Từ này rất phổ biến trong môi trường công sở hiện đại.",
+      "level": "B2",
+      "topic": "Professional Development",
+      "source": "Skill Development & Professional Growth"
+    },
+    {
+      "id": "v-skill-developm-3-adaptability",
+      "word": "Adaptability",
+      "ipa": "/əˌdæptəˈbɪləti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Khả năng thích ứng",
+      "definitionEn": "The quality of being able to adjust quickly to new conditions.",
+      "example": "In a rapidly evolving market, career adaptability is crucial.",
+      "exampleVi": "Trong một thị trường thay đổi nhanh chóng, khả năng thích ứng nghề nghiệp là rất quan trọng.",
+      "usageTip": "Nhấn âm tiết thứ ba: a-dap-ta-BI-li-ty.",
+      "level": "B2",
+      "topic": "Professional Development",
+      "source": "Skill Development & Professional Growth"
+    },
+    {
+      "id": "v-skill-developm-4-mentorship",
+      "word": "Mentorship",
+      "ipa": "/ˈmentərʃɪp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Sự cố vấn",
+      "definitionEn": "The guidance and support provided by an experienced person.",
+      "example": "Through effective mentorship, junior employees accelerate their learning.",
+      "exampleVi": "Thông qua sự cố vấn hiệu quả, nhân viên cấp dưới đẩy nhanh quá trình học hỏi của họ.",
+      "usageTip": "Dùng để chỉ mối quan hệ giữa người hướng dẫn và người được hướng dẫn.",
+      "level": "B2",
+      "topic": "Professional Development",
+      "source": "Skill Development & Professional Growth"
+    }
+  ],
+  "journey": {
+    "id": "journey-skill-development-professional-growth",
+    "slug": "skill-development-professional-growth",
+    "title": "Mastering Professional Skill Development",
+    "subtitle": "Nâng cao kỹ năng và phát triển sự nghiệp",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "🚀",
+    "sourceInspiration": "Skill Development & Professional Growth",
+    "description": "Khám phá các chiến lược phát triển kỹ năng chuyên môn và tư duy tăng trưởng để thành công trong môi trường làm việc hiện đại.",
+    "storySetting": "Bạn đang tham gia buổi đánh giá năng lực định kỳ cùng người quản lý để lập kế hoạch phát triển sự nghiệp.",
+    "trophyName": "Growth Mindset Expert",
+    "stages": [
+      {
+        "id": "skill-development-professional-growth-1",
+        "journeyId": "journey-skill-development-professional-growth",
+        "order": 1,
+        "title": "Mastering Professional Skill Development Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Skill Development & Professional Growth.",
+        "vocabIds": [
+          "v-skill-developm-1-proficiency",
+          "v-skill-developm-2-upskill",
+          "v-skill-developm-3-adaptability",
+          "v-skill-developm-4-mentorship",
+          "v-resilience"
+        ]
+      },
+      {
+        "id": "skill-development-professional-growth-2",
+        "journeyId": "journey-skill-development-professional-growth",
+        "order": 2,
+        "title": "Mastering Professional Skill Development Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-skill-developm-1",
+            "sentence": "I am actively working to build higher proficiency in data analytics.",
+            "meaningVi": "Tôi đang tích cực làm việc để xây dựng sự thành thạo cao hơn trong phân tích dữ liệu.",
+            "speaker": "Employee",
+            "accent": "en-US",
+            "blankWord": "proficiency",
+            "options": [
+              "proficiency",
+              "competency",
+              "mastery",
+              "aptitude"
+            ],
+            "hint": "Chỉ mức độ thành thạo cao trong một lĩnh vực."
+          },
+          {
+            "id": "l-skill-developm-2",
+            "sentence": "To remain competitive, I plan to upskill by completing a professional certification.",
+            "meaningVi": "Để duy trì tính cạnh tranh, tôi dự định nâng cao kỹ năng bằng cách hoàn thành chứng chỉ chuyên môn.",
+            "speaker": "Manager",
+            "accent": "en-US",
+            "blankWord": "upskill",
+            "options": [
+              "upskill",
+              "develop",
+              "practice",
+              "learn"
+            ],
+            "hint": "Hành động học thêm kỹ năng mới để không bị tụt hậu."
+          },
+          {
+            "id": "l-skill-developm-3",
+            "sentence": "Seeking mentorship from senior leaders has accelerated my expertise.",
+            "meaningVi": "Việc tìm kiếm sự cố vấn từ các lãnh đạo cấp cao đã đẩy nhanh chuyên môn của tôi.",
+            "speaker": "Colleague",
+            "accent": "en-US",
+            "blankWord": "mentorship",
+            "options": [
+              "mentorship",
+              "guidance",
+              "support",
+              "training"
+            ],
+            "hint": "Sự hướng dẫn từ một người giàu kinh nghiệm."
+          }
+        ]
+      },
+      {
+        "id": "skill-development-professional-growth-3",
+        "journeyId": "journey-skill-development-professional-growth",
+        "order": 3,
+        "title": "Mastering Professional Skill Development Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-skill-developm-1",
+            "promptVi": "Tôi muốn xây dựng sự thành thạo trong tiếng Anh.",
+            "targetSentence": "I want to build proficiency in English.",
+            "chunks": [
+              "I want",
+              "to build",
+              "proficiency",
+              "in English."
+            ],
+            "grammarNote": "Cấu trúc 'build proficiency in + lĩnh vực' rất phổ biến."
+          },
+          {
+            "id": "s-skill-developm-2",
+            "promptVi": "Khả năng thích ứng giúp tôi xử lý các thay đổi.",
+            "targetSentence": "Adaptability helps me handle work shifts.",
+            "chunks": [
+              "Adaptability",
+              "helps me",
+              "handle",
+              "work shifts."
+            ],
+            "grammarNote": "Adaptability là danh từ đóng vai trò chủ ngữ."
+          },
+          {
+            "id": "s-skill-developm-3",
+            "promptVi": "Học tập tự định hướng mở rộng năng lực của tôi.",
+            "targetSentence": "Self-directed learning expands my capacity.",
+            "chunks": [
+              "Self-directed learning",
+              "expands",
+              "my",
+              "capacity."
+            ],
+            "grammarNote": "Self-directed là tính từ ghép."
+          }
+        ]
+      },
+      {
+        "id": "skill-development-professional-growth-4",
+        "journeyId": "journey-skill-development-professional-growth",
+        "order": 4,
+        "title": "Mastering Professional Skill Development Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-skill-developm-1",
+            "question": "Từ nào mô tả khả năng phục hồi sau thất bại?",
+            "options": [
+              "Resilience",
+              "Mastery",
+              "Aptitude",
+              "Benchmark"
+            ],
+            "correctIndex": 0,
+            "explanation": "Resilience nghĩa là sự kiên cường, khả năng phục hồi.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-skill-developm-2",
+            "question": "Chọn từ phù hợp: 'She has a natural ___ for languages.'",
+            "options": [
+              "mentorship",
+              "aptitude",
+              "benchmark",
+              "specialization"
+            ],
+            "correctIndex": 1,
+            "explanation": "Aptitude for something nghĩa là năng khiếu về cái gì đó.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-skill-developm-3",
+            "question": "Cấu trúc nào đúng để nói về mục tiêu?",
+            "options": [
+              "I plan to upskill.",
+              "I plan upskilling.",
+              "I plan for upskill.",
+              "I plan upskill."
+            ],
+            "correctIndex": 0,
+            "explanation": "Sau 'plan' ta dùng 'to + verb'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-skill-developm-4",
+            "question": "Benchmark trong ngữ cảnh công việc nghĩa là gì?",
+            "options": [
+              "Một người thầy",
+              "Một kỹ năng mới",
+              "Một tiêu chuẩn đo lường",
+              "Một thất bại"
+            ],
+            "correctIndex": 2,
+            "explanation": "Benchmark là điểm chuẩn hoặc tiêu chuẩn để đánh giá hiệu suất.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "skill-development-professional-growth-5",
+        "journeyId": "journey-skill-development-professional-growth",
+        "order": 5,
+        "title": "Boss: Director Sarah",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Growth Mindset Expert!",
+        "bossName": "Director Sarah",
+        "bossRole": "Giám đốc điều hành",
+        "bossEmoji": "👩‍💼",
+        "bossTaunt": "Show me your growth plan and prove you have the resilience to lead!",
+        "listeningItems": [
+          {
+            "id": "b-skill-developm-l1",
+            "sentence": "Achieving true mastery of spoken English requires persistent practice.",
+            "meaningVi": "Đạt được sự thành thạo thực sự trong tiếng Anh nói đòi hỏi sự luyện tập bền bỉ.",
+            "speaker": "Director",
+            "accent": "en-US",
+            "blankWord": "mastery",
+            "options": [
+              "mastery",
+              "proficiency",
+              "competency",
+              "expertise"
+            ],
+            "hint": "Sự tinh thông, làm chủ một kỹ năng."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-skill-developm-s1",
+            "promptVi": "Việc học tự định hướng giúp tôi phát triển.",
+            "targetSentence": "Self-directed learning helps me grow.",
+            "chunks": [
+              "Self-directed learning",
+              "helps me",
+              "grow."
+            ],
+            "grammarNote": "Sử dụng 'helps + object + verb' để diễn đạt sự hỗ trợ."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-skill-developm-q1",
+            "question": "Từ nào trái nghĩa với 'Self-directed'?",
+            "options": [
+              "Independent",
+              "Supervised",
+              "Autonomous",
+              "Personal"
+            ],
+            "correctIndex": 1,
+            "explanation": "Self-directed là tự định hướng, trái ngược với việc cần sự giám sát (supervised).",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-skill-developm-1",
+            "promptVi": "Tôi đang nỗ lực nâng cao kỹ năng của mình.",
+            "targetPhrase": "I am working to upskill myself.",
+            "ipa": "/aɪ æm ˈwɜːrkɪŋ tuː ˌʌpˈskɪl maɪˈself/",
+            "tip": "Nhấn mạnh vào từ 'upskill' để thể hiện quyết tâm."
+          },
+          {
+            "id": "sp-skill-developm-2",
+            "promptVi": "Tôi cần sự cố vấn để phát triển chuyên môn.",
+            "targetPhrase": "I need mentorship to build expertise.",
+            "ipa": "/aɪ niːd ˈmentərʃɪp tuː bɪld ˌekspɜːrˈtiːz/",
+            "tip": "Nối âm 'need' và 'mentorship' một cách tự nhiên."
+          }
+        ]
+      }
+    ]
+  }
+}

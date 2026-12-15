@@ -1,0 +1,319 @@
+{
+  "meta": {
+    "sourceFile": "Work-Life Balance",
+    "generatedAt": "2026-12-15T15:16:28.099Z"
+  },
+  "vocab": [
+    {
+      "id": "v-work-life-bala-3-boundary",
+      "word": "boundary",
+      "ipa": "/ˈbaʊndri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Giới hạn, ranh giới",
+      "definitionEn": "A clear limit that indicates where professional work ends and personal life begins.",
+      "example": "Setting clear boundaries is essential for personal peace.",
+      "exampleVi": "Thiết lập ranh giới rõ ràng là điều cần thiết cho sự bình yên cá nhân.",
+      "usageTip": "Thường dùng trong cụm 'set boundaries'.",
+      "level": "B2",
+      "topic": "Work-Life Balance",
+      "source": "Work-Life Balance"
+    },
+    {
+      "id": "v-work-life-bala-5-equilibrium",
+      "word": "equilibrium",
+      "ipa": "/ˌiːkwɪˈlɪbriəm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Sự cân bằng",
+      "definitionEn": "A state of balance between competing demands.",
+      "example": "Achieving true equilibrium between career and health takes effort.",
+      "exampleVi": "Đạt được sự cân bằng thực sự giữa sự nghiệp và sức khỏe cần có nỗ lực.",
+      "usageTip": "Dùng trong ngữ cảnh trang trọng hơn 'balance'.",
+      "level": "B2",
+      "topic": "Work-Life Balance",
+      "source": "Work-Life Balance"
+    }
+  ],
+  "journey": {
+    "id": "journey-work-life-balance",
+    "slug": "work-life-balance",
+    "title": "Mastering Work-Life Balance Harmony",
+    "subtitle": "Cân bằng công việc và cuộc sống cá nhân hiệu quả",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "⚖️",
+    "sourceInspiration": "Work-Life Balance",
+    "description": "Khám phá các chiến lược để quản lý khối lượng công việc, thiết lập giới hạn chuyên nghiệp và duy trì sức khỏe tinh thần bền vững.",
+    "storySetting": "Bạn đang thảo luận với quản lý về cách tối ưu hóa hiệu suất làm việc mà không gây kiệt sức.",
+    "trophyName": "Harmony Master",
+    "stages": [
+      {
+        "id": "work-life-balance-1",
+        "journeyId": "journey-work-life-balance",
+        "order": 1,
+        "title": "Mastering Work-Life Balance Harmony Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Work-Life Balance.",
+        "vocabIds": [
+          "v-burnout",
+          "v-b1-b2-unit-12--3-prioritize",
+          "v-work-life-bala-3-boundary",
+          "v-sustainable-habit",
+          "v-work-life-bala-5-equilibrium"
+        ]
+      },
+      {
+        "id": "work-life-balance-2",
+        "journeyId": "journey-work-life-balance",
+        "order": 2,
+        "title": "Mastering Work-Life Balance Harmony Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-work-life-bala-1",
+            "sentence": "Working 70 hours a week without adequate rest eventually led to severe burnout.",
+            "meaningVi": "Làm việc 70 giờ một tuần mà không nghỉ ngơi đầy đủ cuối cùng dẫn đến sự kiệt sức nghiêm trọng.",
+            "speaker": "Manager",
+            "accent": "en-US",
+            "blankWord": "burnout",
+            "options": [
+              "burnout",
+              "stress",
+              "fatigue",
+              "exhaustion"
+            ],
+            "hint": "Trạng thái kiệt quệ do làm việc quá sức."
+          },
+          {
+            "id": "l-work-life-bala-2",
+            "sentence": "It is vital to disconnect from work emails completely during holiday weekends.",
+            "meaningVi": "Việc ngắt kết nối hoàn toàn với email công việc trong các ngày nghỉ cuối tuần là rất quan trọng.",
+            "speaker": "Colleague",
+            "accent": "en-US",
+            "blankWord": "disconnect",
+            "options": [
+              "disconnect",
+              "separate",
+              "detach",
+              "remove"
+            ],
+            "hint": "Ngừng sử dụng thiết bị công việc để nghỉ ngơi."
+          },
+          {
+            "id": "l-work-life-bala-3",
+            "sentence": "Having uninterrupted downtime every evening improves sleep quality and morning energy.",
+            "meaningVi": "Việc có thời gian nghỉ ngơi không bị gián đoạn mỗi tối giúp cải thiện chất lượng giấc ngủ và năng lượng buổi sáng.",
+            "speaker": "Coach",
+            "accent": "en-US",
+            "blankWord": "downtime",
+            "options": [
+              "downtime",
+              "break",
+              "leisure",
+              "rest"
+            ],
+            "hint": "Thời gian rảnh rỗi để thư giãn."
+          }
+        ]
+      },
+      {
+        "id": "work-life-balance-3",
+        "journeyId": "journey-work-life-balance",
+        "order": 3,
+        "title": "Mastering Work-Life Balance Harmony Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-work-life-bala-1",
+            "promptVi": "Tôi cố gắng thiết lập các ranh giới nghiêm ngặt sau 6 giờ tối.",
+            "targetSentence": "I try to set strict boundaries after 6 PM.",
+            "chunks": [
+              "I try to",
+              "set strict",
+              "boundaries",
+              "after 6 PM."
+            ],
+            "grammarNote": "Cấu trúc 'try to + verb' dùng để diễn tả nỗ lực làm gì đó."
+          },
+          {
+            "id": "s-work-life-bala-2",
+            "promptVi": "Khi khối lượng công việc quá nặng, tôi học cách ủy quyền.",
+            "targetSentence": "When my workload becomes too heavy, I learn to delegate.",
+            "chunks": [
+              "When my workload",
+              "becomes too heavy,",
+              "I learn to",
+              "delegate."
+            ],
+            "grammarNote": "Delegate là động từ chỉ việc giao phó công việc cho người khác."
+          },
+          {
+            "id": "s-work-life-bala-3",
+            "promptVi": "Sự linh hoạt trong giờ làm việc cho phép tôi duy trì năng suất cao.",
+            "targetSentence": "Having flexibility in my hours allows me to maintain high productivity.",
+            "chunks": [
+              "Having flexibility",
+              "in my hours",
+              "allows me to",
+              "maintain high productivity."
+            ],
+            "grammarNote": "Sử dụng danh từ 'flexibility' làm chủ ngữ."
+          }
+        ]
+      },
+      {
+        "id": "work-life-balance-4",
+        "journeyId": "journey-work-life-balance",
+        "order": 4,
+        "title": "Mastering Work-Life Balance Harmony Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-work-life-bala-1",
+            "question": "Từ nào mô tả trạng thái cân bằng giữa các nhu cầu đối lập?",
+            "options": [
+              "Burnout",
+              "Equilibrium",
+              "Workload",
+              "Downtime"
+            ],
+            "correctIndex": 1,
+            "explanation": "Equilibrium có nghĩa là trạng thái cân bằng.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-work-life-bala-2",
+            "question": "Chọn từ phù hợp: 'I need to ____ my tasks to finish on time.'",
+            "options": [
+              "disconnect",
+              "prioritize",
+              "unwind",
+              "outsource"
+            ],
+            "correctIndex": 1,
+            "explanation": "Prioritize (ưu tiên) là hành động cần thiết để hoàn thành công việc đúng hạn.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-work-life-bala-3",
+            "question": "Cấu trúc nào đúng để nói về việc giao việc cho người khác?",
+            "options": [
+              "Delegate tasks to someone",
+              "Delegate someone tasks",
+              "Delegate with someone",
+              "Delegate for someone"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cấu trúc đúng là 'delegate something to someone'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-work-life-bala-4",
+            "question": "Từ nào trái nghĩa với việc làm việc liên tục không nghỉ?",
+            "options": [
+              "Sustainable",
+              "Unwind",
+              "Productivity",
+              "Overwhelm"
+            ],
+            "correctIndex": 1,
+            "explanation": "Unwind nghĩa là thư giãn, trái ngược với việc làm việc căng thẳng.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "work-life-balance-5",
+        "journeyId": "journey-work-life-balance",
+        "order": 5,
+        "title": "Boss: Director Sarah",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Harmony Master!",
+        "bossName": "Director Sarah",
+        "bossRole": "Giám đốc điều hành",
+        "bossEmoji": "👩‍💼",
+        "bossTaunt": "Can you prove that your current work strategy is truly sustainable?",
+        "listeningItems": [
+          {
+            "id": "b-work-life-bala-l1",
+            "sentence": "Achieving true equilibrium between ambitious career goals and personal health takes effort.",
+            "meaningVi": "Đạt được sự cân bằng thực sự giữa mục tiêu sự nghiệp đầy tham vọng và sức khỏe cá nhân cần có nỗ lực.",
+            "speaker": "Director",
+            "accent": "en-US",
+            "blankWord": "equilibrium",
+            "options": [
+              "equilibrium",
+              "balance",
+              "stability",
+              "harmony"
+            ],
+            "hint": "Trạng thái cân bằng giữa các yếu tố."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-work-life-bala-s1",
+            "promptVi": "Để giữ cho thói quen bền vững, tôi ưu tiên chăm sóc bản thân.",
+            "targetSentence": "To keep my routine sustainable, I prioritize self-care.",
+            "chunks": [
+              "To keep my routine",
+              "sustainable,",
+              "I prioritize",
+              "self-care."
+            ],
+            "grammarNote": "Sử dụng tính từ 'sustainable' để bổ nghĩa cho 'routine'."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-work-life-bala-q1",
+            "question": "Tại sao 'burnout' lại nguy hiểm trong môi trường làm việc?",
+            "options": [
+              "Nó làm tăng năng suất",
+              "Nó gây kiệt quệ về thể chất và tinh thần",
+              "Nó giúp bạn làm việc nhiều hơn",
+              "Nó không ảnh hưởng đến công việc"
+            ],
+            "correctIndex": 1,
+            "explanation": "Burnout là trạng thái kiệt sức nghiêm trọng do căng thẳng kéo dài.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-work-life-bala-1",
+            "promptVi": "Tôi cần thiết lập ranh giới rõ ràng.",
+            "targetPhrase": "I need to set clear boundaries.",
+            "ipa": "/aɪ niːd tuː sɛt klɪər ˈbaʊndriz/",
+            "tip": "Nhấn mạnh vào từ 'clear' và 'boundaries' để thể hiện sự quyết tâm."
+          },
+          {
+            "id": "sp-work-life-bala-2",
+            "promptVi": "Tôi muốn ưu tiên sức khỏe của mình.",
+            "targetPhrase": "I want to prioritize my well-being.",
+            "ipa": "/aɪ wɒnt tuː praɪˈɒrɪtaɪz maɪ ˈwelˌbiːɪŋ/",
+            "tip": "Đọc chậm từ 'prioritize' để phát âm rõ 4 âm tiết."
+          }
+        ]
+      }
+    ]
+  }
+}
