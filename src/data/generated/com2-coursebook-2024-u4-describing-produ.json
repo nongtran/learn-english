@@ -1,0 +1,365 @@
+{
+  "meta": {
+    "sourceFile": "COM2 COURSEBOOK (2024)",
+    "generatedAt": "2026-12-15T09:00:26.468Z"
+  },
+  "vocab": [
+    {
+      "id": "v-com2-courseboo-2-expensive",
+      "word": "expensive",
+      "ipa": "/ɪkˈspensɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đắt đỏ",
+      "definitionEn": "costing a lot of money",
+      "example": "The new phone is too expensive for me.",
+      "exampleVi": "Chiếc điện thoại mới quá đắt đối với tôi.",
+      "usageTip": "Trái nghĩa với cheap (rẻ).",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-3-attractive",
+      "word": "attractive",
+      "ipa": "/əˈtræktɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thu hút, hấp dẫn",
+      "definitionEn": "pleasing or appealing to the senses",
+      "example": "The bottle has an attractive design.",
+      "exampleVi": "Chiếc lọ có thiết kế thu hút.",
+      "usageTip": "Thường dùng để mô tả ngoại hình, bao bì hoặc thiết kế sản phẩm.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-4-cheap",
+      "word": "cheap",
+      "ipa": "/tʃiːp/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "rẻ",
+      "definitionEn": "costing little money",
+      "example": "Toys are usually made cheaply here.",
+      "exampleVi": "Đồ chơi thường được sản xuất giá rẻ ở đây.",
+      "usageTip": "Có thể chuyển thành trạng từ cheaply.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-5-careful",
+      "word": "careful",
+      "ipa": "/ˈkeəfl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "cẩn thận",
+      "definitionEn": "giving attention to what you are doing",
+      "example": "Read the instructions carefully.",
+      "exampleVi": "Hãy đọc kỹ các hướng dẫn một cách cẩn thận.",
+      "usageTip": "Trạng từ của từ này là carefully.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-6-well",
+      "word": "well",
+      "ipa": "/wel/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "tốt",
+      "definitionEn": "in a good way or to a high standard",
+      "example": "The product is very well made.",
+      "exampleVi": "Sản phẩm được chế tạo rất tốt.",
+      "usageTip": "Là dạng trạng từ bất quy tắc của tính từ good.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-com2-coursebook-2024-u4-describing-produ",
+    "slug": "com2-coursebook-2024-u4-describing-produ",
+    "title": "Describing Products and Adverbs",
+    "subtitle": "Thành thạo cách dùng tính từ và trạng từ để mô tả sản phẩm trong kinh doanh",
+    "levelRange": "A2",
+    "primaryLevel": "A2",
+    "theme": "emerald",
+    "emoji": "🛍️",
+    "sourceInspiration": "COM2 COURSEBOOK (2024)",
+    "description": "Học cách sử dụng tính từ và trạng từ để mô tả sản phẩm, đánh giá chất lượng và thảo luận về thị trường đồ chơi.",
+    "storySetting": "Bạn đang tham gia một cuộc họp marketing tại công ty để đánh giá các tính năng của sản phẩm mới.",
+    "trophyName": "Product Master",
+    "stages": [
+      {
+        "id": "com2-coursebook-2024-u4-describing-produ-1",
+        "journeyId": "journey-com2-coursebook-2024-u4-describing-produ",
+        "order": 1,
+        "title": "Describing Products and Adverbs Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ COM2 COURSEBOOK (2024).",
+        "vocabIds": [
+          "v-business-resul-4-reliable",
+          "v-com2-courseboo-2-expensive",
+          "v-com2-courseboo-3-attractive",
+          "v-com2-courseboo-4-cheap",
+          "v-com2-courseboo-5-careful",
+          "v-com2-courseboo-6-well"
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u4-describing-produ-2",
+        "journeyId": "journey-com2-coursebook-2024-u4-describing-produ",
+        "order": 2,
+        "title": "Describing Products and Adverbs Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-com2-courseboo-1",
+            "sentence": "The test group all like Revelation so it is very popular.",
+            "meaningVi": "Nhóm thử nghiệm đều thích Revelation vì vậy nó rất phổ biến.",
+            "speaker": "Manager (UK)",
+            "accent": "en-US",
+            "blankWord": "popular",
+            "options": [
+              "popular",
+              "expensive",
+              "boring",
+              "slow"
+            ],
+            "hint": "Chỉ mức độ được nhiều người yêu thích."
+          },
+          {
+            "id": "l-com2-courseboo-2",
+            "sentence": "This product does what you expect it to do. It is a reliable product.",
+            "meaningVi": "Sản phẩm này làm đúng như những gì bạn kỳ vọng. Nó là một sản phẩm đáng tin cậy.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "reliable",
+            "options": [
+              "reliable",
+              "unreliable",
+              "cheap",
+              "heavy"
+            ],
+            "hint": "Tính từ chỉ độ tin cậy, chạy tốt."
+          },
+          {
+            "id": "l-com2-courseboo-3",
+            "sentence": "Toys are usually made cheaply in low-cost economies.",
+            "meaningVi": "Đồ chơi thường được sản xuất giá rẻ ở các nền kinh tế chi phí thấp.",
+            "speaker": "Buyer (US)",
+            "accent": "en-US",
+            "blankWord": "cheaply",
+            "options": [
+              "cheaply",
+              "badly",
+              "slowly",
+              "easily"
+            ],
+            "hint": "Trạng từ chỉ cách thức sản xuất với chi phí thấp."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u4-describing-produ-3",
+        "journeyId": "journey-com2-coursebook-2024-u4-describing-produ",
+        "order": 3,
+        "title": "Describing Products and Adverbs Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-com2-courseboo-1",
+            "promptVi": "Nó không phải là một sản phẩm thành công.",
+            "targetSentence": "It wasn't a successful product.",
+            "chunks": [
+              "It",
+              "wasn't",
+              "a",
+              "successful",
+              "product."
+            ],
+            "grammarNote": "Đứng trước danh từ 'product' là tính từ 'successful'."
+          },
+          {
+            "id": "s-com2-courseboo-2",
+            "promptVi": "Đồ chơi được sản xuất giá rẻ.",
+            "targetSentence": "Toys are usually made cheaply.",
+            "chunks": [
+              "Toys",
+              "are",
+              "usually",
+              "made",
+              "cheaply."
+            ],
+            "grammarNote": "Trạng từ 'cheaply' đứng sau động từ 'made' để bổ nghĩa cho nó."
+          },
+          {
+            "id": "s-com2-courseboo-3",
+            "promptVi": "Nhân viên hiện đại làm việc chăm chỉ.",
+            "targetSentence": "Modern employees work hard.",
+            "chunks": [
+              "Modern",
+              "employees",
+              "work",
+              "hard."
+            ],
+            "grammarNote": "Từ 'hard' vừa là tính từ vừa là trạng từ bất quy tắc."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u4-describing-produ-4",
+        "journeyId": "journey-com2-coursebook-2024-u4-describing-produ",
+        "order": 4,
+        "title": "Describing Products and Adverbs Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-com2-courseboo-1",
+            "question": "Choose the correct adverb form of the adjective 'quick'.",
+            "options": [
+              "quickly",
+              "quickily",
+              "quick",
+              "quickely"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hầu hết các tính từ thêm '-ly' vào cuối để tạo thành trạng từ.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-com2-courseboo-2",
+            "question": "What is the irregular adverb form of the adjective 'good'?",
+            "options": [
+              "goodly",
+              "well",
+              "best",
+              "good"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tính từ 'good' có trạng từ bất quy tắc là 'well'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-com2-courseboo-3",
+            "question": "Which word is the opposite of 'reliable'?",
+            "options": [
+              "unreliable",
+              "cheap",
+              "unpopular",
+              "heavy"
+            ],
+            "correctIndex": 0,
+            "explanation": "Thêm tiếp đầu ngữ 'un-' để tạo từ trái nghĩa: reliable -> unreliable.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-com2-courseboo-4",
+            "question": "Where does an adjective usually go in a phrase with a noun?",
+            "options": [
+              "after the noun",
+              "before the noun",
+              "at the end of the sentence",
+              "before the verb"
+            ],
+            "correctIndex": 1,
+            "explanation": "Trong cụm danh từ, tính từ luôn đứng trước danh từ (ví dụ: a successful product).",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u4-describing-produ-5",
+        "journeyId": "journey-com2-coursebook-2024-u4-describing-produ",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Product Master!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Marketing",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let us see if you can describe our new products correctly!",
+        "listeningItems": [
+          {
+            "id": "b-com2-courseboo-l1",
+            "sentence": "The new model sold well in Bulgaria.",
+            "meaningVi": "Mẫu mới bán rất chạy ở Bulgaria.",
+            "speaker": "Director Vance",
+            "accent": "en-US",
+            "blankWord": "well",
+            "options": [
+              "well",
+              "good",
+              "badly",
+              "slow"
+            ],
+            "hint": "Dùng trạng từ bổ nghĩa cho động từ 'sold'."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-com2-courseboo-s1",
+            "promptVi": "Chiếc hộp đựng đồ chơi được thiết kế hấp dẫn.",
+            "targetSentence": "The toy box is attractively designed.",
+            "chunks": [
+              "The",
+              "toy box",
+              "is",
+              "attractively",
+              "designed."
+            ],
+            "grammarNote": "Dùng trạng từ 'attractively' để bổ nghĩa cho phân từ 'designed'."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-com2-courseboo-q1",
+            "question": "Choose the correct sentence following adjective rules.",
+            "options": [
+              "It's an expensive and reliable product.",
+              "It's a product expensive and reliable.",
+              "It's expensive reliable product.",
+              "It's an expensive product reliably."
+            ],
+            "correctIndex": 0,
+            "explanation": "Nhiều tính từ có thể đứng trước danh từ để bổ nghĩa cho danh từ đó.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-com2-courseboo-1",
+            "promptVi": "Nói: 'Sản phẩm này được làm rất tốt.'",
+            "targetPhrase": "This product is very well made.",
+            "ipa": "/ðɪs ˈprɒdʌkt ɪz ˈveri wel meɪd/",
+            "tip": "Nhấn mạnh vào từ 'well' và 'made' để làm rõ chất lượng sản phẩm."
+          },
+          {
+            "id": "sp-com2-courseboo-2",
+            "promptVi": "Nói: 'Hãy đọc các hướng dẫn cẩn thận.'",
+            "targetPhrase": "Read the instructions carefully.",
+            "ipa": "/riːd ði ɪnˈstrʌkʃnz ˈkeəfəli/",
+            "tip": "Đọc nối âm giữa các từ và nhấn trọng âm ở từ 'carefully'."
+          }
+        ]
+      }
+    ]
+  }
+}

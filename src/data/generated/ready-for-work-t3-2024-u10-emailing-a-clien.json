@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "sourceFile": "Ready for work. (T3.2024)",
+    "generatedAt": "2026-12-15T09:05:53.871Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ready-for-work-2-inform",
+      "word": "inform",
+      "ipa": "/ɪnˈfɔːm/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thông báo",
+      "definitionEn": "to tell someone about something",
+      "example": "I am writing to inform you about the delivery.",
+      "exampleVi": "Tôi viết thư để thông báo cho bạn về việc giao hàng.",
+      "usageTip": "Thường dùng trong các thông báo trang trọng.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-3-attach",
+      "word": "attach",
+      "ipa": "/əˈtætʃ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đính kèm",
+      "definitionEn": "to send a document or file along with an email",
+      "example": "I've attached a document of the catalog.",
+      "exampleVi": "Tôi đã đính kèm một tài liệu về danh mục sản phẩm.",
+      "usageTip": "Thường dùng trong cụm 'please find attached' hoặc 'I've attached'.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-4-hesitate",
+      "word": "hesitate",
+      "ipa": "/ˈhɛzɪteɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "do dự, ngần ngại",
+      "definitionEn": "to pause before you do or say something",
+      "example": "Please do not hesitate to let me know.",
+      "exampleVi": "Xin đừng ngần ngại cho tôi biết nhé.",
+      "usageTip": "Thường xuất hiện trong câu mệnh lệnh phủ định ở cuối email.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-5-assure",
+      "word": "assure",
+      "ipa": "/əˈʃʊə/",
+      "partOfSpeech": "verb",
+      "meaningVi": "quả quyết, đảm bảo",
+      "definitionEn": "to tell someone that something is definitely true",
+      "example": "I would like to assure you that you will receive your order.",
+      "exampleVi": "Tôi muốn đảm bảo rằng bạn sẽ nhận được đơn hàng của mình.",
+      "usageTip": "Dùng để tạo sự tin tưởng với khách hàng.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-6-regret",
+      "word": "regret",
+      "ipa": "/rɪˈgrɛt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tiếc nuối, lấy làm tiếc",
+      "definitionEn": "to feel sorry about a situation",
+      "example": "I regret to inform you that there is a delay.",
+      "exampleVi": "Tôi lấy làm tiếc phải thông báo rằng có sự chậm trễ.",
+      "usageTip": "Dùng khi thông báo tin xấu một cách lịch sự.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-ready-for-work-t3-2024-u10-emailing-a-clien",
+    "slug": "ready-for-work-t3-2024-u10-emailing-a-clien",
+    "title": "Emailing a Client",
+    "subtitle": "Thành thạo cấu trúc và từ vựng viết email thương mại chuyên nghiệp",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "💻",
+    "sourceInspiration": "Ready for work. (T3.2024)",
+    "description": "Học cách viết email giao dịch với khách hàng, từ việc chào hỏi, nêu lý do đến đính kèm tài liệu và kêu gọi hành động.",
+    "storySetting": "Bạn đang ngồi tại bàn làm việc ở văn phòng để soạn một email quan trọng gửi cho khách hàng quốc tế.",
+    "trophyName": "Email Master",
+    "stages": [
+      {
+        "id": "ready-for-work-t3-2024-u10-emailing-a-clien-1",
+        "journeyId": "journey-ready-for-work-t3-2024-u10-emailing-a-clien",
+        "order": 1,
+        "title": "Emailing a Client Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Ready for work. (T3.2024).",
+        "vocabIds": [
+          "v-ready-for-work-6-look-forward",
+          "v-ready-for-work-2-inform",
+          "v-ready-for-work-3-attach",
+          "v-ready-for-work-4-hesitate",
+          "v-ready-for-work-5-assure",
+          "v-ready-for-work-6-regret"
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u10-emailing-a-clien-2",
+        "journeyId": "journey-ready-for-work-t3-2024-u10-emailing-a-clien",
+        "order": 2,
+        "title": "Emailing a Client Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ready-for-work-1",
+            "sentence": "For further information, do not hesitate to let me know.",
+            "meaningVi": "Để biết thêm thông tin chi tiết, xin đừng ngần ngại cho tôi biết.",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "hesitate",
+            "options": [
+              "hesitate",
+              "confirm",
+              "regret",
+              "inform"
+            ],
+            "hint": "Từ chỉ sự do dự hoặc ngần ngại khi làm việc gì."
+          },
+          {
+            "id": "l-ready-for-work-2",
+            "sentence": "I would like to assure you that you will receive your order as soon as possible.",
+            "meaningVi": "Tôi muốn đảm bảo rằng bạn sẽ nhận được đơn hàng trong thời gian sớm nhất.",
+            "speaker": "Colleague (US)",
+            "accent": "en-GB",
+            "blankWord": "assure",
+            "options": [
+              "assure",
+              "request",
+              "attach",
+              "inform"
+            ],
+            "hint": "Từ có nghĩa là trấn an hoặc cam kết với ai đó."
+          },
+          {
+            "id": "l-ready-for-work-3",
+            "sentence": "I look forward to hearing you soon.",
+            "meaningVi": "Tôi rất mong sớm nhận được tin từ bạn.",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "forward",
+            "options": [
+              "forward",
+              "backward",
+              "toward",
+              "upward"
+            ],
+            "hint": "Phần tiếp theo trong cụm từ 'look ... to'."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u10-emailing-a-clien-3",
+        "journeyId": "journey-ready-for-work-t3-2024-u10-emailing-a-clien",
+        "order": 3,
+        "title": "Emailing a Client Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ready-for-work-1",
+            "promptVi": "Tôi đang viết thư để thông báo cho bạn về việc giao đơn hàng.",
+            "targetSentence": "I am writing to inform you about the delivery of your order.",
+            "chunks": [
+              "I am writing",
+              "to inform you",
+              "about the delivery",
+              "of your order."
+            ],
+            "grammarNote": "Cấu trúc 'I am writing to + V' dùng để nêu rõ lý do viết email."
+          },
+          {
+            "id": "s-ready-for-work-2",
+            "promptVi": "Tôi đã đính kèm một tệp tài liệu của danh mục sản phẩm.",
+            "targetSentence": "I have attached a file of the catalog.",
+            "chunks": [
+              "I have attached",
+              "a file",
+              "of the",
+              "catalog."
+            ],
+            "grammarNote": "Dùng thì hiện tại hoàn thành 'I have attached' để thông báo tài liệu vừa được đính kèm."
+          },
+          {
+            "id": "s-ready-for-work-3",
+            "promptVi": "Để biết thêm thông tin, xin đừng ngần ngại liên hệ với chúng tôi.",
+            "targetSentence": "For further information, please do not hesitate to contact us.",
+            "chunks": [
+              "For further information,",
+              "please do not",
+              "hesitate",
+              "to contact us."
+            ],
+            "grammarNote": "Cấu trúc kêu gọi hành động chuẩn mực ở cuối thư thương mại."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u10-emailing-a-clien-4",
+        "journeyId": "journey-ready-for-work-t3-2024-u10-emailing-a-clien",
+        "order": 4,
+        "title": "Emailing a Client Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ready-for-work-1",
+            "question": "Phần nào trong email dùng để cung cấp chi tiết như ai, cái gì, tại sao và ở đâu?",
+            "options": [
+              "Subject line",
+              "Greeting",
+              "Main body",
+              "Ending"
+            ],
+            "correctIndex": 2,
+            "explanation": "Main body (Thân bài) là phần chứa nội dung chi tiết của email.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ready-for-work-2",
+            "question": "Chọn dạng đúng điền vào chỗ trống: 'I look forward to ________ your reply.'",
+            "options": [
+              "receive",
+              "received",
+              "receiving",
+              "to receive"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sau cụm từ 'look forward to' luôn là động từ thêm đuôi -ing (V-ing).",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-3",
+            "question": "Cụm từ nào phù hợp nhất để thể hiện sự lịch sự khi bắt đầu một email phản hồi?",
+            "options": [
+              "Thank you for your prompt reply.",
+              "Give me your reply now.",
+              "Why did you reply late?",
+              "I hate your reply."
+            ],
+            "correctIndex": 0,
+            "explanation": "'Thank you for your prompt reply' nghĩa là Cảm ơn phản hồi nhanh chóng của bạn, rất lịch sự trong kinh doanh.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-ready-for-work-4",
+            "question": "Từ nào sau đây đồng nghĩa với 'more details' (thêm chi tiết)?",
+            "options": [
+              "hesitate",
+              "further information",
+              "attachment",
+              "refund"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Further information' có nghĩa là thông tin bổ sung hoặc chi tiết thêm.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u10-emailing-a-clien-5",
+        "journeyId": "journey-ready-for-work-t3-2024-u10-emailing-a-clien",
+        "order": 5,
+        "title": "Boss: Mr. Jackson",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Email Master!",
+        "bossName": "Mr. Jackson",
+        "bossRole": "Giám đốc Dự án Cấp cao",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if your business email skills are ready for the client contract!",
+        "listeningItems": [
+          {
+            "id": "b-ready-for-work-l1",
+            "sentence": "I regret to inform you that we will not be able to meet the deadline.",
+            "meaningVi": "Tôi rất tiếc phải thông báo rằng chúng tôi sẽ không thể kịp thời hạn.",
+            "speaker": "Client Director",
+            "accent": "en-GB",
+            "blankWord": "regret",
+            "options": [
+              "regret",
+              "assure",
+              "attach",
+              "request"
+            ],
+            "hint": "Từ thể hiện sự lấy làm tiếc hoặc xin lỗi."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ready-for-work-s1",
+            "promptVi": "Cảm ơn bạn đã giữ liên lạc với chúng tôi.",
+            "targetSentence": "Thank you for keeping in touch with us.",
+            "chunks": [
+              "Thank you",
+              "for keeping",
+              "in touch",
+              "with us."
+            ],
+            "grammarNote": "Cấu trúc cảm ơn ai đó vì đã giữ liên lạc."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ready-for-work-q1",
+            "question": "Đâu là câu chào kết (Ending) trang trọng thường dùng trong email thương mại?",
+            "options": [
+              "See ya,",
+              "Yours faithfully,",
+              "Kisses,",
+              "Bye bye,"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Yours faithfully' hoặc 'Yours sincerely' là những câu kết thư thương mại chuẩn mực.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ready-for-work-1",
+            "promptVi": "Nói câu: 'I am writing to inform you about the delivery.'",
+            "targetPhrase": "I am writing to inform you about the delivery.",
+            "ipa": "/aɪ æm ˈraɪtɪŋ tuː ɪnˈfɔːm juː əˈbaʊt ðə dɪˈlɪvəri/",
+            "tip": "Nhấn mạnh vào các từ khóa 'writing', 'inform' và 'delivery' để câu nói tự nhiên."
+          },
+          {
+            "id": "sp-ready-for-work-2",
+            "promptVi": "Nói câu: 'For further information, please do not hesitate to contact us.'",
+            "targetPhrase": "For further information, please do not hesitate to contact us.",
+            "ipa": "/fɔːr ˈfɜːðər ˌɪnfəˈmeɪʃən, pliːz duː nɒt ˈhɛzɪteɪt tuː ˈkɒntækt ʌs/",
+            "tip": "Ngắt nhịp nhẹ sau dấu phẩy ở cụm 'For further information'."
+          }
+        ]
+      }
+    ]
+  }
+}

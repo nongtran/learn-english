@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "sourceFile": "EC 3 full version 2.0",
+    "generatedAt": "2026-12-15T09:02:31.357Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ec-3-full-vers-1-entertainmen",
+      "word": "entertainment",
+      "ipa": "/ˌentəˈteɪnmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự giải trí",
+      "definitionEn": "Actions that provide amusement or enjoyment.",
+      "example": "Entertainment helps us relax and reduce stress after work.",
+      "exampleVi": "Giải trí giúp chúng ta thư giãn và giảm căng thẳng sau giờ làm việc.",
+      "usageTip": "Thường dùng trong các chủ đề về lối sống và sở thích.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-2-addicted",
+      "word": "addicted",
+      "ipa": "/əˈdɪktɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bị nghiện, mê mẩn",
+      "definitionEn": "Unable to stop doing or using something as a habit.",
+      "example": "If we are not careful, we can get addicted to social media.",
+      "exampleVi": "Nếu không cẩn thận, chúng ta có thể bị nghiện mạng xã hội.",
+      "usageTip": "Đi kèm với giới từ 'to' (addicted to something).",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-3-disagree",
+      "word": "disagree",
+      "ipa": "/ˌdɪsəˈɡriː/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bất đồng, không đồng tình",
+      "definitionEn": "To have a different opinion from someone else.",
+      "example": "I am afraid I disagree with you on this matter.",
+      "exampleVi": "Tôi e rằng tôi không đồng ý với bạn về vấn đề này.",
+      "usageTip": "Dùng 'I'm afraid I disagree' để thể hiện sự bất đồng một cách lịch sự.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-4-interrupt",
+      "word": "interrupt",
+      "ipa": "/ˌɪntəˈrʌpt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ngắt lời, gián đoạn",
+      "definitionEn": "To stop someone from speaking by saying something yourself.",
+      "example": "Sorry to interrupt, but I have a different idea.",
+      "exampleVi": "Xin lỗi vì ngắt lời, nhưng tôi có một ý kiến khác.",
+      "usageTip": "Nên dùng kèm các cụm từ lịch sự như 'Sorry to interrupt, but...'.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-5-preference",
+      "word": "preference",
+      "ipa": "/ˈprefərəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự ưu tiên, sở thích cá nhân",
+      "definitionEn": "A greater liking for one alternative over another.",
+      "example": "It all depends on personal preference.",
+      "exampleVi": "Tất cả phụ thuộc vào sở thích cá nhân.",
+      "usageTip": "Dùng để nhấn mạnh gu hoặc lựa chọn riêng của mỗi người.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-6-distraction",
+      "word": "distraction",
+      "ipa": "/dɪˈstrækʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự xao nhãng, điều phân tâm",
+      "definitionEn": "A thing that prevents someone from giving full attention to something else.",
+      "example": "Constant notifications cause a major distraction while studying.",
+      "exampleVi": "Thông báo liên tục gây ra sự xao nhãng lớn khi học tập.",
+      "usageTip": "Thường đi với động từ 'cause' hoặc 'create'.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "EC 3 full version 2.0"
+    }
+  ],
+  "journey": {
+    "id": "journey-ec-3-full-version-2-0-u6-mastering-discus",
+    "slug": "ec-3-full-version-2-0-u6-mastering-discus",
+    "title": "Mastering Discussion Techniques",
+    "subtitle": "Học cách đưa ra quan điểm, đồng tình, bất đồng và ngắt lời lịch sự",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "💬",
+    "sourceInspiration": "EC 3 full version 2.0",
+    "description": "Nâng cao kỹ năng thảo luận bằng tiếng Anh qua việc bày tỏ quan điểm, đồng tình, bất đồng và ngắt lời lịch sự trong các cuộc trò chuyện về giải trí.",
+    "storySetting": "Bạn đang tham gia một buổi thảo luận sôi nổi về các xu hướng giải trí của giới trẻ tại câu lạc bộ tiếng Anh.",
+    "trophyName": "Discussion Master",
+    "stages": [
+      {
+        "id": "ec-3-full-version-2-0-u6-mastering-discus-1",
+        "journeyId": "journey-ec-3-full-version-2-0-u6-mastering-discus",
+        "order": 1,
+        "title": "Mastering Discussion Techniques Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ EC 3 full version 2.0.",
+        "vocabIds": [
+          "v-ec-3-full-vers-1-entertainmen",
+          "v-ec-3-full-vers-2-addicted",
+          "v-ec-3-full-vers-3-disagree",
+          "v-ec-3-full-vers-4-interrupt",
+          "v-ec-3-full-vers-5-preference",
+          "v-ec-3-full-vers-6-distraction"
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u6-mastering-discus-2",
+        "journeyId": "journey-ec-3-full-version-2-0-u6-mastering-discus",
+        "order": 2,
+        "title": "Mastering Discussion Techniques Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ec-3-full-vers-1",
+            "sentence": "The way I see it, entertainment helps us relax and reduce stress.",
+            "meaningVi": "Theo cách nhìn của tôi, giải trí giúp chúng ta thư giãn và giảm căng thẳng.",
+            "speaker": "Lisa (UK)",
+            "accent": "en-US",
+            "blankWord": "entertainment",
+            "options": [
+              "entertainment",
+              "environment",
+              "development",
+              "government"
+            ],
+            "hint": "Từ chỉ các hoạt động mang tính giải trí, thư giãn."
+          },
+          {
+            "id": "l-ec-3-full-vers-2",
+            "sentence": "I am afraid I disagree with you, streaming services are very useful.",
+            "meaningVi": "Tôi e rằng tôi không đồng ý với bạn, các dịch vụ phát trực tuyến rất hữu ích.",
+            "speaker": "David (US)",
+            "accent": "en-US",
+            "blankWord": "disagree",
+            "options": [
+              "disagree",
+              "agree",
+              "understand",
+              "believe"
+            ],
+            "hint": "Từ thể hiện ý kiến trái ngược với người khác."
+          },
+          {
+            "id": "l-ec-3-full-vers-3",
+            "sentence": "Sorry to interrupt, but why don't men take part in those duties?",
+            "meaningVi": "Xin lỗi vì ngắt lời, nhưng tại sao đàn ông không tham gia vào những công việc đó?",
+            "speaker": "Colleague (UK)",
+            "accent": "en-US",
+            "blankWord": "interrupt",
+            "options": [
+              "interrupt",
+              "support",
+              "suggest",
+              "explain"
+            ],
+            "hint": "Hành động nói xen vào khi người khác đang nói."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u6-mastering-discus-3",
+        "journeyId": "journey-ec-3-full-version-2-0-u6-mastering-discus",
+        "order": 3,
+        "title": "Mastering Discussion Techniques Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ec-3-full-vers-1",
+            "promptVi": "Theo cách nhìn của tôi, giải trí giúp chúng ta thư giãn.",
+            "targetSentence": "The way I see it, entertainment helps us relax.",
+            "chunks": [
+              "The way I see it,",
+              "entertainment",
+              "helps us",
+              "relax."
+            ],
+            "distractors": [
+              "As far as I know"
+            ],
+            "grammarNote": "Dùng cấu trúc 'The way I see it,' để bắt đầu đưa ra quan điểm cá nhân."
+          },
+          {
+            "id": "s-ec-3-full-vers-2",
+            "promptVi": "Tôi e rằng tôi không đồng ý với quan điểm của bạn.",
+            "targetSentence": "I am afraid I disagree with your opinion.",
+            "chunks": [
+              "I am afraid",
+              "I disagree",
+              "with your",
+              "opinion."
+            ],
+            "distractors": [
+              "I totally agree"
+            ],
+            "grammarNote": "Cụm 'I am afraid' làm dịu bớt sắc thái phản đối để giữ sự lịch sự."
+          },
+          {
+            "id": "s-ec-3-full-vers-3",
+            "promptVi": "Xin lỗi đã làm gián đoạn, nhưng tôi có thể góp ý không?",
+            "targetSentence": "Sorry to interrupt, but may I jump in?",
+            "chunks": [
+              "Sorry to interrupt,",
+              "but",
+              "may I",
+              "jump in?"
+            ],
+            "distractors": [
+              "Be quiet please"
+            ],
+            "grammarNote": "Mẫu câu chuẩn để ngắt lời một cách lịch sự trong tranh luận nhóm."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u6-mastering-discus-4",
+        "journeyId": "journey-ec-3-full-version-2-0-u6-mastering-discus",
+        "order": 4,
+        "title": "Mastering Discussion Techniques Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ec-3-full-vers-1",
+            "question": "Cụm từ nào sau đây dùng để bày tỏ sự đồng tình mạnh mẽ nhất?",
+            "options": [
+              "I don't think so.",
+              "I couldn't agree with you more.",
+              "I am afraid I disagree.",
+              "Well, maybe, but I'm not sure."
+            ],
+            "correctIndex": 1,
+            "explanation": "'I couldn't agree with you more' có nghĩa là 'Tôi hoàn toàn đồng ý với bạn' (nghĩa đen: tôi không thể đồng ý hơn nữa).",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-ec-3-full-vers-2",
+            "question": "Khi muốn ngắt lời người khác một cách lịch sự, bạn nên nói gì?",
+            "options": [
+              "Shut up and listen to me.",
+              "You are completely wrong.",
+              "Sorry to interrupt, but...",
+              "Stop talking right now."
+            ],
+            "correctIndex": 2,
+            "explanation": "'Sorry to interrupt, but...' là câu cửa miệng giúp ngắt lời lịch sự trong tiếng Anh.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-3",
+            "question": "Điền từ thích hợp vào chỗ trống: 'I have no doubt that if we're not careful, we can get ______ to social media.'",
+            "options": [
+              "addicted",
+              "addict",
+              "addiction",
+              "addicting"
+            ],
+            "correctIndex": 0,
+            "explanation": "Sau động từ 'get' cần một tính từ chỉ trạng thái, ở đây là 'addicted' (bị nghiện).",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ec-3-full-vers-4",
+            "question": "Cấu trúc nào dùng để đưa ra ý kiến cá nhân?",
+            "options": [
+              "The way I see it...",
+              "Thank you very much.",
+              "How do you do?",
+              "Nice to meet you."
+            ],
+            "correctIndex": 0,
+            "explanation": "'The way I see it...' là cụm từ rất phổ biến để nêu quan điểm cá nhân.",
+            "category": "Collocation"
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u6-mastering-discus-5",
+        "journeyId": "journey-ec-3-full-version-2-0-u6-mastering-discus",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Discussion Master!",
+        "bossName": "Director Vance",
+        "bossRole": "Trưởng phòng Tranh luận",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if your discussion techniques can convince me!",
+        "listeningItems": [
+          {
+            "id": "b-ec-3-full-vers-l1",
+            "sentence": "I suggest that if we balance it well, entertainment can be fun and helpful.",
+            "meaningVi": "Tôi đề xuất rằng nếu chúng ta cân bằng tốt, giải trí có thể vừa vui vừa hữu ích.",
+            "speaker": "Director Vance",
+            "accent": "en-US",
+            "blankWord": "suggest",
+            "options": [
+              "suggest",
+              "refuse",
+              "forget",
+              "demand"
+            ],
+            "hint": "Động từ mang nghĩa gợi ý, đề xuất."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ec-3-full-vers-s1",
+            "promptVi": "Tôi hoàn toàn đồng ý với quan điểm đó.",
+            "targetSentence": "I totally agree with that opinion.",
+            "chunks": [
+              "I totally",
+              "agree",
+              "with that",
+              "opinion."
+            ],
+            "grammarNote": "Dùng trạng từ 'totally' để nhấn mạnh mức độ hoàn toàn đồng ý."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ec-3-full-vers-q1",
+            "question": "Chọn câu phản hồi thể hiện sự không đồng tình lịch sự:",
+            "options": [
+              "You talk nonsense!",
+              "I get your point, but I don't really agree.",
+              "Shut up.",
+              "You are totally crazy."
+            ],
+            "correctIndex": 1,
+            "explanation": "'I get your point, but I don't really agree' thể hiện sự tôn trọng ý kiến người khác nhưng vẫn bảo lưu quan điểm riêng.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ec-3-full-vers-1",
+            "promptVi": "Theo cách nhìn của tôi...",
+            "targetPhrase": "The way I see it...",
+            "ipa": "/ðə weɪ aɪ siː ɪt/",
+            "tip": "Đọc nối âm 'The way I' và dừng nhẹ ở cuối cụm để thu hút sự chú ý."
+          },
+          {
+            "id": "sp-ec-3-full-vers-2",
+            "promptVi": "Xin lỗi vì đã ngắt lời, nhưng...",
+            "targetPhrase": "Sorry to interrupt, but...",
+            "ipa": "/ˈsɒri tu ˌɪntəˈrʌpt bʌt/",
+            "tip": "Nhấn mạnh từ 'sorry' và 'interrupt' với giọng điệu nhã nhặn, thân thiện."
+          }
+        ]
+      }
+    ]
+  }
+}

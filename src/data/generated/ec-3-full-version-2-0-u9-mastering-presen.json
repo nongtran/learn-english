@@ -1,0 +1,334 @@
+{
+  "meta": {
+    "sourceFile": "EC 3 full version 2.0",
+    "generatedAt": "2026-12-15T09:03:02.580Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ec-3-full-vers-3-audience",
+      "word": "audience",
+      "ipa": "/ˈɔːdiəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khán giả, người nghe",
+      "definitionEn": "The assembled spectators or listeners at a public event",
+      "example": "Let me thank you all for attending this event.",
+      "exampleVi": "Hãy để tôi cảm ơn tất cả các bạn đã tham dự sự kiện này.",
+      "usageTip": "Dùng từ này khi mở đầu bài thuyết trình để chào người nghe.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-4-consequence",
+      "word": "consequence",
+      "ipa": "/ˈkɑːnsɪkwens/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hậu quả, kết quả",
+      "definitionEn": "A result or effect of an action or condition",
+      "example": "As a result, companies can avoid costly mistakes.",
+      "exampleVi": "Do đó, các công ty có thể tránh được những sai lầm tốn kém.",
+      "usageTip": "Dùng cụm 'As a result' để chỉ kết quả của một hành động trước đó.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-5-introduction",
+      "word": "introduction",
+      "ipa": "/ˌɪntrəˈdʌkʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phần mở đầu",
+      "definitionEn": "The action of introducing something or someone",
+      "example": "Let me introduce myself. My name is Don Taylor.",
+      "exampleVi": "Xin phép được tự giới thiệu. Tên tôi là Don Taylor.",
+      "usageTip": "Phần mở đầu cần chào khán giả, giới thiệu bản thân và nêu chủ đề.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "EC 3 full version 2.0"
+    }
+  ],
+  "journey": {
+    "id": "journey-ec-3-full-version-2-0-u9-mastering-presen",
+    "slug": "ec-3-full-version-2-0-u9-mastering-presen",
+    "title": "Mastering Presentation Techniques",
+    "subtitle": "Học cách cấu trúc và thuyết trình tiếng Anh chuyên nghiệp",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "📊",
+    "sourceInspiration": "EC 3 full version 2.0",
+    "description": "Nắm vững các mẫu câu và kỹ năng thuyết trình từ mở đầu, thân bài đến kết luận một cách tự tin.",
+    "storySetting": "Bạn đang chuẩn bị bài thuyết trình quan trọng trước hội đồng công ty bằng tiếng Anh.",
+    "trophyName": "Presentation Master",
+    "stages": [
+      {
+        "id": "ec-3-full-version-2-0-u9-mastering-presen-1",
+        "journeyId": "journey-ec-3-full-version-2-0-u9-mastering-presen",
+        "order": 1,
+        "title": "Mastering Presentation Techniques Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ EC 3 full version 2.0.",
+        "vocabIds": [
+          "v-com2-courseboo-3-presentation",
+          "v-ec-3-full-vers-1-productivity",
+          "v-ec-3-full-vers-3-audience",
+          "v-ec-3-full-vers-4-consequence",
+          "v-ec-3-full-vers-5-introduction"
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u9-mastering-presen-2",
+        "journeyId": "journey-ec-3-full-version-2-0-u9-mastering-presen",
+        "order": 2,
+        "title": "Mastering Presentation Techniques Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ec-3-full-vers-1",
+            "sentence": "Good morning, everyone. Thanks for coming.",
+            "meaningVi": "Chào buổi sáng mọi người. Cảm ơn vì đã đến.",
+            "speaker": "Presenter",
+            "accent": "en-US",
+            "blankWord": "everyone",
+            "options": [
+              "everyone",
+              "somebody",
+              "anybody",
+              "nobody"
+            ],
+            "hint": "Từ chỉ tất cả mọi người có mặt trong phòng."
+          },
+          {
+            "id": "l-ec-3-full-vers-2",
+            "sentence": "Today, I’m going to talk about AI assistance in the office.",
+            "meaningVi": "Hôm nay, tôi sẽ nói về sự hỗ trợ của trí tuệ nhân tạo trong văn phòng.",
+            "speaker": "Speaker",
+            "accent": "en-US",
+            "blankWord": "assistance",
+            "options": [
+              "assistance",
+              "resistance",
+              "existence",
+              "distance"
+            ],
+            "hint": "Danh từ mang nghĩa sự giúp đỡ, hỗ trợ."
+          },
+          {
+            "id": "l-ec-3-full-vers-3",
+            "sentence": "To sum up this point, AI helps save time and reduce human errors.",
+            "meaningVi": "Tóm lại điểm này, AI giúp tiết kiệm thời gian và giảm lỗi do con người.",
+            "speaker": "Lecturer",
+            "accent": "en-US",
+            "blankWord": "errors",
+            "options": [
+              "errors",
+              "mirrors",
+              "terrors",
+              "horrors"
+            ],
+            "hint": "Từ chỉ các lỗi sai sót."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u9-mastering-presen-3",
+        "journeyId": "journey-ec-3-full-version-2-0-u9-mastering-presen",
+        "order": 3,
+        "title": "Mastering Presentation Techniques Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ec-3-full-vers-1",
+            "promptVi": "Hôm nay tôi sẽ trình bày về ba điểm chính.",
+            "targetSentence": "Today, I am going to develop three main points.",
+            "chunks": [
+              "Today,",
+              "I am",
+              "going to",
+              "develop",
+              "three main points."
+            ],
+            "grammarNote": "Dùng cấu trúc 'be going to' để nói về kế hoạch hoặc nội dung sắp triển khai."
+          },
+          {
+            "id": "s-ec-3-full-vers-2",
+            "promptVi": "Hãy bắt đầu với điểm đầu tiên.",
+            "targetSentence": "Let me start with the first point.",
+            "chunks": [
+              "Let me",
+              "start with",
+              "the first",
+              "point."
+            ],
+            "grammarNote": "Cụm từ hữu ích để chuyển sang ý đầu tiên trong phần thân bài."
+          },
+          {
+            "id": "s-ec-3-full-vers-3",
+            "promptVi": "Tóm lại, cảm ơn sự chú ý của các bạn.",
+            "targetSentence": "To sum up, thank you for your attention.",
+            "chunks": [
+              "To sum up,",
+              "thank you",
+              "for",
+              "your attention."
+            ],
+            "grammarNote": "Cụm 'To sum up' dùng để ra hiệu kết luận bài thuyết trình."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u9-mastering-presen-4",
+        "journeyId": "journey-ec-3-full-version-2-0-u9-mastering-presen",
+        "order": 4,
+        "title": "Mastering Presentation Techniques Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ec-3-full-vers-1",
+            "question": "Cụm từ nào dùng để chào khán giả khi bắt đầu thuyết trình?",
+            "options": [
+              "Good morning, everyone.",
+              "See you later.",
+              "Goodbye.",
+              "Good night."
+            ],
+            "correctIndex": 0,
+            "explanation": "Good morning, everyone là câu chào phổ biến và lịch sự để mở đầu.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-ec-3-full-vers-2",
+            "question": "Khi bạn muốn đưa ra ví dụ, bạn có thể dùng cụm từ nào?",
+            "options": [
+              "For example,",
+              "In conclusion,",
+              "To sum up,",
+              "As a result,"
+            ],
+            "correctIndex": 0,
+            "explanation": "'For example' dùng để nêu ví dụ minh họa cho ý vừa trình bày.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-3",
+            "question": "Cấu trúc nào dùng để giới thiệu chủ đề của bài nói?",
+            "options": [
+              "Today, I'm going to talk about...",
+              "Thank you for listening.",
+              "Are there any questions?",
+              "Let me introduce myself."
+            ],
+            "correctIndex": 0,
+            "explanation": "'Today, I'm going to talk about...' là mẫu câu chuẩn để công bố chủ đề thuyết trình.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ec-3-full-vers-4",
+            "question": "Cụm từ nào phù hợp để mời khán giả đặt câu hỏi ở phần cuối?",
+            "options": [
+              "Are there any questions?",
+              "Let me start with the first point.",
+              "In my presentation, I'm going to develop...",
+              "My name is Don Taylor."
+            ],
+            "correctIndex": 0,
+            "explanation": "'Are there any questions?' dùng để mời người nghe đặt câu hỏi sau khi kết thúc bài.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u9-mastering-presen-5",
+        "journeyId": "journey-ec-3-full-version-2-0-u9-mastering-presen",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Presentation Master!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc điều hành",
+        "bossEmoji": "👔",
+        "bossTaunt": "Show me your presentation skills and let's see if you can lead the meeting!",
+        "listeningItems": [
+          {
+            "id": "b-ec-3-full-vers-l1",
+            "sentence": "And now if there are any questions, I would be pleased to answer them.",
+            "meaningVi": "Và bây giờ nếu có bất kỳ câu hỏi nào, tôi rất sẵn lòng giải đáp.",
+            "speaker": "Boss",
+            "accent": "en-US",
+            "blankWord": "questions",
+            "options": [
+              "questions",
+              "suggestions",
+              "sessions",
+              "lessons"
+            ],
+            "hint": "Từ chỉ các câu hỏi thắc mắc của khán giả."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ec-3-full-vers-s1",
+            "promptVi": "Do đó, các công ty có thể tránh được những sai lầm tốn kém.",
+            "targetSentence": "As a result, companies can avoid costly mistakes.",
+            "chunks": [
+              "As a result,",
+              "companies",
+              "can avoid",
+              "costly mistakes."
+            ],
+            "grammarNote": "Dùng 'As a result' để chỉ kết quả hoặc hệ quả tích cực."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ec-3-full-vers-q1",
+            "question": "Ý nghĩa của cụm từ 'To sum up' trong phần kết luận là gì?",
+            "options": [
+              "Tóm lại",
+              "Bắt đầu",
+              "Ví dụ",
+              "Thêm vào đó"
+            ],
+            "correctIndex": 0,
+            "explanation": "'To sum up' có nghĩa là tóm lại, khái quát lại nội dung đã trình bày.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ec-3-full-vers-1",
+            "promptVi": "Xin chào mọi người, cảm ơn vì đã đến.",
+            "targetPhrase": "Good morning, everyone. Thanks for coming.",
+            "ipa": "/ɡʊd ˈmɔːrnɪŋ ˈevriwʌn. θæŋks fɔːr ˈkʌmɪŋ/",
+            "tip": "Đọc rõ ràng, ngắt quãng nhẹ sau dấu phẩy để tạo sự tự tin."
+          },
+          {
+            "id": "sp-ec-3-full-vers-2",
+            "promptVi": "Bây giờ chúng ta chuyển sang điểm tiếp theo.",
+            "targetPhrase": "Now turning to the next point.",
+            "ipa": "/naʊ ˈtɜːrnɪŋ tuː ðə nekst pɔɪnt/",
+            "tip": "Nối âm giữa 'turning' và 'to' để câu nói mượt mà tự nhiên hơn."
+          }
+        ]
+      }
+    ]
+  }
+}

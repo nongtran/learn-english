@@ -1,0 +1,333 @@
+{
+  "meta": {
+    "sourceFile": "Ready for work. (T3.2024)",
+    "generatedAt": "2026-12-15T09:06:37.160Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ready-for-work-1-expect",
+      "word": "expect",
+      "ipa": "/ɪkˈspekt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "mong đợi, kỳ vọng",
+      "definitionEn": "to think or believe that something will happen or that someone will do something",
+      "example": "We expect all our staff to attend our end-of-year party on time.",
+      "exampleVi": "Chúng tôi mong đợi tất cả nhân viên tham gia buổi tiệc cuối năm đúng giờ.",
+      "usageTip": "Cấu trúc phổ biến: expect someone to do something.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-3-stable",
+      "word": "stable",
+      "ipa": "/ˈsteɪbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "ổn định",
+      "definitionEn": "firmly fixed or not likely to change or move",
+      "example": "Prices remained stable at 30 thousand in 2012.",
+      "exampleVi": "Giá cả vẫn giữ ở mức ổn định 30 nghìn vào năm 2012.",
+      "usageTip": "Thường đi kèm với giới động từ 'at' khi nói về mức giá hoặc con số cụ thể.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-5-foster",
+      "word": "foster",
+      "ipa": "/ˈfɒstə(r)/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thúc đẩy, nuôi dưỡng",
+      "definitionEn": "to encourage the development or growth of ideas or feelings",
+      "example": "Wearing a uniform at work can foster a sense of unity.",
+      "exampleVi": "Mặc đồng phục ở nơi làm việc có thể thúc đẩy tinh thần đoàn kết.",
+      "usageTip": "Đi cùng các danh từ trừu tượng như sense of unity, team spirit.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-ready-for-work-t3-2024-u15-ready-for-work-u",
+    "slug": "ready-for-work-t3-2024-u15-ready-for-work-u",
+    "title": "Ready for Work Unit Review",
+    "subtitle": "Ôn tập toàn diện kỹ năng tiếng Anh công sở",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "📊",
+    "sourceInspiration": "Ready for work. (T3.2024)",
+    "description": "Ôn luyện từ vựng, ngữ pháp, biểu đồ xu hướng và giao tiếp chuyên nghiệp trong môi trường công sở.",
+    "storySetting": "Bạn đang ôn tập lại kiến thức quan trọng để chuẩn bị cho các cuộc họp và giao tiếp với khách hàng nước ngoài.",
+    "trophyName": "Workspace Master",
+    "stages": [
+      {
+        "id": "ready-for-work-t3-2024-u15-ready-for-work-u-1",
+        "journeyId": "journey-ready-for-work-t3-2024-u15-ready-for-work-u",
+        "order": 1,
+        "title": "Ready for Work Unit Review Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Ready for work. (T3.2024).",
+        "vocabIds": [
+          "v-ready-for-work-1-expect",
+          "v-ready-for-work-6-regret",
+          "v-ready-for-work-3-stable",
+          "v-business-resul-1-delay",
+          "v-ready-for-work-5-foster"
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u15-ready-for-work-u-2",
+        "journeyId": "journey-ready-for-work-t3-2024-u15-ready-for-work-u",
+        "order": 2,
+        "title": "Ready for Work Unit Review Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ready-for-work-1",
+            "sentence": "We expect all our staff to attend our end-of-year party on time.",
+            "meaningVi": "Chúng tôi mong đợi tất cả nhân viên tham gia buổi tiệc cuối năm đúng giờ.",
+            "speaker": "Manager (US)",
+            "accent": "en-US",
+            "blankWord": "expect",
+            "options": [
+              "expect",
+              "except",
+              "accepted",
+              "expert"
+            ],
+            "hint": "Động từ mang nghĩa mong đợi ai đó làm gì."
+          },
+          {
+            "id": "l-ready-for-work-2",
+            "sentence": "Prices remained stable at 30 thousand in 2012.",
+            "meaningVi": "Giá cả vẫn giữ ở mức ổn định 30 nghìn vào năm 2012.",
+            "speaker": "Analyst (US)",
+            "accent": "en-US",
+            "blankWord": "stable",
+            "options": [
+              "stable",
+              "table",
+              "variable",
+              "cable"
+            ],
+            "hint": "Tính từ chỉ trạng thái không thay đổi, đứng yên."
+          },
+          {
+            "id": "l-ready-for-work-3",
+            "sentence": "I regret telling you that I can’t come to the upcoming event.",
+            "meaningVi": "Tôi rất tiếc phải thông báo rằng tôi không thể đến sự kiện sắp tới.",
+            "speaker": "Client Coordinator (US)",
+            "accent": "en-US",
+            "blankWord": "regret",
+            "options": [
+              "regret",
+              "request",
+              "reject",
+              "report"
+            ],
+            "hint": "Từ diễn tả sự lấy làm tiếc khi phải báo tin xấu."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u15-ready-for-work-u-3",
+        "journeyId": "journey-ready-for-work-t3-2024-u15-ready-for-work-u",
+        "order": 3,
+        "title": "Ready for Work Unit Review Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ready-for-work-1",
+            "promptVi": "Sắp xếp câu để nói về việc quản lý yêu cầu đặt phòng họp.",
+            "targetSentence": "My manager asked me to book the conference room.",
+            "chunks": [
+              "My manager",
+              "asked me",
+              "to book",
+              "the conference room."
+            ],
+            "grammarNote": "Cấu trúc 'ask someone to do something' dùng để yêu cầu ai đó làm gì."
+          },
+          {
+            "id": "s-ready-for-work-2",
+            "promptVi": "Sắp xếp câu để chỉ ra sự gia tăng của lợi nhuận cuối năm.",
+            "targetSentence": "Year-end profit stands at 8 percent.",
+            "chunks": [
+              "Year-end profit",
+              "stands",
+              "at",
+              "8 percent."
+            ],
+            "grammarNote": "Dùng giới từ 'at' đi kèm với các con số phần trăm cụ thể."
+          },
+          {
+            "id": "s-ready-for-work-3",
+            "promptVi": "Sắp xếp câu giải thích việc mặc đồng phục giúp tăng tinh thần đoàn kết.",
+            "targetSentence": "Wearing a uniform at work can foster a sense of unity.",
+            "chunks": [
+              "Wearing a uniform",
+              "at work",
+              "can foster",
+              "a sense of unity."
+            ],
+            "grammarNote": "Gerund phrase ('Wearing a uniform') đóng vai trò làm chủ ngữ trong câu."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u15-ready-for-work-u-4",
+        "journeyId": "journey-ready-for-work-t3-2024-u15-ready-for-work-u",
+        "order": 4,
+        "title": "Ready for Work Unit Review Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ready-for-work-1",
+            "question": "Chọn dạng đúng của động từ: 'My manager asked me .......... the conference room.'",
+            "options": [
+              "book",
+              "to book",
+              "booking",
+              "booked"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sau động từ 'ask' (với tân ngữ chỉ người), ta dùng 'to-infinitive'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-2",
+            "question": "Điền giới từ thích hợp: 'Returns have increased .......... 10%.'",
+            "options": [
+              "at",
+              "in",
+              "by",
+              "on"
+            ],
+            "correctIndex": 2,
+            "explanation": "Dùng giới từ 'by' để chỉ mức độ thay đổi tăng hoặc giảm (tăng lên 10%).",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-3",
+            "question": "Đâu là cụm từ diễn tả sự đồng ý trong thảo luận nhóm?",
+            "options": [
+              "I think I disagree",
+              "I agree",
+              "That sounds wrong",
+              "I don't think so"
+            ],
+            "correctIndex": 1,
+            "explanation": "'I agree' là biểu thức trực tiếp thể hiện sự đồng ý.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ready-for-work-4",
+            "question": "Từ nào đồng nghĩa với việc giữ giá không đổi trong báo cáo kinh doanh?",
+            "options": [
+              "stable",
+              "declined",
+              "peaked",
+              "fluctuated"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Stable' có nghĩa là ổn định, không thay đổi.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u15-ready-for-work-u-5",
+        "journeyId": "journey-ready-for-work-t3-2024-u15-ready-for-work-u",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Workspace Master!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc điều hành",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if your review skills are sharp enough for the board room!",
+        "listeningItems": [
+          {
+            "id": "b-ready-for-work-l1",
+            "sentence": "Our company is considering holding a happy lunch to build a sense of unity.",
+            "meaningVi": "Công ty chúng tôi đang cân nhắc tổ chức một bữa trưa vui vẻ để xây dựng tinh thần đoàn kết.",
+            "speaker": "Director Vance",
+            "accent": "en-US",
+            "blankWord": "considering",
+            "options": [
+              "considering",
+              "refusing",
+              "stopping",
+              "forgetting"
+            ],
+            "hint": "Động từ chỉ sự cân nhắc, theo sau bởi V-ing."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ready-for-work-s1",
+            "promptVi": "Sắp xếp câu mô tả sự cố giao hàng van.",
+            "targetSentence": "Our delivery van was involved in an accident yesterday.",
+            "chunks": [
+              "Our delivery van",
+              "was involved",
+              "in an accident",
+              "yesterday."
+            ],
+            "grammarNote": "Thì quá khứ đơn ở dạng bị động 'was involved'."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ready-for-work-q1",
+            "question": "Chọn giới từ đúng khi nói về đỉnh điểm của giá chuối: 'The price of bananas peaked .......... 2000 dollars.'",
+            "options": [
+              "in",
+              "at",
+              "on",
+              "by"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dùng 'at' trước các con số hoặc mức giá cụ thể khi đạt đỉnh.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ready-for-work-1",
+            "promptVi": "Nói câu thông báo lịch sự về sự chậm trễ đơn hàng với khách hàng.",
+            "targetPhrase": "I’m sorry to inform you that your order was damaged.",
+            "ipa": "/aɪm ˈsɒri tu ɪnˈfɔːm ju ðæt jɔːr ˈɔːdə wɒz ˈdæmɪdʒd/",
+            "tip": "Nhấn giọng vào các từ khóa 'sorry', 'inform', 'damaged' để truyền tải thông tin chân thành."
+          },
+          {
+            "id": "sp-ready-for-work-2",
+            "promptVi": "Nói câu bắt đầu phần mô tả biểu đồ xu hướng.",
+            "targetPhrase": "Let’s now look at the line graph which shows the production of paper.",
+            "ipa": "/lets naʊ lʊk æt ðə laɪn ɡrɑːf wɪtʃ ʃəʊz ðə prəˈdʌkʃn ɒv ˈpeɪpə/",
+            "tip": "Đọc lướt nhẹ các từ nối và nhấn mạnh rõ tên biểu đồ 'line graph'."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "meta": {
+    "sourceFile": "EC 3 full version 2.0",
+    "generatedAt": "2026-12-15T09:02:10.632Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ec-3-full-vers-1-active-liste",
+      "word": "active listener",
+      "ipa": "/ˈæktɪv ˈlɪsənər/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "người lắng nghe tích cực",
+      "definitionEn": "Someone who gives full attention to the speaker and shows engagement.",
+      "example": "Be an active listener by nodding and using brief replies.",
+      "exampleVi": "Hãy là một người lắng nghe tích cực bằng cách gật đầu và dùng các câu trả lời ngắn gọn.",
+      "usageTip": "Dùng cụm này khi muốn nhấn mạnh thái độ tập trung khi người khác đang nói.",
+      "level": "B1",
+      "topic": "Group Discussion",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-2-concise",
+      "word": "concise",
+      "ipa": "/kənˈsaɪs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "ngắn gọn, súc tích",
+      "definitionEn": "Giving a lot of information clearly and in a few words.",
+      "example": "Keep your comments concise during the discussion.",
+      "exampleVi": "Hãy giữ cho các ý kiến của bạn thật ngắn gọn trong buổi thảo luận.",
+      "usageTip": "Rất hữu ích khi nói về phong cách giao tiếp hiệu quả trong công việc và học tập.",
+      "level": "B1",
+      "topic": "Group Discussion",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-3-privacy-issu",
+      "word": "privacy issues",
+      "ipa": "/ˈpraɪvəsi ˈɪʃuːz/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "vấn đề quyền riêng tư",
+      "definitionEn": "Concerns about protecting personal information online.",
+      "example": "Many young people worry about privacy issues on social media.",
+      "exampleVi": "Nhiều bạn trẻ lo lắng về các vấn đề quyền riêng tư trên mạng xã hội.",
+      "usageTip": "Chủ đề phổ biến khi thảo luận về công nghệ và mạng xã hội.",
+      "level": "B1",
+      "topic": "Group Discussion",
+      "source": "EC 3 full version 2.0"
+    }
+  ],
+  "journey": {
+    "id": "journey-ec-3-full-version-2-0-u4-mastering-group-",
+    "slug": "ec-3-full-version-2-0-u4-mastering-group-",
+    "title": "Mastering Group Discussions",
+    "subtitle": "Bí quyết thảo luận nhóm hiệu quả và kỹ năng mạng xã hội",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "🗣️",
+    "sourceInspiration": "EC 3 full version 2.0",
+    "description": "Nâng cao kỹ năng thảo luận nhóm, học cách đưa ra ý kiến sắc bén và bàn luận về tác động của mạng xã hội đối với giới trẻ.",
+    "storySetting": "Bạn đang chuẩn bị tham gia một buổi thảo luận nhóm quan trọng trên lớp về tác động của mạng xã hội.",
+    "trophyName": "Discussion Master",
+    "stages": [
+      {
+        "id": "ec-3-full-version-2-0-u4-mastering-group--1",
+        "journeyId": "journey-ec-3-full-version-2-0-u4-mastering-group-",
+        "order": 1,
+        "title": "Mastering Group Discussions Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ EC 3 full version 2.0.",
+        "vocabIds": [
+          "v-ec-3-full-vers-1-active-liste",
+          "v-ec-3-full-vers-2-concise",
+          "v-ec-3-full-vers-3-privacy-issu",
+          "v-business-resul-2-constructive",
+          "v-ec-3-full-vers-3-self-express"
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u4-mastering-group--2",
+        "journeyId": "journey-ec-3-full-version-2-0-u4-mastering-group-",
+        "order": 2,
+        "title": "Mastering Group Discussions Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ec-3-full-vers-1",
+            "sentence": "Be an active listener by giving your full attention to the speaker.",
+            "meaningVi": "Hãy là một người lắng nghe tích cực bằng cách chú ý hoàn toàn đến người nói.",
+            "speaker": "Teacher (US)",
+            "accent": "en-US",
+            "blankWord": "active listener",
+            "options": [
+              "active listener",
+              "quiet member",
+              "team leader",
+              "good speaker"
+            ],
+            "hint": "Cụm từ chỉ người luôn chú ý lắng nghe và thể hiện sự quan tâm."
+          },
+          {
+            "id": "l-ec-3-full-vers-2",
+            "sentence": "Keep comments concise to allow time for others to speak.",
+            "meaningVi": "Hãy giữ bình luận ngắn gọn để dành thời gian cho những người khác nói.",
+            "speaker": "Group Leader (US)",
+            "accent": "en-US",
+            "blankWord": "concise",
+            "options": [
+              "concise",
+              "lengthy",
+              "confusing",
+              "detailed"
+            ],
+            "hint": "Tính từ chỉ phong cách nói ngắn gọn, súc tích."
+          },
+          {
+            "id": "l-ec-3-full-vers-3",
+            "sentence": "Many users face serious privacy issues on international platforms.",
+            "meaningVi": "Nhiều người dùng gặp phải các vấn đề nghiêm trọng về quyền riêng tư trên các nền tảng quốc tế.",
+            "speaker": "Expert (US)",
+            "accent": "en-US",
+            "blankWord": "privacy issues",
+            "options": [
+              "privacy issues",
+              "business uses",
+              "public communications",
+              "educational contents"
+            ],
+            "hint": "Cụm danh từ chỉ những rắc rối liên quan đến thông tin cá nhân."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u4-mastering-group--3",
+        "journeyId": "journey-ec-3-full-version-2-0-u4-mastering-group-",
+        "order": 3,
+        "title": "Mastering Group Discussions Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ec-3-full-vers-1",
+            "promptVi": "Hãy giữ cho bình luận của bạn ngắn gọn.",
+            "targetSentence": "Keep your comments concise.",
+            "chunks": [
+              "Keep",
+              "your",
+              "comments",
+              "concise."
+            ],
+            "grammarNote": "Câu mệnh lệnh bắt đầu bằng động từ nguyên thể 'Keep' để đưa ra lời khuyên hoặc yêu cầu."
+          },
+          {
+            "id": "s-ec-3-full-vers-2",
+            "promptVi": "Ủng hộ quan điểm của bạn bằng các ví dụ rõ ràng.",
+            "targetSentence": "Support your opinion with clear examples.",
+            "chunks": [
+              "Support",
+              "your",
+              "opinion",
+              "with",
+              "clear examples."
+            ],
+            "grammarNote": "Cấu trúc 'Support [noun] with [evidence]' dùng để chỉ cách củng cố lập luận."
+          },
+          {
+            "id": "s-ec-3-full-vers-3",
+            "promptVi": "Khuyến khích các thành viên ít nói chia sẻ suy nghĩ.",
+            "targetSentence": "Encourage quieter members to share their thoughts.",
+            "chunks": [
+              "Encourage",
+              "quieter members",
+              "to share",
+              "their thoughts."
+            ],
+            "grammarNote": "Động từ 'encourage' đi với tân ngữ và động từ nguyên mẫu có 'to' (encourage someone to do something)."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u4-mastering-group--4",
+        "journeyId": "journey-ec-3-full-version-2-0-u4-mastering-group-",
+        "order": 4,
+        "title": "Mastering Group Discussions Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ec-3-full-vers-1",
+            "question": "What does it mean to be an 'active listener' in a group discussion?",
+            "options": [
+              "Interrupting others constantly",
+              "Giving full attention and showing engagement",
+              "Staying completely silent",
+              "Talking louder than everyone else"
+            ],
+            "correctIndex": 1,
+            "explanation": "Active listener có nghĩa là tập trung hoàn toàn vào người nói và thể hiện sự tương tác (gật đầu, phản hồi ngắn).",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-2",
+            "question": "Which phrase means keeping your speech brief and clear?",
+            "options": [
+              "Keep comments concise",
+              "Support your opinion",
+              "Build on others ideas",
+              "Encourage quieter members"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Keep comments concise' có nghĩa là giữ cho ý kiến ngắn gọn và súc tích.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-ec-3-full-vers-3",
+            "question": "Choose the correct preposition to complete: 'Support your opinion ___ facts and examples.'",
+            "options": [
+              "on",
+              "in",
+              "with",
+              "at"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ta dùng giới từ 'with' trong cụm 'support something with facts and examples'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ec-3-full-vers-4",
+            "question": "What is a major drawback of social media mentioned in the unit?",
+            "options": [
+              "Self-expression",
+              "Educational content",
+              "Privacy issues",
+              "International communication"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Privacy issues' (vấn đề quyền riêng tư) là một trong những mặt hạn chế lớn của mạng xã hội.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u4-mastering-group--5",
+        "journeyId": "journey-ec-3-full-version-2-0-u4-mastering-group-",
+        "order": 5,
+        "title": "Boss: Professor Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Discussion Master!",
+        "bossName": "Professor Vance",
+        "bossRole": "Giám khảo Thảo luận",
+        "bossEmoji": "👨‍🏫",
+        "bossTaunt": "Show me your best discussion skills and prove you can handle group debates!",
+        "listeningItems": [
+          {
+            "id": "b-ec-3-full-vers-l1",
+            "sentence": "Build on others’ ideas to show teamwork and critical thinking.",
+            "meaningVi": "Xây dựng dựa trên ý kiến của người khác để thể hiện tinh thần đồng đội và tư duy phản biện.",
+            "speaker": "Professor Vance (US)",
+            "accent": "en-US",
+            "blankWord": "Build on",
+            "options": [
+              "Build on",
+              "Take off",
+              "Look at",
+              "Give up"
+            ],
+            "hint": "Cụm động từ có nghĩa là phát triển thêm dựa trên ý tưởng sẵn có."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ec-3-full-vers-s1",
+            "promptVi": "Mời những người tham gia nhút nhát chia sẻ suy nghĩ của họ.",
+            "targetSentence": "Invite shy participants to share their thoughts.",
+            "chunks": [
+              "Invite",
+              "shy participants",
+              "to share",
+              "their thoughts."
+            ],
+            "grammarNote": "Sử dụng cấu trúc 'Invite someone to do something' để mời ai đó làm gì."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ec-3-full-vers-q1",
+            "question": "Which skill is evaluated under individual qualities in a discussion feedback form?",
+            "options": [
+              "Quality of discussion",
+              "Time management",
+              "Provide constructive feedback",
+              "Group behavior and interaction"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Provide constructive feedback' nằm trong mục các phẩm chất cá nhân (individual qualities) trong bảng đánh giá.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ec-3-full-vers-1",
+            "promptVi": "Tôi hoàn toàn đồng ý với ý kiến của bạn.",
+            "targetPhrase": "I completely agree with your opinion.",
+            "ipa": "/aɪ kəmˈpliːtli əˈɡriː wɪð jʊər əˈpɪnjən/",
+            "tip": "Nhấn mạnh vào từ 'completely' và 'agree' để thể hiện sự đồng thuận rõ ràng."
+          },
+          {
+            "id": "sp-ec-3-full-vers-2",
+            "promptVi": "Chúng ta có thể quay lại vấn đề này sau không?",
+            "targetPhrase": "Can we come back to this point later?",
+            "ipa": "/kæn wi kʌm bæk tuː ðɪs pɔɪnt ˈleɪtər/",
+            "tip": "Lên giọng ở cuối câu hỏi hoặc giữ ngữ điệu lịch sự, cầu thị."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "sourceFile": "Ready for work. (T3.2024)",
+    "generatedAt": "2026-12-15T09:06:02.142Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ready-for-work-1-consultancy",
+      "word": "consultancy",
+      "ipa": "/kənˈsʌltənsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự tư vấn",
+      "definitionEn": "The work or service of providing expert advice.",
+      "example": "She works for a firm of management consultants.",
+      "exampleVi": "Cô ấy làm việc cho một công ty tư vấn quản lý.",
+      "usageTip": "Thường đi kèm với các từ như consultancy skills hoặc consultancy firm.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-2-interpersona",
+      "word": "interpersonal",
+      "ipa": "/ˌɪntəˈpɜːsənl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "mang tính cá nhân, giao tiếp giữa người với người",
+      "definitionEn": "Connected with relationships between people.",
+      "example": "Consultants need good interpersonal skills.",
+      "exampleVi": "Các nhà tư vấn cần có kỹ năng giao tiếp tốt.",
+      "usageTip": "Nhấn mạnh vào âm thứ hai: in-ter-PER-son-al.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-4-structure",
+      "word": "structure",
+      "ipa": "/ˈstrʌktʃə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cấu trúc",
+      "definitionEn": "The arrangement of and relations between the parts or elements of something complex.",
+      "example": "Let us review the general structure of a presentation.",
+      "exampleVi": "Hãy cùng xem lại cấu trúc chung của một bài thuyết trình.",
+      "usageTip": "Bao gồm 3 phần chính: Introduction, Body và Conclusion.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-5-summarise",
+      "word": "summarise",
+      "ipa": "/ˈsʌməraɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tóm tắt",
+      "definitionEn": "Give a brief statement of the main points of something.",
+      "example": "Finally, I will summarise my presentation.",
+      "exampleVi": "Cuối cùng, tôi sẽ tóm tắt bài thuyết trình của mình.",
+      "usageTip": "Thường dùng ở phần kết luận của bài nói.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-6-attentive",
+      "word": "attentive",
+      "ipa": "/əˈtentɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "chăm chú, lắng nghe",
+      "definitionEn": "Paying close attention to something.",
+      "example": "Thank you all for being such an attentive audience.",
+      "exampleVi": "Cảm ơn tất cả các bạn đã là một khán giả rất chăm chú lắng nghe.",
+      "usageTip": "Dùng để khen ngợi sự tập trung của khán giả cuối bài.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-ready-for-work-t3-2024-u11-mastering-busine",
+    "slug": "ready-for-work-t3-2024-u11-mastering-busine",
+    "title": "Mastering Business Presentations",
+    "subtitle": "Học cách thuyết trình chuyên nghiệp bằng tiếng Anh",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "📊",
+    "sourceInspiration": "Ready for work. (T3.2024)",
+    "description": "Nắm vững cấu trúc, từ vựng và các mẫu câu hữu ích để thực hiện một bài thuyết trình kinh doanh hiệu quả.",
+    "storySetting": "Bạn đang chuẩn bị bài thuyết trình tại một hội nghị quốc tế ở Cannes.",
+    "trophyName": "Presentation Pro",
+    "stages": [
+      {
+        "id": "ready-for-work-t3-2024-u11-mastering-busine-1",
+        "journeyId": "journey-ready-for-work-t3-2024-u11-mastering-busine",
+        "order": 1,
+        "title": "Mastering Business Presentations Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Ready for work. (T3.2024).",
+        "vocabIds": [
+          "v-ready-for-work-1-consultancy",
+          "v-ready-for-work-2-interpersona",
+          "v-business-resul-4-transparency",
+          "v-ready-for-work-4-structure",
+          "v-ready-for-work-5-summarise",
+          "v-ready-for-work-6-attentive"
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u11-mastering-busine-2",
+        "journeyId": "journey-ready-for-work-t3-2024-u11-mastering-busine",
+        "order": 2,
+        "title": "Mastering Business Presentations Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ready-for-work-1",
+            "sentence": "Good morning, everybody! It’s wonderful to see so many of you here in Cannes.",
+            "meaningVi": "Chào buổi sáng mọi người! Thật tuyệt vời khi thấy rất nhiều bạn có mặt ở đây tại Cannes.",
+            "speaker": "Speaker (UK)",
+            "accent": "en-GB",
+            "blankWord": "wonderful",
+            "options": [
+              "wonderful",
+              "careful",
+              "stressful",
+              "doubtful"
+            ],
+            "hint": "Tính từ chỉ cảm giác vui mừng, tuyệt vời khi gặp mọi người."
+          },
+          {
+            "id": "l-ready-for-work-2",
+            "sentence": "There are three main areas I want to look at today.",
+            "meaningVi": "Có ba lĩnh vực chính mà tôi muốn xem xét ngày hôm nay.",
+            "speaker": "Speaker (UK)",
+            "accent": "en-GB",
+            "blankWord": "areas",
+            "options": [
+              "areas",
+              "efforts",
+              "reasons",
+              "topics"
+            ],
+            "hint": "Danh từ số nhiều chỉ các lĩnh vực hoặc phần chính."
+          },
+          {
+            "id": "l-ready-for-work-3",
+            "sentence": "If you have any questions, I’ll be very happy to answer them at the end of the session.",
+            "meaningVi": "Nếu bạn có bất kỳ câu hỏi nào, tôi rất sẵn lòng giải đáp chúng vào cuối buổi.",
+            "speaker": "Speaker (UK)",
+            "accent": "en-GB",
+            "blankWord": "questions",
+            "options": [
+              "questions",
+              "suggestions",
+              "solutions",
+              "conditions"
+            ],
+            "hint": "Từ chỉ những thắc mắc của khán giả."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u11-mastering-busine-3",
+        "journeyId": "journey-ready-for-work-t3-2024-u11-mastering-busine",
+        "order": 3,
+        "title": "Mastering Business Presentations Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ready-for-work-1",
+            "promptVi": "Hôm nay tôi sẽ nói về kỹ năng tư vấn cho thế kỷ 21.",
+            "targetSentence": "Today I am going to talk about Consultancy Skills for the 21st Century.",
+            "chunks": [
+              "Today I am",
+              "going to talk about",
+              "Consultancy Skills",
+              "for the 21st Century."
+            ],
+            "grammarNote": "Dùng cấu trúc 'be going to + verb' để giới thiệu mục đích hoặc chủ đề sẽ trình bày."
+          },
+          {
+            "id": "s-ready-for-work-2",
+            "promptVi": "Để bắt đầu, hãy cùng nhìn vào kỹ năng kỹ thuật.",
+            "targetSentence": "To begin with, let us look at the first type of skills.",
+            "chunks": [
+              "To begin with,",
+              "let us look at",
+              "the first type",
+              "of skills."
+            ],
+            "grammarNote": "Cụm từ 'To begin with' dùng để bắt đầu phần thân bài của bài thuyết trình."
+          },
+          {
+            "id": "s-ready-for-work-3",
+            "promptVi": "Cảm ơn tất cả các bạn đã lắng nghe rất chăm chú.",
+            "targetSentence": "Thank you all for being such an attentive audience.",
+            "chunks": [
+              "Thank you all",
+              "for being such",
+              "an attentive",
+              "audience."
+            ],
+            "grammarNote": "Cấu trúc cảm ơn khán giả ở phần kết luận với tính từ 'attentive'."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u11-mastering-busine-4",
+        "journeyId": "journey-ready-for-work-t3-2024-u11-mastering-busine",
+        "order": 4,
+        "title": "Mastering Business Presentations Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ready-for-work-1",
+            "question": "Phần nào KHÔNG nằm trong cấu trúc cơ bản của một bài thuyết trình?",
+            "options": [
+              "Introduction",
+              "Body",
+              "Conclusion",
+              "Intermission"
+            ],
+            "correctIndex": 3,
+            "explanation": "Cấu trúc chuẩn bao gồm Introduction (Mở đầu), Body (Thân bài) và Conclusion (Kết luận).",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ready-for-work-2",
+            "question": "Cụm từ nào dùng để chuyển sang ý tiếp theo trong bài thuyết trình?",
+            "options": [
+              "Let’s move on to...",
+              "Good morning",
+              "My name is...",
+              "Are there any questions?"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Let’s move on to...' là cụm từ chuyển ý rất phổ biến trong phần thân bài.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-ready-for-work-3",
+            "question": "Chọn cụm từ đúng để bắt đầu trình bày một ý mới:",
+            "options": [
+              "To begin with",
+              "In conclusion",
+              "Thank you",
+              "Good bye"
+            ],
+            "correctIndex": 0,
+            "explanation": "'To begin with' được dùng để giới thiệu điểm chính đầu tiên.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ready-for-work-4",
+            "question": "Mục đích của câu 'If you have any questions, I’ll be happy to answer them at the end' là gì?",
+            "options": [
+              "Welcoming audience",
+              "Giving instructions about questions",
+              "Giving an example",
+              "Concluding"
+            ],
+            "correctIndex": 1,
+            "explanation": "Đây là hướng dẫn cho khán giả biết khi nào và cách thức đặt câu hỏi.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u11-mastering-busine-5",
+        "journeyId": "journey-ready-for-work-t3-2024-u11-mastering-busine",
+        "order": 5,
+        "title": "Boss: Director Rose",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Presentation Pro!",
+        "bossName": "Director Rose",
+        "bossRole": "Trưởng ban giám khảo thuyết trình",
+        "bossEmoji": "👩‍💼",
+        "bossTaunt": "Impress me with your presentation structure and fluency!",
+        "listeningItems": [
+          {
+            "id": "b-ready-for-work-l1",
+            "sentence": "That is all I have time for on technical skills.",
+            "meaningVi": "Đó là tất cả thời gian tôi có cho các kỹ năng kỹ thuật.",
+            "speaker": "Director Rose",
+            "accent": "en-GB",
+            "blankWord": "technical",
+            "options": [
+              "technical",
+              "practical",
+              "historical",
+              "political"
+            ],
+            "hint": "Từ chỉ các kỹ năng chuyên môn hoặc kỹ thuật."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ready-for-work-s1",
+            "promptVi": "Thời gian đang trôi qua, vì vậy hãy chuyển sang vấn đề quản lý con người.",
+            "targetSentence": "Time is moving on, so let us turn to people management issues.",
+            "chunks": [
+              "Time is moving on,",
+              "so let us",
+              "turn to",
+              "people management issues."
+            ],
+            "grammarNote": "Sử dụng 'Time is moving on' để báo hiệu việc chuyển sang ý mới do giới hạn thời gian."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ready-for-work-q1",
+            "question": "Cụm từ nào thích hợp nhất để tóm tắt lại bài thuyết trình ở phần kết luận?",
+            "options": [
+              "To sum up",
+              "To begin with",
+              "Let me introduce",
+              "Take the case of"
+            ],
+            "correctIndex": 0,
+            "explanation": "'To sum up' hoặc 'To conclude' dùng để ra hiệu tóm tắt nội dung bài nói.",
+            "category": "Collocation"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ready-for-work-1",
+            "promptVi": "Xin chào mọi người và chào mừng đến với bài thuyết trình.",
+            "targetPhrase": "Good morning, everybody! Welcome to my presentation.",
+            "ipa": "/ɡʊd ˈmɔːnɪŋ ˈevribɒdi ˈwelkəm tuː maɪ ˌpreznˈteɪʃn/",
+            "tip": "Đọc rõ ràng, ngắt nghỉ giữa lời chào và lời mời chào khán giả."
+          },
+          {
+            "id": "sp-ready-for-work-2",
+            "promptVi": "Cảm ơn sự chú ý của tất cả các bạn.",
+            "targetPhrase": "Many thanks for your attention.",
+            "ipa": "/ˈmeni θæŋks fɔː jɔːr əˈtenʃn/",
+            "tip": "Hạ giọng nhẹ nhàng ở cuối câu để thể hiện sự lịch sự và kết thúc bài."
+          }
+        ]
+      }
+    ]
+  }
+}

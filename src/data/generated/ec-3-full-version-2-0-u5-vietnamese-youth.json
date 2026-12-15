@@ -1,0 +1,386 @@
+{
+  "meta": {
+    "sourceFile": "EC 3 full version 2.0",
+    "generatedAt": "2026-12-15T09:02:20.515Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ec-3-full-vers-1-streaming-se",
+      "word": "streaming services",
+      "ipa": "/ˈstriːmɪŋ ˈsɜːrvɪsɪz/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "dịch vụ phát trực tuyến",
+      "definitionEn": "Services that stream films and TV shows over the internet.",
+      "example": "People now prefer to watch movies on streaming services like Netflix.",
+      "exampleVi": "Mọi người giờ đây thích xem phim trên các dịch vụ phát trực tuyến như Netflix.",
+      "usageTip": "Dùng để chỉ các nền tảng như Netflix, Disney+, Amazon Prime.",
+      "level": "A2",
+      "topic": "Youth Entertainment",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-2-blind-boxes",
+      "word": "blind boxes",
+      "ipa": "/blaɪnd bɒksɪz/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "hộp mù (đồ chơi sưu tầm ngẫu nhiên)",
+      "definitionEn": "Packaging that keeps its contents hidden until it is opened.",
+      "example": "Many young people love to collect blind boxes.",
+      "exampleVi": "Nhiều bạn trẻ thích sưu tầm hộp mù.",
+      "usageTip": "Một xu hướng sưu tầm rất hot trong giới trẻ hiện nay.",
+      "level": "A2",
+      "topic": "Youth Entertainment",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-3-relieve-stre",
+      "word": "relieve stress",
+      "ipa": "/rɪˈliːv stres/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "giảm căng thẳng",
+      "definitionEn": "To release or alleviate mental tension or anxiety.",
+      "example": "Listening to music is a great way to relieve stress after work.",
+      "exampleVi": "Nghe nhạc là cách tuyệt vời để giảm căng thẳng sau giờ làm.",
+      "usageTip": "Có thể thay bằng 'reduce stress' với nghĩa tương tự.",
+      "level": "A2",
+      "topic": "Youth Entertainment",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-4-stand-up-com",
+      "word": "stand-up comedy",
+      "ipa": "/stænd ˈʌp ˈkɒmədi/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "hài độc thoại",
+      "definitionEn": "A comic performance spoken directly to an audience.",
+      "example": "I usually watch stand-up comedy on YouTube to laugh a lot.",
+      "exampleVi": "Tôi thường xem hài độc thoại trên YouTube để cười thật nhiều.",
+      "usageTip": "Giúp cải thiện khả năng nghe hiểu tiếng cười và văn hóa.",
+      "level": "A2",
+      "topic": "Youth Entertainment",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-5-enhance-crea",
+      "word": "enhance creativity",
+      "ipa": "/ɪnˈhɑːns ˌkriːeɪˈtɪvəti/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "tăng cường sự sáng tạo",
+      "definitionEn": "To improve or increase the ability to create new ideas.",
+      "example": "Attending DIY workshops helps enhance creativity.",
+      "exampleVi": "Tham gia các buổi workshop tự làm giúp tăng cường sự sáng tạo.",
+      "usageTip": "Cụm từ hữu ích khi nói về lợi ích của sở thích cá nhân.",
+      "level": "A2",
+      "topic": "Youth Entertainment",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-6-lead-to-addi",
+      "word": "lead to addiction",
+      "ipa": "/liːd tuː əˈdɪkʃn/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "dẫn đến nghiện",
+      "definitionEn": "To result in a compulsive need for and use of a habit or substance.",
+      "example": "Playing mobile games too much can lead to addiction.",
+      "exampleVi": "Chơi game điện thoại quá nhiều có thể dẫn đến nghiện.",
+      "usageTip": "Dùng khi nói về mặt trái (drawbacks) của giải trí.",
+      "level": "A2",
+      "topic": "Youth Entertainment",
+      "source": "EC 3 full version 2.0"
+    }
+  ],
+  "journey": {
+    "id": "journey-ec-3-full-version-2-0-u5-vietnamese-youth",
+    "slug": "ec-3-full-version-2-0-u5-vietnamese-youth",
+    "title": "Vietnamese Youth Entertainment",
+    "subtitle": "Khám phá các hình thức giải trí hiện đại và cách bày tỏ sở thích",
+    "levelRange": "A2",
+    "primaryLevel": "A2",
+    "theme": "emerald",
+    "emoji": "🎧",
+    "sourceInspiration": "EC 3 full version 2.0",
+    "description": "Tìm hiểu về các hoạt động giải trí phổ biến của giới trẻ Việt Nam và học cách diễn đạt sở thích bằng tiếng Anh.",
+    "storySetting": "Bạn đang tham gia một câu lạc bộ tiếng Anh thảo luận về xu hướng giải trí của giới trẻ hiện nay.",
+    "trophyName": "Entertainment Master",
+    "stages": [
+      {
+        "id": "ec-3-full-version-2-0-u5-vietnamese-youth-1",
+        "journeyId": "journey-ec-3-full-version-2-0-u5-vietnamese-youth",
+        "order": 1,
+        "title": "Vietnamese Youth Entertainment Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ EC 3 full version 2.0.",
+        "vocabIds": [
+          "v-ec-3-full-vers-1-streaming-se",
+          "v-ec-3-full-vers-2-blind-boxes",
+          "v-ec-3-full-vers-3-relieve-stre",
+          "v-ec-3-full-vers-4-stand-up-com",
+          "v-ec-3-full-vers-5-enhance-crea",
+          "v-ec-3-full-vers-6-lead-to-addi"
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u5-vietnamese-youth-2",
+        "journeyId": "journey-ec-3-full-version-2-0-u5-vietnamese-youth",
+        "order": 2,
+        "title": "Vietnamese Youth Entertainment Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ec-3-full-vers-1",
+            "sentence": "I am really into attending DIY workshops because it helps me enhance creativity.",
+            "meaningVi": "Tôi thực sự thích tham gia các buổi workshop tự làm vì nó giúp tôi tăng cường sự sáng tạo.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "enhance creativity",
+            "options": [
+              "enhance creativity",
+              "waste time",
+              "relieve stress",
+              "lead to addiction"
+            ],
+            "hint": "Cụm từ chỉ lợi ích phát triển tư duy sáng tạo."
+          },
+          {
+            "id": "l-ec-3-full-vers-2",
+            "sentence": "Listening to music is a great way to relieve stress after a busy week.",
+            "meaningVi": "Nghe nhạc là một cách tuyệt vời để giảm căng thẳng sau một tuần bận rộn.",
+            "speaker": "Manager (UK)",
+            "accent": "en-US",
+            "blankWord": "relieve stress",
+            "options": [
+              "relieve stress",
+              "enhance creativity",
+              "collect blind boxes",
+              "use social media"
+            ],
+            "hint": "Cụm từ chỉ việc xả stress sau giờ làm việc."
+          },
+          {
+            "id": "l-ec-3-full-vers-3",
+            "sentence": "Many young generations are excited to experience adventure activities.",
+            "meaningVi": "Nhiều thế hệ trẻ rất hào hứng trải nghiệm các hoạt động mạo hiểm.",
+            "speaker": "Friend (US)",
+            "accent": "en-US",
+            "blankWord": "adventure activities",
+            "options": [
+              "adventure activities",
+              "streaming services",
+              "mobile games",
+              "stand-up comedy"
+            ],
+            "hint": "Hoạt động mang lại cảm giác mạnh như leo núi, nhảy dù."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u5-vietnamese-youth-3",
+        "journeyId": "journey-ec-3-full-version-2-0-u5-vietnamese-youth",
+        "order": 3,
+        "title": "Vietnamese Youth Entertainment Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ec-3-full-vers-1",
+            "promptVi": "Tôi rất thích nghe nhạc rock vì đó là cách tốt nhất để giảm căng thẳng.",
+            "targetSentence": "I am really into listening to rock music because it is the best way to relieve stress.",
+            "chunks": [
+              "I am really into",
+              "listening to rock music",
+              "because it is",
+              "the best way to relieve stress."
+            ],
+            "distractors": [
+              "I don't like",
+              "to relieve stress"
+            ],
+            "grammarNote": "Dùng cấu trúc 'I am really into + V-ing' để diễn tả sở thích mạnh mẽ."
+          },
+          {
+            "id": "s-ec-3-full-vers-2",
+            "promptVi": "Tôi thích sưu tầm hộp mù, nhưng mua các món đồ hot thì khá đắt đỏ.",
+            "targetSentence": "I love collecting blind boxes, but getting a trendy item is quite expensive.",
+            "chunks": [
+              "I love collecting",
+              "blind boxes,",
+              "but getting a trendy item",
+              "is quite expensive."
+            ],
+            "distractors": [
+              "because it is cheap"
+            ],
+            "grammarNote": "Sử dụng liên từ 'but' để nối hai mệnh đề trái ngược nhau về ý nghĩa."
+          },
+          {
+            "id": "s-ec-3-full-vers-3",
+            "promptVi": "Xem phim trên các dịch vụ phát trực tuyến giúp tôi thư giãn.",
+            "targetSentence": "Watching movies on streaming services helps me relax.",
+            "chunks": [
+              "Watching movies",
+              "on streaming services",
+              "helps me",
+              "relax."
+            ],
+            "distractors": [
+              "Watch movie"
+            ],
+            "grammarNote": "Danh động từ 'Watching' làm chủ ngữ cho câu."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u5-vietnamese-youth-4",
+        "journeyId": "journey-ec-3-full-version-2-0-u5-vietnamese-youth",
+        "order": 4,
+        "title": "Vietnamese Youth Entertainment Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ec-3-full-vers-1",
+            "question": "Which phrase means 'giảm căng thẳng'?",
+            "options": [
+              "waste time",
+              "relieve stress",
+              "lead to addiction",
+              "cause distraction"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Relieve stress' là cụm từ chuẩn xác chỉ việc giảm bớt căng thẳng, áp lực.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-2",
+            "question": "Choose the correct structure to express a strong liking:",
+            "options": [
+              "I’m into + N / V-ing",
+              "I hate + V-ing",
+              "I avoid + N",
+              "I dislike + V-ing"
+            ],
+            "correctIndex": 0,
+            "explanation": "'I'm into' đi kèm danh từ hoặc động từ thêm -ing dùng để bày tỏ sở thích.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ec-3-full-vers-3",
+            "question": "What is a major drawback of playing mobile games excessively?",
+            "options": [
+              "Enhance creativity",
+              "Elevate mood",
+              "Lead to addiction",
+              "Improve mental health"
+            ],
+            "correctIndex": 2,
+            "explanation": "Chơi game quá độ có thể dẫn đến nghiện (lead to addiction), đây là một tác hại (drawback).",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-ec-3-full-vers-4",
+            "question": "Which activity involves watching funny live shows or YouTube videos?",
+            "options": [
+              "Stand-up comedy",
+              "Blind boxes",
+              "DIY workshops",
+              "Scuba diving"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Stand-up comedy' (hài độc thoại) là hình thức biểu diễn hài hước trực tiếp hoặc qua video.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u5-vietnamese-youth-5",
+        "journeyId": "journey-ec-3-full-version-2-0-u5-vietnamese-youth",
+        "order": 5,
+        "title": "Boss: Director Rex",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Entertainment Master!",
+        "bossName": "Director Rex",
+        "bossRole": "Trưởng phòng Giải trí",
+        "bossEmoji": "🦁",
+        "bossTaunt": "Prove your English skills and conquer the entertainment world with me!",
+        "listeningItems": [
+          {
+            "id": "b-ec-3-full-vers-l1",
+            "sentence": "Entertainment can reduce stress and elevate mood after a long working day.",
+            "meaningVi": "Giải trí có thể giảm căng thẳng và cải thiện tâm trạng sau một ngày làm việc dài.",
+            "speaker": "Boss Rex (UK)",
+            "accent": "en-US",
+            "blankWord": "elevate mood",
+            "options": [
+              "elevate mood",
+              "waste time",
+              "enhance creativity",
+              "cause distraction"
+            ],
+            "hint": "Cụm từ có nghĩa là nâng cao tinh thần, cải thiện tâm trạng."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ec-3-full-vers-s1",
+            "promptVi": "Tôi thấy xem hài độc thoại thực sự vui nhộn và là cách tuyệt vời để giải trí.",
+            "targetSentence": "I find watching stand-up comedy really fun and a great way to relax.",
+            "chunks": [
+              "I find",
+              "watching stand-up comedy",
+              "really fun and",
+              "a great way to relax."
+            ],
+            "grammarNote": "Cấu trúc 'I find + object + adjective' dùng để nêu cảm nhận cá nhân."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ec-3-full-vers-q1",
+            "question": "Which of the following is considered a drawback of certain youth entertainment?",
+            "options": [
+              "Elevate mood",
+              "Waste time",
+              "Improve mental health",
+              "Bond with friends"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Waste time' (lãng phí thời gian) là một mặt hạn chế (drawback) được đề cập trong bài.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ec-3-full-vers-1",
+            "promptVi": "Nói câu thể hiện sở thích: Tôi rất thích xem phim trên các dịch vụ phát trực tuyến.",
+            "targetPhrase": "I am really into watching movies on streaming services.",
+            "ipa": "/aɪ æm ˈriːəli ˈɪntuː ˈwɒtʃɪŋ ˈmuːviz ɒn ˈstriːmɪŋ ˈsɜːrvɪsɪz/",
+            "tip": "Nhấn mạnh vào từ 'really' và 'streaming' để câu nói tự nhiên."
+          },
+          {
+            "id": "sp-ec-3-full-vers-2",
+            "promptVi": "Nói câu nêu lý do: Nó giúp tôi giảm căng thẳng sau giờ làm.",
+            "targetPhrase": "It helps me relieve stress after work.",
+            "ipa": "/ɪt heps miː rɪˈliːv stres ˈæftər wɜːrk/",
+            "tip": "Nối âm mượt mà giữa 'helps' và 'me', phát âm rõ từ 'relieve'."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "meta": {
+    "sourceFile": "EC 3 full version 2.0",
+    "generatedAt": "2026-12-15T09:04:09.244Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ec-3-full-vers-1-remote-work",
+      "word": "remote work",
+      "ipa": "/rɪˈmoʊt wɜːrk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "công việc từ xa",
+      "definitionEn": "working from home or another location outside the traditional office",
+      "example": "Many people prefer remote work to avoid traffic jams.",
+      "exampleVi": "Nhiều người thích làm việc từ xa để tránh kẹt xe.",
+      "usageTip": "Nhấn trọng âm vào từ 'remote' khi phát âm.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-2-save-commuti",
+      "word": "save commuting time",
+      "ipa": "/seɪv kəˈmjuːtɪŋ taɪm/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "tiết kiệm thời gian di chuyển",
+      "definitionEn": "to reduce the time spent traveling to and from work",
+      "example": "Remote workers can save commuting time every single day.",
+      "exampleVi": "Nhân viên làm việc từ xa có thể tiết kiệm thời gian di chuyển mỗi ngày.",
+      "usageTip": "Cụm từ hữu ích khi nói về lợi ích của công việc từ xa.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-3-flexible-sch",
+      "word": "flexible schedule",
+      "ipa": "/ˈfleksɪbəl ˈskedʒuːl/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "lịch làm việc linh hoạt",
+      "definitionEn": "a work schedule that allows workers to alter arrival and departure times",
+      "example": "A flexible schedule helps parents take care of their children.",
+      "exampleVi": "Lịch làm việc linh hoạt giúp các bậc cha mẹ chăm sóc con cái tốt hơn.",
+      "usageTip": "Dùng 'flexible' trước các danh từ chỉ thời gian hoặc kế hoạch.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-5-fixed-salary",
+      "word": "fixed salary",
+      "ipa": "/fɪkst ˈsæləri/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "lương cố định",
+      "definitionEn": "a set amount of money paid regularly for services, regardless of extra hours",
+      "example": "Office workers often receive a fixed salary each month.",
+      "exampleVi": "Nhân viên văn phòng thường nhận được mức lương cố định mỗi tháng.",
+      "usageTip": "Dùng để chỉ hình thức trả lương ổn định, không thay đổi theo giờ.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "EC 3 full version 2.0"
+    }
+  ],
+  "journey": {
+    "id": "journey-ec-3-full-version-2-0-u16-mastering-modern",
+    "slug": "ec-3-full-version-2-0-u16-mastering-modern",
+    "title": "Mastering Modern Work Models",
+    "subtitle": "Khám phá các mô hình làm việc và từ vựng thảo luận chuyên nghiệp",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "💼",
+    "sourceInspiration": "EC 3 full version 2.0",
+    "description": "Nắm vững các từ vựng và cấu trúc tiếng Anh cốt lõi để so sánh giữa làm việc từ xa và tại văn phòng.",
+    "storySetting": "Bạn đang chuẩn bị tham gia một buổi tranh luận gay cấn về các mô hình làm việc hiện đại.",
+    "trophyName": "Work Model Expert",
+    "stages": [
+      {
+        "id": "ec-3-full-version-2-0-u16-mastering-modern-1",
+        "journeyId": "journey-ec-3-full-version-2-0-u16-mastering-modern",
+        "order": 1,
+        "title": "Mastering Modern Work Models Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ EC 3 full version 2.0.",
+        "vocabIds": [
+          "v-ec-3-full-vers-1-remote-work",
+          "v-ec-3-full-vers-2-save-commuti",
+          "v-ec-3-full-vers-3-flexible-sch",
+          "v-business-resul-4-work-life-ba",
+          "v-ec-3-full-vers-5-fixed-salary",
+          "v-ec-3-full-vers-1-stay-focused"
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u16-mastering-modern-2",
+        "journeyId": "journey-ec-3-full-version-2-0-u16-mastering-modern",
+        "order": 2,
+        "title": "Mastering Modern Work Models Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ec-3-full-vers-1",
+            "sentence": "Many people prefer remote work because they don't have to travel to the office.",
+            "meaningVi": "Nhiều người thích làm việc từ xa vì họ không phải di chuyển đến văn phòng.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "remote work",
+            "options": [
+              "remote work",
+              "office work",
+              "fixed salary",
+              "training course"
+            ],
+            "hint": "Cụm từ chỉ hình thức làm việc ngoài văn phòng truyền thống."
+          },
+          {
+            "id": "l-ec-3-full-vers-2",
+            "sentence": "Office workers often receive a fixed salary, which brings financial stability.",
+            "meaningVi": "Nhân viên văn phòng thường nhận được một mức lương cố định, mang lại sự ổn định tài chính.",
+            "speaker": "Manager (US)",
+            "accent": "en-US",
+            "blankWord": "fixed salary",
+            "options": [
+              "flexible schedule",
+              "fixed salary",
+              "remote work",
+              "commuting time"
+            ],
+            "hint": "Khoản tiền lương không đổi nhận được định kỳ."
+          },
+          {
+            "id": "l-ec-3-full-vers-3",
+            "sentence": "Some people find it hard to stay focused at home because there are too many distractions.",
+            "meaningVi": "Một số người thấy khó giữ sự tập trung ở nhà vì có quá nhiều thứ phân tâm.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "stay focused",
+            "options": [
+              "stay focused",
+              "save time",
+              "get support",
+              "work remotely"
+            ],
+            "hint": "Cụm từ đồng nghĩa với việc giữ sự chú ý vào công việc."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u16-mastering-modern-3",
+        "journeyId": "journey-ec-3-full-version-2-0-u16-mastering-modern",
+        "order": 3,
+        "title": "Mastering Modern Work Models Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ec-3-full-vers-1",
+            "promptVi": "Một lợi ích của công việc từ xa là khả năng tiết kiệm thời gian di chuyển.",
+            "targetSentence": "One advantage of remote work is the ability to save commuting time.",
+            "chunks": [
+              "One advantage",
+              "of remote work",
+              "is the ability",
+              "to save commuting time."
+            ],
+            "grammarNote": "Cấu trúc 'One advantage of + Noun' dùng để nêu bật lợi ích của một vấn đề."
+          },
+          {
+            "id": "s-ec-3-full-vers-2",
+            "promptVi": "Lịch làm việc linh hoạt giúp mọi người cân bằng tốt hơn giữa công việc và cuộc sống.",
+            "targetSentence": "A flexible schedule helps people have a better work-life balance.",
+            "chunks": [
+              "A flexible schedule",
+              "helps people",
+              "have a better",
+              "work-life balance."
+            ],
+            "grammarNote": "Động từ 'help' có thể đi trực tiếp với tân ngữ và động từ nguyên mẫu không 'to'."
+          },
+          {
+            "id": "s-ec-3-full-vers-3",
+            "promptVi": "Nhân viên văn phòng có thể nhận được sự hỗ trợ từ đồng nghiệp dễ dàng hơn.",
+            "targetSentence": "Office workers can get support from colleagues more easily.",
+            "chunks": [
+              "Office workers",
+              "can get support",
+              "from colleagues",
+              "more easily."
+            ],
+            "grammarNote": "Dùng trạng từ so sánh hơn 'more easily' để diễn tả mức độ thuận lợi."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u16-mastering-modern-4",
+        "journeyId": "journey-ec-3-full-version-2-0-u16-mastering-modern",
+        "order": 4,
+        "title": "Mastering Modern Work Models Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ec-3-full-vers-1",
+            "question": "Which phrase refers to working from home or outside the traditional office?",
+            "options": [
+              "Office work",
+              "Remote work",
+              "Fixed salary",
+              "Training course"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Remote work' nghĩa là làm việc từ xa, không cần đến văn phòng truyền thống.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-2",
+            "question": "What is a major financial advantage typically associated with office work in the text?",
+            "options": [
+              "Fixed salary",
+              "Flexible hours",
+              "No commuting cost",
+              "Free lunch"
+            ],
+            "correctIndex": 0,
+            "explanation": "Bài đọc đề cập rằng nhân viên văn phòng thường nhận được 'fixed salary' (lương cố định) mang lại sự ổn định tài chính.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-3",
+            "question": "Choose the correct sentence structure:",
+            "options": [
+              "Remote workers can save commute time every day.",
+              "Remote workers can save commuting time every day.",
+              "Remote workers can save commute hours every day.",
+              "Remote workers can save travel time every day."
+            ],
+            "correctIndex": 1,
+            "explanation": "Cụm từ chuẩn từ bài đọc là 'save commuting time' (tiết kiệm thời gian di chuyển).",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-ec-3-full-vers-4",
+            "question": "Why do some people struggle with remote work according to the text?",
+            "options": [
+              "They earn less money.",
+              "They miss office meetings.",
+              "They find it hard to stay focused.",
+              "They cannot use computers."
+            ],
+            "correctIndex": 2,
+            "explanation": "Bài đọc nêu rõ: 'Some people find it hard to stay focused at home because there are too many distractions.'",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u16-mastering-modern-5",
+        "journeyId": "journey-ec-3-full-version-2-0-u16-mastering-modern",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Work Model Expert!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Nhân sự",
+        "bossEmoji": "👨‍💼",
+        "bossTaunt": "Let's see if you can defend your work model choices against my tough questions!",
+        "listeningItems": [
+          {
+            "id": "b-ec-3-full-vers-l1",
+            "sentence": "Remote workers can sometimes choose when to start and finish their work.",
+            "meaningVi": "Nhân viên làm việc từ xa đôi khi có thể chọn thời điểm bắt đầu và kết thúc công việc của họ.",
+            "speaker": "Director Vance",
+            "accent": "en-US",
+            "blankWord": "flexible schedule",
+            "options": [
+              "flexible schedule",
+              "fixed salary",
+              "office hours",
+              "commuting time"
+            ],
+            "hint": "Cụm từ chỉ lịch trình làm việc có thể thay đổi linh hoạt."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ec-3-full-vers-s1",
+            "promptVi": "Tóm lại, ý kiến của tôi là làm việc từ xa mang lại sự cân bằng tốt hơn.",
+            "targetSentence": "To sum up, my opinion is that remote work creates a better balance.",
+            "chunks": [
+              "To sum up,",
+              "my opinion is that",
+              "remote work creates",
+              "a better balance."
+            ],
+            "grammarNote": "Dùng cụm từ 'To sum up' ở phần mở đầu kết luận để tóm tắt quan điểm tranh luận."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ec-3-full-vers-q1",
+            "question": "Which phrase is best used when stating a strong supportive argument in a debate?",
+            "options": [
+              "One strong reason for this is...",
+              "I don't care about...",
+              "Whatever you say...",
+              "Maybe we can stop now..."
+            ],
+            "correctIndex": 0,
+            "explanation": "'One strong reason for this is...' là ngôn ngữ tranh luận chuẩn được giới thiệu để đưa ra lý lẽ hỗ trợ.",
+            "category": "Collocation"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ec-3-full-vers-1",
+            "promptVi": "Đưa ra quan điểm mở đầu: 'Chủ đề chúng ta đang thảo luận hôm nay là...'",
+            "targetPhrase": "The topic we are discussing today is...",
+            "ipa": "/ðə ˈtɒpɪk wi ɑːr dɪˈskʌsɪŋ təˈdeɪ ɪz.../",
+            "tip": "Nhấn mạnh vào từ 'topic' và 'discussing' để thu hút sự chú ý của người nghe."
+          },
+          {
+            "id": "sp-ec-3-full-vers-2",
+            "promptVi": "Đưa ra lý lẽ mạnh mẽ: 'Một lý do thuyết phục cho việc này là...'",
+            "targetPhrase": "One strong reason for this is that...",
+            "ipa": "/wʌn strɒŋ ˈriːzn fɔːr ðɪs ɪz ðæt.../",
+            "tip": "Đọc lưu loát, ngắt quãng nhẹ sau từ 'is that' để làm rõ ý chính."
+          }
+        ]
+      }
+    ]
+  }
+}

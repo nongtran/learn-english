@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "sourceFile": "EC 3 full version 2.0",
+    "generatedAt": "2026-12-15T09:01:43.642Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ec-3-full-vers-1-chunking",
+      "word": "chunking",
+      "ipa": "/ˈtʃʌŋkɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Kỹ thuật ngắt nhịp / nhóm từ",
+      "definitionEn": "Grouping words into meaningful phrases to make sentences easier to understand.",
+      "example": "Chunking helps you slow down your pace and avoid hesitation.",
+      "exampleVi": "Kỹ thuật ngắt nhịp giúp bạn giảm tốc độ nói và tránh ngập ngừng.",
+      "usageTip": "Hãy ngắt nhịp theo cụm nghĩa thay vì ngắt quãng ngẫu nhiên giữa các từ.",
+      "level": "B1",
+      "topic": "Public Speaking & Communication",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-2-hesitation",
+      "word": "hesitation",
+      "ipa": "/ˌhezɪˈteɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Sự ngập ngừng, do dự",
+      "definitionEn": "The act of pausing before doing something because you are nervous or uncertain.",
+      "example": "Filler words like 'um' or 'er' indicate hesitation and lower confidence.",
+      "exampleVi": "Các từ đệm như 'um' hay 'er' thể hiện sự ngập ngừng và làm giảm độ tự tin.",
+      "usageTip": "Tránh dùng từ đệm khi nói để tăng tính thuyết phục.",
+      "level": "B1",
+      "topic": "Public Speaking & Communication",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-3-vocal-variet",
+      "word": "vocal variety",
+      "ipa": "/ˈvokl vəˈraɪəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Sự đa dạng trong giọng nói",
+      "definitionEn": "Changes in tone, pace, and volume over the course of a presentation.",
+      "example": "Vocal variety is the spice of speech that keeps the audience engaged.",
+      "exampleVi": "Sự đa dạng giọng nói là gia vị của bài phát biểu giúp giữ chân người nghe.",
+      "usageTip": "Thay đổi cao độ và tốc độ nói để bài nói không bị đơn điệu.",
+      "level": "B1",
+      "topic": "Public Speaking & Communication",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-4-credibility",
+      "word": "credibility",
+      "ipa": "/ˌkredəˈbɪləti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Sự uy tín, đang tin cậy",
+      "definitionEn": "The quality of being trusted and believed in.",
+      "example": "Strong body language helps you build credibility with your listeners.",
+      "exampleVi": "Ngôn ngữ cơ thể mạnh mẽ giúp bạn xây dựng uy tín với người nghe.",
+      "usageTip": "Kết hợp eye contact (giao tiếp bằng mắt) để củng cố độ uy tín.",
+      "level": "B1",
+      "topic": "Public Speaking & Communication",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-5-gesture",
+      "word": "gesture",
+      "ipa": "/ˈdʒestʃə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Cử chỉ (tay, cơ thể)",
+      "definitionEn": "A movement of part of the body, especially a hand or the head, to express an idea.",
+      "example": "We use our hands and gestures to express ourselves without thinking.",
+      "exampleVi": "Chúng ta sử dụng tay và cử chỉ để diễn đạt bản thân một cách tự nhiên.",
+      "usageTip": "Sử dụng cử chỉ tay vừa phải, dứt khoát khi muốn nhấn mạnh ý chính.",
+      "level": "B1",
+      "topic": "Public Speaking & Communication",
+      "source": "EC 3 full version 2.0"
+    }
+  ],
+  "journey": {
+    "id": "journey-ec-3-full-version-2-0-u1-voice-and-body-l",
+    "slug": "ec-3-full-version-2-0-u1-voice-and-body-l",
+    "title": "Voice and Body Language Mastery",
+    "subtitle": "Làm chủ kỹ thuật giọng điệu và ngôn ngữ cơ thể trong giao tiếp",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "🗣️",
+    "sourceInspiration": "EC 3 full version 2.0",
+    "description": "Nâng cao kỹ năng thuyết trình và giao tiếp tiếng Anh bằng cách làm chủ ngữ điệu, nhấn trọng âm, ngắt nhịp (chunking) và sử dụng ngôn ngữ cơ thể hiệu quả.",
+    "storySetting": "Bạn đang chuẩn bị cho một bài thuyết trình quan trọng và cần tối ưu hóa giọng nói cũng như phong thái của mình.",
+    "trophyName": "Master Communicator",
+    "stages": [
+      {
+        "id": "ec-3-full-version-2-0-u1-voice-and-body-l-1",
+        "journeyId": "journey-ec-3-full-version-2-0-u1-voice-and-body-l",
+        "order": 1,
+        "title": "Voice and Body Language Mastery Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ EC 3 full version 2.0.",
+        "vocabIds": [
+          "v-ec-3-full-vers-1-chunking",
+          "v-ec-3-full-vers-2-hesitation",
+          "v-ec-3-full-vers-3-vocal-variet",
+          "v-ec-3-full-vers-4-credibility",
+          "v-ec-3-full-vers-5-gesture"
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u1-voice-and-body-l-2",
+        "journeyId": "journey-ec-3-full-version-2-0-u1-voice-and-body-l",
+        "order": 2,
+        "title": "Voice and Body Language Mastery Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ec-3-full-vers-1",
+            "sentence": "Group words into phrases according to their meaning and make pauses between the phrases.",
+            "meaningVi": "Nhóm các từ thành cụm theo nghĩa của chúng và tạm dừng giữa các cụm.",
+            "speaker": "Instructor (US)",
+            "accent": "en-US",
+            "blankWord": "meaning",
+            "options": [
+              "meaning",
+              "speaking",
+              "reading",
+              "hearing"
+            ],
+            "hint": "Từ chỉ ý nghĩa hoặc nội dung của từ ngữ."
+          },
+          {
+            "id": "l-ec-3-full-vers-2",
+            "sentence": "Vocal variety is the spice of speech during any presentation.",
+            "meaningVi": "Sự đa dạng giọng nói là gia vị của bài phát biểu trong bất kỳ bài thuyết trình nào.",
+            "speaker": "Presenter (US)",
+            "accent": "en-US",
+            "blankWord": "variety",
+            "options": [
+              "variety",
+              "volume",
+              "velocity",
+              "value"
+            ],
+            "hint": "Từ chỉ sự phong phú, đa dạng."
+          },
+          {
+            "id": "l-ec-3-full-vers-3",
+            "sentence": "Strong, positive body language becomes an essential tool in helping you build credibility.",
+            "meaningVi": "Ngôn ngữ cơ thể tích cực, mạnh mẽ trở thành công cụ thiết yếu giúp bạn xây dựng sự uy tín.",
+            "speaker": "Coach (US)",
+            "accent": "en-US",
+            "blankWord": "credibility",
+            "options": [
+              "credibility",
+              "creativity",
+              "curiosity",
+              "capability"
+            ],
+            "hint": "Sự đáng tin cậy hoặc uy tín."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u1-voice-and-body-l-3",
+        "journeyId": "journey-ec-3-full-version-2-0-u1-voice-and-body-l",
+        "order": 3,
+        "title": "Voice and Body Language Mastery Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ec-3-full-vers-1",
+            "promptVi": "Ngắn gọn lại: Ngắn gọn các câu giúp người nghe dễ hiểu hơn.",
+            "targetSentence": "Short stories have a way of teaching lessons.",
+            "chunks": [
+              "Short stories",
+              "have a way",
+              "of teaching",
+              "lessons."
+            ],
+            "grammarNote": "Cấu trúc 'have a way of doing something' diễn tả thói quen hoặc đặc điểm tự nhiên."
+          },
+          {
+            "id": "s-ec-3-full-vers-2",
+            "promptVi": "Mặt khác, các số liệu chứng minh rằng chúng ta đang đi đúng hướng.",
+            "targetSentence": "On the other hand, the figures prove that we are on the right track.",
+            "chunks": [
+              "On the other hand,",
+              "the figures prove",
+              "that we are",
+              "on the right track."
+            ],
+            "grammarNote": "Dùng 'On the other hand' để chuyển ý hoặc đưa ra quan điểm trái chiều."
+          },
+          {
+            "id": "s-ec-3-full-vers-3",
+            "promptVi": "Hơn một nửa tác động của bạn phụ thuộc vào ngôn ngữ cơ thể.",
+            "targetSentence": "More than half of your impact depends upon your body language.",
+            "chunks": [
+              "More than half",
+              "of your impact",
+              "depends upon",
+              "your body language."
+            ],
+            "grammarNote": "Cấu trúc 'depends upon' tương đương với 'depends on'."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u1-voice-and-body-l-4",
+        "journeyId": "journey-ec-3-full-version-2-0-u1-voice-and-body-l",
+        "order": 4,
+        "title": "Voice and Body Language Mastery Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ec-3-full-vers-1",
+            "question": "Mục đích chính của kỹ thuật 'chunking' trong phát biểu là gì?",
+            "options": [
+              "Làm cho câu nói nhanh hơn",
+              "Làm chậm nhịp độ và giúp người nghe dễ hiểu hơn",
+              "Tạo ra sự ngập ngừng khi nói",
+              "Làm cho giọng nói trầm xuống"
+            ],
+            "correctIndex": 1,
+            "explanation": "Chunking giúp ngắt nhịp hợp lý để kiểm soát tốc độ và giúp người nghe tiếp thu thông tin tốt hơn.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-ec-3-full-vers-2",
+            "question": "Từ nào sau đây đồng nghĩa với 'vocal variety'?",
+            "options": [
+              "Sự thay đổi về âm lượng, tông giọng và nhịp độ",
+              "Sự im lặng tuyệt đối",
+              "Cách phát âm từ đơn lẻ",
+              "Ngôn ngữ cơ thể"
+            ],
+            "correctIndex": 0,
+            "explanation": "Vocal variety bao gồm việc thay đổi tone (tông giọng), pace (tốc độ) và volume (âm lượng).",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-3",
+            "question": "Thành phần nào KHÔNG thuộc về ngôn ngữ cơ thể (body language) được nhắc đến?",
+            "options": [
+              "Gesture (Cử chỉ)",
+              "Stance (Tư thế)",
+              "Facial expression (Biểu cảm khuôn mặt)",
+              "Written script (Kịch bản viết)"
+            ],
+            "correctIndex": 3,
+            "explanation": "Ngôn ngữ cơ thể bao gồm cử chỉ, tư thế và biểu cảm khuôn mặt, không bao gồm kịch bản viết.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-4",
+            "question": "Chọn câu đúng ngữ pháp khi diễn tả sự phụ thuộc:",
+            "options": [
+              "Depends on your body language",
+              "Depends in your body language",
+              "Depends at your body language",
+              "Depends through your body language"
+            ],
+            "correctIndex": 0,
+            "explanation": "Động từ 'depend' đi với giới từ 'on' hoặc 'upon'.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u1-voice-and-body-l-5",
+        "journeyId": "journey-ec-3-full-version-2-0-u1-voice-and-body-l",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Master Communicator!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Đào tạo Kỹ năng Thuyết trình",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if your voice and body language are truly presentation-ready!",
+        "listeningItems": [
+          {
+            "id": "b-ec-3-full-vers-l1",
+            "sentence": "Tone, pace, and volume should all be varied over the course of a presentation.",
+            "meaningVi": "Tông giọng, nhịp độ và âm lượng đều nên được thay đổi trong suốt bài thuyết trình.",
+            "speaker": "Director Vance (US)",
+            "accent": "en-US",
+            "blankWord": "volume",
+            "options": [
+              "volume",
+              "value",
+              "voice",
+              "vision"
+            ],
+            "hint": "Từ chỉ độ lớn nhỏ của âm thanh."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ec-3-full-vers-s1",
+            "promptVi": "Sắp xếp câu: Ngôn ngữ cơ thể mạnh mẽ giúp bạn xây dựng sự uy tín.",
+            "targetSentence": "Strong body language helps you build credibility.",
+            "chunks": [
+              "Strong body language",
+              "helps you",
+              "build",
+              "credibility."
+            ],
+            "grammarNote": "Cấu trúc 'help someone do something' không cần 'to'."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ec-3-full-vers-q1",
+            "question": "Tại sao từ đệm (như 'uhm', 'er') lại không được khuyến khích khi nói?",
+            "options": [
+              "Vì chúng làm bạn trông ít tự tin và tạo ra sự ngập ngừng",
+              "Vì chúng làm câu nói dài hơn",
+              "Vì chúng giúp tăng tốc độ nói",
+              "Vì chúng cải thiện ngôn ngữ cơ thể"
+            ],
+            "correctIndex": 0,
+            "explanation": "Từ đệm thể hiện sự ngập ngừng (hesitation) và làm giảm sự tự tin của người nói.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ec-3-full-vers-1",
+            "promptVi": "Đọc câu thể hiện sự đa dạng giọng nói:",
+            "targetPhrase": "Vocal variety is the spice of speech.",
+            "ipa": "/ˈvokl vəˈraɪəti ɪz ðə spaɪs əv spiːtʃ/",
+            "tip": "Nhấn mạnh vào các từ khóa 'vocal variety' và 'spice' để tạo điểm nhấn."
+          },
+          {
+            "id": "sp-ec-3-full-vers-2",
+            "promptVi": "Đọc câu nhấn mạnh tầm quan trọng của ngôn ngữ cơ thể:",
+            "targetPhrase": "Body language comprises gesture, stance, and facial expression.",
+            "ipa": "/ˈbɑːdi ˈlæŋɡwɪdʒ kəmˈpraɪzɪz ˈdʒestʃər, stæns, ənd ˈfeɪʃl ɪkˈspreʃn/",
+            "tip": "Ngắt nhịp rõ ràng giữa các danh từ liệt kê: gesture, stance, và facial expression."
+          }
+        ]
+      }
+    ]
+  }
+}

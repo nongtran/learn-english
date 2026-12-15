@@ -1,0 +1,341 @@
+{
+  "meta": {
+    "sourceFile": "Ready for work. (T3.2024)",
+    "generatedAt": "2026-12-15T09:05:31.412Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ready-for-work-2-graphic-desi",
+      "word": "graphic designer",
+      "ipa": "/ˈɡræfɪk dɪˈzaɪnə(r)/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "nhà thiết kế đồ họa",
+      "definitionEn": "someone who creates visual concepts using computer software or by hand",
+      "example": "I worked as a graphic designer for a marketing department.",
+      "exampleVi": "Tôi từng làm thiết kế đồ họa cho một phòng ban marketing.",
+      "usageTip": "Thường đi với cấu trúc 'work as a graphic designer'.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-3-responsibili",
+      "word": "responsibilities",
+      "ipa": "/rɪˌspɒnsəˈbɪlɪtiz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trách nhiệm, nhiệm vụ",
+      "definitionEn": "duties or things that you are responsible for",
+      "example": "What were you in charge of?",
+      "exampleVi": "Bạn từng phụ trách những gì?",
+      "usageTip": "Đồng nghĩa với cụm từ 'be in charge of'.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-5-delegate",
+      "word": "delegate",
+      "ipa": "/ˈdelɪɡeɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ủy quyền, phân công công việc",
+      "definitionEn": "to give part of your work or responsibilities to another person",
+      "example": "Delegating tasks helps you get more done.",
+      "exampleVi": "Phân công công việc giúp bạn hoàn thành nhiều việc hơn.",
+      "usageTip": "Kỹ năng quản lý quan trọng giúp giảm bớt áp lực.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-ready-for-work-t3-2024-u8-workplace-review",
+    "slug": "ready-for-work-t3-2024-u8-workplace-review",
+    "title": "Workplace Review & Career Talk",
+    "subtitle": "Ôn tập từ vựng công sở và kỹ năng phỏng vấn",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "💼",
+    "sourceInspiration": "Ready for work. (T3.2024)",
+    "description": "Ôn tập các tình huống giao tiếp công sở thực tế, cách giới thiệu bản thân và chia sẻ kinh nghiệm làm việc với đồng nghiệp mới.",
+    "storySetting": "David đang trò chuyện để làm quen với Sarah, một đồng nghiệp mới bắt đầu làm việc tại công ty.",
+    "trophyName": "Office Pro",
+    "stages": [
+      {
+        "id": "ready-for-work-t3-2024-u8-workplace-review-1",
+        "journeyId": "journey-ready-for-work-t3-2024-u8-workplace-review",
+        "order": 1,
+        "title": "Workplace Review & Career Talk Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Ready for work. (T3.2024).",
+        "vocabIds": [
+          "v-ready-for-work-5-colleague",
+          "v-ready-for-work-2-graphic-desi",
+          "v-ready-for-work-3-responsibili",
+          "v-ec-3-full-vers-1-overtime",
+          "v-ready-for-work-5-delegate",
+          "v-ready-for-work-1-deadline"
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u8-workplace-review-2",
+        "journeyId": "journey-ready-for-work-t3-2024-u8-workplace-review",
+        "order": 2,
+        "title": "Workplace Review & Career Talk Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ready-for-work-1",
+            "sentence": "Good morning! Are you the new employee starting today?",
+            "meaningVi": "Chào buổi sáng! Bạn là nhân viên mới bắt đầu làm việc hôm nay phải không?",
+            "speaker": "David (Colleague)",
+            "accent": "en-US",
+            "blankWord": "employee",
+            "options": [
+              "employee",
+              "manager",
+              "director",
+              "intern"
+            ],
+            "hint": "Từ chỉ người lao động, nhân viên làm việc trong công ty."
+          },
+          {
+            "id": "l-ready-for-work-2",
+            "sentence": "I worked as a graphic designer for a marketing department at Shopee.",
+            "meaningVi": "Tôi từng làm thiết kế đồ họa cho một phòng ban marketing tại Shopee.",
+            "speaker": "Sarah (New Colleague)",
+            "accent": "en-US",
+            "blankWord": "department",
+            "options": [
+              "department",
+              "branch",
+              "building",
+              "company"
+            ],
+            "hint": "Chỉ một phòng ban hoặc bộ phận trong công ty."
+          },
+          {
+            "id": "l-ready-for-work-3",
+            "sentence": "You must set a clear deadline for the project.",
+            "meaningVi": "Bạn phải đặt ra một hạn chót rõ ràng cho dự án.",
+            "speaker": "Manager",
+            "accent": "en-US",
+            "blankWord": "deadline",
+            "options": [
+              "deadline",
+              "schedule",
+              "timeline",
+              "meeting"
+            ],
+            "hint": "Thời hạn cuối cùng để hoàn thành công việc."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u8-workplace-review-3",
+        "journeyId": "journey-ready-for-work-t3-2024-u8-workplace-review",
+        "order": 3,
+        "title": "Workplace Review & Career Talk Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ready-for-work-1",
+            "promptVi": "Tôi đã tốt nghiệp đại học với chuyên ngành marketing.",
+            "targetSentence": "I graduated from college with a marketing major.",
+            "chunks": [
+              "I",
+              "graduated from",
+              "college",
+              "with a",
+              "marketing major."
+            ],
+            "distractors": [
+              "graduated in"
+            ],
+            "grammarNote": "Sử dụng cấu trúc 'graduate from [school] with a [major]' để nói về bằng cấp."
+          },
+          {
+            "id": "s-ready-for-work-2",
+            "promptVi": "Tôi đam mê làm việc trong phòng ban marketing.",
+            "targetSentence": "I am passionate about working in the marketing department.",
+            "chunks": [
+              "I am",
+              "passionate about",
+              "working in",
+              "the marketing",
+              "department."
+            ],
+            "grammarNote": "Tính từ 'passionate' đi với giới từ 'about' và theo sau là danh động từ (V-ing)."
+          },
+          {
+            "id": "s-ready-for-work-3",
+            "promptVi": "Phân công công việc giúp bạn hoàn thành nhiều việc hơn.",
+            "targetSentence": "Delegating tasks helps you get more done.",
+            "chunks": [
+              "Delegating tasks",
+              "helps",
+              "you",
+              "get more",
+              "done."
+            ],
+            "grammarNote": "Gerund (Delegating) làm chủ ngữ trong câu."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u8-workplace-review-4",
+        "journeyId": "journey-ready-for-work-t3-2024-u8-workplace-review",
+        "order": 4,
+        "title": "Workplace Review & Career Talk Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ready-for-work-1",
+            "question": "Choose the correct preposition: I graduated ____ college.",
+            "options": [
+              "in",
+              "from",
+              "at",
+              "on"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dùng giới từ 'from' sau động từ 'graduate' khi nói tốt nghiệp từ trường nào.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-2",
+            "question": "At the moment, I ____ for a well-paid job.",
+            "options": [
+              "looks",
+              "looked",
+              "was looking",
+              "am looking"
+            ],
+            "correctIndex": 3,
+            "explanation": "Trạng ngữ 'At the moment' chỉ hành động đang diễn ra, dùng thì Hiện tại tiếp diễn.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-3",
+            "question": "What does 'delegate' mean in a work context?",
+            "options": [
+              "Làm việc quá sức",
+              "Phân công công việc cho người khác",
+              "Xin nghỉ phép",
+              "Đi làm muộn"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Delegate' có nghĩa là ủy quyền hoặc phân công công việc cho các thành viên trong nhóm.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ready-for-work-4",
+            "question": "Which collocation is correct?",
+            "options": [
+              "hit the target",
+              "make the target",
+              "do the target",
+              "run the target"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cụm từ chuẩn xác trong kinh doanh là 'hit the target' (đạt mục tiêu).",
+            "category": "Collocation"
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u8-workplace-review-5",
+        "journeyId": "journey-ready-for-work-t3-2024-u8-workplace-review",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Office Pro!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc nhân sự",
+        "bossEmoji": "👨‍💼",
+        "bossTaunt": "Show me your mastery of workplace communication to pass my evaluation!",
+        "listeningItems": [
+          {
+            "id": "b-ready-for-work-l1",
+            "sentence": "Delegating tasks helps you get more done and spreads the load.",
+            "meaningVi": "Phân công công việc giúp bạn hoàn thành nhiều việc hơn và chia sẻ khối lượng công việc.",
+            "speaker": "Director Vance",
+            "accent": "en-US",
+            "blankWord": "tasks",
+            "options": [
+              "tasks",
+              "jobs",
+              "works",
+              "roles"
+            ],
+            "hint": "Cụm 'delegating ...' chỉ các công việc được giao."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ready-for-work-s1",
+            "promptVi": "Cô ấy đã làm việc trong dịch vụ chăm sóc khách hàng kể từ năm 2019.",
+            "targetSentence": "She has worked in customer service since 2019.",
+            "chunks": [
+              "She",
+              "has worked",
+              "in customer",
+              "service",
+              "since 2019."
+            ],
+            "grammarNote": "Thì Hiện tại hoàn thành dùng với 'since' để chỉ hành động bắt đầu trong quá khứ và kéo dài đến hiện tại."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ready-for-work-q1",
+            "question": "Choose the correct option: I have worked ____ a content creator for 3 years.",
+            "options": [
+              "from",
+              "as",
+              "like",
+              "to"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dùng 'work as + [vị trí công việc]' để nói về nghề nghiệp.",
+            "category": "Collocation"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ready-for-work-1",
+            "promptVi": "Nói: Tôi đam mê làm việc trong phòng ban marketing.",
+            "targetPhrase": "I am passionate about working in the marketing department.",
+            "ipa": "/aɪ əm ˈpæʃənət əˈbaʊt ˈwɜːkɪŋ ɪn ðə ˈmɑːkɪtɪŋ dɪˈpɑːtmənt/",
+            "tip": "Nhấn trọng âm vào từ 'passionate' và 'marketing' để câu nói tự nhiên."
+          },
+          {
+            "id": "sp-ready-for-work-2",
+            "promptVi": "Nói: Bạn có thể giúp tôi hoàn thành nhiệm vụ đó vào cuối ngày không?",
+            "targetPhrase": "Could you help me do that task by the end of the day?",
+            "ipa": "/kʊd juː help miː duː ðæt tɑːsk baɪ ði end əv ðə deɪ/",
+            "tip": "Lên giọng ở cuối câu hỏi lịch sự với từ 'Could'."
+          }
+        ]
+      }
+    ]
+  }
+}

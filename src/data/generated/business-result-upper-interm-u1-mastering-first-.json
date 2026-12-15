@@ -1,0 +1,374 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Upper Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:26:39.669Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-impression",
+      "word": "impression",
+      "ipa": "/ɪmˈpreʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ấn tượng",
+      "definitionEn": "an idea, feeling, or opinion that something or someone gives you",
+      "example": "What kind of impression would your company like to create?",
+      "exampleVi": "Công ty của bạn muốn tạo loại ấn tượng nào?",
+      "usageTip": "Thường đi với động từ 'create' hoặc 'make' (tạo ấn tượng).",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-portfolio",
+      "word": "portfolio",
+      "ipa": "/pɔːtˈfəʊliəʊ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hồ sơ năng lực, tập tài liệu các mẫu công việc",
+      "definitionEn": "a collection of works or documents that show a person's skills",
+      "example": "I wondered if you'd had time to look through the portfolio I sent.",
+      "exampleVi": "Tôi tự hỏi liệu bạn đã có thời gian xem qua hồ sơ năng lực mà tôi gửi chưa.",
+      "usageTip": "Dùng rất phổ biến trong thiết kế, kinh doanh và đầu tư.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-currently",
+      "word": "currently",
+      "ipa": "/ˈkʌrəntli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "hiện tại, đang",
+      "definitionEn": "at the present time",
+      "example": "We're currently updating our corporate image.",
+      "exampleVi": "Chúng tôi hiện đang cập nhật hình ảnh doanh nghiệp của mình.",
+      "usageTip": "Đừng nhầm lẫn 'currently' (hiện tại) với 'actually' (thực ra).",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-internship",
+      "word": "internship",
+      "ipa": "/ˈɪntɜːnʃɪp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thực tập",
+      "definitionEn": "a period of training spent working in a business to gain experience",
+      "example": "The internship is a well-known starting point for any new graduate.",
+      "exampleVi": "Chương trình thực tập là điểm xuất phát quen thuộc cho bất kỳ sinh viên tốt nghiệp mới nào.",
+      "usageTip": "Người tham gia thực tập gọi là 'intern'.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-career-ladde",
+      "word": "career ladder",
+      "ipa": "/kəˈrɪə ˈlædə(r)/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "nấc thang sự nghiệp",
+      "definitionEn": "a series of stages by which a person can progress in their career",
+      "example": "It's a good way to get a first step onto the career ladder.",
+      "exampleVi": "Đó là cách tốt để có bước đầu tiên trên nấc thang sự nghiệp.",
+      "usageTip": "Dùng để diễn tả sự thăng tiến trong công việc.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-upper-interm-u1-mastering-first-",
+    "slug": "business-result-upper-interm-u1-mastering-first-",
+    "title": "Mastering First Impressions and Meetings",
+    "subtitle": "Học cách tạo ấn tượng tốt, sắp xếp cuộc họp và nắm vững thì hiện tại trong công việc.",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "🤝",
+    "sourceInspiration": "Business Result Upper Intermediate Student s Book",
+    "description": "Khám phá nghệ thuật tạo ấn tượng đầu tiên chuyên nghiệp, cách gọi điện sắp xếp cuộc họp và sử dụng linh hoạt các thì trong tiếng Anh thương mại.",
+    "storySetting": "Bạn đang chuẩn bị gặp một đối tác quan trọng tại văn phòng ở Praha.",
+    "trophyName": "First Impression Pro",
+    "stages": [
+      {
+        "id": "business-result-upper-interm-u1-mastering-first--1",
+        "journeyId": "journey-business-result-upper-interm-u1-mastering-first-",
+        "order": 1,
+        "title": "Mastering First Impressions and Meetings Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Upper Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-impression",
+          "v-business-resul-3-reputation",
+          "v-business-resul-3-portfolio",
+          "v-business-resul-4-currently",
+          "v-business-resul-5-internship",
+          "v-business-resul-6-career-ladde"
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u1-mastering-first--2",
+        "journeyId": "journey-business-result-upper-interm-u1-mastering-first-",
+        "order": 2,
+        "title": "Mastering First Impressions and Meetings Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "What kind of impression would your company like to create on its website?",
+            "meaningVi": "Công ty của bạn muốn tạo loại ấn tượng nào trên trang web của mình?",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "create",
+            "options": [
+              "create",
+              "make",
+              "do",
+              "build"
+            ],
+            "hint": "Động từ đi kèm với 'impression' trong ngữ cảnh tạo dựng hình ảnh."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "I wondered if you'd had time to look through the portfolio I sent.",
+            "meaningVi": "Tôi tự hỏi liệu bạn đã có thời gian xem qua hồ sơ năng lực tôi gửi chưa.",
+            "speaker": "Client (US)",
+            "accent": "en-GB",
+            "blankWord": "portfolio",
+            "options": [
+              "portfolio",
+              "resume",
+              "catalogue",
+              "brochure"
+            ],
+            "hint": "Tập tài liệu giới thiệu các mẫu thiết kế hoặc công việc đã làm."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "We're currently updating our corporate image.",
+            "meaningVi": "Chúng tôi hiện đang cập nhật hình ảnh doanh nghiệp của mình.",
+            "speaker": "Colleague (UK)",
+            "accent": "en-GB",
+            "blankWord": "currently",
+            "options": [
+              "currently",
+              "actually",
+              "recently",
+              "lately"
+            ],
+            "hint": "Trạng từ chỉ hành động đang diễn ra ở thời điểm hiện tại."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u1-mastering-first--3",
+        "journeyId": "journey-business-result-upper-interm-u1-mastering-first-",
+        "order": 3,
+        "title": "Mastering First Impressions and Meetings Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Tôi đang gọi về email mà tôi đã gửi cho bạn...",
+            "targetSentence": "I am calling about the email I sent you",
+            "chunks": [
+              "I am",
+              "calling",
+              "about",
+              "the email",
+              "I sent you"
+            ],
+            "distractors": [
+              "I called"
+            ],
+            "grammarNote": "Dùng thì hiện tại tiếp diễn (am calling) cho mục đích cuộc gọi ngay tại thời điểm nói."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Chúng tôi hiện đang cập nhật hình ảnh doanh nghiệp của mình.",
+            "targetSentence": "We are currently updating our corporate image",
+            "chunks": [
+              "We are",
+              "currently",
+              "updating",
+              "our",
+              "corporate image"
+            ],
+            "distractors": [
+              "We update"
+            ],
+            "grammarNote": "Dùng hiện tại tiếp diễn với 'currently' để chỉ một dự án chưa hoàn thành ở hiện tại."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Tôi tự hỏi liệu bạn đã có thời gian xem qua hồ sơ chưa.",
+            "targetSentence": "I wondered if you had time to look through the portfolio",
+            "chunks": [
+              "I wondered",
+              "if you had time",
+              "to look through",
+              "the portfolio"
+            ],
+            "distractors": [
+              "I want to know"
+            ],
+            "grammarNote": "Cấu trúc lịch sự 'I wondered if...' thường dùng trong đàm phán và gọi điện công việc."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u1-mastering-first--4",
+        "journeyId": "journey-business-result-upper-interm-u1-mastering-first-",
+        "order": 4,
+        "title": "Mastering First Impressions and Meetings Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Choose the correct word: 'We are _______ updating our website, so please check back later.'",
+            "options": [
+              "actually",
+              "currently",
+              "presently",
+              "lately"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Currently' dùng để diễn tả việc đang diễn ra ở thời điểm nói (khác với 'actually' dùng để đính chính thông tin).",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "Which verb collocates best with 'reputation'?",
+            "options": [
+              "make",
+              "create",
+              "have",
+              "do"
+            ],
+            "correctIndex": 2,
+            "explanation": "Trong ngữ cảnh này, chúng ta dùng 'have a reputation' (có danh tiếng).",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Which tense is used for a permanent truth or fact?",
+            "options": [
+              "Present Simple",
+              "Present Continuous",
+              "Past Simple",
+              "Present Perfect"
+            ],
+            "correctIndex": 0,
+            "explanation": "Thì hiện tại đơn (Present Simple) được dùng cho các sự thật hiển nhiên hoặc chân lý.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "What does 'career ladder' mean in a professional context?",
+            "options": [
+              "A physical ladder in the office",
+              "A series of stages to progress in your career",
+              "A list of company contacts",
+              "An employment contract"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Career ladder' là hình ảnh ẩn dụ chỉ các nấc thang thăng tiến trong sự nghiệp.",
+            "category": "Idiom"
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u1-mastering-first--5",
+        "journeyId": "journey-business-result-upper-interm-u1-mastering-first-",
+        "order": 5,
+        "title": "Boss: Director Ivan",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu First Impression Pro!",
+        "bossName": "Director Ivan",
+        "bossRole": "Giám đốc cơ quan dịch thuật",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if your professional English is ready for a real business meeting!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "I suggest we meet to discuss things further.",
+            "meaningVi": "Tôi đề nghị chúng ta gặp nhau để thảo luận kỹ hơn.",
+            "speaker": "Director Ivan",
+            "accent": "en-GB",
+            "blankWord": "suggest",
+            "options": [
+              "suggest",
+              "want",
+              "hope",
+              "expect"
+            ],
+            "hint": "Động từ đưa ra gợi ý, đề xuất lịch sự trong công việc."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Tôi đề nghị chúng ta gặp nhau vào thứ Ba ngày 13 lúc 11 giờ.",
+            "targetSentence": "I suggest we meet on Tuesday the thirteenth at eleven o'clock",
+            "chunks": [
+              "I suggest",
+              "we meet",
+              "on Tuesday",
+              "the thirteenth",
+              "at eleven o'clock"
+            ],
+            "grammarNote": "Cấu trúc đưa ra đề xuất lịch sự với 'I suggest we...' kết hợp thời gian cụ thể."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Which phrase is best used when making a follow-up call to someone about an email?",
+            "options": [
+              "I am calling about the email I sent you regarding...",
+              "Give me your money now.",
+              "Why did you ignore my message?",
+              "Hello, who are you?"
+            ],
+            "correctIndex": 0,
+            "explanation": "Đây là mẫu câu lịch sự chuẩn mực để mở đầu cuộc gọi theo dõi sau khi đã gửi email.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Giới thiệu bản thân và công ty của bạn.",
+            "targetPhrase": "My name is Ivan and I have my own translation agency.",
+            "ipa": "/maɪ neɪm ɪz ˈaɪvən ænd aɪ hæv maɪ əʊn trænzˈleɪʃn ˈeɪdʒənsi/",
+            "tip": "Nhấn mạnh vào tên của bạn và tên công ty với ngữ điệu tự tin, thân thiện."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Đề xuất một cuộc gặp mặt để bàn công việc.",
+            "targetPhrase": "I suggest we meet to discuss things further.",
+            "ipa": "/aɪ səˈdʒest wi miːt tuː dɪˈskʌs θɪŋz ˈfɜːðə(r)/",
+            "tip": "Đọc mượt mà, ngắt quãng nhẹ sau từ 'meet' và lên giọng nhẹ ở cuối câu."
+          }
+        ]
+      }
+    ]
+  }
+}

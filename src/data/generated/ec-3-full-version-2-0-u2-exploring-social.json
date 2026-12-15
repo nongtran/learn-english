@@ -1,0 +1,352 @@
+{
+  "meta": {
+    "sourceFile": "EC 3 full version 2.0",
+    "generatedAt": "2026-12-15T09:01:52.545Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ec-3-full-vers-1-connectivity",
+      "word": "connectivity",
+      "ipa": "/ˌkɑːnekˈtɪvəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khả năng kết nối",
+      "definitionEn": "The state of being connected or interconnected.",
+      "example": "Social media improves connectivity among friends.",
+      "exampleVi": "Mạng xã hội cải thiện khả năng kết nối giữa những người bạn.",
+      "usageTip": "Nhấn mạnh vào âm tiết thứ ba -tiv.",
+      "level": "B1",
+      "topic": "Social Media",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-2-creativity",
+      "word": "creativity",
+      "ipa": "/ˌkriːeɪˈtɪvəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự sáng tạo",
+      "definitionEn": "The use of imagination or original ideas to create something.",
+      "example": "Teens express their creativity through art posts.",
+      "exampleVi": "Thanh thiếu niên thể hiện sự sáng tạo qua các bài đăng nghệ thuật.",
+      "usageTip": "Thường đi kèm với các động từ như show hoặc express.",
+      "level": "B1",
+      "topic": "Social Media",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-3-self-express",
+      "word": "self-expression",
+      "ipa": "/ˌself ɪkˈspreʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự thể hiện bản thân",
+      "definitionEn": "The expression of one's own feelings, thoughts, or ideas.",
+      "example": "Writing poetry is a great form of self-expression.",
+      "exampleVi": "Viết thơ là một hình thức tuyệt vời để thể hiện bản thân.",
+      "usageTip": "Dùng để chỉ việc bộc lộ cá tính, phong cách riêng.",
+      "level": "B1",
+      "topic": "Social Media",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-4-awareness",
+      "word": "awareness",
+      "ipa": "/əˈwernəs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự nhận thức, hiểu biết",
+      "definitionEn": "Knowledge or perception of a situation or fact.",
+      "example": "The campaign raises awareness about climate change.",
+      "exampleVi": "Chiến dịch nâng cao nhận thức về biến đổi khí hậu.",
+      "usageTip": "Thường đi với cụm từ 'raise awareness about'.",
+      "level": "B1",
+      "topic": "Social Media",
+      "source": "EC 3 full version 2.0"
+    }
+  ],
+  "journey": {
+    "id": "journey-ec-3-full-version-2-0-u2-exploring-social",
+    "slug": "ec-3-full-version-2-0-u2-exploring-social",
+    "title": "Exploring Social Media Benefits",
+    "subtitle": "Làm chủ từ vựng về mạng xã hội và mệnh đề chỉ nguyên nhân",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "📱",
+    "sourceInspiration": "EC 3 full version 2.0",
+    "description": "Khám phá cách mạng xã hội tác động tích cực đến giới trẻ và luyện tập sử dụng các mệnh đề chỉ nguyên nhân.",
+    "storySetting": "Bạn đang thảo luận về vai trò của mạng xã hội trong đời sống giới trẻ cùng các bạn học sinh.",
+    "trophyName": "Social Media Pro",
+    "stages": [
+      {
+        "id": "ec-3-full-version-2-0-u2-exploring-social-1",
+        "journeyId": "journey-ec-3-full-version-2-0-u2-exploring-social",
+        "order": 1,
+        "title": "Exploring Social Media Benefits Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ EC 3 full version 2.0.",
+        "vocabIds": [
+          "v-ec-3-full-vers-1-connectivity",
+          "v-ec-3-full-vers-2-creativity",
+          "v-ec-3-full-vers-3-self-express",
+          "v-ec-3-full-vers-4-awareness",
+          "v-business-resul-5-collaborate",
+          "v-business-resul-3-feedback"
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u2-exploring-social-2",
+        "journeyId": "journey-ec-3-full-version-2-0-u2-exploring-social",
+        "order": 2,
+        "title": "Exploring Social Media Benefits Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ec-3-full-vers-1",
+            "sentence": "Social media helps improve connectivity as young people communicate regularly.",
+            "meaningVi": "Mạng xã hội giúp cải thiện khả năng kết nối khi thanh thiếu niên giao tiếp thường xuyên.",
+            "speaker": "Teacher (US)",
+            "accent": "en-US",
+            "blankWord": "connectivity",
+            "options": [
+              "connectivity",
+              "creativity",
+              "awareness",
+              "motivation"
+            ],
+            "hint": "Từ chỉ việc liên lạc và giữ mối liên kết với nhau."
+          },
+          {
+            "id": "l-ec-3-full-vers-2",
+            "sentence": "Teens often post photos or videos that show their creativity.",
+            "meaningVi": "Thanh thiếu niên thường đăng ảnh hoặc video thể hiện sự sáng tạo của họ.",
+            "speaker": "Student (US)",
+            "accent": "en-US",
+            "blankWord": "creativity",
+            "options": [
+              "connectivity",
+              "creativity",
+              "awareness",
+              "feedback"
+            ],
+            "hint": "Khả năng tạo ra những ý tưởng mới mẻ, độc đáo."
+          },
+          {
+            "id": "l-ec-3-full-vers-3",
+            "sentence": "Social media helps young people raise awareness about global issues.",
+            "meaningVi": "Mạng xã hội giúp thanh thiếu niên nâng cao nhận thức về các vấn đề toàn cầu.",
+            "speaker": "Expert (US)",
+            "accent": "en-US",
+            "blankWord": "awareness",
+            "options": [
+              "creativity",
+              "awareness",
+              "connectivity",
+              "collaboration"
+            ],
+            "hint": "Sự hiểu biết và quan tâm đến các vấn đề xã hội."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u2-exploring-social-3",
+        "journeyId": "journey-ec-3-full-version-2-0-u2-exploring-social",
+        "order": 3,
+        "title": "Exploring Social Media Benefits Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ec-3-full-vers-1",
+            "promptVi": "Học sinh sử dụng TikTok vì họ thấy nó mang tính giải trí.",
+            "targetSentence": "Young people use TikTok because they find it entertaining.",
+            "chunks": [
+              "Young people",
+              "use TikTok",
+              "because",
+              "they find it",
+              "entertaining."
+            ],
+            "grammarNote": "Dùng 'because' + mệnh đề để nêu nguyên nhân."
+          },
+          {
+            "id": "s-ec-3-full-vers-2",
+            "promptVi": "Vì cô ấy quan tâm đến thời trang, cô ấy đã tạo một blog phong cách.",
+            "targetSentence": "Due to her interest in fashion, she created a style blog.",
+            "chunks": [
+              "Due to",
+              "her interest",
+              "in fashion,",
+              "she created",
+              "a style blog."
+            ],
+            "grammarNote": "Dùng 'Due to' + danh từ/cụm danh từ để chỉ nguyên nhân."
+          },
+          {
+            "id": "s-ec-3-full-vers-3",
+            "promptVi": "Cô ấy đã tham gia một khóa học trực tuyến vì nó miễn phí.",
+            "targetSentence": "She joined an online course since it was free.",
+            "chunks": [
+              "She joined",
+              "an online course",
+              "since",
+              "it was",
+              "free."
+            ],
+            "grammarNote": "Dùng 'since' mang nghĩa 'vì' để nối mệnh đề nguyên nhân."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u2-exploring-social-4",
+        "journeyId": "journey-ec-3-full-version-2-0-u2-exploring-social",
+        "order": 4,
+        "title": "Exploring Social Media Benefits Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ec-3-full-vers-1",
+            "question": "Choose the correct conjunction of reason: '_____ her interest in fashion, she created a style blog.'",
+            "options": [
+              "Because",
+              "Due to",
+              "Since",
+              "As"
+            ],
+            "correctIndex": 1,
+            "explanation": "Theo sau 'Due to' là một cụm danh từ ('her interest in fashion'), không phải một mệnh đề đầy đủ.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ec-3-full-vers-2",
+            "question": "What is a major benefit of social media mentioned in the text?",
+            "options": [
+              "Connectivity",
+              "Isolation",
+              "Overuse",
+              "Distraction"
+            ],
+            "correctIndex": 0,
+            "explanation": "Bài đọc nhấn mạnh 'connectivity' (khả năng kết nối) là một trong những lợi ích lớn nhất.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-3",
+            "question": "Which word means 'information about reactions to a person's performance'?",
+            "options": [
+              "Feedback",
+              "Creativity",
+              "Awareness",
+              "Connectivity"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Feedback' có nghĩa là phản hồi từ người khác về công việc hay bài đăng của mình.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-4",
+            "question": "Choose the correct sentence using a clause of reason:",
+            "options": [
+              "Young people use TikTok because they find it entertaining.",
+              "Young people use TikTok due to they find it entertaining.",
+              "Young people use TikTok because of find it entertaining.",
+              "Young people use TikTok since find it entertaining."
+            ],
+            "correctIndex": 0,
+            "explanation": "'Because' đứng trước một mệnh đề có đầy đủ chủ ngữ và vị ngữ ('they find it entertaining').",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u2-exploring-social-5",
+        "journeyId": "journey-ec-3-full-version-2-0-u2-exploring-social",
+        "order": 5,
+        "title": "Boss: Cyber Guardian",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Social Media Pro!",
+        "bossName": "Cyber Guardian",
+        "bossRole": "Chúa tể Mạng xã hội",
+        "bossEmoji": "🛡️",
+        "bossTaunt": "Prove your mastery of social media English before you pass!",
+        "listeningItems": [
+          {
+            "id": "b-ec-3-full-vers-l1",
+            "sentence": "Many teens enjoy self-expression through posts, photos, and videos.",
+            "meaningVi": "Nhiều thiếu niên thích thể hiện bản thân qua các bài đăng, ảnh và video.",
+            "speaker": "Guardian (US)",
+            "accent": "en-US",
+            "blankWord": "self-expression",
+            "options": [
+              "self-expression",
+              "connectivity",
+              "awareness",
+              "creativity"
+            ],
+            "hint": "Cụm từ chỉ việc bộc lộ cá tính, suy nghĩ cá nhân."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ec-3-full-vers-s1",
+            "promptVi": "Bởi vì sự hỗ trợ từ bạn bè, anh ấy bắt đầu chia sẻ những vần thơ của mình.",
+            "targetSentence": "Because of peer support, he started sharing his poetry.",
+            "chunks": [
+              "Because of",
+              "peer support,",
+              "he started",
+              "sharing",
+              "his poetry."
+            ],
+            "grammarNote": "Sử dụng 'Because of' trước cụm danh từ chỉ nguyên nhân."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ec-3-full-vers-q1",
+            "question": "Which linking word can be used interchangeably with 'because' when followed by a full clause?",
+            "options": [
+              "Due to",
+              "Because of",
+              "Since",
+              "As a result of"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Since' và 'As' có thể đứng trước một mệnh đề đầy đủ để chỉ nguyên nhân giống như 'because'.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ec-3-full-vers-1",
+            "promptVi": "Nói câu: 'Social media helps us connect with friends.'",
+            "targetPhrase": "Social media helps us connect with friends.",
+            "ipa": "/ˈsoʊʃəl ˈmiːdiə helps ʌs kəˈnekt wɪð frendz/",
+            "tip": "Nhấn mạnh vào các từ khóa chính: social media, connect, friends."
+          },
+          {
+            "id": "sp-ec-3-full-vers-2",
+            "promptVi": "Nói câu: 'We should use social media with purpose.'",
+            "targetPhrase": "We should use social media with purpose.",
+            "ipa": "/wi ʃʊd juːz ˈsoʊʃəl ˈmiːdiə wɪð ˈpɜːrpəs/",
+            "tip": "Đọc lưu loát cụm 'with purpose' để thể hiện rõ ý nghĩa mục đích."
+          }
+        ]
+      }
+    ]
+  }
+}

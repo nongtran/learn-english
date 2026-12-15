@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Upper Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:28:17.693Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-information-",
+      "word": "information age",
+      "ipa": "/ˌɪnfəˈmeɪʃn eɪdʒ/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "thời đại thông tin",
+      "definitionEn": "a period in history where people have access to lots of information",
+      "example": "We are living in the information age where data is power.",
+      "exampleVi": "Chúng ta đang sống trong thời đại thông tin nơi dữ liệu là sức mạnh.",
+      "usageTip": "Dùng để chỉ giai đoạn hiện tại với sự bùng nổ của công nghệ và dữ liệu.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-data-driven",
+      "word": "data-driven",
+      "ipa": "/ˈdeɪtə ˈdrɪvn/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "dựa trên dữ liệu",
+      "definitionEn": "affected by the information and facts you have collected",
+      "example": "Our company makes data-driven decisions to minimize risks.",
+      "exampleVi": "Công ty chúng tôi đưa ra các quyết định dựa trên dữ liệu để giảm thiểu rủi ro.",
+      "usageTip": "Thường đứng trước danh từ hoặc làm tính từ sau động từ to be trong kinh doanh.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-the-bottom-l",
+      "word": "the bottom line",
+      "ipa": "/ðə ˈbɒtəm laɪn/",
+      "partOfSpeech": "idiom",
+      "meaningVi": "điểm mấu chốt, kết luận cuối cùng",
+      "definitionEn": "the most important fact or conclusion",
+      "example": "The bottom line is that we need to increase our online sales.",
+      "exampleVi": "Điểm mấu chốt là chúng ta cần tăng doanh số bán hàng trực tuyến.",
+      "usageTip": "Dùng khi tóm tắt vấn đề hoặc đưa ra kết luận quan trọng nhất trong cuộc họp.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-supposedly",
+      "word": "supposedly",
+      "ipa": "/səˈpəʊzɪdli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "được cho là, hình như",
+      "definitionEn": "used when a fact is not proven and to add doubt",
+      "example": "Supposedly, podcast advertising will be the new frontrunner.",
+      "exampleVi": "Được cho là quảng cáo podcast sẽ dẫn đầu xu hướng mới.",
+      "usageTip": "Dùng khi bạn muốn truyền đạt một thông tin chưa được kiểm chứng hoàn toàn.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-overriding-t",
+      "word": "overriding trend",
+      "ipa": "/ˌəʊvəˈraɪdɪŋ trend/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "xu hướng thống trị, xu hướng chủ đạo",
+      "definitionEn": "the most important or dominant trend in a situation",
+      "example": "The overriding trend is that user-generated media is growing rapidly.",
+      "exampleVi": "Xu hướng chủ đạo là truyền thông do người dùng tạo đang phát triển nhanh chóng.",
+      "usageTip": "Rất hữu ích khi báo cáo kết quả nghiên cứu thị trường hoặc khảo sát.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-substantial-",
+      "word": "substantial boost",
+      "ipa": "/səbˈstænʃl buːst/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "sự thúc đẩy đáng kể",
+      "definitionEn": "a large and noticeable increase in something",
+      "example": "The discount offer gave a substantial boost to our sales.",
+      "exampleVi": "Ưu đãi giảm giá đã tạo ra sự thúc đẩy đáng kể cho doanh số của chúng tôi.",
+      "usageTip": "Dùng khi miêu tả các biểu đồ tăng trưởng mạnh trong báo cáo tài chính.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-upper-interm-u12-data-and-busines",
+    "slug": "business-result-upper-interm-u12-data-and-busines",
+    "title": "Data and Business Communication",
+    "subtitle": "Nắm vững từ vựng về dữ liệu, xu hướng và giao tiếp doanh nghiệp cấp độ B2",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "📊",
+    "sourceInspiration": "Business Result Upper Intermediate Student s Book",
+    "description": "Khám phá cách phân tích dữ liệu, thảo luận xu hướng thị trường và báo cáo thông tin trong môi trường kinh doanh hiện đại.",
+    "storySetting": "Bạn đang tham gia buổi hội thảo chiến lược dữ liệu tại công ty bảo hiểm SurAuto.com.",
+    "trophyName": "Data Master B2",
+    "stages": [
+      {
+        "id": "business-result-upper-interm-u12-data-and-busines-1",
+        "journeyId": "journey-business-result-upper-interm-u12-data-and-busines",
+        "order": 1,
+        "title": "Data and Business Communication Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Upper Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-information-",
+          "v-business-resul-2-data-driven",
+          "v-business-resul-3-the-bottom-l",
+          "v-business-resul-4-supposedly",
+          "v-business-resul-5-overriding-t",
+          "v-business-resul-6-substantial-"
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u12-data-and-busines-2",
+        "journeyId": "journey-business-result-upper-interm-u12-data-and-busines",
+        "order": 2,
+        "title": "Data and Business Communication Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "We are currently living in the information age where data is easily accessible.",
+            "meaningVi": "Chúng ta hiện đang sống trong thời đại thông tin nơi dữ liệu có thể tiếp cận dễ dàng.",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "information age",
+            "options": [
+              "information age",
+              "digital age",
+              "data era",
+              "tech period"
+            ],
+            "hint": "Cụm từ chỉ thời kỳ lịch sử có quyền truy cập vào rất nhiều thông tin."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "How much of your decision-making is data-driven in this company?",
+            "meaningVi": "Bao nhiêu phần trăm việc ra quyết định của công ty bạn dựa trên dữ liệu?",
+            "speaker": "Consultant (US)",
+            "accent": "en-GB",
+            "blankWord": "data-driven",
+            "options": [
+              "data-driven",
+              "data-based",
+              "fact-driven",
+              "info-based"
+            ],
+            "hint": "Tính từ chỉ việc bị ảnh hưởng bởi thông tin và sự thật đã thu thập."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "The bottom line is that user-generated media will be our new platform.",
+            "meaningVi": "Điểm mấu chốt là truyền thông do người dùng tạo ra sẽ là nền tảng mới của chúng ta.",
+            "speaker": "Director (UK)",
+            "accent": "en-GB",
+            "blankWord": "bottom line",
+            "options": [
+              "bottom line",
+              "final word",
+              "core result",
+              "main point"
+            ],
+            "hint": "Cụm từ dùng để đưa ra kết luận hoặc thông tin quan trọng nhất."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u12-data-and-busines-3",
+        "journeyId": "journey-business-result-upper-interm-u12-data-and-busines",
+        "order": 3,
+        "title": "Data and Business Communication Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Điểm mấu chốt là chiến dịch quảng cáo đã thành công.",
+            "targetSentence": "The bottom line is that the advertising campaign succeeded",
+            "chunks": [
+              "The bottom line",
+              "is that",
+              "the advertising campaign",
+              "succeeded"
+            ],
+            "distractors": [
+              "was failed"
+            ],
+            "grammarNote": "Cấu trúc 'The bottom line is that + mệnh đề' dùng để tóm tắt vấn đề."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Được cho là quảng cáo podcast sẽ dẫn đầu xu hướng.",
+            "targetSentence": "Supposedly podcast advertising will be the frontrunner",
+            "chunks": [
+              "Supposedly",
+              "podcast advertising",
+              "will be",
+              "the frontrunner"
+            ],
+            "distractors": [
+              "Obviously"
+            ],
+            "grammarNote": "Dùng 'Supposedly' ở đầu câu khi một sự thật chưa được chứng minh."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Xu hướng chủ đạo cho thấy sự tăng trưởng mạnh mẽ.",
+            "targetSentence": "The overriding trend shows a significant growth",
+            "chunks": [
+              "The overriding trend",
+              "shows",
+              "a significant",
+              "growth"
+            ],
+            "distractors": [
+              "small drop"
+            ],
+            "grammarNote": "Cụm danh từ 'The overriding trend' làm chủ ngữ cho động từ 'shows'."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u12-data-and-busines-4",
+        "journeyId": "journey-business-result-upper-interm-u12-data-and-busines",
+        "order": 4,
+        "title": "Data and Business Communication Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Which phrase is best used when quoting information you heard from someone else without complete certainty?",
+            "options": [
+              "Apparently",
+              "Undoubtedly",
+              "Certainly",
+              "Obviously"
+            ],
+            "correctIndex": 0,
+            "explanation": "Dùng 'Apparently' để trích dẫn hoặc lặp lại thông tin nghe được từ người khác.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "What does the idiom 'the bottom line' mean in a business discussion?",
+            "options": [
+              "The financial loss",
+              "The most important fact or conclusion",
+              "The bottom row of a spreadsheet",
+              "The end of a meeting"
+            ],
+            "correctIndex": 1,
+            "explanation": "'The bottom line' dùng để chỉ điểm mấu chốt hoặc kết luận quan trọng nhất.",
+            "category": "Idiom"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Choose the correct collocation for making decisions based on facts and figures:",
+            "options": [
+              "data-driven",
+              "data-making",
+              "data-working",
+              "data-taking"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Data-driven' là tính từ chuẩn xác trong kinh doanh chỉ việc chịu ảnh hưởng bởi dữ liệu.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "When a fact is not proven and you want to add doubt, which adverb should you use?",
+            "options": [
+              "Factually",
+              "Supposedly",
+              "Directly",
+              "Actually"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Supposedly' được dùng khi một sự việc chưa được chứng minh và tạo thêm sự nghi ngờ.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u12-data-and-busines-5",
+        "journeyId": "journey-business-result-upper-interm-u12-data-and-busines",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Data Master B2!",
+        "bossName": "Director Vance",
+        "bossRole": "Trưởng phòng Phân tích Dữ liệu",
+        "bossEmoji": "👨‍💼",
+        "bossTaunt": "Prove your data mastery before you present to the board!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "Apparently a recent survey shows a huge increase in advertising investment.",
+            "meaningVi": "Rõ ràng là một khảo sát gần đây cho thấy sự gia tăng lớn trong đầu tư quảng cáo.",
+            "speaker": "Director Vance",
+            "accent": "en-GB",
+            "blankWord": "Apparently",
+            "options": [
+              "Apparently",
+              "Supposedly",
+              "Actually",
+              " Officially"
+            ],
+            "hint": "Trạng từ dùng để trích dẫn thông tin vừa nghe được từ một nghiên cứu."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Rõ ràng là doanh số công ty đang tăng trưởng mạnh.",
+            "targetSentence": "Apparently our company sales are growing rapidly",
+            "chunks": [
+              "Apparently",
+              "our company sales",
+              "are growing",
+              "rapidly"
+            ],
+            "grammarNote": "Sử dụng trạng từ 'Apparently' ở đầu câu để mở đầu báo cáo thông tin."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Which of the following describes a situation where consumer data is lost or stolen?",
+            "options": [
+              "data breach",
+              "data gathering",
+              "data policy",
+              "data traffic"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Data breach' là thuật ngữ chỉ sự cố rò rỉ hoặc mất cắp dữ liệu khách hàng.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Yêu cầu cung cấp thông tin chi tiết: 'Could you fill us in on the survey results?'",
+            "targetPhrase": "Could you fill us in on the survey results?",
+            "ipa": "/kʊd juː fɪl ʌs ɪn ɒn ðə ˈsɜːveɪ rɪˈzʌlts/",
+            "tip": "Nhấn mạnh vào từ 'fill in' và 'survey results' để thể hiện sự quan tâm chuyên nghiệp."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Tóm tắt kết quả: 'The bottom line is that blog advertising is effective.'",
+            "targetPhrase": "The bottom line is that blog advertising is effective",
+            "ipa": "/ðə ˈbɒtəm laɪn ɪz ðæt blɒɡ ˈædvətaɪzɪŋ ɪz ɪˈfektɪv/",
+            "tip": "Ngắt nghỉ nhẹ sau cụm 'The bottom line is that' để tạo điểm nhấn cho kết luận."
+          }
+        ]
+      }
+    ]
+  }
+}

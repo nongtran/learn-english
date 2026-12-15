@@ -1,0 +1,386 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Pre-Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:25:30.675Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-delay",
+      "word": "delay",
+      "ipa": "/dɪˈleɪ/",
+      "partOfSpeech": "noun/verb",
+      "meaningVi": "Sự chậm trễ, hoãn chuyến",
+      "definitionEn": "When a flight or event is later than planned.",
+      "example": "When your plane is late leaving, it is a delay.",
+      "exampleVi": "Khi máy bay của bạn rời đi muộn, đó là một sự chậm trễ.",
+      "usageTip": "Dùng 'delayed' làm tính từ (delayed flight) cho các chuyến bay bị hoãn.",
+      "level": "B1",
+      "topic": "Travel & Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-check-in",
+      "word": "check-in",
+      "ipa": "/ˈtʃek ɪn/",
+      "partOfSpeech": "noun/verb",
+      "meaningVi": "Làm thủ tục lên máy bay",
+      "definitionEn": "The act of reporting your arrival at an airport or hotel.",
+      "example": "You can use the self-service check-in machine.",
+      "exampleVi": "Bạn có thể sử dụng máy làm thủ tục tự động.",
+      "usageTip": "Có thể kết hợp thành danh từ ghép như 'check-in desk' hoặc 'online check-in'.",
+      "level": "B1",
+      "topic": "Travel & Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-hand-baggage",
+      "word": "hand baggage",
+      "ipa": "/hænd ˈbæɡɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Hành lý xách tay",
+      "definitionEn": "Bags that you put above or under your seat.",
+      "example": "Your hand baggage must fit in the overhead locker.",
+      "exampleVi": "Hành lý xách tay của bạn phải vừa trong ngăn chứa đồ phía trên.",
+      "usageTip": "Thường được gọi là 'carry-on baggage' trong tiếng Anh Mỹ.",
+      "level": "B1",
+      "topic": "Travel & Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-hold-luggage",
+      "word": "hold luggage",
+      "ipa": "/həʊld ˈlʌɡɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Hành lý ký gửi",
+      "definitionEn": "Suitcases that you put in the cargo hold of the plane.",
+      "example": "If your hand baggage is too heavy, check it in as hold luggage.",
+      "exampleVi": "Nếu hành lý xách tay quá nặng, hãy ký gửi nó.",
+      "usageTip": "Phân biệt rõ với 'hand baggage' (hành lý xách tay).",
+      "level": "B1",
+      "topic": "Travel & Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-connecting-f",
+      "word": "connecting flight",
+      "ipa": "/kəˈnektɪŋ flaɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Chuyến bay nối chuyến",
+      "definitionEn": "A flight where you change planes during a journey.",
+      "example": "Make sure you have enough time for your connecting flight.",
+      "exampleVi": "Hãy chắc chắn bạn có đủ thời gian cho chuyến bay nối chuyến.",
+      "usageTip": "Thuộc nhóm từ ghép danh từ + danh từ rất phổ biến.",
+      "level": "B1",
+      "topic": "Travel & Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-upgrade",
+      "word": "upgrade",
+      "ipa": "/ˈʌpɡreɪd/",
+      "partOfSpeech": "noun/verb",
+      "meaningVi": "Nâng hạng (ghế, dịch vụ)",
+      "definitionEn": "Change to a more expensive or better seat or service.",
+      "example": "He asked for an upgrade to First Class.",
+      "exampleVi": "Anh ấy đã yêu cầu nâng hạng lên khoang hạng nhất.",
+      "usageTip": "Có thể dùng như động từ 'upgrade' hoặc danh từ 'an upgrade'.",
+      "level": "B1",
+      "topic": "Travel & Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-pre-intermed-u7-travel-plans-dir",
+    "slug": "business-result-pre-intermed-u7-travel-plans-dir",
+    "title": "Travel Plans & Directions",
+    "subtitle": "Thành thạo từ vựng du lịch, thì tương lai và cách hỏi đường",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "✈️",
+    "sourceInspiration": "Business Result Pre-Intermediate Student s Book",
+    "description": "Nắm vững các thuật ngữ du lịch tại sân bay, cách dùng will, going to, hiện tại tiếp diễn cho tương lai, và kỹ năng hỏi đường.",
+    "storySetting": "Bạn đang chuẩn bị cho một chuyến công tác nước ngoài và cần xử lý các tình huống tại sân bay.",
+    "trophyName": "Travel Master",
+    "stages": [
+      {
+        "id": "business-result-pre-intermed-u7-travel-plans-dir-1",
+        "journeyId": "journey-business-result-pre-intermed-u7-travel-plans-dir",
+        "order": 1,
+        "title": "Travel Plans & Directions Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Pre-Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-delay",
+          "v-business-resul-2-check-in",
+          "v-business-resul-3-hand-baggage",
+          "v-business-resul-4-hold-luggage",
+          "v-business-resul-5-connecting-f",
+          "v-business-resul-6-upgrade"
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u7-travel-plans-dir-2",
+        "journeyId": "journey-business-result-pre-intermed-u7-travel-plans-dir",
+        "order": 2,
+        "title": "Travel Plans & Directions Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "When your plane is late leaving, there is a delay.",
+            "meaningVi": "Khi máy bay của bạn khởi hành trễ, sẽ có sự chậm trễ.",
+            "speaker": "Airport Staff (UK)",
+            "accent": "en-GB",
+            "blankWord": "delay",
+            "options": [
+              "delay",
+              "ticket",
+              "baggage",
+              "flight"
+            ],
+            "hint": "Chỉ tình trạng chuyến bay bị muộn."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "Please put your hand baggage in the overhead compartment.",
+            "meaningVi": "Vui lòng đặt hành lý xách tay của bạn vào ngăn đựng đồ phía trên.",
+            "speaker": "Flight Attendant (UK)",
+            "accent": "en-GB",
+            "blankWord": "hand baggage",
+            "options": [
+              "hold luggage",
+              "hand baggage",
+              "excess baggage",
+              "heavy bag"
+            ],
+            "hint": "Loại hành lý mang trực tiếp lên khoang hành khách."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "Can you tell me how to get to the station, please?",
+            "meaningVi": "Bạn có thể chỉ cho tôi đường đến nhà ga được không?",
+            "speaker": "Traveller (US)",
+            "accent": "en-GB",
+            "blankWord": "station",
+            "options": [
+              "station",
+              "hotel",
+              "airport",
+              "office"
+            ],
+            "hint": "Địa điểm giao thông công cộng."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u7-travel-plans-dir-3",
+        "journeyId": "journey-business-result-pre-intermed-u7-travel-plans-dir",
+        "order": 3,
+        "title": "Travel Plans & Directions Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Tôi sắp rời công ty sớm.",
+            "targetSentence": "I am going to leave the company soon.",
+            "chunks": [
+              "I am",
+              "going to",
+              "leave",
+              "the company",
+              "soon."
+            ],
+            "distractors": [
+              "will leave"
+            ],
+            "grammarNote": "Dùng 'be going to' để diễn tả một dự định hoặc kế hoạch đã được quyết định từ trước."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Tôi sẽ gọi lại cho bạn vào thứ Sáu.",
+            "targetSentence": "I will call you again on Friday.",
+            "chunks": [
+              "I will",
+              "call you",
+              "again",
+              "on Friday."
+            ],
+            "distractors": [
+              "am going to call"
+            ],
+            "grammarNote": "Dùng 'will' để đưa ra quyết định bộc phát ngay tại thời điểm nói."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Tôi đang đến Montreal dự hội nghị vào tuần tới.",
+            "targetSentence": "I am coming to Montreal for a conference next week.",
+            "chunks": [
+              "I am coming",
+              "to Montreal",
+              "for a conference",
+              "next week."
+            ],
+            "distractors": [
+              "come"
+            ],
+            "grammarNote": "Dùng thì hiện tại tiếp diễn (am coming) cho lịch trình cá nhân đã được sắp xếp thời gian cụ thể."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u7-travel-plans-dir-4",
+        "journeyId": "journey-business-result-pre-intermed-u7-travel-plans-dir",
+        "order": 4,
+        "title": "Travel Plans & Directions Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Which tense is used for an arrangement with a fixed time and place?",
+            "options": [
+              "Present continuous",
+              "Past simple",
+              "Zero conditional",
+              "Present simple"
+            ],
+            "correctIndex": 0,
+            "explanation": "Thì hiện tại tiếp diễn (Present continuous) thường được dùng để chỉ các sự việc đã có lịch trình và thỏa thuận thời gian cụ thể.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "Choose the correct compound word: A flight that has been delayed.",
+            "options": [
+              "cancelled flight",
+              "delayed flight",
+              "airport flight",
+              "extra flight"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cụm từ ghép 'delayed flight' (chuyến bay bị hoãn) kết hợp tính từ và danh từ một cách tự nhiên.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "What do you call the baggage you take with you inside the plane cabin?",
+            "options": [
+              "hold luggage",
+              "heavy bag",
+              "hand baggage",
+              "excess baggage"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Hand baggage' (hành lý xách tay) là túi xách mang trực tiếp lên khoang hành khách.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "When do we use 'will' for future actions?",
+            "options": [
+              "For past habits",
+              "For a decision made at the moment of speaking",
+              "For fixed appointments next month",
+              "For old plans"
+            ],
+            "correctIndex": 1,
+            "explanation": "Will được dùng khi đưa ra quyết định đột xuất ngay lúc đang nói.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u7-travel-plans-dir-5",
+        "journeyId": "journey-business-result-pre-intermed-u7-travel-plans-dir",
+        "order": 5,
+        "title": "Boss: Director Stein",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Travel Master!",
+        "bossName": "Director Stein",
+        "bossRole": "Trưởng phòng điều hành",
+        "bossEmoji": "👨‍💼",
+        "bossTaunt": "Let's see if your travel English is ready for international business!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "Unfortunately, I am only free to see her for part of the day.",
+            "meaningVi": "Đáng tiếc là tôi chỉ rảnh để gặp cô ấy trong một phần của ngày.",
+            "speaker": "Meghan (Manager)",
+            "accent": "en-GB",
+            "blankWord": "Unfortunately",
+            "options": [
+              "Unfortunately",
+              "Certainly",
+              "Gladly",
+              "Naturally"
+            ],
+            "hint": "Trạng từ biểu thị sự tiếc nuối."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Bạn có rảnh vào tối hôm đó không?",
+            "targetSentence": "Are you free that evening?",
+            "chunks": [
+              "Are you",
+              "free",
+              "that",
+              "evening?"
+            ],
+            "grammarNote": "Mẫu câu chuẩn xác để hỏi lịch rảnh rỗi của ai đó vào buổi tối cụ thể."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Which phrase is used to accept a meeting invitation?",
+            "options": [
+              "I'm afraid I've got something on.",
+              "That suits me.",
+              "Can we find a different day?",
+              "Sorry, I'm busy."
+            ],
+            "correctIndex": 1,
+            "explanation": "'That suits me' là cách đồng ý lịch hẹn một cách lịch sự và tự nhiên.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Yêu cầu chỉ đường: Bạn có thể chỉ giúp tôi đường ra ga được không?",
+            "targetPhrase": "Can you tell me the way to the station, please?",
+            "ipa": "/kæn juː tel miː ðə weɪ tuː ðə ˈsteɪʃn pliːz/",
+            "tip": "Nhấn giọng vào từ 'station' và lên giọng nhẹ ở cuối câu hỏi."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Đề xuất thời gian: Thế còn bữa trưa thứ Ba thì sao?",
+            "targetPhrase": "What about lunch on Tuesday?",
+            "ipa": "/wɒt əˈbaʊt lʌntʃ ɒn ˈtjuːzdeɪ/",
+            "tip": "Đọc nối âm 'What about' thành /wɒtəˈbaʊt/ để nghe tự nhiên hơn."
+          }
+        ]
+      }
+    ]
+  }
+}

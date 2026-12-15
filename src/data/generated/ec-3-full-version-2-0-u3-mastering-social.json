@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "sourceFile": "EC 3 full version 2.0",
+    "generatedAt": "2026-12-15T09:02:02.262Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ec-3-full-vers-1-in-my-opinio",
+      "word": "In my opinion",
+      "ipa": "/ɪn maɪ əˈpɪnjən/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "Theo quan điểm của tôi",
+      "definitionEn": "Used to state what you personally think or believe about something.",
+      "example": "In my opinion, social media has both positive and negative effects.",
+      "exampleVi": "Theo quan điểm của tôi, mạng xã hội có cả tác động tích cực lẫn tiêu cực.",
+      "usageTip": "Dùng ở đầu câu khi bạn muốn nêu rõ ý kiến cá nhân trong tranh luận.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-2-would-you-mi",
+      "word": "Would you mind",
+      "ipa": "/wʊd ju maɪnd/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "Bạn có phiền không",
+      "definitionEn": "A polite formula used to ask someone to do something or ask for permission.",
+      "example": "Would you mind sharing your opinion on TikTok?",
+      "exampleVi": "Bạn có phiền chia sẻ ý kiến của mình về TikTok không?",
+      "usageTip": "Theo sau 'Would you mind' luôn là động từ thêm đuôi -ing (gerund).",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-3-from-my-poin",
+      "word": "From my point of view",
+      "ipa": "/frɒm maɪ pɔɪnt əv vjuː/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "Dưới góc nhìn của tôi",
+      "definitionEn": "Expressing how you personally see or evaluate a situation.",
+      "example": "From my point of view, it is a great tool for creativity.",
+      "exampleVi": "Dưới góc nhìn của tôi, đây là một công cụ tuyệt vời cho sự sáng tạo.",
+      "usageTip": "Cụm từ trang trọng giúp tăng tính thuyết phục khi tranh luận.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-4-cyberbullyin",
+      "word": "Cyberbullying",
+      "ipa": "/ˈsaɪbəˌbʊliɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Bắt nạt qua mạng",
+      "definitionEn": "The use of electronic communication to bully a person, typically by sending intimidating messages.",
+      "example": "Could you give me your thoughts on online cyberbullying?",
+      "exampleVi": "Bạn có thể cho tôi biết suy nghĩ của bạn về nạn bắt nạt qua mạng không?",
+      "usageTip": "Từ vựng quan trọng khi thảo luận về mặt trái của mạng xã hội.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-5-distracting",
+      "word": "Distracting",
+      "ipa": "/dɪˈstræktɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "Gây xao lãng, mất tập trung",
+      "definitionEn": "Preventing someone from giving their attention to something else.",
+      "example": "Don't you think social media can be distracting sometimes?",
+      "exampleVi": "Bạn có nghĩ rằng mạng xã hội đôi khi có thể gây xao lãng không?",
+      "usageTip": "Dùng để mô tả các yếu tố làm giảm năng suất học tập hoặc làm việc.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "EC 3 full version 2.0"
+    }
+  ],
+  "journey": {
+    "id": "journey-ec-3-full-version-2-0-u3-mastering-social",
+    "slug": "ec-3-full-version-2-0-u3-mastering-social",
+    "title": "Mastering Social Media Discussions",
+    "subtitle": "Học cách đưa ra ý kiến, hỏi và yêu cầu lịch sự về mạng xã hội",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "💬",
+    "sourceInspiration": "EC 3 full version 2.0",
+    "description": "Nâng cao kỹ năng thảo luận bằng tiếng Anh qua các chủ đề xoay quanh mạng xã hội và cách đưa ra lời đề nghị lịch sự.",
+    "storySetting": "Bạn đang tham gia một buổi thảo luận nhóm sôi nổi về tác động của mạng xã hội tại lớp học.",
+    "trophyName": "Discussion Master",
+    "stages": [
+      {
+        "id": "ec-3-full-version-2-0-u3-mastering-social-1",
+        "journeyId": "journey-ec-3-full-version-2-0-u3-mastering-social",
+        "order": 1,
+        "title": "Mastering Social Media Discussions Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ EC 3 full version 2.0.",
+        "vocabIds": [
+          "v-ec-3-full-vers-1-in-my-opinio",
+          "v-ec-3-full-vers-2-would-you-mi",
+          "v-ec-3-full-vers-3-from-my-poin",
+          "v-ec-3-full-vers-4-cyberbullyin",
+          "v-ec-3-full-vers-5-distracting"
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u3-mastering-social-2",
+        "journeyId": "journey-ec-3-full-version-2-0-u3-mastering-social",
+        "order": 2,
+        "title": "Mastering Social Media Discussions Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ec-3-full-vers-1",
+            "sentence": "In my opinion, social media has both positive and negative effects.",
+            "meaningVi": "Theo quan điểm của tôi, mạng xã hội có cả tác động tích cực và tiêu cực.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "In my opinion",
+            "options": [
+              "In my opinion",
+              "By the way",
+              "Good point",
+              "Same here"
+            ],
+            "hint": "Cụm từ dùng để nêu quan điểm cá nhân ở đầu câu."
+          },
+          {
+            "id": "l-ec-3-full-vers-2",
+            "sentence": "Would you mind if I shared my opinion?",
+            "meaningVi": "Bạn có phiền nếu tôi chia sẻ ý kiến của mình không?",
+            "speaker": "Manager (UK)",
+            "accent": "en-US",
+            "blankWord": "Would you mind",
+            "options": [
+              "Would you mind",
+              "Could you give",
+              "What do you",
+              "Do you agree"
+            ],
+            "hint": "Cấu trúc xin phép lịch sự bắt đầu bằng chữ W."
+          },
+          {
+            "id": "l-ec-3-full-vers-3",
+            "sentence": "Don't you think social media can be distracting sometimes?",
+            "meaningVi": "Bạn có nghĩ rằng mạng xã hội đôi khi có thể gây xao lãng không?",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "distracting",
+            "options": [
+              "distracting",
+              "educational",
+              "entertaining",
+              "supportive"
+            ],
+            "hint": "Tính từ chỉ việc làm bạn mất tập trung."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u3-mastering-social-3",
+        "journeyId": "journey-ec-3-full-version-2-0-u3-mastering-social",
+        "order": 3,
+        "title": "Mastering Social Media Discussions Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ec-3-full-vers-1",
+            "promptVi": "Theo quan điểm của tôi, nó thực sự phụ thuộc vào cách họ sử dụng nó.",
+            "targetSentence": "In my opinion, it really depends on how they use it.",
+            "chunks": [
+              "In my opinion,",
+              "it really",
+              "depends on",
+              "how they use it."
+            ],
+            "distractors": [
+              "depends of"
+            ],
+            "grammarNote": "Dùng 'depends on' để diễn tả sự phụ thuộc vào một yếu tố nào đó."
+          },
+          {
+            "id": "s-ec-3-full-vers-2",
+            "promptVi": "Bạn có phiền chia sẻ suy nghĩ của mình về vấn đề này không?",
+            "targetSentence": "Would you mind sharing your thoughts on this?",
+            "chunks": [
+              "Would you mind",
+              "sharing your",
+              "thoughts on",
+              "this?"
+            ],
+            "distractors": [
+              "Would you mind share"
+            ],
+            "grammarNote": "Cấu trúc 'Would you mind + V-ing' dùng để đưa ra lời đề nghị lịch sự."
+          },
+          {
+            "id": "s-ec-3-full-vers-3",
+            "promptVi": "Dưới góc nhìn của tôi, đó là một công cụ tuyệt vời.",
+            "targetSentence": "From my point of view, it is a great tool.",
+            "chunks": [
+              "From my point of view,",
+              "it is",
+              "a great",
+              "tool."
+            ],
+            "distractors": [
+              "In my point of view"
+            ],
+            "grammarNote": "Cụm từ 'From my point of view' giúp thể hiện quan điểm cá nhân một cách trang trọng."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u3-mastering-social-4",
+        "journeyId": "journey-ec-3-full-version-2-0-u3-mastering-social",
+        "order": 4,
+        "title": "Mastering Social Media Discussions Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ec-3-full-vers-1",
+            "question": "Which phrase is used to politely ask for someone's opinion?",
+            "options": [
+              "What do you think about...?",
+              "Shut up and listen.",
+              "Tell me the answer.",
+              "I don't care."
+            ],
+            "correctIndex": 0,
+            "explanation": "'What do you think about...?' là câu hỏi thông dụng và lịch sự để khơi gợi ý kiến.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-2",
+            "question": "Choose the correct grammar form after 'Would you mind...':",
+            "options": [
+              "share",
+              "to share",
+              "sharing",
+              "shared"
+            ],
+            "correctIndex": 2,
+            "explanation": "Sau cụm từ 'Would you mind' luôn phải dùng động từ thêm đuôi -ing (gerund).",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ec-3-full-vers-3",
+            "question": "What does the word 'distracting' mean in conversations?",
+            "options": [
+              "Giúp tập trung hơn",
+              "Gây xao lãng, mất tập trung",
+              "Mang tính giáo dục cao",
+              "Thư giãn tuyệt đối"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Distracting' có nghĩa là làm xao lãng, khiến người khác mất tập trung khỏi việc chính.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-4",
+            "question": "Which of the following expresses complete agreement?",
+            "options": [
+              "I'm afraid I disagree.",
+              "I totally agree with you.",
+              "That sounds terrible.",
+              "I don't think so."
+            ],
+            "correctIndex": 1,
+            "explanation": "'I totally agree with you' là cách diễn đạt sự đồng tình hoàn toàn với ý kiến của người khác.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u3-mastering-social-5",
+        "journeyId": "journey-ec-3-full-version-2-0-u3-mastering-social",
+        "order": 5,
+        "title": "Boss: Director Liam",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Discussion Master!",
+        "bossName": "Director Liam",
+        "bossRole": "Trưởng phòng Thảo luận",
+        "bossEmoji": "👨‍💼",
+        "bossTaunt": "Let us see if you can handle a professional discussion without losing focus!",
+        "listeningItems": [
+          {
+            "id": "b-ec-3-full-vers-l1",
+            "sentence": "Could you give me your thoughts on how it affects sleep though?",
+            "meaningVi": "Tuy nhiên, bạn có thể cho tôi biết suy nghĩ của bạn về việc nó ảnh hưởng thế nào đến giấc ngủ không?",
+            "speaker": "Director Liam",
+            "accent": "en-US",
+            "blankWord": "affects",
+            "options": [
+              "affects",
+              "effects",
+              "results",
+              "impacts"
+            ],
+            "hint": "Động từ chỉ sự tác động, ảnh hưởng."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ec-3-full-vers-s1",
+            "promptVi": "Tôi hoàn toàn đồng ý với quan điểm đó.",
+            "targetSentence": "I totally agree with that opinion.",
+            "chunks": [
+              "I totally",
+              "agree with",
+              "that",
+              "opinion."
+            ],
+            "grammarNote": "Sử dụng trạng từ 'totally' để nhấn mạnh mức độ hoàn toàn đồng tình."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ec-3-full-vers-q1",
+            "question": "Which phrase is NOT used for making a polite request?",
+            "options": [
+              "Would you mind if I said something?",
+              "Do you mind if I share my opinion?",
+              "Give me your opinion right now!",
+              "May I add something here?"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Give me your opinion right now!' mang tính ra lệnh và thiếu lịch sự trong giao tiếp chuyên nghiệp.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ec-3-full-vers-1",
+            "promptVi": "Nói: 'Bạn có phiền chia sẻ ý kiến không?'",
+            "targetPhrase": "Would you mind sharing your opinion?",
+            "ipa": "/wʊd ju maɪnd ˈʃeərɪŋ jʊər əˈpɪnjən/",
+            "tip": "Hãy ngắt nhịp nhẹ sau chữ 'mind' và lên giọng ở cuối câu hỏi."
+          },
+          {
+            "id": "sp-ec-3-full-vers-2",
+            "promptVi": "Nói: 'Theo quan điểm của tôi, nó rất hữu ích.'",
+            "targetPhrase": "From my point of view, it is very helpful.",
+            "ipa": "/frɒm maɪ pɔɪnt əv vjuː, ɪt ɪz ˈvɛri ˈhɛlpfʊl/",
+            "tip": "Nhấn mạnh vào các từ khóa 'point', 'view' và 'helpful' để thể hiện sự tự tin."
+          }
+        ]
+      }
+    ]
+  }
+}

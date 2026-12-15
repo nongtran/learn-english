@@ -1,0 +1,377 @@
+{
+  "meta": {
+    "sourceFile": "COM2 COURSEBOOK (2024)",
+    "generatedAt": "2026-12-15T09:01:22.468Z"
+  },
+  "vocab": [
+    {
+      "id": "v-com2-courseboo-1-schedule",
+      "word": "schedule",
+      "ipa": "/ˈʃedjuːl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lịch trình, thời gian biểu",
+      "definitionEn": "A plan for carrying out a process or procedure",
+      "example": "Can you help me to plan the schedule for Natalie's weekend?",
+      "exampleVi": "Bạn có thể giúp tôi lên lịch trình cho cuối tuần của Natalie không?",
+      "usageTip": "Phát âm là /ˈskedʒuːl/ theo giọng Mỹ hoặc /ˈʃedjuːl/ theo giọng Anh.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-2-reservation",
+      "word": "reservation",
+      "ipa": "/ˌrezəˈveɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự đặt chỗ trước (khách sạn, nhà hàng)",
+      "definitionEn": "An arrangement to have something kept for you",
+      "example": "Can you make a hotel reservation for her?",
+      "exampleVi": "Bạn có thể đặt phòng khách sạn cho cô ấy được không?",
+      "usageTip": "Thường đi với động từ 'make' hoặc 'book'.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-3-presentation",
+      "word": "presentation",
+      "ipa": "/ˌpreznˈteɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bài thuyết trình",
+      "definitionEn": "A talk giving information about something",
+      "example": "I'd like to give a one-hour presentation on Saturday morning.",
+      "exampleVi": "Tôi muốn thuyết trình một tiếng vào sáng thứ Bảy.",
+      "usageTip": "Đi với động từ 'give' (give a presentation).",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-4-sightseeing",
+      "word": "sightseeing",
+      "ipa": "/ˈsaɪtsiːɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự ngắm cảnh, tham quan",
+      "definitionEn": "The activity of visiting places of interest in a particular location",
+      "example": "She'd also like to go sightseeing.",
+      "exampleVi": "Cô ấy cũng muốn đi tham quan ngắm cảnh.",
+      "usageTip": "Thường đi với động từ 'go' (go sightseeing).",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-5-suggest",
+      "word": "suggest",
+      "ipa": "/səˈdʒest/",
+      "partOfSpeech": "verb",
+      "meaningVi": "gợi ý, đề xuất",
+      "definitionEn": "To put forward an idea or plan for consideration",
+      "example": "I'd be really grateful if you could suggest some places to visit.",
+      "exampleVi": "Tôi sẽ rất biết ơn nếu bạn có thể gợi ý vài nơi để tham quan.",
+      "usageTip": "Theo sau 'suggest' có thể là danh từ hoặc động từ thêm -ing.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-6-arrange",
+      "word": "arrange",
+      "ipa": "/əˈreɪndʒ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "sắp xếp, chuẩn bị",
+      "definitionEn": "To organize or make plans for a future event",
+      "example": "Could you arrange that for me?",
+      "exampleVi": "Bạn có thể sắp xếp việc đó cho tôi được không?",
+      "usageTip": "Dùng khi bạn muốn ai đó lo liệu một việc cụ thể.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-com2-coursebook-2024-u10-making-plans-tel",
+    "slug": "com2-coursebook-2024-u10-making-plans-tel",
+    "title": "Making Plans & Telling Time",
+    "subtitle": "Học cách lập kế hoạch, nói giờ và đưa ra ý kiến bằng tiếng Anh",
+    "levelRange": "A2",
+    "primaryLevel": "A2",
+    "theme": "emerald",
+    "emoji": "✈️",
+    "sourceInspiration": "COM2 COURSEBOOK (2024)",
+    "description": "Thành thạo cách lên lịch trình chuyến đi, diễn đạt thời gian chuẩn xác và bày tỏ quan điểm cá nhân trong môi trường công việc.",
+    "storySetting": "Bạn đang chuẩn bị đón tiếp một đối tác quốc tế sang thăm công ty và cần lên lịch trình chi tiết.",
+    "trophyName": "Master Planner",
+    "stages": [
+      {
+        "id": "com2-coursebook-2024-u10-making-plans-tel-1",
+        "journeyId": "journey-com2-coursebook-2024-u10-making-plans-tel",
+        "order": 1,
+        "title": "Making Plans & Telling Time Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ COM2 COURSEBOOK (2024).",
+        "vocabIds": [
+          "v-com2-courseboo-1-schedule",
+          "v-com2-courseboo-2-reservation",
+          "v-com2-courseboo-3-presentation",
+          "v-com2-courseboo-4-sightseeing",
+          "v-com2-courseboo-5-suggest",
+          "v-com2-courseboo-6-arrange"
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u10-making-plans-tel-2",
+        "journeyId": "journey-com2-coursebook-2024-u10-making-plans-tel",
+        "order": 2,
+        "title": "Making Plans & Telling Time Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-com2-courseboo-1",
+            "sentence": "Could you also book a hotel for me for three nights, please?",
+            "meaningVi": "Bạn có thể đặt giúp tôi một khách sạn trong ba đêm được không?",
+            "speaker": "Visitor (UK)",
+            "accent": "en-GB",
+            "blankWord": "hotel",
+            "options": [
+              "hotel",
+              "flight",
+              "restaurant",
+              "schedule"
+            ],
+            "hint": "Nơi để lưu trú khi đi du lịch hoặc công tác."
+          },
+          {
+            "id": "l-com2-courseboo-2",
+            "sentence": "I hope you can meet me at the airport.",
+            "meaningVi": "Tôi hy vọng bạn có thể đón tôi ở sân bay.",
+            "speaker": "Business Partner",
+            "accent": "en-GB",
+            "blankWord": "airport",
+            "options": [
+              "airport",
+              "station",
+              "hotel",
+              "restaurant"
+            ],
+            "hint": "Nơi máy bay cất cánh và hạ cánh."
+          },
+          {
+            "id": "l-com2-courseboo-3",
+            "sentence": "I think we should go out for dinner on Saturday.",
+            "meaningVi": "Tôi nghĩ chúng ta nên ra ngoài ăn tối vào thứ Bảy.",
+            "speaker": "Colleague",
+            "accent": "en-GB",
+            "blankWord": "dinner",
+            "options": [
+              "dinner",
+              "breakfast",
+              "lunch",
+              "coffee"
+            ],
+            "hint": "Bữa ăn chính vào buổi tối."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u10-making-plans-tel-3",
+        "journeyId": "journey-com2-coursebook-2024-u10-making-plans-tel",
+        "order": 3,
+        "title": "Making Plans & Telling Time Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-com2-courseboo-1",
+            "promptVi": "Tôi nghĩ chúng ta nên đi ra ngoài ăn tối vào thứ Bảy.",
+            "targetSentence": "I think we should go out for dinner on Saturday.",
+            "chunks": [
+              "I think",
+              "we should",
+              "go out",
+              "for dinner",
+              "on Saturday."
+            ],
+            "grammarNote": "Cấu trúc 'I think + mệnh đề' dùng để đưa ra ý kiến cá nhân."
+          },
+          {
+            "id": "s-com2-courseboo-2",
+            "promptVi": "Bạn có thể gợi ý vài địa điểm để tham quan được không?",
+            "targetSentence": "Could you suggest some places to visit?",
+            "chunks": [
+              "Could you",
+              "suggest",
+              "some places",
+              "to visit?"
+            ],
+            "grammarNote": "Dùng 'Could you...' để đưa ra lời đề nghị lịch sự."
+          },
+          {
+            "id": "s-com2-courseboo-3",
+            "promptVi": "Tôi không nghĩ cô ấy sẽ thích phòng trưng bày nghệ thuật.",
+            "targetSentence": "I don’t think she will like the art gallery.",
+            "chunks": [
+              "I don’t think",
+              "she will like",
+              "the art",
+              "gallery."
+            ],
+            "grammarNote": "Khi phủ định với động từ nghĩ, ta thường phủ định ở mệnh đề đầu (I don't think...)."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u10-making-plans-tel-4",
+        "journeyId": "journey-com2-coursebook-2024-u10-making-plans-tel",
+        "order": 4,
+        "title": "Making Plans & Telling Time Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-com2-courseboo-1",
+            "question": "Chọn giới từ đúng điền vào câu: 'What do you do ............... Friday evenings?'",
+            "options": [
+              "in",
+              "on",
+              "at",
+              "to"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dùng giới từ 'on' trước các thứ trong tuần (Friday evenings).",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-com2-courseboo-2",
+            "question": "Cụm từ nào đi với danh từ 'a presentation'?",
+            "options": [
+              "make a presentation",
+              "do a presentation",
+              "give a presentation",
+              "take a presentation"
+            ],
+            "correctIndex": 2,
+            "explanation": "Collocation chuẩn trong tiếng Anh là 'give a presentation'.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-com2-courseboo-3",
+            "question": "Cách đọc giờ nào sau đây là KHÔNG đúng cho 18.45?",
+            "options": [
+              "six forty-five",
+              "quarter to seven in the evening",
+              "quarter to seven p.m.",
+              "eighteen forty-five"
+            ],
+            "correctIndex": 2,
+            "explanation": "Không dùng 'p.m.' đi kèm với các cụm chỉ giờ như 'quarter to seven' hay 'half past eight'.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-com2-courseboo-4",
+            "question": "Chọn câu đồng tình với ý kiến: 'I think we should go out for dinner.'",
+            "options": [
+              "I'm not sure that's a good idea.",
+              "Yes, that's a good idea.",
+              "I don't agree.",
+              "I disagree."
+            ],
+            "correctIndex": 1,
+            "explanation": "'Yes, that's a good idea' là cách thể hiện sự đồng tình lịch sự.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u10-making-plans-tel-5",
+        "journeyId": "journey-com2-coursebook-2024-u10-making-plans-tel",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Master Planner!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc điều hành",
+        "bossEmoji": "👨‍💼",
+        "bossTaunt": "Let's see if your schedule and English skills are ready for prime time!",
+        "listeningItems": [
+          {
+            "id": "b-com2-courseboo-l1",
+            "sentence": "We don’t need to book her flights, but someone should meet her at the airport.",
+            "meaningVi": "Chúng ta không cần đặt vé máy bay cho cô ấy, nhưng ai đó nên đón cô ấy ở sân bay.",
+            "speaker": "Manager",
+            "accent": "en-GB",
+            "blankWord": "airport",
+            "options": [
+              "airport",
+              "hotel",
+              "station",
+              "office"
+            ],
+            "hint": "Nơi hành khách xuống máy bay khi đến thành phố."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-com2-courseboo-s1",
+            "promptVi": "Tôi sẽ rất biết ơn nếu bạn có thể sắp xếp một buổi thuyết trình.",
+            "targetSentence": "I'd be really grateful if you could arrange a presentation.",
+            "chunks": [
+              "I'd be really grateful",
+              "if you could",
+              "arrange",
+              "a presentation."
+            ],
+            "grammarNote": "Mẫu câu lịch sự để nhờ vả công việc quan trọng."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-com2-courseboo-q1",
+            "question": "Điền giới từ thích hợp: 'Everybody has lunch between 12.30 ............... 1.30.'",
+            "options": [
+              "to",
+              "and",
+              "from",
+              "until"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cấu trúc đi với 'between' luôn là 'between A and B'.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-com2-courseboo-1",
+            "promptVi": "Bạn nghĩ thế nào?",
+            "targetPhrase": "What do you think?",
+            "ipa": "/wɒt duː juː θɪŋk/",
+            "tip": "Nhấn mạnh vào từ 'think' và lên giọng nhẹ cuối câu."
+          },
+          {
+            "id": "sp-com2-courseboo-2",
+            "promptVi": "Tôi đồng ý với bạn.",
+            "targetPhrase": "I agree with you.",
+            "ipa": "/aɪ əˈɡriː wɪð juː/",
+            "tip": "Nói trôi chảy, nối âm từ 'agree' sang 'with'."
+          }
+        ]
+      }
+    ]
+  }
+}

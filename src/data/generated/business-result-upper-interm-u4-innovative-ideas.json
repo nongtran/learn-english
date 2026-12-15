@@ -1,0 +1,388 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Upper Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:27:06.970Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-cutting-edge",
+      "word": "cutting-edge",
+      "ipa": "/ˈkʌtɪŋ edʒ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "dẫn đầu, hiện đại nhất",
+      "definitionEn": "highly innovative; at the latest or most advanced stage of development",
+      "example": "We use cutting-edge technology to secure our research centre.",
+      "exampleVi": "Chúng tôi sử dụng công nghệ tiên tiến nhất để bảo vệ trung tâm nghiên cứu.",
+      "usageTip": "Thường đi kèm với các danh từ như technology, design, hoặc research.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-commercially",
+      "word": "commercially-viable",
+      "ipa": "/kəˈmɜːʃəli ˈvaɪəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có tính khả thi thương mại",
+      "definitionEn": "capable of making a profit or succeeding in business",
+      "example": "Our team needs to develop a commercially-viable product.",
+      "exampleVi": "Đội ngũ của chúng tôi cần phát triển một sản phẩm có tính khả thi thương mại.",
+      "usageTip": "Dùng trong ngữ cảnh đánh giá dự án mới hoặc sản phẩm mới.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-come-up-with",
+      "word": "come up with",
+      "ipa": "/kʌm ʌp wɪð/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "nảy ra, nghĩ ra (ý tưởng, giải pháp)",
+      "definitionEn": "to create or produce an idea or a solution to a problem",
+      "example": "She came up with a brilliant plan to reduce costs.",
+      "exampleVi": "Cô ấy đã nghĩ ra một kế hoạch tuyệt vời để cắt giảm chi phí.",
+      "usageTip": "Rất phổ biến trong các cuộc họp brainstorming.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-bring-about",
+      "word": "bring about",
+      "ipa": "/brɪŋ əˈbaʊt/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "gây ra, mang lại sự thay đổi",
+      "definitionEn": "to cause something to happen",
+      "example": "This technology can bring about real improvements to people's lives.",
+      "exampleVi": "Công nghệ này có thể mang lại những cải thiện thực sự cho cuộc sống mọi người.",
+      "usageTip": "Dùng khi nói về việc tạo ra tác động lớn hoặc thay đổi tích cực.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-pay-off",
+      "word": "pay off",
+      "ipa": "/peɪ ɒf/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "mang lại kết quả tốt, thành công",
+      "definitionEn": "to have a good result; to be successful",
+      "example": "Their initial investment finally paid off.",
+      "exampleVi": "Khoản đầu tư ban đầu của họ cuối cùng đã đem lại kết quả tốt.",
+      "usageTip": "Thường dùng để nói về sự kiên trì hoặc đầu tư mang lại thành quả.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-bring-down",
+      "word": "bring down",
+      "ipa": "/brɪŋ daʊn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "làm giảm xuống (giá cả, chi phí)",
+      "definitionEn": "to reduce prices, costs, or levels",
+      "example": "This helps to bring down the overall cost of the project.",
+      "exampleVi": "Điều này giúp giảm tổng chi phí của dự án.",
+      "usageTip": "Thường đi với cost, price, hoặc temperature.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-upper-interm-u4-innovative-ideas",
+    "slug": "business-result-upper-interm-u4-innovative-ideas",
+    "title": "Innovative Ideas and Business",
+    "subtitle": "Thành thạo từ vựng và kỹ năng thuyết trình ý tưởng kinh doanh",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "💡",
+    "sourceInspiration": "Business Result Upper Intermediate Student s Book",
+    "description": "Khám phá các cụm từ đột phá sáng tạo, cấu trúc diễn đạt lợi ích sản phẩm và cách sử dụng động từ chỉ khả năng trong tiếng Anh thương mại.",
+    "storySetting": "Bạn đang chuẩn bị một bài thuyết trình chuyên nghiệp cho đối tác tại văn phòng.",
+    "trophyName": "Innovation Master",
+    "stages": [
+      {
+        "id": "business-result-upper-interm-u4-innovative-ideas-1",
+        "journeyId": "journey-business-result-upper-interm-u4-innovative-ideas",
+        "order": 1,
+        "title": "Innovative Ideas and Business Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Upper Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-cutting-edge",
+          "v-business-resul-2-commercially",
+          "v-business-resul-3-come-up-with",
+          "v-business-resul-4-bring-about",
+          "v-business-resul-5-pay-off",
+          "v-business-resul-6-bring-down"
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u4-innovative-ideas-2",
+        "journeyId": "journey-business-result-upper-interm-u4-innovative-ideas",
+        "order": 2,
+        "title": "Innovative Ideas and Business Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "What I'd like to do in this presentation is give you a cutting-edge overview.",
+            "meaningVi": "Điều tôi muốn làm trong bài thuyết trình này là cung cấp cho bạn một cái nhìn tổng quan tiên tiến.",
+            "speaker": "Presenter (UK)",
+            "accent": "en-GB",
+            "blankWord": "cutting-edge",
+            "options": [
+              "cutting-edge",
+              "commercially-viable",
+              "innovative",
+              "practical"
+            ],
+            "hint": "Chỉ công nghệ hoặc giải pháp tối tân nhất."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "We've come up with an idea to solve the problem.",
+            "meaningVi": "Chúng tôi đã nghĩ ra một ý tưởng để giải quyết vấn đề.",
+            "speaker": "Manager (US)",
+            "accent": "en-GB",
+            "blankWord": "come up with",
+            "options": [
+              "come up with",
+              "bring about",
+              "take forward",
+              "set up"
+            ],
+            "hint": "Cụm động từ có nghĩa là nghĩ ra hoặc sáng tạo ra ý tưởng."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "This project will bring about real improvements to our services.",
+            "meaningVi": "Dự án này sẽ mang lại những cải thiện thực sự cho dịch vụ của chúng ta.",
+            "speaker": "Director (UK)",
+            "accent": "en-GB",
+            "blankWord": "bring about",
+            "options": [
+              "bring about",
+              "pay off",
+              "bring down",
+              "carry out"
+            ],
+            "hint": "Cụm động từ chỉ việc gây ra hoặc tạo ra sự thay đổi."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u4-innovative-ideas-3",
+        "journeyId": "journey-business-result-upper-interm-u4-innovative-ideas",
+        "order": 3,
+        "title": "Innovative Ideas and Business Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Ý tôi muốn nói trong bài thuyết trình này là...",
+            "targetSentence": "What I'd like to do in this presentation is give a brief overview.",
+            "chunks": [
+              "What I'd like to do",
+              "in this presentation is",
+              "give a brief",
+              "overview."
+            ],
+            "distractors": [
+              "What I want to say",
+              "in this meeting is"
+            ],
+            "grammarNote": "Cấu trúc tiêu chuẩn để mở đầu một bài thuyết trình chuyên nghiệp."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Họ đã nghĩ ra một ý tưởng mới để giải quyết vấn đề bền vững.",
+            "targetSentence": "They have come up with a new idea for sustainable energy.",
+            "chunks": [
+              "They have",
+              "come up with",
+              "a new idea",
+              "for sustainable energy."
+            ],
+            "distractors": [
+              "They come up",
+              "with a idea"
+            ],
+            "grammarNote": "Thì hiện tại hoàn thành kết hợp với cụm động từ come up with."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Tuy nhiên, hệ thống mới này thực sự rất dễ sử dụng.",
+            "targetSentence": "However, the new system is really easy to use.",
+            "chunks": [
+              "However,",
+              "the new system",
+              "is really",
+              "easy to use."
+            ],
+            "distractors": [
+              "Although",
+              "system is easy"
+            ],
+            "grammarNote": "Dùng 'However' ở đầu câu để liên kết ý tương phản."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u4-innovative-ideas-4",
+        "journeyId": "journey-business-result-upper-interm-u4-innovative-ideas",
+        "order": 4,
+        "title": "Innovative Ideas and Business Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Choose the phrasal verb that means 'to have a good result'.",
+            "options": [
+              "bring down",
+              "pay off",
+              "set up",
+              "carry out"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Pay off' có nghĩa là mang lại kết quả tốt hoặc thành công sau một quá trình nỗ lực.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "Which transition word is used to link contrasting ideas?",
+            "options": [
+              "However",
+              "Furthermore",
+              "Therefore",
+              "Moreover"
+            ],
+            "correctIndex": 0,
+            "explanation": "'However' được dùng để diễn tả ý tương phản giữa hai mệnh đề hoặc câu.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Select the correct form to talk about general past ability.",
+            "options": [
+              "can",
+              "could",
+              "will be able to",
+              "is able to"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Could' được dùng để diễn tả khả năng chung trong quá khứ.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "What does the phrase 'bring down' mean in business contexts?",
+            "options": [
+              "To increase prices",
+              "To reduce costs",
+              "To start a company",
+              "To create a problem"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Bring down' nghĩa là làm giảm xuống, thường đi với chi phí hoặc giá cả.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u4-innovative-ideas-5",
+        "journeyId": "journey-business-result-upper-interm-u4-innovative-ideas",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Innovation Master!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Điều hành",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if your presentation and business vocabulary are truly cutting-edge!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "The biggest potential benefit of iris recognition is extreme security.",
+            "meaningVi": "Lợi ích tiềm năng lớn nhất của việc nhận dạng mống mắt là tính bảo mật cực cao.",
+            "speaker": "Executive (UK)",
+            "accent": "en-GB",
+            "blankWord": "potential benefit",
+            "options": [
+              "potential benefit",
+              "practical concept",
+              "cutting-edge solution",
+              "major breakthrough"
+            ],
+            "hint": "Cụm danh từ chỉ lợi ích có khả năng đạt được trong tương lai."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Lợi ích lớn nhất của hệ thống này là tính bảo mật cao.",
+            "targetSentence": "The biggest major advantage of using this system is security.",
+            "chunks": [
+              "The biggest major advantage",
+              "of using this system",
+              "is",
+              "security."
+            ],
+            "grammarNote": "Sử dụng cấu trúc 'The biggest major advantage of...' để nhấn mạnh ưu điểm."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Which verb is used when referring to academic studies or evidence?",
+            "options": [
+              "demonstrates",
+              "cancels",
+              "ignores",
+              "doubts"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Demonstrates' (chứng minh/biểu thị) thường được dùng khi trích dẫn các nghiên cứu hoặc bằng chứng.",
+            "category": "Collocation"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Nói câu giới thiệu bài thuyết trình của bạn.",
+            "targetPhrase": "What I'd like to do in this presentation is give you an overview.",
+            "ipa": "/wɒt aɪd laɪk tu duː ɪn ðɪs ˌprɛzɛnˈteɪʃən ɪz gɪv juː ən ˈəʊvəvjuː/",
+            "tip": "Nhấn mạnh vào từ 'presentation' và ngắt nhịp nhẹ ở từ 'is'."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Nói câu giải thích lợi ích chính của sản phẩm.",
+            "targetPhrase": "The biggest potential benefit of this product is high efficiency.",
+            "ipa": "/ðə ˈbɪgɪst pəˈtɛnʃəl ˈbɛnɪfɪt ɒv ðɪs ˈprɒdʌkt ɪz haɪ ɪˈfɪʃənsi/",
+            "tip": "Đọc rõ ràng cụm 'biggest potential benefit' để thu hút sự chú ý của người nghe."
+          }
+        ]
+      }
+    ]
+  }
+}

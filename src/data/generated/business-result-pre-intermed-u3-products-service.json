@@ -1,0 +1,335 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Pre-Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:24:54.326Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-3-launch",
+      "word": "launch",
+      "ipa": "/lɔːntʃ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "ra mắt, khởi xướng",
+      "definitionEn": "To introduce a new product or service to the market.",
+      "example": "He launched his popular service in 2006.",
+      "exampleVi": "Anh ấy đã ra mắt dịch vụ phổ biến của mình vào năm 2006.",
+      "usageTip": "Thường dùng với sản phẩm mới, chiến dịch hoặc dịch vụ.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-purpose",
+      "word": "purpose",
+      "ipa": "/ˈpɜːpəs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mục đích",
+      "definitionEn": "The reason for which something is done or created.",
+      "example": "The purpose of our research was to find the best accommodation.",
+      "exampleVi": "Mục đích nghiên cứu của chúng tôi là tìm ra chỗ ở tốt nhất.",
+      "usageTip": "Dùng trong cụm 'The purpose of...' khi bắt đầu báo cáo.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-department",
+      "word": "department",
+      "ipa": "/dɪˈpɑːtmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng ban",
+      "definitionEn": "A division of a large organization such as a government, business, or university.",
+      "example": "The Finance Department controls spending.",
+      "exampleVi": "Phòng Tài chính kiểm soát việc chi tiêu.",
+      "usageTip": "Dùng để chỉ các bộ phận chức năng trong công ty như HR, IT, Finance.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-pre-intermed-u3-products-service",
+    "slug": "business-result-pre-intermed-u3-products-service",
+    "title": "Products & Services Mastery",
+    "subtitle": "Khám phá cách miêu tả sản phẩm, dùng thì quá khứ và báo cáo nghiên cứu",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "🛍️",
+    "sourceInspiration": "Business Result Pre-Intermediate Student s Book",
+    "description": "Nâng cao kỹ năng tiếng Anh thương mại bằng cách miêu tả sản phẩm, kể chuyện quá khứ và trình bày báo cáo nghiên cứu chuyên nghiệp.",
+    "storySetting": "Bạn đang tham gia buổi họp chiến lược sản phẩm tại công ty đa quốc gia ở Luân Đôn.",
+    "trophyName": "Product Expert",
+    "stages": [
+      {
+        "id": "business-result-pre-intermed-u3-products-service-1",
+        "journeyId": "journey-business-result-pre-intermed-u3-products-service",
+        "order": 1,
+        "title": "Products & Services Mastery Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Pre-Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-4-reliable",
+          "v-business-resul-5-user-friendl",
+          "v-business-resul-3-launch",
+          "v-business-resul-4-purpose",
+          "v-recommend",
+          "v-business-resul-6-department"
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u3-products-service-2",
+        "journeyId": "journey-business-result-pre-intermed-u3-products-service",
+        "order": 2,
+        "title": "Products & Services Mastery Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "It is an extremely reliable product for everyday business use.",
+            "meaningVi": "Đó là một sản phẩm cực kỳ đáng tin cậy cho việc kinh doanh hàng ngày.",
+            "speaker": "Product Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "reliable",
+            "options": [
+              "reliable",
+              "expensive",
+              "difficult",
+              "slow"
+            ],
+            "hint": "Tính từ chỉ độ tin cậy và chất lượng ổn định."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "Our primary purpose is to keep all customers happy.",
+            "meaningVi": "Mục đích chính của chúng tôi là giữ cho mọi khách hàng hài lòng.",
+            "speaker": "Customer Service Head (UK)",
+            "accent": "en-GB",
+            "blankWord": "purpose",
+            "options": [
+              "purpose",
+              "problem",
+              "process",
+              "product"
+            ],
+            "hint": "Danh từ chỉ lý do hoặc mục đích thực hiện việc gì đó."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "We recommend using this software for better performance.",
+            "meaningVi": "Chúng tôi đề xuất sử dụng phần mềm này để có hiệu suất tốt hơn.",
+            "speaker": "IT Director (US)",
+            "accent": "en-GB",
+            "blankWord": "recommend",
+            "options": [
+              "recommend",
+              "reject",
+              "remove",
+              "replace"
+            ],
+            "hint": "Động từ thể hiện sự gợi ý, đề xuất."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u3-products-service-3",
+        "journeyId": "journey-business-result-pre-intermed-u3-products-service",
+        "order": 3,
+        "title": "Products & Services Mastery Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Mục đích nghiên cứu của chúng tôi là tìm ra nơi ở tốt nhất.",
+            "targetSentence": "The purpose of our research was to find the best accommodation.",
+            "chunks": [
+              "The purpose",
+              "of our research",
+              "was",
+              "to find",
+              "the best accommodation."
+            ],
+            "grammarNote": "Dùng 'The purpose of + noun + was to + verb' để diễn tả mục đích trong quá khứ."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Chúng tôi đã thực hiện điều này bằng cách phỏng vấn 50 khách tham quan.",
+            "targetSentence": "We did this by interviewing fifty visitors to the festival.",
+            "chunks": [
+              "We did this",
+              "by interviewing",
+              "fifty visitors",
+              "to the festival."
+            ],
+            "grammarNote": "Cấu trúc 'by + V-ing' giải thích phương pháp thực hiện hành động."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Anh ấy đã ra mắt dịch vụ mạng xã hội vào năm 2006.",
+            "targetSentence": "He launched his popular social networking service in 2006.",
+            "chunks": [
+              "He launched",
+              "his popular",
+              "social networking service",
+              "in 2006."
+            ],
+            "grammarNote": "Sử dụng thì quá khứ đơn (launched) với mốc thời gian xác định trong quá khứ (in 2006)."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u3-products-service-4",
+        "journeyId": "journey-business-result-pre-intermed-u3-products-service",
+        "order": 4,
+        "title": "Products & Services Mastery Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Vị trí nào là đúng cho tính từ trong tiếng Anh khi đứng trước danh từ?",
+            "options": [
+              "It's a high-tech product.",
+              "It's a product high-tech.",
+              "Product is high-tech a.",
+              "High-tech is product it."
+            ],
+            "correctIndex": 0,
+            "explanation": "Trong tiếng Anh, tính từ thông thường đứng trước danh từ mà nó bổ nghĩa.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "Cấu trúc nào sau đây được dùng để nêu kết luận trong một báo cáo?",
+            "options": [
+              "We did this by...",
+              "Our conclusion is that...",
+              "The purpose of our research was...",
+              "We wanted to find out..."
+            ],
+            "correctIndex": 1,
+            "explanation": "'Our conclusion is that...' là cụm từ chuẩn để đưa ra kết luận.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Chọn dạng đúng của động từ trong câu quá khứ: 'Many people _____ know him before 2012.'",
+            "options": [
+              "don't",
+              "didn't",
+              "wasn't",
+              "weren't"
+            ],
+            "correctIndex": 1,
+            "explanation": "Thì quá khứ đơn ở thể phủ định dùng trợ động từ 'didn't' trước động từ nguyên thể.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "Phòng ban nào trong công ty chịu trách nhiệm tuyển dụng nhân sự giỏi nhất?",
+            "options": [
+              "Finance Department",
+              "IT Department",
+              "Human Resources Department",
+              "Logistics Department"
+            ],
+            "correctIndex": 2,
+            "explanation": "Phòng Nhân sự (Human Resources) có chức năng tuyển dụng và quản lý nhân sự.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u3-products-service-5",
+        "journeyId": "journey-business-result-pre-intermed-u3-products-service",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Product Expert!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Vận hành",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let us see if you can report your results and impress the board!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "Our research showed that the podpads were a big success.",
+            "meaningVi": "Nghiên cứu của chúng tôi chỉ ra rằng các nhà lều di động là một thành công lớn.",
+            "speaker": "Director Vance",
+            "accent": "en-GB",
+            "blankWord": "research",
+            "options": [
+              "research",
+              "product",
+              "service",
+              "company"
+            ],
+            "hint": "Từ chỉ việc thu thập thông tin và phân tích dữ liệu."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Chúng tôi đề xuất sử dụng chúng ở lễ hội tiếp theo.",
+            "targetSentence": "We recommend using them at our next festival.",
+            "chunks": [
+              "We recommend",
+              "using them",
+              "at our",
+              "next festival."
+            ],
+            "grammarNote": "Động từ 'recommend' đi với danh động từ (V-ing)."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Chọn câu đúng về mặt ngữ pháp khi hỏi về thời gian diễn ra hành động trong quá khứ:",
+            "options": [
+              "When did mobile communications begin?",
+              "When mobile communications began?",
+              "When was mobile communications begin?",
+              "When did mobile communications began?"
+            ],
+            "correctIndex": 0,
+            "explanation": "Câu hỏi ở quá khứ đơn sử dụng 'Did + chủ ngữ + động từ nguyên thể'.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Nói câu nêu mục đích nghiên cứu: Mục đích nghiên cứu của chúng tôi là tìm ra chỗ ở tốt nhất.",
+            "targetPhrase": "The purpose of our research was to find the best accommodation.",
+            "ipa": "/ðə ˈpɜːpəs əv ˈaʊə rɪˈsɜːtʃ wɒz tuː faɪnd ðə best əˌkɒməˈdeɪʃn/",
+            "tip": "Nhấn mạnh vào các từ mang nghĩa chính như 'purpose', 'research', 'best accommodation'."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Nói câu đưa ra khuyến nghị: Chúng tôi đề xuất sử dụng chúng ở sự kiện tiếp theo.",
+            "targetPhrase": "We recommend using them at our next event.",
+            "ipa": "/wiː ˌrekəˈmend ˈjuːzɪŋ ðəm æt ˈaʊə nekst ɪˈvent/",
+            "tip": "Đọc lưu loát từ 'recommend' chuyển sang 'using' mà không bị ngắt quãng."
+          }
+        ]
+      }
+    ]
+  }
+}

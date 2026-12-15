@@ -1,0 +1,365 @@
+{
+  "meta": {
+    "sourceFile": "EC 3 full version 2.0",
+    "generatedAt": "2026-12-15T09:03:22.242Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ec-3-full-vers-2-poor-communi",
+      "word": "poor communication",
+      "ipa": "/pʊr kəˌmjunəˈkeɪʃən/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "giao tiếp kém, trao đổi không rõ ràng",
+      "definitionEn": "A failure to exchange information clearly between people.",
+      "example": "Poor communication can cause mistakes and conflicts.",
+      "exampleVi": "Giao tiếp kém có thể gây ra sai lầm và xung đột.",
+      "usageTip": "Cụm từ phổ biến khi nói về nguyên nhân gây hiểu lầm trong công việc.",
+      "level": "B1",
+      "topic": "Career Issues",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-3-feel-stresse",
+      "word": "feel stressed",
+      "ipa": "/fiːl strɛst/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "cảm thấy căng thẳng",
+      "definitionEn": "To feel worried and under pressure from problems in your life or work.",
+      "example": "When you work overtime every day, you may feel stressed.",
+      "exampleVi": "Khi bạn làm thêm giờ mỗi ngày, bạn có thể cảm thấy căng thẳng.",
+      "usageTip": "Dùng tính từ 'stressed' sau động từ chỉ cảm giác 'feel'.",
+      "level": "B1",
+      "topic": "Career Issues",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-4-take-a-break",
+      "word": "take a break",
+      "ipa": "/teɪk ə breɪk/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "nghỉ giải lao",
+      "definitionEn": "To stop working for a short time to rest.",
+      "example": "If you're tired, you should take a break and drink some water.",
+      "exampleVi": "Nếu bạn mệt, bạn nên nghỉ ngơi và uống một chút nước.",
+      "usageTip": "Cụm động từ hữu ích để nói về việc thư giãn giữa giờ làm việc.",
+      "level": "B1",
+      "topic": "Career Issues",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-5-ask-for-advi",
+      "word": "ask for advice",
+      "ipa": "/æsk fɔːr ədˈvaɪs/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "xin lời khuyên",
+      "definitionEn": "To speak to someone to get help or suggestions.",
+      "example": "Workers can talk to their managers and ask for advice.",
+      "exampleVi": "Nhân viên có thể nói chuyện với quản lý của họ và xin lời khuyên.",
+      "usageTip": "Danh từ 'advice' là danh từ không đếm được, không thêm 's'.",
+      "level": "B1",
+      "topic": "Career Issues",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-6-strengths-an",
+      "word": "strengths and weaknesses",
+      "ipa": "/strɛŋθs ænd ˈwiːknɪsɪz/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "điểm mạnh và điểm yếu",
+      "definitionEn": "The good and bad things about your ability or character.",
+      "example": "Workers need to understand their strengths and weaknesses.",
+      "exampleVi": "Nhân viên cần hiểu rõ điểm mạnh và điểm yếu của mình.",
+      "usageTip": "Thường dùng trong đánh giá năng lực cá nhân và phát triển bản thân.",
+      "level": "B1",
+      "topic": "Career Issues",
+      "source": "EC 3 full version 2.0"
+    }
+  ],
+  "journey": {
+    "id": "journey-ec-3-full-version-2-0-u11-mastering-career",
+    "slug": "ec-3-full-version-2-0-u11-mastering-career",
+    "title": "Mastering Career Issues",
+    "subtitle": "Giải quyết các vấn đề nghề nghiệp và sử dụng trạng từ quan hệ",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "💼",
+    "sourceInspiration": "EC 3 full version 2.0",
+    "description": "Tìm hiểu các vấn đề thường gặp tại nơi làm việc, giải pháp thực tế và cách sử dụng thành thạo các trạng từ quan hệ trong tiếng Anh.",
+    "storySetting": "Bạn đang thảo luận về các vấn đề công sở và tìm kiếm lời khuyên phát triển sự nghiệp cùng đồng nghiệp.",
+    "trophyName": "Career Pro",
+    "stages": [
+      {
+        "id": "ec-3-full-version-2-0-u11-mastering-career-1",
+        "journeyId": "journey-ec-3-full-version-2-0-u11-mastering-career",
+        "order": 1,
+        "title": "Mastering Career Issues Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ EC 3 full version 2.0.",
+        "vocabIds": [
+          "v-business-resul-4-overtime",
+          "v-ec-3-full-vers-2-poor-communi",
+          "v-ec-3-full-vers-3-feel-stresse",
+          "v-ec-3-full-vers-4-take-a-break",
+          "v-ec-3-full-vers-5-ask-for-advi",
+          "v-ec-3-full-vers-6-strengths-an"
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u11-mastering-career-2",
+        "journeyId": "journey-ec-3-full-version-2-0-u11-mastering-career",
+        "order": 2,
+        "title": "Mastering Career Issues Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ec-3-full-vers-1",
+            "sentence": "When you work overtime every day, you may feel tired and stressed.",
+            "meaningVi": "Khi bạn làm thêm giờ mỗi ngày, bạn có thể cảm thấy mệt mỏi và căng thẳng.",
+            "speaker": "Manager (US)",
+            "accent": "en-US",
+            "blankWord": "overtime",
+            "options": [
+              "overtime",
+              "vacation",
+              "weekend",
+              "break"
+            ],
+            "hint": "Làm việc quá thời gian bình thường."
+          },
+          {
+            "id": "l-ec-3-full-vers-2",
+            "sentence": "Poor communication can cause mistakes and conflicts at work.",
+            "meaningVi": "Giao tiếp kém có thể gây ra sai lầm và xung đột tại nơi làm việc.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "Poor communication",
+            "options": [
+              "Good performance",
+              "Poor communication",
+              "Hard training",
+              "Easy schedule"
+            ],
+            "hint": "Sự trao đổi không rõ ràng giữa mọi người."
+          },
+          {
+            "id": "l-ec-3-full-vers-3",
+            "sentence": "If you are tired, you should take a break and drink some water.",
+            "meaningVi": "Nếu bạn mệt, bạn nên nghỉ ngơi và uống một chút nước.",
+            "speaker": "Mentor (US)",
+            "accent": "en-US",
+            "blankWord": "take a break",
+            "options": [
+              "take a break",
+              "work overtime",
+              "make mistakes",
+              "feel stressed"
+            ],
+            "hint": "Hành động dừng làm việc ngắn để thư giãn."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u11-mastering-career-3",
+        "journeyId": "journey-ec-3-full-version-2-0-u11-mastering-career",
+        "order": 3,
+        "title": "Mastering Career Issues Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ec-3-full-vers-1",
+            "promptVi": "Tôi không biết lý do tại sao anh ấy nghỉ việc ở công ty đó.",
+            "targetSentence": "I don't understand why she left her full-time job.",
+            "chunks": [
+              "I don't",
+              "understand",
+              "why",
+              "she left",
+              "her full-time job."
+            ],
+            "grammarNote": "Sử dụng trạng từ quan hệ 'why' để chỉ lý do."
+          },
+          {
+            "id": "s-ec-3-full-vers-2",
+            "promptVi": "Đó là văn phòng nơi tôi đã có buổi phỏng vấn việc làm.",
+            "targetSentence": "That's the office where I had my job interview.",
+            "chunks": [
+              "That's",
+              "the office",
+              "where",
+              "I had",
+              "my job interview."
+            ],
+            "grammarNote": "Sử dụng trạng từ quan hệ 'where' để chỉ địa điểm."
+          },
+          {
+            "id": "s-ec-3-full-vers-3",
+            "promptVi": "Bất cứ khi nào tôi cảm thấy buồn ngủ, tôi đều nghỉ giải lao ngắn.",
+            "targetSentence": "Whenever I feel sleepy, I take a short break.",
+            "chunks": [
+              "Whenever",
+              "I feel sleepy,",
+              "I take",
+              "a short break."
+            ],
+            "grammarNote": "Sử dụng 'whenever' để chỉ bất cứ thời điểm nào."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u11-mastering-career-4",
+        "journeyId": "journey-ec-3-full-version-2-0-u11-mastering-career",
+        "order": 4,
+        "title": "Mastering Career Issues Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ec-3-full-vers-1",
+            "question": "Choose the correct phrase: 'Workers who are under high pressure often ___.'",
+            "options": [
+              "feel stressed",
+              "take a vacation forever",
+              "improve performance instantly",
+              "ignore mistakes"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cụm từ 'feel stressed' diễn tả trạng thái cảm thấy căng thẳng dưới áp lực.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-ec-3-full-vers-2",
+            "question": "Which relative adverb is used to refer to a place?",
+            "options": [
+              "when",
+              "why",
+              "where",
+              "who"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Where' là trạng từ quan hệ dùng để chỉ nơi chốn.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ec-3-full-vers-3",
+            "question": "What is a good solution when workers face career problems?",
+            "options": [
+              "Stop talking to everyone",
+              "Ask for advice from managers",
+              "Make more mistakes",
+              "Work overtime every night"
+            ],
+            "correctIndex": 1,
+            "explanation": "Nói chuyện và xin lời khuyên từ quản lý là một giải pháp tích cực được nhắc đến trong bài.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-4",
+            "question": "Identify the correct sentence structure with 'whenever'.",
+            "options": [
+              "Whenever I feel tired, I take a break.",
+              "I feel tired whenever take a break.",
+              "Whenever take a break I feel tired.",
+              "I take whenever a break tired."
+            ],
+            "correctIndex": 0,
+            "explanation": "Cấu trúc 'Whenever + S + V, S + V' là chính xác về mặt ngữ pháp.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u11-mastering-career-5",
+        "journeyId": "journey-ec-3-full-version-2-0-u11-mastering-career",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Career Pro!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Nhân sự",
+        "bossEmoji": "👨‍💼",
+        "bossTaunt": "Prove you can handle career pressure and master relative adverbs!",
+        "listeningItems": [
+          {
+            "id": "b-ec-3-full-vers-l1",
+            "sentence": "Workers can talk to their managers and ask for advice.",
+            "meaningVi": "Nhân viên có thể nói chuyện với quản lý của họ và xin lời khuyên.",
+            "speaker": "Director Vance",
+            "accent": "en-US",
+            "blankWord": "ask for advice",
+            "options": [
+              "ask for advice",
+              "make mistakes",
+              "work overtime",
+              "take a break"
+            ],
+            "hint": "Hành động tìm kiếm sự giúp đỡ hoặc gợi ý."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ec-3-full-vers-s1",
+            "promptVi": "Tôi vẫn nhớ ngày khi tôi bắt đầu công việc đầu tiên của mình.",
+            "targetSentence": "I still remember the day when I started my first job.",
+            "chunks": [
+              "I still remember",
+              "the day",
+              "when",
+              "I started",
+              "my first job."
+            ],
+            "grammarNote": "Dùng 'when' làm trạng từ quan hệ chỉ thời gian."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ec-3-full-vers-q1",
+            "question": "What does poor communication usually cause at work?",
+            "options": [
+              "Better performance",
+              "Mistakes and conflicts",
+              "Higher salary",
+              "More free time"
+            ],
+            "correctIndex": 1,
+            "explanation": "Giao tiếp kém dẫn đến hiểu lầm, gây ra sai sót (mistakes) và xung đột (conflicts).",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ec-3-full-vers-1",
+            "promptVi": "Nói câu: 'Wherever I go, I take my laptop to work.'",
+            "targetPhrase": "Wherever I go, I take my laptop to work.",
+            "ipa": "/wɛrˈɛvər aɪ goʊ, aɪ teɪk maɪ ˈlæptɑp tu wɜrk/",
+            "tip": "Nhấn mạnh vào từ 'Wherever' và 'laptop' để câu nói tự nhiên."
+          },
+          {
+            "id": "sp-ec-3-full-vers-2",
+            "promptVi": "Nói câu: 'You should take a break when you feel tired.'",
+            "targetPhrase": "You should take a break when you feel tired.",
+            "ipa": "/ju ʃʊd teɪk ə breɪk wɛn ju fiːl ˈtaɪərd/",
+            "tip": "Đọc lướt nhẹ ở 'should' và dừng một nhịp ngắn trước 'when'."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "sourceFile": "EC 3 full version 2.0",
+    "generatedAt": "2026-12-15T09:03:32.016Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ec-3-full-vers-1-visual-aid",
+      "word": "visual aid",
+      "ipa": "/ˈvɪʒuəl eɪd/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "phương tiện trực quan (tranh ảnh, biểu đồ)",
+      "definitionEn": "a chart, picture, or piece of equipment used to help make something clearer.",
+      "example": "Always check your visual aids before starting a presentation.",
+      "exampleVi": "Luôn kiểm tra các phương tiện trực quan của bạn trước khi bắt đầu bài thuyết trình.",
+      "usageTip": "Thường dùng ở số nhiều (visual aids) trong ngữ cảnh hội họp và giảng dạy.",
+      "level": "B1",
+      "topic": "Business Presentation",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-2-cardinal-num",
+      "word": "cardinal number",
+      "ipa": "/ˈkɑːrdɪnl ˈnʌmbər/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "số đếm",
+      "definitionEn": "a number representing quantity, such as one, two, three.",
+      "example": "We use cardinal numbers to count things and give phone numbers.",
+      "exampleVi": "Chúng ta dùng số đếm để đếm sự vật và đọc số điện thoại.",
+      "usageTip": "Phân biệt với ordinal number (số thứ tự).",
+      "level": "B1",
+      "topic": "Business Presentation",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-3-breakdown",
+      "word": "breakdown",
+      "ipa": "/ˈbreɪkdaʊn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự phân tích chi tiết, bảng kê chi tiết",
+      "definitionEn": "a detailed explanation or division of something into smaller parts.",
+      "example": "The slide shows the breakdown by three occupations suffering from stress.",
+      "exampleVi": "Slide trình chiếu cho thấy bảng phân tích chi tiết theo ba nghề nghiệp chịu áp lực căng thẳng.",
+      "usageTip": "Thường đi kèm với giới từ 'by' hoặc 'of'.",
+      "level": "B1",
+      "topic": "Business Presentation",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-4-segment",
+      "word": "segment",
+      "ipa": "/ˈseɡmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phân đoạn, phần",
+      "definitionEn": "each of the parts into which something is divided.",
+      "example": "The biggest segment indicates the percentage of lecturers.",
+      "exampleVi": "Phân đoạn lớn nhất chỉ ra tỷ lệ phần trăm của các giảng viên.",
+      "usageTip": "Phát âm rõ âm /ɡ/ ở giữa từ.",
+      "level": "B1",
+      "topic": "Business Presentation",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-5-bar-chart",
+      "word": "bar chart",
+      "ipa": "/ˈbɑːr tʃɑːrt/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "biểu đồ cột",
+      "definitionEn": "a diagram in which the numerical values of variables are represented by the height or length of lines or rectangles.",
+      "example": "If you look at the bar chart on the left, you will see the highest increase.",
+      "exampleVi": "Nếu bạn nhìn vào biểu đồ cột bên trái, bạn sẽ thấy mức tăng trưởng cao nhất.",
+      "usageTip": "Công cụ không thể thiếu khi mô tả sự biến động dữ liệu.",
+      "level": "B1",
+      "topic": "Business Presentation",
+      "source": "EC 3 full version 2.0"
+    }
+  ],
+  "journey": {
+    "id": "journey-ec-3-full-version-2-0-u12-mastering-presen",
+    "slug": "ec-3-full-version-2-0-u12-mastering-presen",
+    "title": "Mastering Presentation Techniques",
+    "subtitle": "Học cách thuyết trình chuyên nghiệp, sử dụng số liệu và biểu đồ hiệu quả",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "📊",
+    "sourceInspiration": "EC 3 full version 2.0",
+    "description": "Nâng cao kỹ năng thuyết trình bằng tiếng Anh với các chiến lược mô tả biểu đồ, đọc số liệu và điều phối hình ảnh trực quan.",
+    "storySetting": "Bạn đang chuẩn bị một bài thuyết trình quan trọng trước hội đồng công ty về các số liệu kinh doanh.",
+    "trophyName": "Presentation Pro",
+    "stages": [
+      {
+        "id": "ec-3-full-version-2-0-u12-mastering-presen-1",
+        "journeyId": "journey-ec-3-full-version-2-0-u12-mastering-presen",
+        "order": 1,
+        "title": "Mastering Presentation Techniques Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ EC 3 full version 2.0.",
+        "vocabIds": [
+          "v-ec-3-full-vers-1-visual-aid",
+          "v-ec-3-full-vers-2-cardinal-num",
+          "v-ec-3-full-vers-3-breakdown",
+          "v-ec-3-full-vers-4-segment",
+          "v-ec-3-full-vers-5-bar-chart",
+          "v-burnout"
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u12-mastering-presen-2",
+        "journeyId": "journey-ec-3-full-version-2-0-u12-mastering-presen",
+        "order": 2,
+        "title": "Mastering Presentation Techniques Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ec-3-full-vers-1",
+            "sentence": "The next slide shows the breakdown by three occupations suffering from stress.",
+            "meaningVi": "Slide tiếp theo cho thấy bảng phân tích chi tiết theo ba nghề nghiệp chịu căng thẳng.",
+            "speaker": "Presenter (US)",
+            "accent": "en-US",
+            "blankWord": "slide",
+            "options": [
+              "slide",
+              "chart",
+              "graph",
+              "video"
+            ],
+            "hint": "Từ chỉ trang trình bày trên màn hình."
+          },
+          {
+            "id": "l-ec-3-full-vers-2",
+            "sentence": "You can see that different colors have been used to indicate each of our main sales areas.",
+            "meaningVi": "Bạn có thể thấy rằng các màu sắc khác nhau đã được sử dụng để chỉ ra từng khu vực bán hàng chính của chúng ta.",
+            "speaker": "Manager (UK)",
+            "accent": "en-US",
+            "blankWord": "colors",
+            "options": [
+              "colors",
+              "numbers",
+              "segments",
+              "figures"
+            ],
+            "hint": "Từ chỉ các sắc thái hiển thị trên biểu đồ."
+          },
+          {
+            "id": "l-ec-3-full-vers-3",
+            "sentence": "I think you’ll be surprised to see that insufficient rewards contribute to stress.",
+            "meaningVi": "Tôi nghĩ bạn sẽ ngạc nhiên khi thấy phần thưởng không thỏa đáng góp phần gây ra căng thẳng.",
+            "speaker": "Department Head",
+            "accent": "en-US",
+            "blankWord": "rewards",
+            "options": [
+              "rewards",
+              "graphs",
+              "slides",
+              "segments"
+            ],
+            "hint": "Chế độ đãi ngộ, phần thưởng."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u12-mastering-presen-3",
+        "journeyId": "journey-ec-3-full-version-2-0-u12-mastering-presen",
+        "order": 3,
+        "title": "Mastering Presentation Techniques Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ec-3-full-vers-1",
+            "promptVi": "Đầu tiên, hãy để tôi giải thích nhanh về biểu đồ.",
+            "targetSentence": "First, let me quickly explain the graph.",
+            "chunks": [
+              "First,",
+              "let me",
+              "quickly explain",
+              "the graph."
+            ],
+            "distractors": [
+              "slowly explain"
+            ],
+            "grammarNote": "Mẫu câu hữu ích khi bắt đầu phần mô tả một biểu đồ trực quan."
+          },
+          {
+            "id": "s-ec-3-full-vers-2",
+            "promptVi": "Tôi muốn thu hút sự chú ý của bạn vào số liệu doanh thu.",
+            "targetSentence": "I’d like to first draw your attention to the sales figures.",
+            "chunks": [
+              "I’d like to first",
+              "draw your attention",
+              "to the",
+              "sales figures."
+            ],
+            "distractors": [
+              "forget about"
+            ],
+            "grammarNote": "Dùng 'draw your attention to' để định hướng người nghe vào một chi tiết quan trọng."
+          },
+          {
+            "id": "s-ec-3-full-vers-3",
+            "promptVi": "Biểu đồ này cho thấy chi phí sinh hoạt đã phát triển như thế nào.",
+            "targetSentence": "This next slide shows how the cost of living developed.",
+            "chunks": [
+              "This next slide",
+              "shows how",
+              "the cost of living",
+              "developed."
+            ],
+            "distractors": [
+              "where the cost"
+            ],
+            "grammarNote": "Cấu trúc giới thiệu nội dung của slide tiếp theo."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u12-mastering-presen-4",
+        "journeyId": "journey-ec-3-full-version-2-0-u12-mastering-presen",
+        "order": 4,
+        "title": "Mastering Presentation Techniques Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ec-3-full-vers-1",
+            "question": "Loại số nào được dùng để diễn tả ngày tháng, thứ tự và vị trí?",
+            "options": [
+              "Cardinal numbers",
+              "Ordinal numbers",
+              "Fractions",
+              "Decimals"
+            ],
+            "correctIndex": 1,
+            "explanation": "Ordinal numbers (số thứ tự như first, second, third) dùng để chỉ thứ tự và ngày tháng.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-2",
+            "question": "Cụm từ nào phù hợp nhất để hướng sự chú ý của khán giả vào một điểm trên slide?",
+            "options": [
+              "Let's ignore this part",
+              "I’d like to first draw your attention to",
+              "Look away from the graph",
+              "Close your eyes"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cụm từ 'I’d like to first draw your attention to' là cách nói lịch sự và chuyên nghiệp để hướng sự chú ý.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-ec-3-full-vers-3",
+            "question": "Cách đọc đúng năm 2024 theo ngữ cảnh thuyết trình là gì?",
+            "options": [
+              "twenty twenty-four",
+              "two thousand twenty four",
+              "twenty oh twenty-four",
+              "Cả A và B đều đúng"
+            ],
+            "correctIndex": 3,
+            "explanation": "Đối với các năm sau 2000, cả cách đọc 'twenty twenty-four' hay 'two thousand and twenty-four' đều được chấp nhận.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-ec-3-full-vers-4",
+            "question": "Ý nghĩa của từ 'burnout' trong môi trường làm việc là gì?",
+            "options": [
+              "Sự thăng tiến nhanh",
+              "Tình trạng kiệt sức do áp lực công việc",
+              "Việc tăng lương đột biến",
+              "Sự sáng tạo vô hạn"
+            ],
+            "correctIndex": 1,
+            "explanation": "Burnout chỉ trạng thái mệt mỏi, kiệt quệ cả về thể chất lẫn tinh thần do áp lực công việc kéo dài.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u12-mastering-presen-5",
+        "journeyId": "journey-ec-3-full-version-2-0-u12-mastering-presen",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Presentation Pro!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc điều hành",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if your presentation skills can survive my sharp data questions!",
+        "listeningItems": [
+          {
+            "id": "b-ec-3-full-vers-l1",
+            "sentence": "Let’s begin with the largest factor, which is an unmanageable workload.",
+            "meaningVi": "Hãy bắt đầu với yếu tố lớn nhất, đó là khối lượng công việc không thể kiểm soát.",
+            "speaker": "Executive",
+            "accent": "en-US",
+            "blankWord": "workload",
+            "options": [
+              "workload",
+              "network",
+              "download",
+              "road"
+            ],
+            "hint": "Khối lượng công việc."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ec-3-full-vers-s1",
+            "promptVi": "Hãy bắt đầu với yếu tố lớn nhất trong biểu đồ.",
+            "targetSentence": "Let us begin with the largest factor in the chart.",
+            "chunks": [
+              "Let us begin",
+              "with the",
+              "largest factor",
+              "in the chart."
+            ],
+            "grammarNote": "Cấu trúc mở đầu phần trình bày một yếu tố quan trọng."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ec-3-full-vers-q1",
+            "question": "Đâu là cách phát âm hoặc diễn đạt phân số 3/4 chính xác trong tiếng Anh?",
+            "options": [
+              "three-fourth",
+              "three-quarters",
+              "third-fourth",
+              "three-four"
+            ],
+            "correctIndex": 1,
+            "explanation": "Phân số có tử số lớn hơn 1 thì mẫu số phải thêm 's' (three-quarters).",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ec-3-full-vers-1",
+            "promptVi": "Đầu tiên, hãy để tôi giải thích nhanh về biểu đồ.",
+            "targetPhrase": "First, let me quickly explain the graph.",
+            "ipa": "/fɜːrst let miː ˈkwɪkli ɪkˈspleɪn ðə ɡræf/",
+            "tip": "Nhấn mạnh vào các từ khóa 'First', 'quickly', 'explain' và ngắt nhịp nhẹ sau 'First'."
+          },
+          {
+            "id": "sp-ec-3-full-vers-2",
+            "promptVi": "Tôi muốn bạn tập trung chú ý vào biểu đồ cột ở đây.",
+            "targetPhrase": "I’d like you to focus your attention on the bar chart.",
+            "ipa": "/aɪd laɪk juː tuː ˈfoʊkəs jʊər əˈtenʃən ɒn ðə bɑːr tʃɑːrt/",
+            "tip": "Đọc lưu loát, nối âm 'focus your' và giữ giọng điệu thuyết phục, chuyên nghiệp."
+          }
+        ]
+      }
+    ]
+  }
+}

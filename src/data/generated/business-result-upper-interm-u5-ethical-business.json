@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Upper Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:27:15.984Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-comply-with",
+      "word": "comply with",
+      "ipa": "/kəmˈplaɪ wɪð/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "tuân thủ theo",
+      "definitionEn": "to obey a rule or regulation",
+      "example": "All companies must comply with environmental regulations.",
+      "exampleVi": "Tất cả các công ty phải tuân thủ các quy định về môi trường.",
+      "usageTip": "Thường đi kèm với các từ như 'regulations', 'rules', 'laws'.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-corruption",
+      "word": "corruption",
+      "ipa": "/kəˈrʌpʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự tham nhũng, nhũng nhiễu",
+      "definitionEn": "dishonest or fraudulent conduct by those in power",
+      "example": "Ethical companies have a zero-tolerance policy towards corruption.",
+      "exampleVi": "Các công ty có đạo đức áp dụng chính sách không khoan nhượng với tham nhũng.",
+      "usageTip": "Tính từ tương ứng là 'corrupt'.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-transparency",
+      "word": "transparency",
+      "ipa": "/trænˈspærənsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự minh bạch",
+      "definitionEn": "the quality of being open and transparent",
+      "example": "Transparency is vital for building trust with consumers.",
+      "exampleVi": "Sự minh bạch là cực kỳ quan trọng để xây dựng lòng tin với người tiêu dùng.",
+      "usageTip": "Rất hay xuất hiện trong các cuộc thảo luận về kinh doanh đạo đức.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-rational",
+      "word": "rational",
+      "ipa": "/ˈræʃnəl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "lý trí, dựa trên logic",
+      "definitionEn": "based on or in accordance with reason or logic",
+      "example": "Thinkers usually take a rational approach to decision-making.",
+      "exampleVi": "Những người theo trường phái lý trí thường có cách tiếp cận hợp lý khi ra quyết định.",
+      "usageTip": "Trái nghĩa với 'emotional' hoặc 'instinctive'.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-upper-interm-u5-ethical-business",
+    "slug": "business-result-upper-interm-u5-ethical-business",
+    "title": "Ethical Business & Planning",
+    "subtitle": "Nắm vững từ vựng kinh doanh đạo đức và kỹ năng lên kế hoạch công việc",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "💼",
+    "sourceInspiration": "Business Result Upper Intermediate Student s Book",
+    "description": "Khám phá các tiêu chuẩn đạo đức trong kinh doanh, cách đưa ra kế hoạch chi tiết và nói về tương lai bằng tiếng Anh chuyên nghiệp.",
+    "storySetting": "Bạn đang thảo luận với đồng nghiệp về kế hoạch chuyến công tác khảo sát thực tế và các tiêu chuẩn đạo đức của công ty.",
+    "trophyName": "Ethical Leader Badge",
+    "stages": [
+      {
+        "id": "business-result-upper-interm-u5-ethical-business-1",
+        "journeyId": "journey-business-result-upper-interm-u5-ethical-business",
+        "order": 1,
+        "title": "Ethical Business & Planning Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Business Result Upper Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-comply-with",
+          "v-itinerary",
+          "v-business-resul-3-corruption",
+          "v-business-resul-4-transparency",
+          "v-business-resul-5-rational"
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u5-ethical-business-2",
+        "journeyId": "journey-business-result-upper-interm-u5-ethical-business",
+        "order": 2,
+        "title": "Ethical Business & Planning Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "Do most companies in your country always comply with regulations?",
+            "meaningVi": "Hầu hết các công ty ở đất nước bạn có luôn tuân thủ các quy định không?",
+            "speaker": "Business Trainer (UK)",
+            "accent": "en-GB",
+            "blankWord": "comply with",
+            "options": [
+              "comply with",
+              "deal with",
+              "end with",
+              "start with"
+            ],
+            "hint": "Cụm từ có nghĩa là 'tuân thủ quy định'."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "We will email you the final itinerary once you've decided what you'd like to see.",
+            "meaningVi": "Chúng tôi sẽ gửi lịch trình chi tiết qua email cho bạn ngay khi bạn quyết định muốn xem gì.",
+            "speaker": "PR Consultant (UK)",
+            "accent": "en-GB",
+            "blankWord": "itinerary",
+            "options": [
+              "itinerary",
+              "inventory",
+              "interview",
+              "introduction"
+            ],
+            "hint": "Từ chỉ kế hoạch chi tiết của chuyến đi."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "Thinkers usually take a rational approach to decision-making.",
+            "meaningVi": "Những người suy nghĩ logic thường có cách tiếp cận lý trí đối với việc ra quyết định.",
+            "speaker": "Colleague (US)",
+            "accent": "en-GB",
+            "blankWord": "rational",
+            "options": [
+              "rational",
+              "radical",
+              "emotional",
+              "casual"
+            ],
+            "hint": "Tính từ chỉ việc dựa trên lý trí và logic."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u5-ethical-business-3",
+        "journeyId": "journey-business-result-upper-interm-u5-ethical-business",
+        "order": 3,
+        "title": "Ethical Business & Planning Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Chúng tôi dự định sẽ tổ chức hai ngày.",
+            "targetSentence": "We are planning to arrange two dates.",
+            "chunks": [
+              "We are",
+              "planning to",
+              "arrange",
+              "two dates."
+            ],
+            "grammarNote": "Dùng 'be planning to + verb' để diễn tả một dự định hoặc kế hoạch đã được cân nhắc."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Bạn sẽ có cơ hội đồng hành cùng các công nhân.",
+            "targetSentence": "You will get the opportunity to accompany the workers.",
+            "chunks": [
+              "You will get",
+              "the opportunity to",
+              "accompany",
+              "the workers."
+            ],
+            "grammarNote": "Cấu trúc 'get the opportunity to' dùng để nói về việc có cơ hội trải nghiệm điều gì."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Tôi đang tham gia một khóa huấn luyện ở Luân Đôn.",
+            "targetSentence": "I am doing a training course in London.",
+            "chunks": [
+              "I am",
+              "doing",
+              "a training course",
+              "in London."
+            ],
+            "grammarNote": "Thì Hiện tại tiếp diễn (am doing) được dùng để nói về một lịch trình cá nhân đã được sắp xếp trong tương lai gần."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u5-ethical-business-4",
+        "journeyId": "journey-business-result-upper-interm-u5-ethical-business",
+        "order": 4,
+        "title": "Ethical Business & Planning Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Điền dạng đúng của từ: 'corruption' là danh từ, vậy tính từ của nó là gì?",
+            "options": [
+              "corrupting",
+              "corrupt",
+              "corruptioned",
+              "corruptedly"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tính từ chỉ trạng thái tham nhũng hoặc đồi bại là 'corrupt'.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "Chọn câu diễn tả một hành động đã được lên kế hoạch sẵn cho tương lai:",
+            "options": [
+              "I'll help you with that report.",
+              "I'm meeting Mrs Brasseler at 3.30 this afternoon.",
+              "The sun will shine tomorrow.",
+              "I think it rains soon."
+            ],
+            "correctIndex": 1,
+            "explanation": "Thì Hiện tại tiếp diễn ('I'm meeting') thường được dùng cho các cuộc hẹn và sắp xếp cố định trong tương lai.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Cụm từ nào đồng nghĩa với việc tuân thủ các quy tắc pháp lý?",
+            "options": [
+              "break the rules",
+              "bend the rules",
+              "comply with regulations",
+              "reduce the impact"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Comply with regulations' nghĩa là tuân thủ nghiêm ngặt các quy định.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "Trong bối cảnh ra quyết định, người 'intuitive' thường dựa vào điều gì?",
+            "options": [
+              "Strict rules and schedules",
+              "Facts, figures and details",
+              "Their own instincts and feelings",
+              "Endless public arguments"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Intuitives' (những người trực giác) thường tin tưởng vào trực giác và bức tranh toàn cảnh khi ra quyết định.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u5-ethical-business-5",
+        "journeyId": "journey-business-result-upper-interm-u5-ethical-business",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Ethical Leader Badge!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Dự án Khắt khe",
+        "bossEmoji": "⚡",
+        "bossTaunt": "Let's see if your ethical standards and plans can survive my inspection!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "We've looked at all the options, and we're going to arrange two dates.",
+            "meaningVi": "Chúng tôi đã xem xét tất cả các lựa chọn và chúng tôi dự định sắp xếp hai ngày.",
+            "speaker": "Project Manager",
+            "accent": "en-GB",
+            "blankWord": "arrange",
+            "options": [
+              "arrange",
+              "change",
+              "exchange",
+              "derange"
+            ],
+            "hint": "Động từ chỉ hành động sắp xếp hoặc bố trí lịch trình."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Ý tưởng là dành bốn ngày tại một trong các địa điểm.",
+            "targetSentence": "The idea is to spend four days at one of the sites.",
+            "chunks": [
+              "The idea is",
+              "to spend",
+              "four days",
+              "at one of the sites."
+            ],
+            "grammarNote": "Dùng 'The idea is to + verb' để giải thích mục đích hoặc kế hoạch cốt lõi của một hoạt động."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Chọn lựa chọn đúng để hoàn thành câu: 'We strongly recommend you ___ with our guide.'",
+            "options": [
+              "stay",
+              "staying",
+              "to stay",
+              "stayed"
+            ],
+            "correctIndex": 0,
+            "explanation": "Sau 'recommend [someone] do something' hoặc khi dùng cấu trúc đề nghị, chúng ta dùng động từ nguyên thể không 'to'.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Nói lời đề nghị: Chúng tôi rất vui mừng được giới thiệu với bạn đội ngũ nhân viên.",
+            "targetPhrase": "We'd be delighted to introduce you to the team.",
+            "ipa": "/wiːd bi dɪˈlaɪtɪd tu ˌɪntrəˈdjuːs juː tu ðə tiːm/",
+            "tip": "Nhấn mạnh vào từ 'delighted' và 'introduce' để thể hiện sự nhiệt tình và hiếu khách."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Nói lời khuyên: Chúng tôi đặc biệt khuyên bạn nên đi cùng hướng dẫn viên.",
+            "targetPhrase": "We highly recommend you travel with our guide.",
+            "ipa": "/wiː ˈhaɪli ˌrekəˈmend juː ˈtrævl wɪð aʊə ɡaɪd/",
+            "tip": "Đọc nối âm giữa 'travel' và 'with' để câu nói mượt mà hơn theo ngữ điệu tự nhiên."
+          }
+        ]
+      }
+    ]
+  }
+}

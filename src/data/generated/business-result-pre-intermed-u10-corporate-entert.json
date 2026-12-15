@@ -1,0 +1,390 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Pre-Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:25:55.457Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-hospitality",
+      "word": "hospitality",
+      "ipa": "/ˌhɒspɪˈtæləti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự tiếp đãi, lòng mến khách",
+      "definitionEn": "friendly and generous entertainment of guests, visitors, or customers",
+      "example": "Corporate hospitality helps build strong relationships with clients.",
+      "exampleVi": "Dịch vụ tiếp đãi khách hàng doanh nghiệp giúp xây dựng mối quan hệ bền chặt với khách hàng.",
+      "usageTip": "Thường đi kèm với tính từ corporate trong văn cảnh kinh doanh.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-client",
+      "word": "client",
+      "ipa": "/ˈklaɪənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khách hàng (sử dụng dịch vụ)",
+      "definitionEn": "a person or organization using the services of a lawyer or other professional person",
+      "example": "Our lawyer has many important clients.",
+      "exampleVi": "Luật sư của chúng tôi có rất nhiều khách hàng quan trọng.",
+      "usageTip": "Phân biệt với 'customer' (người mua sản phẩm trong cửa hàng).",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-venue",
+      "word": "venue",
+      "ipa": "/ˈvenjuː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "địa điểm tổ chức sự kiện",
+      "definitionEn": "the place where something happens, especially an organized event",
+      "example": "The Camp Nou Stadium is a fantastic venue for a corporate event.",
+      "exampleVi": "Sân vận động Camp Nou là một địa điểm tuyệt vời cho sự kiện doanh nghiệp.",
+      "usageTip": "Dùng để chỉ nơi diễn ra buổi hòa nhạc, hội nghị hoặc trận đấu thể thao.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-budget",
+      "word": "budget",
+      "ipa": "/ˈbʌdʒɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngân sách, dự toán kinh phí",
+      "definitionEn": "an estimate of income and expenditure for a set period of time",
+      "example": "We need to allocate enough budget for catering and transport.",
+      "exampleVi": "Chúng ta cần phân bổ đủ ngân sách cho việc ăn uống và đi lại.",
+      "usageTip": "Có thể dùng làm động từ: to budget for something.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-package",
+      "word": "package",
+      "ipa": "/ˈpækɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "gói dịch vụ trọn gói",
+      "definitionEn": "a set of proposals or terms offered or agreed as a whole",
+      "example": "The VIP package includes a premium seat, champagne, and a 4-course meal.",
+      "exampleVi": "Gói VIP bao gồm ghế ngồi cao cấp, sâm-panh và bữa ăn 4 món.",
+      "usageTip": "Rất phổ biến trong ngành du lịch và tổ chức sự kiện.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-invitation",
+      "word": "invitation",
+      "ipa": "/ˌɪnvɪˈteɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lời mời",
+      "definitionEn": "a written or verbal request inviting someone to go somewhere or to do something",
+      "example": "Thank you for the invitation, but I am really tired.",
+      "exampleVi": "Cảm ơn lời mời của bạn, nhưng tôi thực sự rất mệt.",
+      "usageTip": "Động từ đi kèm thường là 'accept' (chấp nhận) hoặc 'decline' (từ chối).",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-pre-intermed-u10-corporate-entert",
+    "slug": "business-result-pre-intermed-u10-corporate-entert",
+    "title": "Corporate Entertainment and Hospitality",
+    "subtitle": "Nắm vững từ vựng tiếp đãi khách hàng và ngữ pháp danh từ đếm được/không đếm được",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "🥂",
+    "sourceInspiration": "Business Result Pre-Intermediate Student s Book",
+    "description": "Khám phá nghệ thuật tiếp đãi khách hàng doanh nghiệp, mời gọi lịch sự và phân biệt danh từ đếm được và không đếm được trong tiếng Anh.",
+    "storySetting": "Bạn đang lên kế hoạch tổ chức một sự kiện doanh nghiệp cao cấp cho các khách hàng VIP tại Barcelona.",
+    "trophyName": "Hospitality Expert",
+    "stages": [
+      {
+        "id": "business-result-pre-intermed-u10-corporate-entert-1",
+        "journeyId": "journey-business-result-pre-intermed-u10-corporate-entert",
+        "order": 1,
+        "title": "Corporate Entertainment and Hospitality Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Pre-Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-hospitality",
+          "v-business-resul-2-client",
+          "v-business-resul-3-venue",
+          "v-business-resul-4-budget",
+          "v-business-resul-5-package",
+          "v-business-resul-6-invitation"
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u10-corporate-entert-2",
+        "journeyId": "journey-business-result-pre-intermed-u10-corporate-entert",
+        "order": 2,
+        "title": "Corporate Entertainment and Hospitality Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "Would you like to join us for the match at the venue?",
+            "meaningVi": "Bạn có muốn tham gia cùng chúng tôi xem trận đấu tại địa điểm này không?",
+            "speaker": "Colleague (UK)",
+            "accent": "en-GB",
+            "blankWord": "venue",
+            "options": [
+              "venue",
+              "budget",
+              "package",
+              "client"
+            ],
+            "hint": "Chỉ nơi chốn tổ chức sự kiện."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "How many bottles of champagne would you like in your package?",
+            "meaningVi": "Bạn muốn bao nhiêu chai sâm-panh trong gói dịch vụ của mình?",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "package",
+            "options": [
+              "package",
+              "hospitality",
+              "invitation",
+              "budget"
+            ],
+            "hint": "Gói dịch vụ trọn gói."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "We must accept the invitation from our main client.",
+            "meaningVi": "Chúng ta phải nhận lời mời từ khách hàng lớn của mình.",
+            "speaker": "Host (US)",
+            "accent": "en-GB",
+            "blankWord": "invitation",
+            "options": [
+              "invitation",
+              "budget",
+              "venue",
+              "package"
+            ],
+            "hint": "Sự mời gọi tham gia sự kiện."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u10-corporate-entert-3",
+        "journeyId": "journey-business-result-pre-intermed-u10-corporate-entert",
+        "order": 3,
+        "title": "Corporate Entertainment and Hospitality Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Bạn có muốn uống một ly cà phê không?",
+            "targetSentence": "Would you like a coffee?",
+            "chunks": [
+              "Would",
+              "you",
+              "like",
+              "a",
+              "coffee?"
+            ],
+            "distractors": [
+              "Do you want",
+              "Shall I"
+            ],
+            "grammarNote": "Cấu trúc 'Would you like...?' dùng để đưa ra lời mời hoặc đề nghị lịch sự với danh từ hoặc động từ nguyên mẫu có to."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Chúng ta có bao nhiêu thời gian trước khi trận đấu bắt đầu?",
+            "targetSentence": "How much time do we have before play starts?",
+            "chunks": [
+              "How",
+              "much",
+              "time",
+              "do we have",
+              "before play starts?"
+            ],
+            "distractors": [
+              "How many"
+            ],
+            "grammarNote": "Dùng 'How much' đi với danh từ không đếm được như 'time'."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Có nhà thuốc nào bên trong khuôn viên không?",
+            "targetSentence": "Is there a pharmacy inside the grounds?",
+            "chunks": [
+              "Is",
+              "there",
+              "a",
+              "pharmacy",
+              "inside the grounds?"
+            ],
+            "distractors": [
+              "Are there any"
+            ],
+            "grammarNote": "Dùng 'Is there a...?' khi hỏi về sự tồn tại của một danh từ đếm được số ít."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u10-corporate-entert-4",
+        "journeyId": "journey-business-result-pre-intermed-u10-corporate-entert",
+        "order": 4,
+        "title": "Corporate Entertainment and Hospitality Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Choose the correct question word for an uncountable noun like 'information' or 'money': ___ money is paid to the players?",
+            "options": [
+              "How many",
+              "How much",
+              "Is there",
+              "Are there"
+            ],
+            "correctIndex": 1,
+            "explanation": "Money và information là danh từ không đếm được, nên ta dùng 'How much'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "What is the difference between a 'customer' and a 'client'?",
+            "options": [
+              "A customer receives professional services while a client buys products.",
+              "A customer buys a product from a company, whereas a client receives a service.",
+              "There is no difference; they are exact synonyms.",
+              "A client only shops in supermarkets."
+            ],
+            "correctIndex": 1,
+            "explanation": "Customer mua sản phẩm, trong khi client nhận dịch vụ chuyên nghiệp (như từ luật sư, tư vấn viên).",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Which phrase is used to accept an invitation enthusiastically?",
+            "options": [
+              "Thank you for the invitation, but I am really tired.",
+              "No, thanks, but I'd love a tea.",
+              "Oh yes. That would be great.",
+              "Thanks for asking, but I'm not here."
+            ],
+            "correctIndex": 2,
+            "explanation": "'Oh yes. That would be great' là cách phản hồi đồng ý lời mời rất tự nhiên và hào hứng.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "Complete the sentence with the correct verb: ___ an invitation.",
+            "options": [
+              "hold",
+              "accept",
+              "book",
+              "entertain"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cụm từ chuẩn trong tiếng Anh là 'accept an invitation' (nhận lời mời).",
+            "category": "Collocation"
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u10-corporate-entert-5",
+        "journeyId": "journey-business-result-pre-intermed-u10-corporate-entert",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Hospitality Expert!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Vận hành Khách sạn & Sự kiện",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if your corporate hospitality and grammar skills are truly top-tier!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "Do you fancy going again to the tennis tournament next weekend?",
+            "meaningVi": "Bạn có muốn đi xem giải quần vợt một lần nữa vào cuối tuần tới không?",
+            "speaker": "Client (UK)",
+            "accent": "en-GB",
+            "blankWord": "fancy",
+            "options": [
+              "fancy",
+              "want",
+              "like",
+              "hope"
+            ],
+            "hint": "Cấu trúc 'Do you fancy + V-ing' dùng để rủ rê một cách thân thiện."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Bạn có muốn tôi mang cho bạn một ly nước không?",
+            "targetSentence": "Would you like me to bring you a glass of water?",
+            "chunks": [
+              "Would",
+              "you",
+              "like me",
+              "to bring you",
+              "a glass of water?"
+            ],
+            "grammarNote": "Dùng 'Would you like me to...' để đưa ra lời đề nghị giúp đỡ ai đó một cách lịch sự."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Which noun is uncountable in English?",
+            "options": [
+              "guest",
+              "bottle",
+              "information",
+              "ticket"
+            ],
+            "correctIndex": 2,
+            "explanation": "Information là danh từ không đếm được (không có dạng số nhiều thông thường).",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Mời đồng nghiệp đi xem bóng đá: 'Would you like to go to the Arsenal game?'",
+            "targetPhrase": "Would you like to go to the Arsenal game?",
+            "ipa": "/wʊd juː ˈlaɪk tuː ɡəʊ tuː ði ˈɑːsnəl ɡeɪm/",
+            "tip": "Đọc nối âm 'Would you' thành /ˈwʊdʒuː/ để câu nói tự nhiên hơn."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Đề nghị mua vé giúp: 'Shall I buy two tickets then?'",
+            "targetPhrase": "Shall I buy two tickets then?",
+            "ipa": "/ʃæl aɪ baɪ tuː ˈtɪkɪts ðen/",
+            "tip": "Nhấn mạnh vào từ 'buy' và 'tickets' để thể hiện sự sẵn lòng giúp đỡ."
+          }
+        ]
+      }
+    ]
+  }
+}

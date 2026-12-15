@@ -1,0 +1,379 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Pre-Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:25:09.783Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-refund",
+      "word": "refund",
+      "ipa": "/ˈriː.fʌnd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền hoàn lại",
+      "definitionEn": "a sum of money that is returned to someone",
+      "example": "If you return it, we'll give you your money back as a refund.",
+      "exampleVi": "Nếu bạn trả lại, chúng tôi sẽ hoàn tiền cho bạn.",
+      "usageTip": "Nhấn trọng âm vào âm tiết đầu tiên khi làm danh từ.",
+      "level": "B1",
+      "topic": "Customer Service",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-replacement",
+      "word": "replacement",
+      "ipa": "/rɪˈpleɪs.mənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sản phẩm thay thế",
+      "definitionEn": "a thing or person that takes the place of something/someone else",
+      "example": "We can't repair it, but we will send you a replacement.",
+      "exampleVi": "Chúng tôi không thể sửa chữa, nhưng sẽ gửi cho bạn sản phẩm thay thế.",
+      "usageTip": "Thường dùng khi đổi sản phẩm mới cho khách do hàng lỗi.",
+      "level": "B1",
+      "topic": "Customer Service",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-compensation",
+      "word": "compensation",
+      "ipa": "/ˌkɒm.penˈseɪ.ʃən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khoản bồi thường",
+      "definitionEn": "something, typically money, awarded to someone for loss or suffering",
+      "example": "We will offer you compensation for the delayed holiday.",
+      "exampleVi": "Chúng tôi sẽ bồi thường cho bạn vì chuyến đi bị hoãn.",
+      "usageTip": "Phân biệt với refund (hoàn tiền mua hàng).",
+      "level": "B1",
+      "topic": "Customer Service",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-complaint",
+      "word": "complaint",
+      "ipa": "/kəmˈpleɪnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lời phàn nàn, khiếu nại",
+      "definitionEn": "a statement that something is unsatisfactory or unacceptable",
+      "example": "We handle every customer complaint within 24 hours.",
+      "exampleVi": "Chúng tôi xử lý mọi khiếu nại của khách hàng trong vòng 24 giờ.",
+      "usageTip": "Động từ tương ứng là 'complain'.",
+      "level": "B1",
+      "topic": "Customer Service",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-discount",
+      "word": "discount",
+      "ipa": "/ˈdɪs.kaʊnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự giảm giá",
+      "definitionEn": "a reduction in the usual price",
+      "example": "We'll offer you a 20% discount if you buy it today.",
+      "exampleVi": "Chúng tôi sẽ giảm giá 20% nếu bạn mua nó hôm nay.",
+      "usageTip": "Có thể dùng như động từ (to discount).",
+      "level": "B1",
+      "topic": "Customer Service",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-delivery",
+      "word": "delivery",
+      "ipa": "/dɪˈlɪv.ər.i/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự giao hàng",
+      "definitionEn": "the act of bringing goods, letters, etc. to a particular person or place",
+      "example": "Delivery times are longer now due to bad weather.",
+      "exampleVi": "Thời gian giao hàng hiện nay lâu hơn do thời tiết xấu.",
+      "usageTip": "Gắn liền với cụm từ 'delivery times' hoặc 'delivery service'.",
+      "level": "B1",
+      "topic": "Customer Service",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-pre-intermed-u5-customer-service",
+    "slug": "business-result-pre-intermed-u5-customer-service",
+    "title": "Customer Service Mastery",
+    "subtitle": "Làm chủ kỹ năng giao tiếp và xử lý phàn nàn trong dịch vụ khách hàng",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "🎧",
+    "sourceInspiration": "Business Result Pre-Intermediate Student s Book",
+    "description": "Nâng cao kỹ năng xử lý khiếu nại, đưa ra giải pháp và sử dụng cấu trúc so sánh trong dịch vụ khách hàng chuyên nghiệp.",
+    "storySetting": "Bạn đang làm việc tại trung tâm chăm sóc khách hàng và phải xử lý các tình huống phàn nàn từ khách mua sắm trực tuyến.",
+    "trophyName": "Service Pro Badge",
+    "stages": [
+      {
+        "id": "business-result-pre-intermed-u5-customer-service-1",
+        "journeyId": "journey-business-result-pre-intermed-u5-customer-service",
+        "order": 1,
+        "title": "Customer Service Mastery Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Pre-Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-refund",
+          "v-business-resul-2-replacement",
+          "v-business-resul-3-compensation",
+          "v-business-resul-4-complaint",
+          "v-business-resul-5-discount",
+          "v-business-resul-6-delivery"
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u5-customer-service-2",
+        "journeyId": "journey-business-result-pre-intermed-u5-customer-service",
+        "order": 2,
+        "title": "Customer Service Mastery Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "If you return it to the shop, we’ll give you a full refund.",
+            "meaningVi": "Nếu bạn mang trả lại cửa hàng, chúng tôi sẽ hoàn toàn bộ tiền.",
+            "speaker": "Customer Service Agent (UK)",
+            "accent": "en-GB",
+            "blankWord": "refund",
+            "options": [
+              "refund",
+              "discount",
+              "voucher",
+              "receipt"
+            ],
+            "hint": "Khoản tiền được trả lại khi bạn không hài lòng với sản phẩm."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "We can’t repair it, but we will send you a replacement.",
+            "meaningVi": "Chúng tôi không thể sửa chữa, nhưng sẽ gửi cho bạn sản phẩm thay thế.",
+            "speaker": "Manager (US)",
+            "accent": "en-GB",
+            "blankWord": "replacement",
+            "options": [
+              "replacement",
+              "repair",
+              "receipt",
+              "package"
+            ],
+            "hint": "Một sản phẩm mới được gửi để thay thế hàng bị lỗi."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "I’m afraid I’m not very happy about the delay.",
+            "meaningVi": "Tôi e rằng tôi không hài lòng lắm về việc chậm trễ này.",
+            "speaker": "Customer (UK)",
+            "accent": "en-GB",
+            "blankWord": "happy",
+            "options": [
+              "happy",
+              "pleased",
+              "glad",
+              "excited"
+            ],
+            "hint": "Tính từ đi sau cụm 'not very...' để bày tỏ sự bất mãn."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u5-customer-service-3",
+        "journeyId": "journey-business-result-pre-intermed-u5-customer-service",
+        "order": 3,
+        "title": "Customer Service Mastery Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Trực tuyến cung cấp nhiều lựa chọn hơn so với mua sắm tại cửa hàng.",
+            "targetSentence": "Internet shopping offers a wider choice than in-store shopping.",
+            "chunks": [
+              "Internet shopping",
+              "offers",
+              "a wider choice",
+              "than",
+              "in-store shopping."
+            ],
+            "grammarNote": "Dùng tính từ so sánh hơn 'wider' + 'than' để đối chiếu hai hình thức."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Mua sắm trực tuyến là cách nhanh nhất để mua sản phẩm.",
+            "targetSentence": "Online shopping is the quickest way to get the product.",
+            "chunks": [
+              "Online shopping",
+              "is",
+              "the quickest way",
+              "to get",
+              "the product."
+            ],
+            "grammarNote": "Dùng cấu trúc so sánh nhất 'the quickest' với danh từ số ít."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Cửa hàng vật lý không khó để so sánh sản phẩm.",
+            "targetSentence": "It’s not as difficult to compare products in physical stores.",
+            "chunks": [
+              "It’s not",
+              "as difficult",
+              "to compare products",
+              "in",
+              "physical stores."
+            ],
+            "grammarNote": "Cấu trúc 'not as + adjective + as' dùng để chỉ sự chênh lệch hoặc phủ định mức độ."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u5-customer-service-4",
+        "journeyId": "journey-business-result-pre-intermed-u5-customer-service",
+        "order": 4,
+        "title": "Customer Service Mastery Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Choose the correct comparative form: 'expensive' becomes...",
+            "options": [
+              "expensiver",
+              "more expensive",
+              "most expensive",
+              "expensive"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tính từ có 3 âm tiết (ex-pen-sive) dùng 'more' ở dạng so sánh hơn.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "Which phrase is used to soften a complaint?",
+            "options": [
+              "You made a huge mistake.",
+              "Fix this immediately!",
+              "I'm afraid there is a problem with...",
+              "It is totally your fault."
+            ],
+            "correctIndex": 2,
+            "explanation": "Cụm 'I'm afraid...' giúp làm dịu thông điệp khi bạn phàn nàn.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "What is the irregular comparative form of 'good'?",
+            "options": [
+              "better",
+              "gooder",
+              "best",
+              "the best"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Good' có dạng so sánh hơn bất quy tắc là 'better'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "When a customer wants their money back, they ask for a...",
+            "options": [
+              "replacement",
+              "refund",
+              "delivery",
+              "voucher"
+            ],
+            "correctIndex": 1,
+            "explanation": "Refund nghĩa là việc trả lại tiền cho khách hàng.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u5-customer-service-5",
+        "journeyId": "journey-business-result-pre-intermed-u5-customer-service",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Service Pro Badge!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Dịch vụ Khách hàng",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if you can handle real customer complaints and master service comparisons!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "I’ll look into it and get back to you right away.",
+            "meaningVi": "Tôi sẽ xem xét vấn đề đó và liên lạc lại với bạn ngay lập tức.",
+            "speaker": "Support Manager",
+            "accent": "en-GB",
+            "blankWord": "right",
+            "options": [
+              "right",
+              "fast",
+              "soon",
+              "quick"
+            ],
+            "hint": "Trạng từ đi trong cụm 'right away' (ngay lập tức)."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Tôi xin lỗi vì sự bất tiện này.",
+            "targetSentence": "We are very sorry for the inconvenience.",
+            "chunks": [
+              "We are",
+              "very sorry",
+              "for",
+              "the inconvenience."
+            ],
+            "grammarNote": "Cụm từ lịch sự chuẩn mực để xin lỗi khách hàng trong kinh doanh."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Which of these is the correct superlative form of 'easy'?",
+            "options": [
+              "more easy",
+              "the easiest",
+              "the most easy",
+              "easier"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tính từ 2 âm tiết kết thúc bằng '-y' đổi thành '-iest' ở dạng so sánh nhất.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Nói câu phàn nàn lịch sự: 'Tôi e rằng có vấn đề với thiết bị này.'",
+            "targetPhrase": "I'm afraid there's a problem with this device.",
+            "ipa": "/aɪm əˈfreɪd ðeəz ə ˈprɒb.ləm wɪð ðɪs dɪˈvaɪs/",
+            "tip": "Nhấn mạnh vào từ 'afraid' và 'problem' với ngữ điệu nhẹ nhàng."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Nói câu cam kết xử lý: 'Tôi sẽ kiểm tra và báo lại cho bạn.'",
+            "targetPhrase": "I'll look into it and get back to you.",
+            "ipa": "/aɪl lʊk ˈɪn.tuː ɪt ənd ɡet bæk tuː juː/",
+            "tip": "Đọc nối âm 'look into' và giữ nhịp độ tự nhiên, chuyên nghiệp."
+          }
+        ]
+      }
+    ]
+  }
+}

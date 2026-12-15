@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Upper Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:28:25.376Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-hierarchical",
+      "word": "hierarchical",
+      "ipa": "/ˌhaɪəˈrɑːrkɪkl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "theo hệ thống cấp bậc",
+      "definitionEn": "organized in levels or ranks",
+      "example": "Thailand has a traditional hierarchical culture.",
+      "exampleVi": "Thái Lan có nền văn hóa mang tính cấp bậc truyền thống.",
+      "usageTip": "Dùng để mô tả cơ cấu tổ chức quản lý theo cấp trên - cấp dưới.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-sensitive",
+      "word": "sensitive",
+      "ipa": "/ˈsɛnsɪtɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nhạy cảm, thấu đáo",
+      "definitionEn": "aware of and understanding other people's feelings",
+      "example": "They are always very sensitive to their guests' feelings.",
+      "exampleVi": "Họ luôn rất nhạy cảm với cảm xúc của khách.",
+      "usageTip": "Thường đi với giới từ 'to' (sensitive to).",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-bureaucracy",
+      "word": "bureaucracy",
+      "ipa": "/bjʊˈrɒkrəsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nạn quan liêu, thủ tục hành chính rườm rà",
+      "definitionEn": "complicated official rules and procedures",
+      "example": "I was surprised by the amount of bureaucracy.",
+      "exampleVi": "Tôi đã rất ngạc nhiên trước khối lượng thủ tục hành chính.",
+      "usageTip": "Danh từ không đếm được hoặc đếm được tùy ngữ cảnh.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-respectful",
+      "word": "respectful",
+      "ipa": "/rɪˈspɛktfl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thể hiện sự tôn trọng",
+      "definitionEn": "showing politeness and deference",
+      "example": "It is important to be respectful of higher ranks.",
+      "exampleVi": "Điều quan trọng là phải tôn trọng các cấp bậc cao hơn.",
+      "usageTip": "Đi kèm với giới từ 'of'.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-punctual",
+      "word": "punctual",
+      "ipa": "/ˈpʌŋktʃuəl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đúng giờ",
+      "definitionEn": "happening or doing something at the agreed or proper time",
+      "example": "My colleague is always very punctual.",
+      "exampleVi": "Đồng nghiệp của tôi luôn luôn rất đúng giờ.",
+      "usageTip": "Tính từ mô tả tính kỷ luật về thời gian.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-upper-interm-u13-navigating-cultu",
+    "slug": "business-result-upper-interm-u13-navigating-cultu",
+    "title": "Navigating Cultural Differences",
+    "subtitle": "Làm chủ từ vựng và thuật ngữ giao tiếp văn hóa công sở",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "🌍",
+    "sourceInspiration": "Business Result Upper Intermediate Student s Book",
+    "description": "Khám phá cách diễn đạt văn hóa, sự khác biệt trong giao tiếp và cách tường thuật sự cố giao tiếp tại nơi làm việc.",
+    "storySetting": "Bạn đang tham gia buổi đào tạo kỹ năng giao tiếp liên văn hóa tại văn phòng công ty đa quốc gia.",
+    "trophyName": "Culture Expert",
+    "stages": [
+      {
+        "id": "business-result-upper-interm-u13-navigating-cultu-1",
+        "journeyId": "journey-business-result-upper-interm-u13-navigating-cultu",
+        "order": 1,
+        "title": "Navigating Cultural Differences Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Business Result Upper Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-hierarchical",
+          "v-business-resul-2-sensitive",
+          "v-business-resul-3-bureaucracy",
+          "v-business-resul-4-respectful",
+          "v-business-resul-5-punctual"
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u13-navigating-cultu-2",
+        "journeyId": "journey-business-result-upper-interm-u13-navigating-cultu",
+        "order": 2,
+        "title": "Navigating Cultural Differences Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "People from Finland don’t like to offend other people, so they’re always very sensitive to their guests’ feelings.",
+            "meaningVi": "Người Phần Lan không thích xúc phạm người khác, vì vậy họ luôn rất nhạy cảm với cảm xúc của khách.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "sensitive",
+            "options": [
+              "sensitive",
+              "tolerant",
+              "familiar",
+              "aware"
+            ],
+            "hint": "Tính từ chỉ sự thấu hiểu và để ý đến cảm xúc người khác."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "I found it quite hard to adjust to the hierarchical culture in Thailand.",
+            "meaningVi": "Tôi thấy khá khó khăn để thích nghi với văn hóa cấp bậc ở Thái Lan.",
+            "speaker": "Manager (US)",
+            "accent": "en-US",
+            "blankWord": "adjust",
+            "options": [
+              "adjust",
+              "offend",
+              "inform",
+              "respect"
+            ],
+            "hint": "Động từ đồng nghĩa với thích nghi."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "Mexico is a hierarchical culture, so it’s important to be respectful of people of a higher rank.",
+            "meaningVi": "Mexico là một nền văn hóa cấp bậc, vì vậy điều quan trọng là phải tôn trọng những người có cấp bậc cao hơn.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "respectful",
+            "options": [
+              "respectful",
+              "tolerant",
+              "punctual",
+              "bureaucratic"
+            ],
+            "hint": "Tính từ có nghĩa là tỏ lòng kính trọng."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u13-navigating-cultu-3",
+        "journeyId": "journey-business-result-upper-interm-u13-navigating-cultu",
+        "order": 3,
+        "title": "Navigating Cultural Differences Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Họ luôn rất nhạy cảm với cảm xúc của khách.",
+            "targetSentence": "They are always very sensitive to their guests feelings",
+            "chunks": [
+              "They are",
+              "always very",
+              "sensitive to",
+              "their guests",
+              "feelings"
+            ],
+            "grammarNote": "Cấu trúc 'to be sensitive to something' dùng để chỉ sự thấu cảm."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Tôi thấy khá khó để thích nghi với văn hóa.",
+            "targetSentence": "I found it quite hard to adjust to the culture",
+            "chunks": [
+              "I found",
+              "it quite hard",
+              "to adjust",
+              "to the",
+              "culture"
+            ],
+            "grammarNote": "Dùng 'find it + adj + to do something' để nêu cảm nhận."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Thật quan trọng để tôn trọng cấp bậc cao hơn.",
+            "targetSentence": "It is important to be respectful of higher ranks",
+            "chunks": [
+              "It is",
+              "important to",
+              "be respectful",
+              "of higher",
+              "ranks"
+            ],
+            "grammarNote": "Tính từ 'respectful' đi với giới từ 'of'."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u13-navigating-cultu-4",
+        "journeyId": "journey-business-result-upper-interm-u13-navigating-cultu",
+        "order": 4,
+        "title": "Navigating Cultural Differences Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Which word means 'organized in levels or ranks'?",
+            "options": [
+              "hierarchical",
+              "egalitarian",
+              "punctual",
+              "tolerant"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hierarchical chỉ hệ thống phân cấp bậc rõ ràng.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "Choose the correct preposition: 'He is very sensitive ___ other people's feelings.'",
+            "options": [
+              "for",
+              "to",
+              "with",
+              "in"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tính từ sensitive luôn đi với giới từ to.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "What does 'bureaucracy' refer to?",
+            "options": [
+              "Fast results",
+              "Complicated official rules",
+              "Friendly communication",
+              "Modern technology"
+            ],
+            "correctIndex": 1,
+            "explanation": "Bureaucracy chỉ thủ tục hành chính rườm rà, quan liêu.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "Which phrase is used to introduce news informally?",
+            "options": [
+              "Rumour has it...",
+              "Dear Sir/Madam",
+              "I am writing to inform",
+              "Sincerely yours"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rumour has it... là cụm từ phổ biến để bắt đầu kể một tin đồn.",
+            "category": "Idiom"
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u13-navigating-cultu-5",
+        "journeyId": "journey-business-result-upper-interm-u13-navigating-cultu",
+        "order": 5,
+        "title": "Boss: Director Thorne",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Culture Expert!",
+        "bossName": "Director Thorne",
+        "bossRole": "Giám đốc nhân sự toàn cầu",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let us see if you can survive my cross-cultural negotiation test!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "I wasn’t aware of the custom of greeting the oldest person first in China.",
+            "meaningVi": "Tôi đã không biết về phong tục chào người lớn tuổi nhất trước ở Trung Quốc.",
+            "speaker": "Director Thorne",
+            "accent": "en-US",
+            "blankWord": "aware",
+            "options": [
+              "aware",
+              "familiar",
+              "informed",
+              "used"
+            ],
+            "hint": "Cụm từ 'to be aware of' có nghĩa là nhận thức được, biết được."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Tôi không quen với phong cách giao tiếp trực tiếp.",
+            "targetSentence": "I was not used to direct communication",
+            "chunks": [
+              "I was",
+              "not used",
+              "to direct",
+              "communication"
+            ],
+            "grammarNote": "Cấu trúc 'to be used to + V-ing/noun' chỉ sự quen thuộc."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Which response is best when hearing surprising office news?",
+            "options": [
+              "Surely not!",
+              "Thank you very much.",
+              "Goodbye.",
+              "No problem."
+            ],
+            "correctIndex": 0,
+            "explanation": "Surely not! là cách phản hồi tự nhiên khi nghe tin tức bất ngờ.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Nói: 'Bạn sẽ không đoán được tôi vừa nghe thấy gì đâu...'",
+            "targetPhrase": "You'll never guess what I heard...",
+            "ipa": "/juːl ˈnɛvər gɛs wʌt aɪ hɜːrd/",
+            "tip": "Nhấn mạnh vào chữ 'never' và 'guess' để tạo sự tò mò."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Nói: 'Tin đồn là họ sắp sáp nhập công ty...'",
+            "targetPhrase": "Rumour has it that...",
+            "ipa": "/ˈruːmər hæz ɪt ðæt/",
+            "tip": "Đọc lướt nhẹ nhàng phần đầu câu tạo cảm giác chia sẻ thông tin mật."
+          }
+        ]
+      }
+    ]
+  }
+}

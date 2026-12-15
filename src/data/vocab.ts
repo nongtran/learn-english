@@ -1,4 +1,5 @@
 import { VocabItem } from '@/types/learning';
+import { GENERATED_VOCAB } from './generated';
 
 export const VOCAB_BANK: VocabItem[] = [
   // ==========================================
@@ -744,6 +745,7 @@ export const VOCAB_BANK: VocabItem[] = [
     topic: 'Academic & IELTS',
     source: 'Cambridge English',
   },
+  ...GENERATED_VOCAB,
 ];
 
 export const VOCAB_MAP: Record<string, VocabItem> = Object.fromEntries(

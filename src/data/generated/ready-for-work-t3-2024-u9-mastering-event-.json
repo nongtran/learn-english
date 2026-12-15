@@ -1,0 +1,376 @@
+{
+  "meta": {
+    "sourceFile": "Ready for work. (T3.2024)",
+    "generatedAt": "2026-12-15T09:05:40.587Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ready-for-work-1-upcoming-eve",
+      "word": "upcoming event",
+      "ipa": "/ʌpˈkʌm.ɪŋ ɪˈvent/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "sự kiện sắp tới",
+      "definitionEn": "An event that is happening soon in the near future.",
+      "example": "We are preparing for our upcoming event next Friday.",
+      "exampleVi": "Chúng tôi đang chuẩn bị cho sự kiện sắp tới vào thứ Sáu tuần sau.",
+      "usageTip": "Dùng để giới thiệu các sự kiện chuẩn bị diễn ra trong doanh nghiệp.",
+      "level": "B1",
+      "topic": "Business Events",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-2-team-buildin",
+      "word": "team-building workshop",
+      "ipa": "/tiːm ˈbɪl.dɪŋ ˈwɜːk.ʃɒp/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "buổi hội thảo gắn kết đội ngũ",
+      "definitionEn": "A workshop designed to help team members work better together.",
+      "example": "The company organized a team-building workshop to improve communication.",
+      "exampleVi": "Công ty đã tổ chức một buổi hội thảo gắn kết đội ngũ để cải thiện giao tiếp.",
+      "usageTip": "Rất phổ biến trong văn hóa doanh nghiệp hiện đại.",
+      "level": "B1",
+      "topic": "Business Events",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-3-positive-out",
+      "word": "positive outcome",
+      "ipa": "/ˈpɒz.ə.tɪv ˈaʊt.kʌm/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "kết quả tích cực",
+      "definitionEn": "A good or successful result from a situation or action.",
+      "example": "We hope for a positive outcome from this business meeting.",
+      "exampleVi": "Chúng tôi hy vọng có một kết quả tích cực từ cuộc họp kinh doanh này.",
+      "usageTip": "Dùng khi nói về hiệu quả công việc hoặc sự kiện.",
+      "level": "B1",
+      "topic": "Business Events",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-4-memorable-ex",
+      "word": "memorable experience",
+      "ipa": "/ˈmem.ər.ə.bəl ɪkˈspɪə.ri.əns/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "trải nghiệm đáng nhớ",
+      "definitionEn": "An experience that is worth remembering and is unlikely to be forgotten.",
+      "example": "The annual gala dinner created a memorable experience for everyone.",
+      "exampleVi": "Bữa tiệc tối thường niên đã tạo ra một trải nghiệm đáng nhớ cho tất cả mọi người.",
+      "usageTip": "Hữu ích khi miêu tả cảm nhận sau khi tham gia sự kiện.",
+      "level": "B1",
+      "topic": "Business Events",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-5-a-sense-of-u",
+      "word": "a sense of unity",
+      "ipa": "/ə sens əv ˈjuː.nə.ti/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "tinh thần đoàn kết",
+      "definitionEn": "The feeling of being united and working together as a whole.",
+      "example": "Company events help build a strong sense of unity among staff.",
+      "exampleVi": "Các sự kiện công ty giúp xây dựng tinh thần đoàn kết mạnh mẽ giữa các nhân viên.",
+      "usageTip": "Dùng để nhấn mạnh giá trị của việc gắn kết nội bộ.",
+      "level": "B1",
+      "topic": "Business Events",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-6-lasting-memo",
+      "word": "lasting memories",
+      "ipa": "/ˈlɑː.stɪŋ ˈmem.ə.riz/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "kỷ niệm khó phai, lâu dài",
+      "definitionEn": "Memories that remain in your mind for a long time.",
+      "example": "We look forward to creating lasting memories together.",
+      "exampleVi": "Chúng tôi rất mong chờ tạo ra những kỷ niệm đẹp lâu dài cùng nhau.",
+      "usageTip": "Thường xuất hiện trong phần kết thư mời hoặc phát biểu.",
+      "level": "B1",
+      "topic": "Business Events",
+      "source": "Ready for work. (T3.2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-ready-for-work-t3-2024-u9-mastering-event-",
+    "slug": "ready-for-work-t3-2024-u9-mastering-event-",
+    "title": "Mastering Event Planning",
+    "subtitle": "Học cách lập kế hoạch sự kiện và thành thạo Gerunds & Infinitives",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "🎉",
+    "sourceInspiration": "Ready for work. (T3.2024)",
+    "description": "Nâng cao kỹ năng tổ chức sự kiện doanh nghiệp và sử dụng thành thạo cấu trúc danh động từ, động từ nguyên mẫu trong tiếng Anh công sở.",
+    "storySetting": "Bạn đang chuẩn bị tổ chức một sự kiện lớn cho công ty và cần thảo luận kế hoạch cùng đồng nghiệp.",
+    "trophyName": "Event Planner Pro",
+    "stages": [
+      {
+        "id": "ready-for-work-t3-2024-u9-mastering-event--1",
+        "journeyId": "journey-ready-for-work-t3-2024-u9-mastering-event-",
+        "order": 1,
+        "title": "Mastering Event Planning Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Ready for work. (T3.2024).",
+        "vocabIds": [
+          "v-ready-for-work-1-upcoming-eve",
+          "v-ready-for-work-2-team-buildin",
+          "v-ready-for-work-3-positive-out",
+          "v-ready-for-work-4-memorable-ex",
+          "v-ready-for-work-5-a-sense-of-u",
+          "v-ready-for-work-6-lasting-memo"
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u9-mastering-event--2",
+        "journeyId": "journey-ready-for-work-t3-2024-u9-mastering-event-",
+        "order": 2,
+        "title": "Mastering Event Planning Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ready-for-work-1",
+            "sentence": "I wanted to talk to you about planning our upcoming event.",
+            "meaningVi": "Tôi muốn nói chuyện với bạn về việc lên kế hoạch cho sự kiện sắp tới của chúng ta.",
+            "speaker": "James (Colleague)",
+            "accent": "en-US",
+            "blankWord": "upcoming event",
+            "options": [
+              "upcoming event",
+              "past meeting",
+              "recent project",
+              "training session"
+            ],
+            "hint": "Cụm từ chỉ sự kiện sắp diễn ra."
+          },
+          {
+            "id": "l-ready-for-work-2",
+            "sentence": "I hope to create a positive and engaging atmosphere for our colleagues.",
+            "meaningVi": "Tôi hy vọng tạo ra một bầu không khí tích cực và cuốn hút cho các đồng nghiệp của chúng ta.",
+            "speaker": "James (Colleague)",
+            "accent": "en-US",
+            "blankWord": "positive",
+            "options": [
+              "negative",
+              "positive",
+              "boring",
+              "strict"
+            ],
+            "hint": "Tính từ chỉ hướng tích cực, tốt đẹp."
+          },
+          {
+            "id": "l-ready-for-work-3",
+            "sentence": "I'm looking forward to enjoying the events and seeing the outcome they will bring.",
+            "meaningVi": "Tôi rất mong chờ được tận hưởng các sự kiện và chứng kiến kết quả mà chúng sẽ mang lại.",
+            "speaker": "Sarah (Colleague)",
+            "accent": "en-US",
+            "blankWord": "outcome",
+            "options": [
+              "problem",
+              "outcome",
+              "failure",
+              "cost"
+            ],
+            "hint": "Danh từ chỉ kết quả thu được."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u9-mastering-event--3",
+        "journeyId": "journey-ready-for-work-t3-2024-u9-mastering-event-",
+        "order": 3,
+        "title": "Mastering Event Planning Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ready-for-work-1",
+            "promptVi": "Khách hàng của chúng tôi mong đợi nhận được dịch vụ xuất sắc.",
+            "targetSentence": "Our clients expect to receive excellent service.",
+            "chunks": [
+              "Our clients",
+              "expect",
+              "to receive",
+              "excellent service."
+            ],
+            "grammarNote": "Cấu trúc: expect + to-infinitive (mong đợi làm gì)."
+          },
+          {
+            "id": "s-ready-for-work-2",
+            "promptVi": "Tôi rất thích giúp đỡ trong các ngày hội của công ty.",
+            "targetSentence": "I enjoy helping out at company open days.",
+            "chunks": [
+              "I enjoy",
+              "helping out",
+              "at company",
+              "open days."
+            ],
+            "grammarNote": "Cấu trúc: enjoy + V-ing (thích làm gì)."
+          },
+          {
+            "id": "s-ready-for-work-3",
+            "promptVi": "Chúng tôi dự định bắt đầu tổ chức các sự kiện gắn kết đội ngũ.",
+            "targetSentence": "We plan to start offering team-building events.",
+            "chunks": [
+              "We plan",
+              "to start",
+              "offering",
+              "team-building events."
+            ],
+            "grammarNote": "Động từ plan đi với to-infinitive."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u9-mastering-event--4",
+        "journeyId": "journey-ready-for-work-t3-2024-u9-mastering-event-",
+        "order": 4,
+        "title": "Mastering Event Planning Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ready-for-work-1",
+            "question": "Chọn dạng đúng của động từ: 'I enjoy ......... new clients at our company parties.'",
+            "options": [
+              "to entertain",
+              "entertaining",
+              "entertain",
+              "entertained"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sau động từ 'enjoy' ta dùng danh động từ (V-ing).",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-2",
+            "question": "Chọn dạng đúng của động từ: 'Our clients expect ......... high-quality accommodation.'",
+            "options": [
+              "to have",
+              "having",
+              "have",
+              "had"
+            ],
+            "correctIndex": 0,
+            "explanation": "Sau động từ 'expect' ta dùng to-infinitive.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-3",
+            "question": "Cụm từ nào có nghĩa là 'tinh thần đoàn kết' trong môi trường làm việc?",
+            "options": [
+              "A sense of unity",
+              "A heavy workload",
+              "A business trip",
+              "A strict deadline"
+            ],
+            "correctIndex": 0,
+            "explanation": "'A sense of unity' diễn tả tinh thần đoàn kết và gắn bó.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ready-for-work-4",
+            "question": "Sự khác biệt giữa 'stop working' và 'stop to work' là gì?",
+            "options": [
+              "Cả hai hoàn toàn giống nhau.",
+              "'Stop working' là dừng hẳn công việc; 'stop to work' là dừng lại để làm việc.",
+              "'Stop working' là bắt đầu làm việc; 'stop to work' là nghỉ làm.",
+              "Không có cấu trúc 'stop to work'."
+            ],
+            "correctIndex": 1,
+            "explanation": "Stop + V-ing nghĩa là dừng hẳn việc đang làm; Stop + to V là dừng lại để làm việc khác.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u9-mastering-event--5",
+        "journeyId": "journey-ready-for-work-t3-2024-u9-mastering-event-",
+        "order": 5,
+        "title": "Boss: Director Mary",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Event Planner Pro!",
+        "bossName": "Director Mary",
+        "bossRole": "Giám đốc sự kiện",
+        "bossEmoji": "👩‍💼",
+        "bossTaunt": "Prove your event planning mastery to join our corporate team!",
+        "listeningItems": [
+          {
+            "id": "b-ready-for-work-l1",
+            "sentence": "We have planned several exciting activities to ensure a memorable experience for everyone.",
+            "meaningVi": "Chúng tôi đã lên kế hoạch cho một số hoạt động thú vị để đảm bảo trải nghiệm đáng nhớ cho mọi người.",
+            "speaker": "Director Mary",
+            "accent": "en-US",
+            "blankWord": "memorable experience",
+            "options": [
+              "memorable experience",
+              "boring meeting",
+              "difficult task",
+              "long presentation"
+            ],
+            "hint": "Cụm từ chỉ một trải nghiệm khó quên."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ready-for-work-s1",
+            "promptVi": "Sự kiện này mang lại cơ hội tuyệt vời để kết nối với đồng nghiệp.",
+            "targetSentence": "This event provides a wonderful opportunity to connect with coworkers.",
+            "chunks": [
+              "This event provides",
+              "a wonderful opportunity",
+              "to connect",
+              "with coworkers."
+            ],
+            "grammarNote": "Dùng 'opportunity to do something' để nói về cơ hội làm gì."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ready-for-work-q1",
+            "question": "Chọn câu sử dụng đúng ngữ pháp với 'regret':",
+            "options": [
+              "I regret to inform you that the event is cancelled.",
+              "I regret informing you to cancel the event.",
+              "I regretting to tell the bad news.",
+              "I regret cancel the meeting."
+            ],
+            "correctIndex": 0,
+            "explanation": "'Regret to inform/tell' dùng khi thông báo tin buồn, tin không vui một cách lịch sự.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ready-for-work-1",
+            "promptVi": "Mời đồng nghiệp tham gia sự kiện sắp tới của công ty.",
+            "targetPhrase": "We would like to invite you to our upcoming event.",
+            "ipa": "/wiː wʊd laɪk tuː ɪnˈvaɪt juː tuː ˈaʊər ˈʌpˌkʌm.ɪŋ ɪˈvent/",
+            "tip": "Nhấn mạnh vào từ 'invite' và 'upcoming event' để thể hiện sự nồng nhiệt."
+          },
+          {
+            "id": "sp-ready-for-work-2",
+            "promptVi": "Hỏi về các hoạt động giải trí trong sự kiện.",
+            "targetPhrase": "What activities and entertainment have you planned?",
+            "ipa": "/wɒt ækˈtɪv.ə.tiz ænd en.təˈteɪn.mənt hæv juː plænd/",
+            "tip": "Đọc ngữ điệu xuống ở cuối câu hỏi WH-question."
+          }
+        ]
+      }
+    ]
+  }
+}

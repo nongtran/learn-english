@@ -1,0 +1,376 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Upper Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:27:25.480Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-weigh-up",
+      "word": "weigh up",
+      "ipa": "/weɪ ʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "cân nhắc kỹ lưỡng các lựa chọn",
+      "definitionEn": "to consider and compare different facts or options before making a decision",
+      "example": "We need to weigh up all the options before cutting our budget.",
+      "exampleVi": "Chúng ta cần cân nhắc kỹ mọi lựa chọn trước khi cắt giảm ngân sách.",
+      "usageTip": "Thường dùng khi đánh giá ưu và nhược điểm của một tình huống.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-rely-on",
+      "word": "rely on",
+      "ipa": "/rɪˈlaɪ ɒn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "dựa vào, tin tưởng vào",
+      "definitionEn": "to trust someone or something or depend on them",
+      "example": "Managers often rely on their instincts in difficult situations.",
+      "exampleVi": "Các nhà quản lý thường dựa vào trực giác của họ trong các tình huống khó khăn.",
+      "usageTip": "Có thể thay thế bằng cụm 'depend on'.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-deficit",
+      "word": "deficit",
+      "ipa": "/ˈdefɪsɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thâm hụt, số tiền thiếu hụt",
+      "definitionEn": "the amount by which money spent is larger than money earned",
+      "example": "The company is currently facing a serious budget deficit.",
+      "exampleVi": "Công ty hiện đang đối mặt với một khoản thâm hụt ngân sách lớn.",
+      "usageTip": "Thường đi kèm với các từ như 'budget' hoặc 'trade'.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-overtime",
+      "word": "overtime",
+      "ipa": "/ˈəʊvətaɪm/",
+      "partOfSpeech": "noun",
+      "meaningVi": "làm thêm giờ",
+      "definitionEn": "time spent working after normal working hours",
+      "example": "We must cut back on overtime to reduce personnel costs.",
+      "exampleVi": "Chúng ta phải giảm bớt việc làm thêm giờ để cắt giảm chi phí nhân sự.",
+      "usageTip": "Cụm từ phổ biến: 'cut back on overtime' hoặc 'work overtime'.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-outsourcing",
+      "word": "outsourcing",
+      "ipa": "/ˈaʊtsɔːsɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thuê ngoài (dịch vụ/sản xuất)",
+      "definitionEn": "obtaining goods or services from an outside supplier",
+      "example": "India is a major global hub for IT outsourcing.",
+      "exampleVi": "Ấn Độ là một trung tâm toàn cầu lớn về thuê ngoài dịch vụ CNTT.",
+      "usageTip": "Động từ gốc là 'outsource'.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-infrastructu",
+      "word": "infrastructure",
+      "ipa": "/ˈɪnfrəstrʌktʃə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cơ sở hạ tầng",
+      "definitionEn": "the basic physical and organizational structures needed for operation",
+      "example": "Export growth allowed greater investment in local infrastructure.",
+      "exampleVi": "Sự tăng trưởng xuất khẩu đã cho phép đầu tư lớn hơn vào cơ sở hạ tầng địa phương.",
+      "usageTip": "Trọng âm rơi vào âm tiết đầu tiên 'IN'.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-upper-interm-u6-making-decisions",
+    "slug": "business-result-upper-interm-u6-making-decisions",
+    "title": "Making Decisions & Outsourcing",
+    "subtitle": "Thành thạo từ vựng ra quyết định và kỹ năng thảo luận kinh doanh",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "💼",
+    "sourceInspiration": "Business Result Upper Intermediate Student s Book",
+    "description": "Khám phá phong cách ra quyết định trong công việc, cách điều hành cuộc họp hiệu quả và thảo luận về xu hướng outsourcing toàn cầu.",
+    "storySetting": "Bạn đang tham gia một cuộc họp chiến lược tại văn phòng công ty đa quốc gia ở Scandinavia.",
+    "trophyName": "Business Decision Pro",
+    "stages": [
+      {
+        "id": "business-result-upper-interm-u6-making-decisions-1",
+        "journeyId": "journey-business-result-upper-interm-u6-making-decisions",
+        "order": 1,
+        "title": "Making Decisions & Outsourcing Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Upper Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-weigh-up",
+          "v-business-resul-2-rely-on",
+          "v-business-resul-3-deficit",
+          "v-business-resul-4-overtime",
+          "v-business-resul-5-outsourcing",
+          "v-business-resul-6-infrastructu"
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u6-making-decisions-2",
+        "journeyId": "journey-business-result-upper-interm-u6-making-decisions",
+        "order": 2,
+        "title": "Making Decisions & Outsourcing Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "Weigh up all the options before you reach a final decision.",
+            "meaningVi": "Cân nhắc tất cả các lựa chọn trước khi bạn đưa ra quyết định cuối cùng.",
+            "speaker": "Meeting Leader (UK)",
+            "accent": "en-GB",
+            "blankWord": "Weigh up",
+            "options": [
+              "Weigh up",
+              "Look into",
+              "Rely on",
+              "Count on"
+            ],
+            "hint": "Cụm động từ có nghĩa là cân nhắc, xem xét kỹ các phương án."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "The Scandinavian company currently has a significant budget deficit.",
+            "meaningVi": "Công ty Scandinavia hiện đang có một khoản thâm hụt ngân sách đáng kể.",
+            "speaker": "Consultant (UK)",
+            "accent": "en-GB",
+            "blankWord": "deficit",
+            "options": [
+              "deficit",
+              "profit",
+              "surplus",
+              "income"
+            ],
+            "hint": "Chỉ tình trạng chi vượt quá thu trong tài chính."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "We need to cut back on overtime to reduce our personnel costs.",
+            "meaningVi": "Chúng ta cần cắt giảm làm thêm giờ để giảm chi phí nhân sự.",
+            "speaker": "Manager (US)",
+            "accent": "en-GB",
+            "blankWord": "overtime",
+            "options": [
+              "overtime",
+              "training",
+              "benefits",
+              "holidays"
+            ],
+            "hint": "Thời gian làm việc ngoài giờ hành chính."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u6-making-decisions-3",
+        "journeyId": "journey-business-result-upper-interm-u6-making-decisions",
+        "order": 3,
+        "title": "Making Decisions & Outsourcing Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Chúng ta cần cân nhắc mọi lựa chọn trước khi thực hiện bước tiếp theo.",
+            "targetSentence": "We need to weigh up all the options before making decisions.",
+            "chunks": [
+              "We need to",
+              "weigh up",
+              "all the options",
+              "before making decisions."
+            ],
+            "grammarNote": "Sau giới từ 'before' thường dùng động từ thêm đuôi -ing (making)."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Công ty có thể cắt giảm chi phí bằng cách thuê ngoài các dịch vụ định kỳ.",
+            "targetSentence": "The company can cut costs by outsourcing routine services.",
+            "chunks": [
+              "The company can",
+              "cut costs",
+              "by outsourcing",
+              "routine services."
+            ],
+            "grammarNote": "Cấu trúc 'by + V-ing' diễn tả phương thức thực hiện hành động."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Nếu chúng ta nhìn vào các sự thật, chúng ta sẽ thấy vấn đề rõ ràng hơn.",
+            "targetSentence": "If we look at the facts we will see the truth.",
+            "chunks": [
+              "If we look at",
+              "the facts",
+              "we will see",
+              "the truth."
+            ],
+            "grammarNote": "Câu điều kiện loại 1 dùng để nói về khả năng có thật ở hiện tại hoặc tương lai."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u6-making-decisions-4",
+        "journeyId": "journey-business-result-upper-interm-u6-making-decisions",
+        "order": 4,
+        "title": "Making Decisions & Outsourcing Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Which phrase means to trust or depend on your feelings or intuition?",
+            "options": [
+              "rely on instincts",
+              "weigh up options",
+              "set the agenda",
+              "monitor action points"
+            ],
+            "correctIndex": 0,
+            "explanation": "'rely on instincts' có nghĩa là dựa vào bản năng hoặc trực giác cá nhân.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "Choose the correct quantifier for an uncountable noun like 'information':",
+            "options": [
+              "many information",
+              "a lot of information",
+              "few informations",
+              "these information"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Information' là danh từ không đếm được nên dùng 'a lot of', không dùng 'many' hay thêm 's'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "What does a company do when it practices 'outsourcing'?",
+            "options": [
+              "It hires internal staff only.",
+              "It obtains services from outside suppliers.",
+              "It stops all international trade.",
+              "It increases local office salaries."
+            ],
+            "correctIndex": 1,
+            "explanation": "Outsourcing là việc thuê các nhà cung cấp bên ngoài thực hiện công việc cho công ty.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "Which expression is used to check or clarify what someone means in a meeting?",
+            "options": [
+              "What are you getting at?",
+              "Can we close the meeting?",
+              "I have no idea.",
+              "Let us go home."
+            ],
+            "correctIndex": 0,
+            "explanation": "'What are you getting at?' là câu hỏi quen thuộc để làm rõ ý định của người khác.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u6-making-decisions-5",
+        "journeyId": "journey-business-result-upper-interm-u6-making-decisions",
+        "order": 5,
+        "title": "Boss: Director Thorne",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Business Decision Pro!",
+        "bossName": "Director Thorne",
+        "bossRole": "Trưởng phòng Nhân sự & Tài chính",
+        "bossEmoji": "👨‍💼",
+        "bossTaunt": "Let us see if you can manage this budget meeting successfully!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "If we look at the facts, we will see where savings can be made.",
+            "meaningVi": "Nếu chúng ta nhìn vào các sự thật, chúng ta sẽ thấy có thể tiết kiệm ở đâu.",
+            "speaker": "Director Thorne",
+            "accent": "en-GB",
+            "blankWord": "savings",
+            "options": [
+              "savings",
+              "deficits",
+              "salaries",
+              "losses"
+            ],
+            "hint": "Khoản tiền tiết kiệm được khi cắt giảm chi phí."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Hôm nay tôi muốn thiết lập chương trình nghị sự cho cuộc họp ngân sách.",
+            "targetSentence": "Today I would like to establish the agenda for our meeting.",
+            "chunks": [
+              "Today I would like",
+              "to establish",
+              "the agenda",
+              "for our meeting."
+            ],
+            "grammarNote": "Mẫu câu lịch sự 'I would like to + V' dùng để nêu mục đích mở đầu cuộc họp."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Which expression is most suitable for leading and opening a formal business discussion?",
+            "options": [
+              "Today, I would like to establish...",
+              "I do not care about this.",
+              "Let us forget about the budget.",
+              "What are you doing tonight?"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Today, I would like to establish...' là cụm từ chuẩn mực để chủ tọa bắt đầu cuộc họp.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Yêu cầu làm rõ ý: 'Ý bạn là gì?'",
+            "targetPhrase": "What are you getting at?",
+            "ipa": "/wɒt ɑː juː ˈɡetɪŋ æt/",
+            "tip": "Đọc nối âm giữa 'getting' và 'at' một cách tự nhiên."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Đưa ra quan điểm cá nhân: 'Theo quan điểm của tôi...'",
+            "targetPhrase": "In my opinion, we should reduce costs.",
+            "ipa": "/ɪn maɪ əˈpɪnjən wiː ʃʊd rɪˈduːs kɒsts/",
+            "tip": "Nhấn mạnh vào từ 'opinion' và 'reduce' để làm rõ trọng tâm câu."
+          }
+        ]
+      }
+    ]
+  }
+}

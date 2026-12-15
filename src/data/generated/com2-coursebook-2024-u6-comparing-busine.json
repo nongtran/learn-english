@@ -1,0 +1,365 @@
+{
+  "meta": {
+    "sourceFile": "COM2 COURSEBOOK (2024)",
+    "generatedAt": "2026-12-15T09:00:47.643Z"
+  },
+  "vocab": [
+    {
+      "id": "v-com2-courseboo-1-convenience",
+      "word": "convenience",
+      "ipa": "/kənˈviːniəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự tiện lợi",
+      "definitionEn": "The state of being able to proceed with something with little effort or difficulty.",
+      "example": "We chose this courier service for its speed and convenience.",
+      "exampleVi": "Chúng tôi chọn dịch vụ chuyển phát này vì tốc độ và sự tiện lợi của nó.",
+      "usageTip": "Danh từ chỉ sự thuận tiện, thường đi kèm với các từ như speed hoặc price.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-3-comparative",
+      "word": "comparative",
+      "ipa": "/kəmˈpærətɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "so sánh hơn",
+      "definitionEn": "Expressing a higher degree of a quality, formed by adding -er or using more.",
+      "example": "Cheaper is the comparative form of cheap.",
+      "exampleVi": "Cheaper là dạng so sánh hơn của từ cheap.",
+      "usageTip": "Dùng khi so sánh giữa hai đối tượng với nhau.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-4-superlative",
+      "word": "superlative",
+      "ipa": "/suːˈpɜːrlətɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "so sánh nhất",
+      "definitionEn": "Expressing the highest or a very high degree of a quality.",
+      "example": "The cheapest service is the best choice for our budget.",
+      "exampleVi": "Dịch vụ rẻ nhất là sự lựa chọn tốt nhất cho ngân sách của chúng ta.",
+      "usageTip": "Dùng khi so sánh từ ba đối tượng trở lên, luôn có mạo từ 'the' đi trước.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-5-opinion",
+      "word": "opinion",
+      "ipa": "/əˈpɪnjən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "quan điểm, ý kiến",
+      "definitionEn": "A view or judgment formed about something, not necessarily based on fact or knowledge.",
+      "example": "What is your opinion on the new delivery service?",
+      "exampleVi": "Ý kiến của bạn về dịch vụ giao hàng mới là gì?",
+      "usageTip": "Thường dùng trong các cấu trúc 'In my opinion' hoặc 'What do you think?'",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-6-agree",
+      "word": "agree",
+      "ipa": "/əˈɡriː/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đồng ý",
+      "definitionEn": "Have the same opinion about something.",
+      "example": "I agree with you completely.",
+      "exampleVi": "Tôi hoàn toàn đồng ý với bạn.",
+      "usageTip": "Dùng để thể hiện sự tán thành với ý kiến của người khác.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-com2-coursebook-2024-u6-comparing-busine",
+    "slug": "com2-coursebook-2024-u6-comparing-busine",
+    "title": "Comparing Business Services",
+    "subtitle": "Học cách so sánh dịch vụ và đưa ra quan điểm kinh doanh",
+    "levelRange": "A2",
+    "primaryLevel": "A2",
+    "theme": "emerald",
+    "emoji": "📊",
+    "sourceInspiration": "COM2 COURSEBOOK (2024)",
+    "description": "Khám phá cách sử dụng tính từ so sánh hơn và so sánh nhất trong môi trường công sở, cũng như cách đồng tình hoặc bất đồng ý kiến.",
+    "storySetting": "Bạn đang thảo luận với đồng nghiệp về việc lựa chọn dịch vụ giao hàng tốt nhất cho công ty.",
+    "trophyName": "Comparison Expert",
+    "stages": [
+      {
+        "id": "com2-coursebook-2024-u6-comparing-busine-1",
+        "journeyId": "journey-com2-coursebook-2024-u6-comparing-busine",
+        "order": 1,
+        "title": "Comparing Business Services Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ COM2 COURSEBOOK (2024).",
+        "vocabIds": [
+          "v-com2-courseboo-1-convenience",
+          "v-com2-courseboo-1-reliable",
+          "v-com2-courseboo-3-comparative",
+          "v-com2-courseboo-4-superlative",
+          "v-com2-courseboo-5-opinion",
+          "v-com2-courseboo-6-agree"
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u6-comparing-busine-2",
+        "journeyId": "journey-com2-coursebook-2024-u6-comparing-busine",
+        "order": 2,
+        "title": "Comparing Business Services Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-com2-courseboo-1",
+            "sentence": "We collect and deliver documents door-to-door with guaranteed convenience.",
+            "meaningVi": "Chúng tôi thu gom và giao tài liệu tận nơi với sự tiện lợi được đảm bảo.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "convenience",
+            "options": [
+              "convenience",
+              "price",
+              "speed",
+              "reliability"
+            ],
+            "hint": "Từ này chỉ sự thuận tiện, dễ dàng trong dịch vụ."
+          },
+          {
+            "id": "l-com2-courseboo-2",
+            "sentence": "Royal Star is a very reliable parcel delivery company.",
+            "meaningVi": "Royal Star là một công ty chuyển phát bưu phẩm rất đáng tin cậy.",
+            "speaker": "Manager (UK)",
+            "accent": "en-US",
+            "blankWord": "reliable",
+            "options": [
+              "reliable",
+              "cheap",
+              "slow",
+              "expensive"
+            ],
+            "hint": "Tính từ chỉ độ tin cậy cao của một công ty."
+          },
+          {
+            "id": "l-com2-courseboo-3",
+            "sentence": "If you ask me, this transport service is much better than the other.",
+            "meaningVi": "Nếu bạn hỏi tôi, dịch vụ vận chuyển này tốt hơn nhiều so với dịch vụ kia.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "better",
+            "options": [
+              "better",
+              "best",
+              "good",
+              "worse"
+            ],
+            "hint": "Dạng so sánh hơn bất quy tắc của từ good."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u6-comparing-busine-3",
+        "journeyId": "journey-com2-coursebook-2024-u6-comparing-busine",
+        "order": 3,
+        "title": "Comparing Business Services Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-com2-courseboo-1",
+            "promptVi": "Westons nhanh hơn Smithsons.",
+            "targetSentence": "Westons are faster than Smithsons.",
+            "chunks": [
+              "Westons",
+              "are",
+              "faster",
+              "than",
+              "Smithsons."
+            ],
+            "grammarNote": "Dùng tính từ ngắn thêm -er cộng với 'than' để tạo câu so sánh hơn giữa hai đối tượng."
+          },
+          {
+            "id": "s-com2-courseboo-2",
+            "promptVi": "FlyByNight là hãng hàng không rẻ nhất.",
+            "targetSentence": "FlyByNight is the cheapest airline.",
+            "chunks": [
+              "FlyByNight",
+              "is",
+              "the",
+              "cheapest",
+              "airline."
+            ],
+            "grammarNote": "Dùng mạo từ 'the' và tính từ ngắn thêm '-est' để tạo câu so sánh nhất."
+          },
+          {
+            "id": "s-com2-courseboo-3",
+            "promptVi": "Nếu bạn hỏi tôi, khóa học này tốt nhất.",
+            "targetSentence": "If you ask me, a finance course is best.",
+            "chunks": [
+              "If you ask me,",
+              "a finance course",
+              "is",
+              "best."
+            ],
+            "grammarNote": "Cấu trúc 'If you ask me' dùng để đưa ra quan điểm cá nhân một cách tự nhiên."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u6-comparing-busine-4",
+        "journeyId": "journey-com2-coursebook-2024-u6-comparing-busine",
+        "order": 4,
+        "title": "Comparing Business Services Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-com2-courseboo-1",
+            "question": "Chọn dạng so sánh hơn đúng của tính từ 'cheap':",
+            "options": [
+              "cheaper",
+              "more cheap",
+              "cheapest",
+              "the cheapest"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Cheap' là tính từ ngắn một âm tiết, dạng so sánh hơn là thêm '-er' (cheaper).",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-com2-courseboo-2",
+            "question": "Câu nào diễn đạt việc đồng ý hoàn toàn với ý kiến của người khác?",
+            "options": [
+              "I don't think so.",
+              "That's true.",
+              "I'm afraid I disagree.",
+              "I see what you mean up to a point."
+            ],
+            "correctIndex": 1,
+            "explanation": "'That's true' là cách nói ngắn gọn và phổ biến để thể hiện sự hoàn toàn đồng tình.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-com2-courseboo-3",
+            "question": "Chọn dạng so sánh nhất đúng của tính từ 'expensive':",
+            "options": [
+              "expensiver",
+              "more expensive",
+              "most expensive",
+              "the most expensive"
+            ],
+            "correctIndex": 3,
+            "explanation": "'Expensive' là tính từ dài, dạng so sánh nhất cần có mạo từ 'the' và 'most' (the most expensive).",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-com2-courseboo-4",
+            "question": "Cụm từ nào dùng để hỏi ý kiến đồng nghiệp?",
+            "options": [
+              "What do you think?",
+              "I think so.",
+              "Good point.",
+              "I agree up to a point."
+            ],
+            "correctIndex": 0,
+            "explanation": "'What do you think?' là câu hỏi kinh điển để bắt đầu thảo luận hoặc hỏi quan điểm người khác.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u6-comparing-busine-5",
+        "journeyId": "journey-com2-coursebook-2024-u6-comparing-busine",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Comparison Expert!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Vận hành",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if you can compare our services correctly and defend your business opinion!",
+        "listeningItems": [
+          {
+            "id": "b-com2-courseboo-l1",
+            "sentence": "Park Hotel is more convenient than the other hotels near the station.",
+            "meaningVi": "Park Hotel tiện lợi hơn các khách sạn khác gần nhà ga.",
+            "speaker": "Director Vance (UK)",
+            "accent": "en-US",
+            "blankWord": "convenient",
+            "options": [
+              "convenient",
+              "cheap",
+              "small",
+              "slow"
+            ],
+            "hint": "Tính từ dài chỉ sự thuận tiện, đi với 'more'."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-com2-courseboo-s1",
+            "promptVi": "Beach Hotel là khách sạn thoải mái nhất.",
+            "targetSentence": "Beach Hotel is the most comfortable hotel.",
+            "chunks": [
+              "Beach Hotel",
+              "is",
+              "the most",
+              "comfortable",
+              "hotel."
+            ],
+            "grammarNote": "Tính từ dài ba âm tiết 'comfortable' dùng dạng so sánh nhất với 'the most'."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-com2-courseboo-q1",
+            "question": "Đâu là dạng so sánh hơn bất quy tắc chính xác của từ 'bad'?",
+            "options": [
+              "bader",
+              "worse",
+              "worst",
+              "more bad"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Bad' là tính từ bất quy tắc, dạng so sánh hơn là 'worse' và so sánh nhất là 'worst'.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-com2-courseboo-1",
+            "promptVi": "Nói câu đưa ra ý kiến: 'Nếu bạn hỏi tôi, dịch vụ này là tốt nhất.'",
+            "targetPhrase": "If you ask me, this service is best.",
+            "ipa": "/ɪf juː ɑːsk miː, ðɪs ˈsɜːrvɪs ɪz best/",
+            "tip": "Nhấn mạnh vào từ 'best' và ngắt quãng nhẹ sau dấu phẩy để câu nói tự nhiên."
+          },
+          {
+            "id": "sp-com2-courseboo-2",
+            "promptVi": "Nói câu đồng tình: 'Đó là một ý kiến hay.'",
+            "targetPhrase": "That's a good point.",
+            "ipa": "/ðæts ə ɡʊd pɔɪnt/",
+            "tip": "Đọc nối âm giữa 'That's a' và phát âm rõ từ 'good point'."
+          }
+        ]
+      }
+    ]
+  }
+}

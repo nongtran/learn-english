@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "sourceFile": "EC 3 full version 2.0",
+    "generatedAt": "2026-12-15T09:02:39.648Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ec-3-full-vers-1-stay-focused",
+      "word": "Stay focused",
+      "ipa": "/steɪ ˈfoʊkəst/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "Tập trung vào chủ đề",
+      "definitionEn": "To maintain a clear focus on the topic at hand and avoid going off on tangents.",
+      "example": "You have to stay focused during the group discussion.",
+      "exampleVi": "Bạn phải giữ sự tập trung trong suốt buổi thảo luận nhóm.",
+      "usageTip": "Dùng khi muốn nhắc nhở bản thân hoặc người khác không bị lạc đề.",
+      "level": "B1",
+      "topic": "Group Discussion",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-2-respectful-l",
+      "word": "Respectful language",
+      "ipa": "/rɪˈspektfl ˈlæŋɡwɪdʒ/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "Ngôn ngữ tôn trọng",
+      "definitionEn": "Choosing your words carefully and speaking respectfully to others.",
+      "example": "Always use respectful language, even if you disagree.",
+      "exampleVi": "Luôn sử dụng ngôn ngữ tôn trọng, ngay cả khi bạn không đồng tình.",
+      "usageTip": "Rất quan trọng trong tranh luận học thuật và môi trường công sở.",
+      "level": "B1",
+      "topic": "Group Discussion",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-3-clarifying-q",
+      "word": "Clarifying questions",
+      "ipa": "/ˈklærɪfaɪɪŋ ˈkwestʃənz/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "Câu hỏi làm rõ vấn đề",
+      "definitionEn": "Questions asked to seek more information when something is unclear.",
+      "example": "Ask clarifying questions if you need more details.",
+      "exampleVi": "Hãy đặt các câu hỏi làm rõ nếu bạn cần thêm chi tiết.",
+      "usageTip": "Giúp thể hiện sự quan tâm và đào sâu nội dung thảo luận.",
+      "level": "B1",
+      "topic": "Group Discussion",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-4-stay-calm-an",
+      "word": "Stay calm and composed",
+      "ipa": "/steɪ kɑːm ænd kəmˈpoʊzd/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "Giữ bình tĩnh và điềm đạm",
+      "definitionEn": "To keep your emotions in check and maintain a calm attitude.",
+      "example": "It is important to stay calm and composed under pressure.",
+      "exampleVi": "Điều quan trọng là giữ bình tĩnh và điềm đạm khi chịu áp lực.",
+      "usageTip": "Hữu ích khi đối mặt với những ý kiến trái chiều gay gắt.",
+      "level": "B1",
+      "topic": "Group Discussion",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-5-reflect-and-",
+      "word": "Reflect and learn",
+      "ipa": "/rɪˈflekt ænd lɜːrn/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "Suy ngẫm và học hỏi",
+      "definitionEn": "To think about what was discussed and consider how to apply it in the future.",
+      "example": "Take time to reflect and learn after every session.",
+      "exampleVi": "Hãy dành thời gian suy ngẫm và học hỏi sau mỗi buổi.",
+      "usageTip": "Dùng ở phần cuối của quá trình tổng kết hoặc tự đánh giá.",
+      "level": "B1",
+      "topic": "Group Discussion",
+      "source": "EC 3 full version 2.0"
+    }
+  ],
+  "journey": {
+    "id": "journey-ec-3-full-version-2-0-u7-mastering-group-",
+    "slug": "ec-3-full-version-2-0-u7-mastering-group-",
+    "title": "Mastering Group Discussions",
+    "subtitle": "Bí quyết thảo luận nhóm hiệu quả và chuyên nghiệp",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "🗣️",
+    "sourceInspiration": "EC 3 full version 2.0",
+    "description": "Nâng cao kỹ năng thảo luận nhóm, học cách giữ bình tĩnh, đặt câu hỏi làm rõ và sử dụng ngôn ngữ tôn trọng.",
+    "storySetting": "Bạn đang chuẩn bị tham gia một buổi thảo luận nhóm quan trọng về các xu hướng giải trí của giới trẻ.",
+    "trophyName": "Discussion Master",
+    "stages": [
+      {
+        "id": "ec-3-full-version-2-0-u7-mastering-group--1",
+        "journeyId": "journey-ec-3-full-version-2-0-u7-mastering-group-",
+        "order": 1,
+        "title": "Mastering Group Discussions Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ EC 3 full version 2.0.",
+        "vocabIds": [
+          "v-ec-3-full-vers-1-stay-focused",
+          "v-ec-3-full-vers-2-respectful-l",
+          "v-ec-3-full-vers-3-clarifying-q",
+          "v-ec-3-full-vers-4-stay-calm-an",
+          "v-ec-3-full-vers-5-reflect-and-"
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u7-mastering-group--2",
+        "journeyId": "journey-ec-3-full-version-2-0-u7-mastering-group-",
+        "order": 2,
+        "title": "Mastering Group Discussions Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ec-3-full-vers-1",
+            "sentence": "You have to maintain a clear focus and stay focused during the meeting.",
+            "meaningVi": "Bạn phải duy trì sự tập trung rõ ràng trong suốt cuộc họp.",
+            "speaker": "Teacher (US)",
+            "accent": "en-US",
+            "blankWord": "stay focused",
+            "options": [
+              "stay focused",
+              "stay calm",
+              "ask questions",
+              "use language"
+            ],
+            "hint": "Cụm từ chỉ việc duy trì sự tập trung vào mục tiêu."
+          },
+          {
+            "id": "l-ec-3-full-vers-2",
+            "sentence": "Always use respectful language when talking to your group members.",
+            "meaningVi": "Luôn sử dụng ngôn ngữ tôn trọng khi nói chuyện với các thành viên trong nhóm.",
+            "speaker": "Moderator (US)",
+            "accent": "en-US",
+            "blankWord": "respectful language",
+            "options": [
+              "respectful language",
+              "complex language",
+              "casual language",
+              "difficult language"
+            ],
+            "hint": "Cụm từ chỉ cách nói chuyện lịch sự, tôn trọng người khác."
+          },
+          {
+            "id": "l-ec-3-full-vers-3",
+            "sentence": "If something is unclear, ask clarifying questions to get more details.",
+            "meaningVi": "Nếu có điều gì chưa rõ, hãy đặt các câu hỏi làm rõ để có thêm chi tiết.",
+            "speaker": "Instructor (US)",
+            "accent": "en-US",
+            "blankWord": "clarifying questions",
+            "options": [
+              "clarifying questions",
+              "difficult questions",
+              "personal questions",
+              "funny questions"
+            ],
+            "hint": "Những câu hỏi giúp làm sáng tỏ vấn đề."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u7-mastering-group--3",
+        "journeyId": "journey-ec-3-full-version-2-0-u7-mastering-group-",
+        "order": 3,
+        "title": "Mastering Group Discussions Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ec-3-full-vers-1",
+            "promptVi": "Hãy giữ bình tĩnh và điềm đạm trong mọi cuộc tranh luận.",
+            "targetSentence": "Stay calm and composed during any discussion.",
+            "chunks": [
+              "Stay calm",
+              "and composed",
+              "during",
+              "any discussion."
+            ],
+            "grammarNote": "Mệnh lệnh thức bắt đầu bằng động từ nguyên thể không 'to' (Stay)."
+          },
+          {
+            "id": "s-ec-3-full-vers-2",
+            "promptVi": "Bạn nên đặt câu hỏi làm rõ khi cần thêm thông tin.",
+            "targetSentence": "You should ask clarifying questions for more information.",
+            "chunks": [
+              "You should",
+              "ask",
+              "clarifying questions",
+              "for more information."
+            ],
+            "grammarNote": "Sử dụng 'should' cộng với động từ nguyên thể để đưa ra lời khuyên."
+          },
+          {
+            "id": "s-ec-3-full-vers-3",
+            "promptVi": "Chúng ta hãy cùng suy ngẫm và học hỏi sau buổi thảo luận.",
+            "targetSentence": "Let us reflect and learn after the discussion.",
+            "chunks": [
+              "Let us",
+              "reflect",
+              "and learn",
+              "after the discussion."
+            ],
+            "grammarNote": "Cấu trúc 'Let us' (Let's) dùng để rủ rê, đề nghị cùng làm gì."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u7-mastering-group--4",
+        "journeyId": "journey-ec-3-full-version-2-0-u7-mastering-group-",
+        "order": 4,
+        "title": "Mastering Group Discussions Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ec-3-full-vers-1",
+            "question": "What does 'stay focused' mean in a group discussion?",
+            "options": [
+              "To talk about unrelated topics",
+              "To maintain a clear focus on the topic",
+              "To lose your concentration completely",
+              "To leave the room early"
+            ],
+            "correctIndex": 1,
+            "explanation": "Stay focused nghĩa là giữ sự tập trung vào vấn đề chính, không bị lan man.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-2",
+            "question": "Which of the following describes 'respectful language'?",
+            "options": [
+              "Using derogatory words",
+              "Making personal attacks",
+              "Speaking politely even when disagreeing",
+              "Shouting at team members"
+            ],
+            "correctIndex": 2,
+            "explanation": "Respectful language là việc chọn từ ngữ lịch sự, tôn trọng người khác dù có bất đồng quan điểm.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-ec-3-full-vers-3",
+            "question": "When should you ask 'clarifying questions'?",
+            "options": [
+              "When something is unclear or you need more info",
+              "When you want to end the meeting",
+              "When you completely understand everything",
+              "When you want to change the subject"
+            ],
+            "correctIndex": 0,
+            "explanation": "Đặt câu hỏi làm rõ (clarifying questions) khi có điểm nào chưa rõ hoặc cần thêm thông tin.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-ec-3-full-vers-4",
+            "question": "Choose the correct grammar form for giving advice using modal verbs.",
+            "options": [
+              "You to stay calm",
+              "You should stay calm",
+              "You staying calm",
+              "You is stay calm"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sau động từ khuyết thiếu 'should' là động từ nguyên thể không 'to'.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u7-mastering-group--5",
+        "journeyId": "journey-ec-3-full-version-2-0-u7-mastering-group-",
+        "order": 5,
+        "title": "Boss: Professor Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Discussion Master!",
+        "bossName": "Professor Vance",
+        "bossRole": "Giám khảo Thảo luận Nhóm",
+        "bossEmoji": "👨‍🏫",
+        "bossTaunt": "Let's see if you can lead a productive discussion without losing focus!",
+        "listeningItems": [
+          {
+            "id": "b-ec-3-full-vers-l1",
+            "sentence": "You have to stay calm and composed even in the face of disagreement.",
+            "meaningVi": "Bạn phải giữ bình tĩnh và điềm đạm ngay cả khi đối mặt với sự bất đồng.",
+            "speaker": "Professor Vance (US)",
+            "accent": "en-US",
+            "blankWord": "stay calm and composed",
+            "options": [
+              "stay calm and composed",
+              "get angry and loud",
+              "leave the discussion",
+              "avoid all questions"
+            ],
+            "hint": "Cụm từ chỉ thái độ điềm tĩnh trước tranh cãi."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ec-3-full-vers-s1",
+            "promptVi": "Hãy đặt các câu hỏi làm rõ để đào sâu cuộc thảo luận.",
+            "targetSentence": "Ask clarifying questions to deepen the discussion.",
+            "chunks": [
+              "Ask",
+              "clarifying questions",
+              "to deepen",
+              "the discussion."
+            ],
+            "grammarNote": "Dùng 'to + V' (to deepen) để chỉ mục đích."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ec-3-full-vers-q1",
+            "question": "What is the primary goal of reflecting and learning after a discussion?",
+            "options": [
+              "To forget everything immediately",
+              "To apply the knowledge in future situations",
+              "To criticize team members",
+              "To skip future meetings"
+            ],
+            "correctIndex": 1,
+            "explanation": "Suy ngẫm và học hỏi giúp áp dụng kiến thức vào các tình huống thảo luận trong tương lai.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ec-3-full-vers-1",
+            "promptVi": "Nói: 'Chúng ta hãy cùng tập trung vào chủ đề chính.'",
+            "targetPhrase": "Let us stay focused on the main topic.",
+            "ipa": "/let ˈʌs steɪ ˈfoʊkəst ɒn ðə meɪn ˈtɒpɪk/",
+            "tip": "Nhấn mạnh vào từ 'focused' và 'main' để làm nổi bật ý định điều hướng."
+          },
+          {
+            "id": "sp-ec-3-full-vers-2",
+            "promptVi": "Nói: 'Tôi có thể đặt một câu hỏi làm rõ được không?'",
+            "targetPhrase": "May I ask a clarifying question?",
+            "ipa": "/meɪ aɪ ɑːsk ə ˈklærɪfaɪɪŋ ˈkwestʃən/",
+            "tip": "Đọc với ngữ điệu lên giọng nhẹ ở cuối câu hỏi."
+          }
+        ]
+      }
+    ]
+  }
+}

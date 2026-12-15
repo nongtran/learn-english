@@ -1,0 +1,396 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Pre-Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:25:18.517Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-recruit",
+      "word": "recruit",
+      "ipa": "/rɪˈkruːt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tuyển dụng",
+      "definitionEn": "To find new people to join a company or organization.",
+      "example": "When a company decides to recruit a new employee, it usually advertises the job.",
+      "exampleVi": "Khi một công ty quyết định tuyển dụng nhân viên mới, họ thường đăng tuyển.",
+      "usageTip": "Thường dùng trong văn cảnh nhân sự và kinh doanh.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-cv",
+      "word": "CV",
+      "ipa": "/ˌsiː ˈviː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lý lịch sơ lược, CV",
+      "definitionEn": "A short written document that lists your education and previous jobs.",
+      "example": "You send a CV which includes information about your qualifications.",
+      "exampleVi": "Bạn gửi một bản CV bao gồm thông tin về trình độ chuyên môn của bạn.",
+      "usageTip": "Viết tắt của từ tiếng Latin 'Curriculum Vitae'.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-qualificatio",
+      "word": "qualifications",
+      "ipa": "/ˌkwɒlɪfɪˈkeɪʃnz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trình độ chuyên môn, văn bằng",
+      "definitionEn": "The exams that you have taken and passed.",
+      "example": "I had the qualifications, but I needed more experience.",
+      "exampleVi": "Tôi có bằng cấp chuyên môn, nhưng tôi cần thêm kinh nghiệm.",
+      "usageTip": "Thường được dùng ở số nhiều khi nói về học vấn và chứng chỉ.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-reference",
+      "word": "reference",
+      "ipa": "/ˈrefrəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thư giới thiệu, người giới thiệu",
+      "definitionEn": "A recommendation from someone who knows you and your work.",
+      "example": "People who you have worked with can give you a reference.",
+      "exampleVi": "Những người bạn từng làm việc cùng có thể cung cấp thư giới thiệu cho bạn.",
+      "usageTip": "Rất quan trọng trong hồ sơ xin việc để tăng độ tin cậy.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-interview",
+      "word": "interview",
+      "ipa": "/ˈɪntəvjuː/",
+      "partOfSpeech": "noun/verb",
+      "meaningVi": "phỏng vấn",
+      "definitionEn": "A formal meeting where someone is asked questions to test if they are suitable for a job.",
+      "example": "It invites these people to the company for an interview.",
+      "exampleVi": "Công ty mời những người này đến công ty để phỏng vấn.",
+      "usageTip": "Có thể đóng vai trò là danh từ hoặc động từ.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-shortlist",
+      "word": "shortlist",
+      "ipa": "/ˈʃɔːt.lɪst/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đưa vào danh sách rút gọn",
+      "definitionEn": "To put someone on a list of selected candidates for a job.",
+      "example": "I didn’t think I would be shortlisted, but I was.",
+      "exampleVi": "Tôi không nghĩ mình sẽ được đưa vào danh sách rút gọn, nhưng tôi đã được.",
+      "usageTip": "Thường dùng ở dạng bị động trong quy trình tuyển dụng.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-pre-intermed-u6-job-recruitment-",
+    "slug": "business-result-pre-intermed-u6-job-recruitment-",
+    "title": "Job Recruitment and Employment",
+    "subtitle": "Học từ vựng và cấu trúc ngữ pháp về quy trình tuyển dụng và công việc",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "💼",
+    "sourceInspiration": "Business Result Pre-Intermediate Student s Book",
+    "description": "Khám phá các thuật ngữ tuyển dụng, cách viết hồ sơ và luyện tập thì hiện tại hoàn thành trong môi trường công sở.",
+    "storySetting": "Bạn đang chuẩn bị tham gia một buổi phỏng vấn xin việc quan trọng tại một công ty lớn.",
+    "trophyName": "Employment Master",
+    "stages": [
+      {
+        "id": "business-result-pre-intermed-u6-job-recruitment--1",
+        "journeyId": "journey-business-result-pre-intermed-u6-job-recruitment-",
+        "order": 1,
+        "title": "Job Recruitment and Employment Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Pre-Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-recruit",
+          "v-business-resul-2-cv",
+          "v-business-resul-3-qualificatio",
+          "v-business-resul-4-reference",
+          "v-business-resul-5-interview",
+          "v-business-resul-6-shortlist"
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u6-job-recruitment--2",
+        "journeyId": "journey-business-result-pre-intermed-u6-job-recruitment-",
+        "order": 2,
+        "title": "Job Recruitment and Employment Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "When a company decides to recruit a new employee, it usually advertises the job.",
+            "meaningVi": "Khi một công ty quyết định tuyển dụng nhân viên mới, họ thường đăng tuyển công việc đó.",
+            "speaker": "Manager (UK)",
+            "accent": "en-US",
+            "blankWord": "recruit",
+            "options": [
+              "recruit",
+              "release",
+              "remove",
+              "request"
+            ],
+            "hint": "Từ chỉ hành động tìm kiếm và tuyển dụng nhân sự mới."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "I really wanted the job, but I wasn’t really qualified for it.",
+            "meaningVi": "Tôi rất muốn công việc đó, nhưng tôi không thực sự đủ điều kiện.",
+            "speaker": "Candidate (US)",
+            "accent": "en-US",
+            "blankWord": "qualified",
+            "options": [
+              "qualified",
+              "quantified",
+              "quilted",
+              "quickened"
+            ],
+            "hint": "Tính từ chỉ việc đáp ứng đủ yêu cầu chuyên môn."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "The company wanted a highly-skilled technician.",
+            "meaningVi": "Công ty muốn một kỹ thuật viên có tay nghề cao.",
+            "speaker": "HR Officer (US)",
+            "accent": "en-US",
+            "blankWord": "technician",
+            "options": [
+              "technician",
+              "teacher",
+              "trainer",
+              "traveler"
+            ],
+            "hint": "Danh từ chỉ người làm công việc kỹ thuật chuyên môn."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u6-job-recruitment--3",
+        "journeyId": "journey-business-result-pre-intermed-u6-job-recruitment-",
+        "order": 3,
+        "title": "Job Recruitment and Employment Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Hỏi xem người đó đã từng làm việc cho một tổ chức lớn chưa.",
+            "targetSentence": "Have you ever worked for a big organization?",
+            "chunks": [
+              "Have",
+              "you",
+              "ever",
+              "worked",
+              "for",
+              "a",
+              "big",
+              "organization?"
+            ],
+            "distractors": [
+              "Did",
+              "working"
+            ],
+            "grammarNote": "Sử dụng thì hiện tại hoàn thành với 'ever' để hỏi về trải nghiệm sống."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Tôi đã rời trường đại học vào năm 2009.",
+            "targetSentence": "I left university in 2009.",
+            "chunks": [
+              "I",
+              "left",
+              "university",
+              "in",
+              "2009."
+            ],
+            "grammarNote": "Sử dụng thì quá khứ đơn vì có mốc thời gian xác định trong quá khứ (2009)."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Một lợi thế cốt lõi là chúng ta tiết kiệm được tiền.",
+            "targetSentence": "A key advantage is that we save money.",
+            "chunks": [
+              "A",
+              "key",
+              "advantage",
+              "is",
+              "that",
+              "we",
+              "save",
+              "money."
+            ],
+            "grammarNote": "Cấu trúc 'A key advantage is that...' dùng để nêu ưu điểm trong đánh giá phương án."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u6-job-recruitment--4",
+        "journeyId": "journey-business-result-pre-intermed-u6-job-recruitment-",
+        "order": 4,
+        "title": "Job Recruitment and Employment Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Choose the correct verb tense: 'I ____ university in 2009.'",
+            "options": [
+              "have left",
+              "left",
+              "leave",
+              "was leaving"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dùng thì quá khứ đơn (left) vì có mốc thời gian cụ thể trong quá khứ là 'in 2009'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "What does 'shortlisted' mean in a recruitment context?",
+            "options": [
+              "Got rejected immediately",
+              "Placed on a list of best candidates for an interview",
+              "Hired without an interview",
+              "Sent a CV late"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Shortlisted' nghĩa là được chọn vào danh sách rút gọn các ứng viên ưu tú nhất.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Which expression is used to state a weak point or disadvantage?",
+            "options": [
+              "A key advantage is that...",
+              "I like the idea that...",
+              "Another disadvantage is that...",
+              "The option is attractive because..."
+            ],
+            "correctIndex": 2,
+            "explanation": "'Another disadvantage is that...' dùng để nêu điểm bất lợi hoặc nhược điểm.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "Complete the question: '____ you ever been to Tanzania?'",
+            "options": [
+              "Did",
+              "Have",
+              "Were",
+              "Are"
+            ],
+            "correctIndex": 1,
+            "explanation": "Thì hiện tại hoàn thành dùng trợ động từ 'Have' cho câu hỏi trải nghiệm với chủ ngữ 'you'.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u6-job-recruitment--5",
+        "journeyId": "journey-business-result-pre-intermed-u6-job-recruitment-",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Employment Master!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Nhân sự",
+        "bossEmoji": "👨‍💼",
+        "bossTaunt": "Let's see if you have what it takes to pass my final interview!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "I prefer to recruit internally because it is quicker and cheaper.",
+            "meaningVi": "Tôi thích tuyển dụng nội bộ hơn vì nó nhanh hơn và rẻ hơn.",
+            "speaker": "Manager (US)",
+            "accent": "en-US",
+            "blankWord": "internally",
+            "options": [
+              "internally",
+              "externally",
+              "initially",
+              "infinitely"
+            ],
+            "hint": "Trạng từ chỉ việc tuyển nhân sự từ bên trong công ty."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Nói rằng một lợi thế cốt lõi là chúng ta gửi đi một thông điệp tích cực.",
+            "targetSentence": "A key advantage is that we send them a positive message.",
+            "chunks": [
+              "A",
+              "key",
+              "advantage",
+              "is",
+              "that",
+              "we",
+              "send",
+              "them",
+              "a",
+              "positive",
+              "message."
+            ],
+            "grammarNote": "Sử dụng cụm từ đánh giá phương án 'A key advantage is that...'."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Choose the correct phrase to avoid a negative answer: 'No, I haven't, ____ I finished the report yesterday.'",
+            "options": [
+              "because",
+              "so",
+              "but",
+              "and"
+            ],
+            "correctIndex": 2,
+            "explanation": "Dùng liên từ 'but' để chuyển từ câu trả lời phủ định sang một thông tin tích cực.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Nói ý kiến thích tuyển dụng nội bộ hơn.",
+            "targetPhrase": "I prefer to recruit internally.",
+            "ipa": "/aɪ prɪˈfɜːr tuː rɪˈkruːt ɪnˈtɜːnəli/",
+            "tip": "Nhấn trọng âm vào từ 'prefer' và 'internally' để làm nổi bật lựa chọn."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Nêu một bất lợi của phương án.",
+            "targetPhrase": "Another disadvantage is that we don't have time.",
+            "ipa": "/əˈnʌðə ˌdɪsədˈvɑːntɪʤ ɪz ðæt wiː doʊnt hæv taɪm/",
+            "tip": "Đọc nối âm ở cụm 'disadvantage is' và nhấn mạnh 'disadvantage'."
+          }
+        ]
+      }
+    ]
+  }
+}

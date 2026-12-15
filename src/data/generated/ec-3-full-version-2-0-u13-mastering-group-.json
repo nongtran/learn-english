@@ -1,0 +1,351 @@
+{
+  "meta": {
+    "sourceFile": "EC 3 full version 2.0",
+    "generatedAt": "2026-12-15T09:03:40.122Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ec-3-full-vers-1-planning",
+      "word": "planning",
+      "ipa": "/ˈplænɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự lập kế hoạch",
+      "definitionEn": "The process of making plans for something.",
+      "example": "Effective planning is the first step of a good project.",
+      "exampleVi": "Lập kế hoạch hiệu quả là bước đầu tiên của một dự án tốt.",
+      "usageTip": "Nhấn mạnh vào âm đầu tiên /ˈplæn/.",
+      "level": "B1",
+      "topic": "Presentation Skills",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-2-communicatio",
+      "word": "communication",
+      "ipa": "/kəˌmjuːnɪˈkeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự giao tiếp",
+      "definitionEn": "The imparting or exchanging of information.",
+      "example": "Clear communication helps stop confusion.",
+      "exampleVi": "Giao tiếp rõ ràng giúp ngăn chặn sự nhầm lẫn.",
+      "usageTip": "Chú ý trọng âm chính rơi vào âm tiết 'ca'.",
+      "level": "B1",
+      "topic": "Presentation Skills",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-3-responsibili",
+      "word": "responsibility",
+      "ipa": "/rɪˌspɒnsəˈbɪləti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trách nhiệm",
+      "definitionEn": "The state or fact of having a duty to deal with something.",
+      "example": "Assigning specific roles and responsibilities is essential.",
+      "exampleVi": "Phân công vai trò và trách nhiệm cụ thể là điều cốt yếu.",
+      "usageTip": "Từ dài với trọng âm rơi vào âm tiết 'bil'.",
+      "level": "B1",
+      "topic": "Presentation Skills",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-5-visual-aids",
+      "word": "visual aids",
+      "ipa": "/ˈvɪʒuəl eɪdz/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "phương tiện trực quan",
+      "definitionEn": "Items of a visual nature used to support communication.",
+      "example": "Utilize PowerPoint slides as visual aids.",
+      "exampleVi": "Sử dụng các slide PowerPoint làm phương tiện trực quan.",
+      "usageTip": "Kết hợp tính từ visual với danh từ aids.",
+      "level": "B1",
+      "topic": "Presentation Skills",
+      "source": "EC 3 full version 2.0"
+    }
+  ],
+  "journey": {
+    "id": "journey-ec-3-full-version-2-0-u13-mastering-group-",
+    "slug": "ec-3-full-version-2-0-u13-mastering-group-",
+    "title": "Mastering Group Presentations",
+    "subtitle": "Bí quyết thuyết trình nhóm thành công trên lớp",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "🎤",
+    "sourceInspiration": "EC 3 full version 2.0",
+    "description": "Học các kỹ năng cốt lõi để chuẩn bị, giao tiếp và phân công công việc hiệu quả cho bài thuyết trình nhóm.",
+    "storySetting": "Bạn đang chuẩn bị cho bài thuyết trình nhóm quan trọng trước lớp cùng các thành viên.",
+    "trophyName": "Master Presenter",
+    "stages": [
+      {
+        "id": "ec-3-full-version-2-0-u13-mastering-group--1",
+        "journeyId": "journey-ec-3-full-version-2-0-u13-mastering-group-",
+        "order": 1,
+        "title": "Mastering Group Presentations Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ EC 3 full version 2.0.",
+        "vocabIds": [
+          "v-ec-3-full-vers-1-planning",
+          "v-ec-3-full-vers-2-communicatio",
+          "v-ec-3-full-vers-3-responsibili",
+          "v-ec-3-full-vers-3-audience",
+          "v-ec-3-full-vers-5-visual-aids"
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u13-mastering-group--2",
+        "journeyId": "journey-ec-3-full-version-2-0-u13-mastering-group-",
+        "order": 2,
+        "title": "Mastering Group Presentations Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ec-3-full-vers-1",
+            "sentence": "It is very important to give enough time for planning, finding information, and arranging your presentation.",
+            "meaningVi": "Rất quan trọng để dành đủ thời gian cho việc lên kế hoạch, tìm kiếm thông tin và sắp xếp bài thuyết trình.",
+            "speaker": "Teacher (US)",
+            "accent": "en-US",
+            "blankWord": "planning",
+            "options": [
+              "planning",
+              "talking",
+              "working",
+              "waiting"
+            ],
+            "hint": "Từ chỉ việc chuẩn bị trước các bước thực hiện."
+          },
+          {
+            "id": "l-ec-3-full-vers-2",
+            "sentence": "Keep talking to your team, share your ideas, and talk about how the project is going.",
+            "meaningVi": "Tiếp tục trò chuyện với đội ngũ, chia sẻ ý tưởng của bạn và thảo luận về tiến độ dự án.",
+            "speaker": "Teacher (US)",
+            "accent": "en-US",
+            "blankWord": "ideas",
+            "options": [
+              "ideas",
+              "books",
+              "doors",
+              "pencils"
+            ],
+            "hint": "Những suy nghĩ hoặc quan điểm bạn muốn đóng góp."
+          },
+          {
+            "id": "l-ec-3-full-vers-3",
+            "sentence": "Visual aids play a significant role in conveying information effectively.",
+            "meaningVi": "Các phương tiện trực quan đóng vai trò quan trọng trong việc truyền tải thông tin hiệu quả.",
+            "speaker": "Teacher (US)",
+            "accent": "en-US",
+            "blankWord": "effectively",
+            "options": [
+              "effectively",
+              "quietly",
+              "badly",
+              "slowly"
+            ],
+            "hint": "Trạng từ chỉ sự thành công đạt được mục đích."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u13-mastering-group--3",
+        "journeyId": "journey-ec-3-full-version-2-0-u13-mastering-group-",
+        "order": 3,
+        "title": "Mastering Group Presentations Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ec-3-full-vers-1",
+            "promptVi": "Lập kế hoạch hiệu quả là bước đầu tiên.",
+            "targetSentence": "Effective planning is very important.",
+            "chunks": [
+              "Effective",
+              "planning",
+              "is",
+              "very",
+              "important."
+            ],
+            "grammarNote": "Sử dụng tính từ đứng trước danh từ làm chủ ngữ."
+          },
+          {
+            "id": "s-ec-3-full-vers-2",
+            "promptVi": "Giao tiếp rõ ràng là chìa khóa thành công.",
+            "targetSentence": "Clear communication is key to success.",
+            "chunks": [
+              "Clear",
+              "communication",
+              "is",
+              "key",
+              "to success."
+            ],
+            "grammarNote": "Cấu trúc 'is key to' diễn tả yếu tố cốt lõi."
+          },
+          {
+            "id": "s-ec-3-full-vers-3",
+            "promptVi": "Thu hút khán giả rất quan trọng.",
+            "targetSentence": "Engaging the audience is crucial.",
+            "chunks": [
+              "Engaging",
+              "the",
+              "audience",
+              "is",
+              "crucial."
+            ],
+            "grammarNote": "Dùng danh động từ (Gerund) làm chủ ngữ trong câu."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u13-mastering-group--4",
+        "journeyId": "journey-ec-3-full-version-2-0-u13-mastering-group-",
+        "order": 4,
+        "title": "Mastering Group Presentations Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ec-3-full-vers-1",
+            "question": "What is the primary purpose of using visual aids in a presentation?",
+            "options": [
+              "To convey information effectively",
+              "To waste presentation time",
+              "To confuse the audience",
+              "To replace the speaker completely"
+            ],
+            "correctIndex": 0,
+            "explanation": "Phương tiện trực quan giúp truyền tải thông tin rõ ràng và trực quan hơn.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-2",
+            "question": "Which tip helps prevent confusion within a presentation group?",
+            "options": [
+              "Clear communication",
+              "Ignoring team members",
+              "Working completely alone",
+              "Speaking very fast"
+            ],
+            "correctIndex": 0,
+            "explanation": "Giao tiếp rõ ràng và liên tục giúp tránh nhầm lẫn giữa các thành viên.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-ec-3-full-vers-3",
+            "question": "Choose the correct form: '____ the audience is crucial to maintain interest.'",
+            "options": [
+              "Engaging",
+              "Engage",
+              "Engaged",
+              "To engaging"
+            ],
+            "correctIndex": 0,
+            "explanation": "Dùng danh động từ 'Engaging' làm chủ ngữ của câu.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ec-3-full-vers-4",
+            "question": "What should you assign to each group member to make work easier?",
+            "options": [
+              "Specific roles and responsibilities",
+              "Nothing at all",
+              "Extra homework",
+              "Personal secrets"
+            ],
+            "correctIndex": 0,
+            "explanation": "Phân công vai trò và trách nhiệm cụ thể giúp công việc suôn sẻ hơn.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u13-mastering-group--5",
+        "journeyId": "journey-ec-3-full-version-2-0-u13-mastering-group-",
+        "order": 5,
+        "title": "Boss: Professor Mentor",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Master Presenter!",
+        "bossName": "Professor Mentor",
+        "bossRole": "Giám khảo Thuyết trình",
+        "bossEmoji": "🎓",
+        "bossTaunt": "Show me your presentation skills and prove you are ready!",
+        "listeningItems": [
+          {
+            "id": "b-ec-3-full-vers-l1",
+            "sentence": "Assigning specific roles and responsibilities to each group member is essential.",
+            "meaningVi": "Phân công các vai trò và trách nhiệm cụ thể cho từng thành viên là điều thiết yếu.",
+            "speaker": "Professor Mentor",
+            "accent": "en-US",
+            "blankWord": "essential",
+            "options": [
+              "essential",
+              "trivial",
+              "useless",
+              "difficult"
+            ],
+            "hint": "Từ đồng nghĩa với rất quan trọng, bắt buộc."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ec-3-full-vers-s1",
+            "promptVi": "Hãy duy trì sự quan tâm của khán giả suốt bài thuyết trình.",
+            "targetSentence": "Keep their interest throughout the presentation.",
+            "chunks": [
+              "Keep",
+              "their",
+              "interest",
+              "throughout",
+              "the presentation."
+            ],
+            "grammarNote": "Sử dụng giới từ 'throughout' để chỉ xuyên suốt một khoảng thời gian/sự kiện."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ec-3-full-vers-q1",
+            "question": "Which section of a presentation feedback form evaluates body language and voice?",
+            "options": [
+              "Personal style",
+              "Introduction",
+              "Conclusion",
+              "Body"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mục 'Personal style' đánh giá phong cách cá nhân, giọng nói và ngôn ngữ cơ thể.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ec-3-full-vers-1",
+            "promptVi": "Nói câu chào khán giả và đưa ra phần giới thiệu sơ lược.",
+            "targetPhrase": "Good morning, everyone. Today I would like to share some tips.",
+            "ipa": "/ɡʊd ˈmɔːrnɪŋ ˈevriwʌn. təˈdeɪ aɪ wʊd laɪk tuː ʃer sʌm tɪps/",
+            "tip": "Phát âm rõ ràng, ngắt quãng tự nhiên giữa lời chào và phần giới thiệu."
+          },
+          {
+            "id": "sp-ec-3-full-vers-2",
+            "promptVi": "Đưa ra lời kêu gọi hành động ở phần kết luận.",
+            "targetPhrase": "Let us implement these tips and deliver successful presentations.",
+            "ipa": "/let ʌs ˈɪmplɪment ðiːz tɪps ænd dɪˈlɪvər səkˈsesfl ˌpreznˈteɪʃnz/",
+            "tip": "Nhấn mạnh vào từ 'implement' và 'successful' để tạo động lực."
+          }
+        ]
+      }
+    ]
+  }
+}

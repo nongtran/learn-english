@@ -1,0 +1,376 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Upper Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:28:42.973Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-sabbatical",
+      "word": "sabbatical",
+      "ipa": "/səˈbætɪkl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thời gian nghỉ phép (thường để học tập hoặc nghiên cứu)",
+      "definitionEn": "a period of time when someone is allowed to stop working in order to study or travel",
+      "example": "She decided to request a nine-month sabbatical.",
+      "exampleVi": "Cô ấy quyết định xin nghỉ phép chín tháng.",
+      "usageTip": "Thường dùng trong môi trường học thuật hoặc công ty lớn khi nghỉ dài hạn.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-misgivings",
+      "word": "misgivings",
+      "ipa": "/mɪsˈɡɪvɪŋz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự hoài nghi, mối lo âu",
+      "definitionEn": "feelings of doubt or apprehension about the outcome or consequences of something",
+      "example": "I understand your misgivings about this plan.",
+      "exampleVi": "Tôi hiểu những mối lo âu của bạn về kế hoạch này.",
+      "usageTip": "Thường đi với động từ 'have' hoặc 'understand'.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-invaluable",
+      "word": "invaluable",
+      "ipa": "/ɪnˈvæljuəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "vô giá, cực kỳ hữu ích",
+      "definitionEn": "extremely useful; indispensable",
+      "example": "The experience I'd gain would be invaluable.",
+      "exampleVi": "Kinh nghiệm tôi thu được sẽ vô cùng quý giá.",
+      "usageTip": "Lưu ý 'invaluable' không có nghĩa là không có giá trị, mà là giá trị rất cao không đo đếm được.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-proposition",
+      "word": "proposition",
+      "ipa": "/ˌprɒpəˈzɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đề xuất, lời đề nghị kinh doanh",
+      "definitionEn": "a suggested scheme or plan of action",
+      "example": "On the one hand, it has to be a commercially-viable proposition.",
+      "exampleVi": "Một mặt, nó phải là một đề xuất có tính khả thi thương mại.",
+      "usageTip": "Thường dùng trong ngữ cảnh kinh doanh hoặc đàm phán.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-burn-out",
+      "word": "burn-out",
+      "ipa": "/ˈbɜːn aʊt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tình trạng kiệt sức do làm việc quá tải",
+      "definitionEn": "fatigue, stress, or frustration resulting from overwork",
+      "example": "I'm feeling completely burnt-out after this project.",
+      "exampleVi": "Tôi cảm thấy hoàn toàn kiệt sức sau dự án này.",
+      "usageTip": "Có thể viết là burnout (danh động từ) hoặc burn-out.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-win-win",
+      "word": "win-win",
+      "ipa": "/ˌwɪn ˈwɪn/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đôi bên cùng có lợi",
+      "definitionEn": "of or relating to an arrangement that is good for both parties involved",
+      "example": "Allowing career breaks is a win-win situation.",
+      "exampleVi": "Cho phép nghỉ phép phát triển sự nghiệp là tình huống đôi bên cùng có lợi.",
+      "usageTip": "Dùng rất phổ biến khi đàm phán để thuyết phục người khác.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-upper-interm-u15-career-breaks-an",
+    "slug": "business-result-upper-interm-u15-career-breaks-an",
+    "title": "Career Breaks and Sabbaticals",
+    "subtitle": "Thành thạo cách thảo luận kỳ nghỉ sự nghiệp và đưa ra lập luận",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "🌴",
+    "sourceInspiration": "Business Result Upper Intermediate Student s Book",
+    "description": "Khám phá cách xin nghỉ phép, trình bày lý do và bảo vệ quan điểm nghề nghiệp một cách chuyên nghiệp.",
+    "storySetting": "Lena đang thảo luận với người quản lý của cô ấy để xin nghỉ phép 9 tháng đi thực tế.",
+    "trophyName": "Career Break Pro",
+    "stages": [
+      {
+        "id": "business-result-upper-interm-u15-career-breaks-an-1",
+        "journeyId": "journey-business-result-upper-interm-u15-career-breaks-an",
+        "order": 1,
+        "title": "Career Breaks and Sabbaticals Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Upper Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-sabbatical",
+          "v-business-resul-2-misgivings",
+          "v-business-resul-3-invaluable",
+          "v-business-resul-4-proposition",
+          "v-business-resul-5-burn-out",
+          "v-business-resul-6-win-win"
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u15-career-breaks-an-2",
+        "journeyId": "journey-business-result-upper-interm-u15-career-breaks-an",
+        "order": 2,
+        "title": "Career Breaks and Sabbaticals Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "I understand your misgivings about my extended leave.",
+            "meaningVi": "Tôi hiểu những mối lo âu của bạn về kỳ nghỉ dài hạn của tôi.",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "misgivings",
+            "options": [
+              "misgivings",
+              "meetings",
+              "mistakes",
+              "feelings"
+            ],
+            "hint": "Chỉ sự hoài nghi hoặc lo lắng."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "The experience I'd gain during the trip would be invaluable.",
+            "meaningVi": "Kinh nghiệm tôi thu được trong chuyến đi sẽ vô cùng quý giá.",
+            "speaker": "Employee (US)",
+            "accent": "en-GB",
+            "blankWord": "invaluable",
+            "options": [
+              "invaluable",
+              "valuable",
+              "invisible",
+              "available"
+            ],
+            "hint": "Có nghĩa là cực kỳ hữu ích và quý giá."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "It is a win-win situation for both the employee and the company.",
+            "meaningVi": "Đó là tình huống đôi bên cùng có lợi cho cả nhân viên và công ty.",
+            "speaker": "Colleague (UK)",
+            "accent": "en-GB",
+            "blankWord": "win-win",
+            "options": [
+              "win-win",
+              "lose-lose",
+              "done-done",
+              "free-free"
+            ],
+            "hint": "Cả hai bên đều đạt được lợi ích."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u15-career-breaks-an-3",
+        "journeyId": "journey-business-result-upper-interm-u15-career-breaks-an",
+        "order": 3,
+        "title": "Career Breaks and Sabbaticals Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Tôi thực sự sẽ rất biết ơn nếu bạn có thể nói chuyện với nhân sự.",
+            "targetSentence": "I would really appreciate it if you could speak to HR.",
+            "chunks": [
+              "I would really",
+              "appreciate it",
+              "if you could",
+              "speak to HR."
+            ],
+            "grammarNote": "Cấu trúc câu điều kiện loại 2 kết hợp với động từ khuyết thiếu để đưa ra lời đề nghị lịch sự."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Đây là cơ hội một lần trong đời mà tôi không thể bỏ lỡ.",
+            "targetSentence": "It's a once-in-a-lifetime opportunity that I can't afford to miss.",
+            "chunks": [
+              "It's a",
+              "once-in-a-lifetime opportunity",
+              "that I can't",
+              "afford to miss."
+            ],
+            "grammarNote": "Sử dụng cụm từ 'once-in-a-lifetime' kết hợp với 'can't afford to miss' để nhấn mạnh tầm quan trọng."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Đó là một mục tiêu dài hạn của tôi từ trước đến nay.",
+            "targetSentence": "It has been a long-term goal of mine.",
+            "chunks": [
+              "It has been",
+              "a long-term",
+              "goal",
+              "of mine."
+            ],
+            "grammarNote": "Thì hiện tại hoàn thành tiếp diễn hoặc hiện tại hoàn thành để nói về mục tiêu kéo dài."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u15-career-breaks-an-4",
+        "journeyId": "journey-business-result-upper-interm-u15-career-breaks-an",
+        "order": 4,
+        "title": "Career Breaks and Sabbaticals Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Từ nào đồng nghĩa với 'revitalized' được nhắc đến trong bài?",
+            "options": [
+              "recharged",
+              "exhausted",
+              "uninterested",
+              "suppressed"
+            ],
+            "correctIndex": 0,
+            "explanation": "Recharged có nghĩa là nạp lại năng lượng, đồng nghĩa với revitalized.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "Chọn dạng đúng: 'I remember _____ my year off in Australia. It was so much fun!'",
+            "options": [
+              "to spend",
+              "spending",
+              "spend",
+              "spent"
+            ],
+            "correctIndex": 1,
+            "explanation": "Remember + V-ing dùng để nhớ lại một kỷ niệm trong quá khứ đã xảy ra.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Cụm từ nào dùng để diễn tả một cơ hội duy nhất trong đời?",
+            "options": [
+              "long-term goal",
+              "once-in-a-lifetime opportunity",
+              "win-win situation",
+              "daily routine"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Once-in-a-lifetime opportunity' nghĩa là cơ hội một lần trong đời.",
+            "category": "Idiom"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "Từ 'invaluable' khác với 'valuable' ở điểm nào?",
+            "options": [
+              "Invaluable không liên quan đến giá trị tiền bạc mà nhấn mạnh sự cực kỳ hữu ích.",
+              "Invaluable có nghĩa là không có giá trị.",
+              "Valuable luôn luôn chỉ tiền mặt.",
+              "Không có điểm khác biệt."
+            ],
+            "correctIndex": 0,
+            "explanation": "Invaluable có nghĩa là vô giá, cực kỳ hữu ích chứ không dùng để chỉ giá trị tiền tệ.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u15-career-breaks-an-5",
+        "journeyId": "journey-business-result-upper-interm-u15-career-breaks-an",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Career Break Pro!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc nhân sự khó tính",
+        "bossEmoji": "👔",
+        "bossTaunt": "Convince me why I should let you take a nine-month break!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "I understand your misgivings about approving this long sabbatical.",
+            "meaningVi": "Tôi hiểu những mối lo âu của bạn về việc phê duyệt kỳ nghỉ phép dài hạn này.",
+            "speaker": "Director Vance",
+            "accent": "en-GB",
+            "blankWord": "misgivings",
+            "options": [
+              "misgivings",
+              "meetings",
+              "mistakes",
+              "feelings"
+            ],
+            "hint": "Từ chỉ sự hoài nghi hoặc lo lắng."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Trải nghiệm này sẽ là một tình huống đôi bên cùng có lợi.",
+            "targetSentence": "This experience will be a win-win situation.",
+            "chunks": [
+              "This experience",
+              "will be",
+              "a win-win",
+              "situation."
+            ],
+            "grammarNote": "Dùng thì tương lai đơn với 'will be' để khẳng định lợi ích trong tương lai."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Chọn câu đúng ngữ pháp khi nói về việc dừng hẳn công việc do chấn thương:",
+            "options": [
+              "She stopped working when she injured her back.",
+              "She stopped to work when she injured her back.",
+              "She stopped work working.",
+              "She stopped to working."
+            ],
+            "correctIndex": 0,
+            "explanation": "Stop + V-ing nghĩa là dừng hẳn một hành động.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Nói: 'Đây là cơ hội một lần trong đời.'",
+            "targetPhrase": "It's a once-in-a-lifetime opportunity.",
+            "ipa": "/ɪts ə ˌwʌns ɪn ə ˈlaɪftaɪm ˌɒpəˈtjuːnəti/",
+            "tip": "Nhấn mạnh vào các từ chính như 'once', 'lifetime' và 'opportunity'."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Nói: 'Đó là một tình huống đôi bên cùng có lợi.'",
+            "targetPhrase": "It's a win-win situation.",
+            "ipa": "/ɪts ə ˌwɪn ˈwɪn ˌsɪtʃuˈeɪʃn/",
+            "tip": "Phát âm rõ cụm 'win-win' với năng lượng tích cực."
+          }
+        ]
+      }
+    ]
+  }
+}

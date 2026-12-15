@@ -1,0 +1,388 @@
+{
+  "meta": {
+    "sourceFile": "Ready for work. (T3.2024)",
+    "generatedAt": "2026-12-15T09:04:38.268Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ready-for-work-1-well-paid-jo",
+      "word": "well-paid job",
+      "ipa": "/ˌwel ˈpeɪd dʒɑːb/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "công việc lương cao",
+      "definitionEn": "a job that pays a lot of money",
+      "example": "She is looking for a well-paid job in marketing.",
+      "exampleVi": "Cô ấy đang tìm một công việc lương cao trong ngành marketing.",
+      "usageTip": "Nhấn mạnh vào từ 'well' khi nói để chỉ mức lương tốt.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-2-low-paid-job",
+      "word": "low-paid job",
+      "ipa": "/ˌloʊ ˈpeɪd dʒɑːb/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "công việc lương thấp",
+      "definitionEn": "a job that pays very little money",
+      "example": "Working as a waiter was his first low-paid job.",
+      "exampleVi": "Làm bồi bàn là công việc lương thấp đầu tiên của anh ấy.",
+      "usageTip": "Trái nghĩa với well-paid job.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-3-in-charge-of",
+      "word": "in charge of",
+      "ipa": "/ɪn tʃɑːrdʒ əv/",
+      "partOfSpeech": "prepositional phrase",
+      "meaningVi": "chịu trách nhiệm về",
+      "definitionEn": "responsible for something or someone",
+      "example": "I was in charge of managing events.",
+      "exampleVi": "Tôi chịu trách nhiệm quản lý các sự kiện.",
+      "usageTip": "Theo sau cụm từ này thường là danh từ hoặc động từ thêm đuôi -ing.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-4-get-promoted",
+      "word": "get promoted",
+      "ipa": "/ɡet prəˈmoʊtɪd/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "được thăng chức",
+      "definitionEn": "to be given a better/higher job in a company",
+      "example": "He got promoted to a chef position after one year.",
+      "exampleVi": "Anh ấy đã được thăng chức lên vị trí đầu bếp sau một năm.",
+      "usageTip": "Thường đi kèm với giới từ 'to' để chỉ vị trí mới.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-5-get-paid-a-b",
+      "word": "get paid a bonus",
+      "ipa": "/ɡet peɪd ə ˈboʊnəs/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "được trả tiền thưởng",
+      "definitionEn": "to receive extra money in addition to standard pay",
+      "example": "We got paid a bonus weekly if diners gave positive feedback.",
+      "exampleVi": "Chúng tôi được thưởng hàng tuần nếu khách hàng đánh giá tích cực.",
+      "usageTip": "Cấu trúc bị động với từ 'get' mang tính thân mật, giao tiếp hàng ngày.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-6-get-along-wi",
+      "word": "get along with",
+      "ipa": "/ɡet əˈlɔːŋ wɪð/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "có mối quan hệ tốt với",
+      "definitionEn": "to have a friendly relationship with someone",
+      "example": "I always get along well with my co-workers.",
+      "exampleVi": "Tôi luôn có mối quan hệ tốt với các đồng nghiệp của mình.",
+      "usageTip": "Có thể thêm từ 'well' vào giữa để nhấn mạnh mức độ hòa hợp.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-ready-for-work-t3-2024-u2-getting-to-know-",
+    "slug": "ready-for-work-t3-2024-u2-getting-to-know-",
+    "title": "Getting to Know Colleagues",
+    "subtitle": "Thành thạo cách kể chuyện và chia sẻ kinh nghiệm làm việc quá khứ",
+    "levelRange": "A2",
+    "primaryLevel": "A2",
+    "theme": "emerald",
+    "emoji": "🤝",
+    "sourceInspiration": "Ready for work. (T3.2024)",
+    "description": "Luyện tập thì quá khứ đơn và các cụm từ vựng thông dụng để trao đổi về kinh nghiệm công việc trước đây với đồng nghiệp mới.",
+    "storySetting": "Tại phòng nghỉ văn phòng trong buổi sáng đầu tiên đi làm của một đồng nghiệp mới.",
+    "trophyName": "Workplace Historian",
+    "stages": [
+      {
+        "id": "ready-for-work-t3-2024-u2-getting-to-know--1",
+        "journeyId": "journey-ready-for-work-t3-2024-u2-getting-to-know-",
+        "order": 1,
+        "title": "Getting to Know Colleagues Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Ready for work. (T3.2024).",
+        "vocabIds": [
+          "v-ready-for-work-1-well-paid-jo",
+          "v-ready-for-work-2-low-paid-job",
+          "v-ready-for-work-3-in-charge-of",
+          "v-ready-for-work-4-get-promoted",
+          "v-ready-for-work-5-get-paid-a-b",
+          "v-ready-for-work-6-get-along-wi"
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u2-getting-to-know--2",
+        "journeyId": "journey-ready-for-work-t3-2024-u2-getting-to-know-",
+        "order": 2,
+        "title": "Getting to Know Colleagues Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ready-for-work-1",
+            "sentence": "I worked for a year as a manager in a local restaurant and I was in charge of managing events.",
+            "meaningVi": "Tôi đã làm quản lý một năm tại một nhà hàng địa phương và tôi chịu trách nhiệm quản lý sự kiện.",
+            "speaker": "Colleague",
+            "accent": "en-US",
+            "blankWord": "in charge of",
+            "options": [
+              "in charge of",
+              "well-paid job",
+              "low-paid job",
+              "get promoted"
+            ],
+            "hint": "Cụm từ chỉ trách nhiệm công việc."
+          },
+          {
+            "id": "l-ready-for-work-2",
+            "sentence": "She decided to leave her current position because it was a low-paid job.",
+            "meaningVi": "Cô ấy quyết định rời bỏ vị trí hiện tại vì đó là một công việc lương thấp.",
+            "speaker": "Manager",
+            "accent": "en-US",
+            "blankWord": "low-paid job",
+            "options": [
+              "low-paid job",
+              "well-paid job",
+              "paid vacation",
+              "get paid a bonus"
+            ],
+            "hint": "Trái nghĩa với well-paid job."
+          },
+          {
+            "id": "l-ready-for-work-3",
+            "sentence": "He got promoted to a chef position after working hard for one year.",
+            "meaningVi": "Anh ấy đã được thăng chức lên vị trí đầu bếp sau khi làm việc chăm chỉ một năm.",
+            "speaker": "Colleague",
+            "accent": "en-US",
+            "blankWord": "get promoted",
+            "options": [
+              "get promoted",
+              "get along with",
+              "reach an achievement",
+              "get paid a bonus"
+            ],
+            "hint": "Cụm từ chỉ việc được lên chức."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u2-getting-to-know--3",
+        "journeyId": "journey-ready-for-work-t3-2024-u2-getting-to-know-",
+        "order": 3,
+        "title": "Getting to Know Colleagues Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ready-for-work-1",
+            "promptVi": "Tôi đã làm việc một năm với tư cách là quản lý.",
+            "targetSentence": "I worked for a year as a manager.",
+            "chunks": [
+              "I",
+              "worked",
+              "for a year",
+              "as a manager."
+            ],
+            "distractors": [
+              "work for a year",
+              "as manager"
+            ],
+            "grammarNote": "Sử dụng thì quá khứ đơn (worked) cho hành động đã hoàn thành trong quá khứ."
+          },
+          {
+            "id": "s-ready-for-work-2",
+            "promptVi": "Bạn có nhận được tiền thưởng trong công việc đầu tiên không?",
+            "targetSentence": "Did you get paid a bonus in your first job?",
+            "chunks": [
+              "Did",
+              "you",
+              "get paid a bonus",
+              "in your first job?"
+            ],
+            "distractors": [
+              "Do you",
+              "got paid"
+            ],
+            "grammarNote": "Câu hỏi Yes/No trong thì quá khứ đơn bắt đầu bằng trợ động từ 'Did' + S + V nguyên thể."
+          },
+          {
+            "id": "s-ready-for-work-3",
+            "promptVi": "Tôi đã có mối quan hệ rất tốt với các đồng nghiệp.",
+            "targetSentence": "I got along well with my colleagues.",
+            "chunks": [
+              "I",
+              "got along well",
+              "with",
+              "my colleagues."
+            ],
+            "distractors": [
+              "get along",
+              "in charge"
+            ],
+            "grammarNote": "Cụm động từ 'get along with' chia ở quá khứ thành 'got along with'."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u2-getting-to-know--4",
+        "journeyId": "journey-ready-for-work-t3-2024-u2-getting-to-know-",
+        "order": 4,
+        "title": "Getting to Know Colleagues Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ready-for-work-1",
+            "question": "Choose the correct past simple form of the verb 'get':",
+            "options": [
+              "getted",
+              "got",
+              "gotten",
+              "getting"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Get' là động từ bất quy tắc, dạng quá khứ đơn của nó là 'got'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-2",
+            "question": "Which phrase means 'chịu trách nhiệm về'?",
+            "options": [
+              "in charge of",
+              "well-paid job",
+              "get promoted",
+              "paid vacation"
+            ],
+            "correctIndex": 0,
+            "explanation": "'In charge of' là cụm từ chỉ việc chịu trách nhiệm phụ trách công việc gì đó.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ready-for-work-3",
+            "question": "Complete the negative sentence: 'I _____ get paid a bonus in my last job.'",
+            "options": [
+              "don't",
+              "didn't",
+              "wasn't",
+              "weren't"
+            ],
+            "correctIndex": 1,
+            "explanation": "Trong thì quá khứ đơn, dạng phủ định dùng trợ động từ 'did not' (didn't) đi kèm với động từ nguyên thể.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-4",
+            "question": "What does 'get along with' mean in a workplace context?",
+            "options": [
+              "Cãi nhau với đồng nghiệp",
+              "Có mối quan hệ tốt với đồng nghiệp",
+              "Làm việc quá giờ",
+              "Được thăng chức nhanh chóng"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Get along with' có nghĩa là hòa hợp, có quan hệ tốt đẹp với ai đó.",
+            "category": "Idiom"
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u2-getting-to-know--5",
+        "journeyId": "journey-ready-for-work-t3-2024-u2-getting-to-know-",
+        "order": 5,
+        "title": "Boss: Director Jackson",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Workplace Historian!",
+        "bossName": "Director Jackson",
+        "bossRole": "Giám đốc nhân sự",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if you can correctly share your past professional experiences!",
+        "listeningItems": [
+          {
+            "id": "b-ready-for-work-l1",
+            "sentence": "The company offered very attractive benefits, such as paid vacation.",
+            "meaningVi": "Công ty đã cung cấp những phúc lợi rất hấp dẫn, chẳng hạn như kỳ nghỉ có lương.",
+            "speaker": "Director Jackson",
+            "accent": "en-US",
+            "blankWord": "paid vacation",
+            "options": [
+              "paid vacation",
+              "low-paid job",
+              "well-paid job",
+              "bonus payment"
+            ],
+            "hint": "Cụm từ chỉ kỳ nghỉ được công ty trả lương."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ready-for-work-s1",
+            "promptVi": "Bạn đã làm gì trước khi bạn đến đây?",
+            "targetSentence": "What did you do before you came here?",
+            "chunks": [
+              "What",
+              "did you do",
+              "before",
+              "you came here?"
+            ],
+            "grammarNote": "Câu hỏi Wh-question trong quá khứ đơn: Wh-word + did + S + V-inf."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ready-for-work-q1",
+            "question": "Choose the correct question form to ask about past experiences:",
+            "options": [
+              "What do you do before you came here?",
+              "What did you do before you came here?",
+              "What did you did before you came here?",
+              "What were you do before you came here?"
+            ],
+            "correctIndex": 1,
+            "explanation": "Câu hỏi đúng sử dụng trợ động từ 'did' và động từ nguyên thể 'do' ở vế trước, vế sau dùng quá khứ đơn 'came'.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ready-for-work-1",
+            "promptVi": "Nói câu: 'Tôi chịu trách nhiệm quản lý các sự kiện.'",
+            "targetPhrase": "I was in charge of managing events.",
+            "ipa": "/aɪ wəz ɪn tʃɑːrdʒ əv ˈmænɪdʒɪŋ ɪˈvents/",
+            "tip": "Nói rõ và nối âm giữa 'in charge of' và 'managing'."
+          },
+          {
+            "id": "sp-ready-for-work-2",
+            "promptVi": "Nói câu: 'Tôi đã được thăng chức sau một năm làm việc.'",
+            "targetPhrase": "I got promoted after one year of working.",
+            "ipa": "/aɪ ɡɑːt prəˈmoʊtɪd ˈæftər wʌn jɪr əv ˈwɜːrkɪŋ/",
+            "tip": "Nhấn mạnh vào từ 'promoted' để làm nổi bật thành tích."
+          }
+        ]
+      }
+    ]
+  }
+}

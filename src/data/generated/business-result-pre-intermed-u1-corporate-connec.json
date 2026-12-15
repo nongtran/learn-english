@@ -1,0 +1,365 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Pre-Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:24:37.312Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-competitor",
+      "word": "competitor",
+      "ipa": "/kəmˈpetɪtər/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đối thủ cạnh tranh",
+      "definitionEn": "A company in the same business as you.",
+      "example": "Our costs are lower than many of our competitors.",
+      "exampleVi": "Chi phí của chúng tôi thấp hơn nhiều đối thủ cạnh tranh.",
+      "usageTip": "Nhấn trọng âm vào âm tiết thứ hai: com-PET-i-tor.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-subsidiary",
+      "word": "subsidiary",
+      "ipa": "/səbˈsɪdiəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "công ty con",
+      "definitionEn": "A company controlled by a holding company.",
+      "example": "It is a subsidiary of the Volkswagen Group.",
+      "exampleVi": "Đây là một công ty con của Tập đoàn Volkswagen.",
+      "usageTip": "Thường dùng khi nói về các tập đoàn đa quốc gia lớn.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-revenue",
+      "word": "revenue",
+      "ipa": "/ˈrevənjuː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "doanh thu",
+      "definitionEn": "The money a company receives for its products or services.",
+      "example": "What is your annual revenue?",
+      "exampleVi": "Doanh thu hàng năm của bạn là bao nhiêu?",
+      "usageTip": "Phân biệt với 'profit' (lợi nhuận).",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-head-office",
+      "word": "head office",
+      "ipa": "/ˌhed ˈɒfɪs/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "trụ sở chính",
+      "definitionEn": "The main office of a company.",
+      "example": "Where is your head office?",
+      "exampleVi": "Trụ sở chính của bạn ở đâu?",
+      "usageTip": "Luôn có trọng âm chính ở từ 'head'.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-employee",
+      "word": "employee",
+      "ipa": "/ˌemplɔɪˈiː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhân viên",
+      "definitionEn": "A person who works for a company.",
+      "example": "The company has more than 25,000 employees worldwide.",
+      "exampleVi": "Công ty có hơn 25.000 nhân viên trên toàn thế giới.",
+      "usageTip": "Đừng nhầm lẫn với 'employer' (nhà tuyển dụng).",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-pre-intermed-u1-corporate-connec",
+    "slug": "business-result-pre-intermed-u1-corporate-connec",
+    "title": "Corporate Connections & Careers",
+    "subtitle": "Học cách giới thiệu bản thân và mô tả công ty bằng tiếng Anh",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "🏢",
+    "sourceInspiration": "Business Result Pre-Intermediate Student s Book",
+    "description": "Khám phá từ vựng thiết yếu về cơ cấu doanh nghiệp, cách giới thiệu tại hội nghị và làm chủ thì hiện tại đơn trong môi trường công sở.",
+    "storySetting": "Bạn đang tham dự một hội nghị quốc tế và cần làm quen với các đối tác kinh doanh mới.",
+    "trophyName": "Global Connector",
+    "stages": [
+      {
+        "id": "business-result-pre-intermed-u1-corporate-connec-1",
+        "journeyId": "journey-business-result-pre-intermed-u1-corporate-connec",
+        "order": 1,
+        "title": "Corporate Connections & Careers Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Business Result Pre-Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-competitor",
+          "v-business-resul-2-subsidiary",
+          "v-business-resul-3-revenue",
+          "v-business-resul-4-head-office",
+          "v-business-resul-5-employee"
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u1-corporate-connec-2",
+        "journeyId": "journey-business-result-pre-intermed-u1-corporate-connec",
+        "order": 2,
+        "title": "Corporate Connections & Careers Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "Skoda produces cars and other vehicles worldwide.",
+            "meaningVi": "Skoda sản xuất ô tô và các phương tiện khác trên toàn thế giới.",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "produces",
+            "options": [
+              "produces",
+              "produce",
+              "produced",
+              "producing"
+            ],
+            "hint": "Chia động từ thì hiện tại đơn với chủ ngữ số ít 'Skoda'."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "Our company has its head office in the Czech Republic.",
+            "meaningVi": "Công ty chúng tôi có trụ sở chính tại Cộng hòa Séc.",
+            "speaker": "Colleague (US)",
+            "accent": "en-GB",
+            "blankWord": "head office",
+            "options": [
+              "head office",
+              "branch office",
+              "main desk",
+              "central store"
+            ],
+            "hint": "Cụm từ chỉ trung tâm điều hành của công ty."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "What is the annual revenue of the company?",
+            "meaningVi": "Doanh thu hàng năm của công ty là bao nhiêu?",
+            "speaker": "Interviewer (UK)",
+            "accent": "en-GB",
+            "blankWord": "revenue",
+            "options": [
+              "revenue",
+              "salary",
+              "budget",
+              "expense"
+            ],
+            "hint": "Từ chỉ tổng số tiền công ty thu về từ sản phẩm dịch vụ."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u1-corporate-connec-3",
+        "journeyId": "journey-business-result-pre-intermed-u1-corporate-connec",
+        "order": 3,
+        "title": "Corporate Connections & Careers Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Công ty của bạn có văn phòng ở các quốc gia khác không?",
+            "targetSentence": "Does the company have offices in other countries?",
+            "chunks": [
+              "Does",
+              "the company",
+              "have offices",
+              "in other countries?"
+            ],
+            "distractors": [
+              "Do",
+              "has"
+            ],
+            "grammarNote": "Sử dụng trợ động từ 'Does' cho câu hỏi với động từ thường ở ngôi thứ ba số ít."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Tôi làm việc cho một nhà cung cấp dịch vụ quốc tế.",
+            "targetSentence": "I work for an international service provider.",
+            "chunks": [
+              "I",
+              "work for",
+              "an international",
+              "service provider."
+            ],
+            "grammarNote": "Thì hiện tại đơn diễn tả sự thật hoặc công việc thường xuyên."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Bạn đến từ đâu?",
+            "targetSentence": "Where are you from?",
+            "chunks": [
+              "Where",
+              "are",
+              "you",
+              "from?"
+            ],
+            "grammarNote": "Cấu trúc câu hỏi cơ bản sử dụng động từ 'to be'."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u1-corporate-connec-4",
+        "journeyId": "journey-business-result-pre-intermed-u1-corporate-connec",
+        "order": 4,
+        "title": "Corporate Connections & Careers Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Choose the correct form: Nestlé ________ instant coffee.",
+            "options": [
+              "produce",
+              "produces",
+              "producing",
+              "is produce"
+            ],
+            "correctIndex": 1,
+            "explanation": "Chủ ngữ 'Nestlé' số ít ở thì hiện tại đơn nên động từ phải thêm '-s' thành 'produces'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "A company in the same business as you is your ________.",
+            "options": [
+              "subsidiary",
+              "supplier",
+              "competitor",
+              "employee"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Competitor' nghĩa là đối thủ cạnh tranh cùng ngành.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Which question asks about someone's job?",
+            "options": [
+              "What do you do?",
+              "Where are you from?",
+              "How are you?",
+              "Why are you here?"
+            ],
+            "correctIndex": 0,
+            "explanation": "Câu hỏi 'What do you do?' được dùng phổ biến để hỏi nghề nghiệp.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "Choose the correct negative form: They ________ work in the head office.",
+            "options": [
+              "isn't",
+              "doesn't",
+              "don't",
+              "aren't"
+            ],
+            "correctIndex": 2,
+            "explanation": "Chủ ngữ 'They' số nhiều dùng trợ động từ phủ định là 'don't' trước động từ thường 'work'.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u1-corporate-connec-5",
+        "journeyId": "journey-business-result-pre-intermed-u1-corporate-connec",
+        "order": 5,
+        "title": "Boss: Director Gianluca",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Global Connector!",
+        "bossName": "Director Gianluca",
+        "bossRole": "Trưởng phòng Phát triển Kinh doanh",
+        "bossEmoji": "👔",
+        "bossTaunt": "Prove your business English skills before entering the conference!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "Can I introduce myself to you?",
+            "meaningVi": "Tôi có thể tự giới thiệu với bạn được chứ?",
+            "speaker": "Director",
+            "accent": "en-GB",
+            "blankWord": "introduce",
+            "options": [
+              "introduce",
+              "production",
+              "company",
+              "compete"
+            ],
+            "hint": "Động từ có nghĩa là làm quen hoặc giới thiệu bản thân."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Tôi có thể giới thiệu bạn với sếp của tôi được không?",
+            "targetSentence": "Can I introduce you to my boss?",
+            "chunks": [
+              "Can I",
+              "introduce you",
+              "to",
+              "my boss?"
+            ],
+            "grammarNote": "Mẫu câu lịch sự dùng để giới thiệu người khác trong môi trường kinh doanh."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "When someone speaks to you at a conference and you don't hear them clearly, you can say:",
+            "options": [
+              "What do you want?",
+              "Sorry, can you repeat that?",
+              "I don't know you.",
+              "Go away."
+            ],
+            "correctIndex": 1,
+            "explanation": "Lịch sự yêu cầu đối phương nhắc lại thông tin bằng cách dùng 'Sorry, can you repeat that?'.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Ghế này còn trống chứ?",
+            "targetPhrase": "Is this seat free?",
+            "ipa": "/ɪz ðɪs siːt friː/",
+            "tip": "Đọc nối âm nhẹ từ 'Is this' và lên giọng ở cuối câu hỏi Yes/No."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Rất vui được gặp bạn.",
+            "targetPhrase": "Nice to meet you.",
+            "ipa": "/naɪs tuː miːt juː/",
+            "tip": "Giữ giọng vui vẻ, thân thiện và hạ giọng nhẹ ở từ cuối."
+          }
+        ]
+      }
+    ]
+  }
+}

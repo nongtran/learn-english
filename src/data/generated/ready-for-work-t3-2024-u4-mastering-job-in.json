@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "sourceFile": "Ready for work. (T3.2024)",
+    "generatedAt": "2026-12-15T09:04:56.998Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ready-for-work-1-candidate",
+      "word": "candidate",
+      "ipa": "/ˈkændɪdeɪt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ứng viên",
+      "definitionEn": "a person who is applying for a job",
+      "example": "My qualifications make me a suitable candidate for the position.",
+      "exampleVi": "Bằng cấp của tôi làm cho tôi trở thành một ứng viên phù hợp cho vị trí này.",
+      "usageTip": "Dùng từ này khi nói về bản thân hoặc người khác đang ứng tuyển.",
+      "level": "B1",
+      "topic": "Job Interview",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-2-strength",
+      "word": "strength",
+      "ipa": "/strɛŋθ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điểm mạnh",
+      "definitionEn": "a good feature or ability that someone has",
+      "example": "My biggest strength is my attention to detail.",
+      "exampleVi": "Điểm mạnh lớn nhất của tôi là sự chú ý đến từng chi tiết.",
+      "usageTip": "Thường đi kèm với tính từ sở hữu như 'my strengths'.",
+      "level": "B1",
+      "topic": "Job Interview",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-3-weakness",
+      "word": "weakness",
+      "ipa": "/ˈwiːknəs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "điểm yếu",
+      "definitionEn": "a fault or lack of strength",
+      "example": "One of my greatest weaknesses is focusing too much on details.",
+      "exampleVi": "Một trong những điểm yếu lớn nhất của tôi là tập trung quá nhiều vào chi tiết.",
+      "usageTip": "Khi nói về điểm yếu trong phỏng vấn, luôn kèm theo cách bạn khắc phục nó.",
+      "level": "B1",
+      "topic": "Job Interview",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-5-expectation",
+      "word": "expectation",
+      "ipa": "/ˌekspekˈteɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự kỳ vọng, mức mong đợi",
+      "definitionEn": "a strong belief that something will happen or be the case",
+      "example": "I am seeking a position based on my salary expectations.",
+      "exampleVi": "Tôi đang tìm kiếm một vị trí dựa trên kỳ vọng về mức lương của mình.",
+      "usageTip": "Dùng trong cụm từ 'salary expectations' (mức lương mong đợi).",
+      "level": "B1",
+      "topic": "Job Interview",
+      "source": "Ready for work. (T3.2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-ready-for-work-t3-2024-u4-mastering-job-in",
+    "slug": "ready-for-work-t3-2024-u4-mastering-job-in",
+    "title": "Mastering Job Interviews",
+    "subtitle": "Tự tin trả lời các câu hỏi phỏng vấn phổ biến bằng tiếng Anh",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "💼",
+    "sourceInspiration": "Ready for work. (T3.2024)",
+    "description": "Học cách giới thiệu bản thân, nêu điểm mạnh, điểm yếu và trả lời các câu hỏi phỏng vấn tuyển dụng chuyên nghiệp.",
+    "storySetting": "Bạn đang chuẩn bị bước vào phòng phỏng vấn quan trọng cho vị trí mơ ước tại một công ty lớn.",
+    "trophyName": "Interview Pro",
+    "stages": [
+      {
+        "id": "ready-for-work-t3-2024-u4-mastering-job-in-1",
+        "journeyId": "journey-ready-for-work-t3-2024-u4-mastering-job-in",
+        "order": 1,
+        "title": "Mastering Job Interviews Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Ready for work. (T3.2024).",
+        "vocabIds": [
+          "v-ready-for-work-1-candidate",
+          "v-ready-for-work-2-strength",
+          "v-ready-for-work-3-weakness",
+          "v-com2-courseboo-5-qualificatio",
+          "v-ready-for-work-5-expectation",
+          "v-ready-for-work-3-dedication"
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u4-mastering-job-in-2",
+        "journeyId": "journey-ready-for-work-t3-2024-u4-mastering-job-in",
+        "order": 2,
+        "title": "Mastering Job Interviews Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ready-for-work-1",
+            "sentence": "My qualifications and work experience make me a suitable candidate for the position.",
+            "meaningVi": "Bằng cấp và kinh nghiệm làm việc của tôi khiến tôi trở thành một ứng viên phù hợp cho vị trí này.",
+            "speaker": "Interviewer (US)",
+            "accent": "en-US",
+            "blankWord": "candidate",
+            "options": [
+              "candidate",
+              "manager",
+              "employee",
+              "employer"
+            ],
+            "hint": "Từ chỉ người đi xin việc."
+          },
+          {
+            "id": "l-ready-for-work-2",
+            "sentence": "My biggest strength is my attention to detail which has helped me a lot.",
+            "meaningVi": "Điểm mạnh lớn nhất của tôi là sự chú ý đến chi tiết đã giúp tôi rất nhiều.",
+            "speaker": "Candidate (US)",
+            "accent": "en-US",
+            "blankWord": "strength",
+            "options": [
+              "weakness",
+              "strength",
+              "problem",
+              "habit"
+            ],
+            "hint": "Từ trái nghĩa với điểm yếu (weakness)."
+          },
+          {
+            "id": "l-ready-for-work-3",
+            "sentence": "I am seeking a position that pays between $75,000 and $80,000 annually.",
+            "meaningVi": "Tôi đang tìm kiếm một vị trí trả mức lương từ 75.000 đến 80.000 USD hàng năm.",
+            "speaker": "Candidate (US)",
+            "accent": "en-US",
+            "blankWord": "annually",
+            "options": [
+              "monthly",
+              "weekly",
+              "annually",
+              "daily"
+            ],
+            "hint": "Trạng từ chỉ tần suất tính theo năm."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u4-mastering-job-in-3",
+        "journeyId": "journey-ready-for-work-t3-2024-u4-mastering-job-in",
+        "order": 3,
+        "title": "Mastering Job Interviews Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ready-for-work-1",
+            "promptVi": "Bằng cấp và kinh nghiệm của tôi làm tôi trở thành ứng viên phù hợp.",
+            "targetSentence": "My qualifications make me a suitable candidate.",
+            "chunks": [
+              "My",
+              "qualifications",
+              "make",
+              "me",
+              "a",
+              "suitable",
+              "candidate."
+            ],
+            "grammarNote": "Cấu trúc: make + tân ngữ + tính từ (chỉ kết quả tác động)."
+          },
+          {
+            "id": "s-ready-for-work-2",
+            "promptVi": "Điểm mạnh lớn nhất của tôi là sự chú ý đến chi tiết.",
+            "targetSentence": "My biggest strength is my attention to detail.",
+            "chunks": [
+              "My",
+              "biggest",
+              "strength",
+              "is",
+              "my",
+              "attention",
+              "to",
+              "detail."
+            ],
+            "grammarNote": "Sử dụng thì Hiện tại đơn để nêu đặc điểm cá nhân."
+          },
+          {
+            "id": "s-ready-for-work-3",
+            "promptVi": "Tôi có kỹ năng tổ chức và tinh thần làm việc nhóm tốt.",
+            "targetSentence": "I have proven abilities in organization for office efficiency.",
+            "chunks": [
+              "I",
+              "have",
+              "proven",
+              "abilities",
+              "in",
+              "organization",
+              "for",
+              "office",
+              "efficiency."
+            ],
+            "grammarNote": "Dùng 'proven abilities' để tạo sự tin cậy trong hồ sơ năng lực."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u4-mastering-job-in-4",
+        "journeyId": "journey-ready-for-work-t3-2024-u4-mastering-job-in",
+        "order": 4,
+        "title": "Mastering Job Interviews Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ready-for-work-1",
+            "question": "What is the best way to address a weakness during an interview?",
+            "options": [
+              "Say you have no weaknesses at all",
+              "Blame your previous coworkers",
+              "Explain how you are striving to improve in that area",
+              "Change the subject immediately"
+            ],
+            "correctIndex": 2,
+            "explanation": "Khi nói về điểm yếu, luôn cần nêu rõ cách bạn đang cố gắng cải thiện bản thân.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-ready-for-work-2",
+            "question": "Choose the correct sentence using the Present Continuous tense:",
+            "options": [
+              "I seek a position at the moment.",
+              "At the moment, I am seeking a position that pays well.",
+              "I sought a position yesterday.",
+              "I have sought a position since 2020."
+            ],
+            "correctIndex": 1,
+            "explanation": "Dấu hiệu 'At the moment' đi với thì Hiện tại tiếp diễn (am/is/are + V-ing).",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-3",
+            "question": "Which phrase is used to ask about salary expectations?",
+            "options": [
+              "How much money do you have?",
+              "What are your salary expectations?",
+              "When do you get paid?",
+              "Can I borrow some money?"
+            ],
+            "correctIndex": 1,
+            "explanation": "'What are your salary expectations?' là câu hỏi chuẩn mực để hỏi về mức lương mong đợi.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-ready-for-work-4",
+            "question": "What does STAR method stand for in interview preparation?",
+            "options": [
+              "Start, Task, Action, Result",
+              "Situation, Task, Action, Result",
+              "System, Time, Answer, Review",
+              "Skill, Talent, Attitude, Reason"
+            ],
+            "correctIndex": 1,
+            "explanation": "STAR là viết tắt của Situation (Tình huống), Task (Nhiệm vụ), Action (Hành động), và Result (Kết quả).",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u4-mastering-job-in-5",
+        "journeyId": "journey-ready-for-work-t3-2024-u4-mastering-job-in",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Interview Pro!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Nhân sự",
+        "bossEmoji": "👨‍💼",
+        "bossTaunt": "Let's see if you really have what it takes to work in my company!",
+        "listeningItems": [
+          {
+            "id": "b-ready-for-work-l1",
+            "sentence": "One of my greatest weaknesses is that I sometimes focus too much on the details.",
+            "meaningVi": "Một trong những điểm yếu lớn nhất của tôi là đôi khi tôi tập trung quá nhiều vào chi tiết.",
+            "speaker": "Candidate (US)",
+            "accent": "en-US",
+            "blankWord": "weaknesses",
+            "options": [
+              "strengths",
+              "weaknesses",
+              "qualifications",
+              "expectations"
+            ],
+            "hint": "Từ chỉ điểm hạn chế của bản thân."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ready-for-work-s1",
+            "promptVi": "Trong vài năm tới, mục tiêu của tôi là trở thành chuyên gia trong lĩnh vực của mình.",
+            "targetSentence": "Within the next few years, my goal is to become an expert in my field.",
+            "chunks": [
+              "Within",
+              "the",
+              "next",
+              "few",
+              "years,",
+              "my",
+              "goal",
+              "is",
+              "to",
+              "become",
+              "an",
+              "expert",
+              "in",
+              "my",
+              "field."
+            ],
+            "grammarNote": "Cấu trúc diễn đạt mục tiêu tương lai dài hạn trong phỏng vấn."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ready-for-work-q1",
+            "question": "Which tense is best suited to describe a completed action in the past like graduation?",
+            "options": [
+              "Present Simple",
+              "Past Simple",
+              "Future Simple",
+              "Present Perfect"
+            ],
+            "correctIndex": 1,
+            "explanation": "Thì Quá khứ đơn (Past Simple) dùng cho các hành động đã xảy ra và kết thúc trong quá khứ có mốc thời gian rõ ràng.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ready-for-work-1",
+            "promptVi": "Cảm ơn bạn rất nhiều vì đã cho tôi cơ hội phỏng vấn ngày hôm nay.",
+            "targetPhrase": "Thank you very much for giving me the opportunity to be interviewed today.",
+            "ipa": "/ˈθæŋk ju ˈveri mʌtʃ fɔːr ˈɡɪvɪŋ mi ði ˌɒpəˈtjuːnəti tu bi ˈɪntəvjuːd təˈdeɪ/",
+            "tip": "Nhấn mạnh vào các từ khóa như 'opportunity' và 'interviewed' để thể hiện sự chuyên nghiệp."
+          },
+          {
+            "id": "sp-ready-for-work-2",
+            "promptVi": "Bạn có thể cho tôi biết về giờ làm việc được không?",
+            "targetPhrase": "Can you tell me about the working hours?",
+            "ipa": "/kæn ju tel mi əˈbaʊt ðə ˈwɜːrkɪŋ ˈaʊərz/",
+            "tip": "Lên giọng ở cuối câu hỏi để thể hiện sự quan tâm và lịch sự."
+          }
+        ]
+      }
+    ]
+  }
+}

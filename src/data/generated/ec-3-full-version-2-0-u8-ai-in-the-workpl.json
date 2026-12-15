@@ -1,0 +1,375 @@
+{
+  "meta": {
+    "sourceFile": "EC 3 full version 2.0",
+    "generatedAt": "2026-12-15T09:02:53.718Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ec-3-full-vers-1-productivity",
+      "word": "productivity",
+      "ipa": "/ˌprɒdʌkˈtɪvəti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "năng suất, hiệu suất làm việc",
+      "definitionEn": "The rate at which goods or services are produced.",
+      "example": "AI can help save time and increase productivity.",
+      "exampleVi": "AI có thể giúp tiết kiệm thời gian và tăng năng suất làm việc.",
+      "usageTip": "Thường đi kèm với động từ 'increase' hoặc 'boost'.",
+      "level": "B1",
+      "topic": "Technology & AI",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-2-predict-prob",
+      "word": "predict problems",
+      "ipa": "/prɪˈdɪkt ˈprɒbləmz/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "dự đoán sự cố, dự báo vấn đề",
+      "definitionEn": "To state or estimate that a problem will happen in the future.",
+      "example": "AI can see warning signs and predict problems early.",
+      "exampleVi": "AI có thể nhận ra dấu hiệu cảnh báo và dự đoán sự cố từ sớm.",
+      "usageTip": "Hữu ích khi nói về tính năng tự động phát hiện lỗi của AI.",
+      "level": "B1",
+      "topic": "Technology & AI",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-3-reduce-human",
+      "word": "reduce human error",
+      "ipa": "/rɪˈduːs ˈhjuːmən ˈerə/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "giảm lỗi do con người gây ra",
+      "definitionEn": "To decrease mistakes made by people during tasks.",
+      "example": "Machines help reduce human error when doing data input.",
+      "exampleVi": "Máy móc giúp giảm lỗi do con người gây ra khi nhập dữ liệu.",
+      "usageTip": "Cụm từ quen thuộc trong môi trường văn phòng và sản xuất.",
+      "level": "B1",
+      "topic": "Technology & AI",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-4-track-your-p",
+      "word": "track your progress",
+      "ipa": "/træk jɔː ˈprəʊɡres/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "theo dõi tiến độ học tập",
+      "definitionEn": "To monitor the development or improvement of someone over time.",
+      "example": "AI learning apps can track your progress every week.",
+      "exampleVi": "Các ứng dụng học tập AI có thể theo dõi tiến độ của bạn hàng tuần.",
+      "usageTip": "Dùng rất phổ biến trong các ứng dụng giáo dục thông minh.",
+      "level": "B1",
+      "topic": "Technology & AI",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-6-repetitive-t",
+      "word": "repetitive tasks",
+      "ipa": "/rɪˈpetətɪv tɑːsks/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "công việc lặp đi lặp lại",
+      "definitionEn": "Tasks that are done over and over again in the same way.",
+      "example": "AI can handle repetitive tasks like scheduling meetings.",
+      "exampleVi": "AI có thể xử lý các công việc lặp đi lặp lại như lên lịch họp.",
+      "usageTip": "Thường kết hợp với động từ 'handle' hoặc 'automate'.",
+      "level": "B1",
+      "topic": "Technology & AI",
+      "source": "EC 3 full version 2.0"
+    }
+  ],
+  "journey": {
+    "id": "journey-ec-3-full-version-2-0-u8-ai-in-the-workpl",
+    "slug": "ec-3-full-version-2-0-u8-ai-in-the-workpl",
+    "title": "AI in the Workplace & Education",
+    "subtitle": "Khám phá lợi ích của Trí tuệ Nhân tạo trong công việc và học tập",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "🤖",
+    "sourceInspiration": "EC 3 full version 2.0",
+    "description": "Nắm vững từ vựng và cấu trúc ngữ pháp để thảo luận về cách AI hỗ trợ hiệu quả công việc văn phòng và giáo dục.",
+    "storySetting": "Bạn đang tham gia buổi hội thảo về ứng dụng công nghệ trí tuệ nhân tạo trong môi trường hiện đại.",
+    "trophyName": "AI Pioneer Badge",
+    "stages": [
+      {
+        "id": "ec-3-full-version-2-0-u8-ai-in-the-workpl-1",
+        "journeyId": "journey-ec-3-full-version-2-0-u8-ai-in-the-workpl",
+        "order": 1,
+        "title": "AI in the Workplace & Education Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ EC 3 full version 2.0.",
+        "vocabIds": [
+          "v-ec-3-full-vers-1-productivity",
+          "v-ec-3-full-vers-2-predict-prob",
+          "v-ec-3-full-vers-3-reduce-human",
+          "v-ec-3-full-vers-4-track-your-p",
+          "v-ec-3-full-vers-5-collaborate",
+          "v-ec-3-full-vers-6-repetitive-t"
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u8-ai-in-the-workpl-2",
+        "journeyId": "journey-ec-3-full-version-2-0-u8-ai-in-the-workpl",
+        "order": 2,
+        "title": "AI in the Workplace & Education Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ec-3-full-vers-1",
+            "sentence": "AI can help save time and increase productivity in the modern office.",
+            "meaningVi": "AI có thể giúp tiết kiệm thời gian và tăng năng suất làm việc trong văn phòng hiện đại.",
+            "speaker": "Manager (US)",
+            "accent": "en-US",
+            "blankWord": "productivity",
+            "options": [
+              "productivity",
+              "activity",
+              "creativity",
+              "flexibility"
+            ],
+            "hint": "Từ chỉ mức độ hiệu quả và sản lượng công việc."
+          },
+          {
+            "id": "l-ec-3-full-vers-2",
+            "sentence": "With the help of AI, workers can reduce human error during data entry.",
+            "meaningVi": "Với sự trợ giúp của AI, nhân viên có thể giảm lỗi do con người gây ra trong quá trình nhập dữ liệu.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "human error",
+            "options": [
+              "human error",
+              "digital error",
+              "system bug",
+              "typing mistake"
+            ],
+            "hint": "Lỗi phát sinh từ sự bất cẩn của con người."
+          },
+          {
+            "id": "l-ec-3-full-vers-3",
+            "sentence": "AI tools help teams collaborate more smoothly even when working remotely.",
+            "meaningVi": "Các công cụ AI giúp các nhóm hợp tác mượt mà hơn ngay cả khi làm việc từ xa.",
+            "speaker": "Instructor (US)",
+            "accent": "en-US",
+            "blankWord": "collaborate",
+            "options": [
+              "collaborate",
+              "communicate",
+              "concentrate",
+              "celebrate"
+            ],
+            "hint": "Hành động cùng nhau làm việc để hoàn thành mục tiêu."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u8-ai-in-the-workpl-3",
+        "journeyId": "journey-ec-3-full-version-2-0-u8-ai-in-the-workpl",
+        "order": 3,
+        "title": "AI in the Workplace & Education Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ec-3-full-vers-1",
+            "promptVi": "AI có thể giúp tiết kiệm thời gian.",
+            "targetSentence": "AI can help save time",
+            "chunks": [
+              "AI",
+              "can",
+              "help",
+              "save",
+              "time"
+            ],
+            "distractors": [
+              "helps",
+              "saving"
+            ],
+            "grammarNote": "Cấu trúc: AI can help + V (nguyên mẫu) dùng để nêu khả năng hỗ trợ của trí tuệ nhân tạo."
+          },
+          {
+            "id": "s-ec-3-full-vers-2",
+            "promptVi": "Nhờ có AI, nhân viên có thể làm việc hiệu quả hơn.",
+            "targetSentence": "Thanks to AI workers can increase productivity",
+            "chunks": [
+              "Thanks to AI",
+              "workers",
+              "can",
+              "increase",
+              "productivity"
+            ],
+            "distractors": [
+              "Because AI"
+            ],
+            "grammarNote": "Cấu trúc: 'Thanks to AI, + S + V' dùng để diễn tả nguyên nhân mang lại kết quả tích cực."
+          },
+          {
+            "id": "s-ec-3-full-vers-3",
+            "promptVi": "AI giúp dễ dàng hỗ trợ học sinh mọi lúc.",
+            "targetSentence": "AI makes it easier to support students anytime",
+            "chunks": [
+              "AI makes",
+              "it easier",
+              "to support",
+              "students",
+              "anytime"
+            ],
+            "distractors": [
+              "makes difficult"
+            ],
+            "grammarNote": "Cấu trúc: 'AI makes it easier to + V' chỉ việc tinh giản hoặc tạo thuận lợi cho một hành động."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u8-ai-in-the-workpl-4",
+        "journeyId": "journey-ec-3-full-version-2-0-u8-ai-in-the-workpl",
+        "order": 4,
+        "title": "AI in the Workplace & Education Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ec-3-full-vers-1",
+            "question": "Which phrase describes tasks that are done over and over again?",
+            "options": [
+              "repetitive tasks",
+              "creative projects",
+              "complex problems",
+              "decision making"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Repetitive tasks' dịch là các công việc lặp đi lặp lại như nhập liệu hay xếp lịch.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-2",
+            "question": "Choose the correct structure to explain a reason:",
+            "options": [
+              "AI can help to...",
+              "This is because...",
+              "As a result...",
+              "For instance..."
+            ],
+            "correctIndex": 1,
+            "explanation": "'This is because...' được dùng để giải thích lý do chi tiết cho một lợi ích đã nêu.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ec-3-full-vers-3",
+            "question": "What is the primary benefit of using AI for data input?",
+            "options": [
+              "Increase human error",
+              "Reduce human error",
+              "Predict weather",
+              "Create fun games"
+            ],
+            "correctIndex": 1,
+            "explanation": "Máy móc không mất tập trung nên giúp 'reduce human error' (giảm lỗi do con người).",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-ec-3-full-vers-4",
+            "question": "Which word collocates with 'productivity' to show improvement?",
+            "options": [
+              "decrease",
+              "lower",
+              "increase",
+              "remove"
+            ],
+            "correctIndex": 2,
+            "explanation": "Chúng ta dùng 'increase productivity' để chỉ việc nâng cao năng suất làm việc.",
+            "category": "Collocation"
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u8-ai-in-the-workpl-5",
+        "journeyId": "journey-ec-3-full-version-2-0-u8-ai-in-the-workpl",
+        "order": 5,
+        "title": "Boss: Director Byte",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu AI Pioneer Badge!",
+        "bossName": "Director Byte",
+        "bossRole": "Giám đốc Công nghệ AI",
+        "bossEmoji": "👨‍💻",
+        "bossTaunt": "Prove your mastery of AI workplace concepts before you pass!",
+        "listeningItems": [
+          {
+            "id": "b-ec-3-full-vers-l1",
+            "sentence": "AI tools can handle repetitive tasks like setting schedules or organizing files.",
+            "meaningVi": "Các công cụ AI có thể xử lý các công việc lặp đi lặp lại như lên lịch hoặc tổ chức tệp.",
+            "speaker": "Director Byte",
+            "accent": "en-US",
+            "blankWord": "repetitive tasks",
+            "options": [
+              "repetitive tasks",
+              "creative works",
+              "difficult exams",
+              "simple lessons"
+            ],
+            "hint": "Cụm từ chỉ các việc nhàm chán lặp lại thường xuyên."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ec-3-full-vers-s1",
+            "promptVi": "Với sự trợ giúp của AI, các nhóm làm việc mượt mà hơn.",
+            "targetSentence": "With the help of AI teams collaborate smoothly",
+            "chunks": [
+              "With the help of AI",
+              "teams",
+              "collaborate",
+              "smoothly"
+            ],
+            "grammarNote": "Sử dụng cụm từ chỉ phương tiện 'With the help of AI' ở đầu câu để nhấn mạnh."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ec-3-full-vers-q1",
+            "question": "Which conjunction indicates a consequence or result in the lesson mind map?",
+            "options": [
+              "Because",
+              "As a result",
+              "For example",
+              "Take as an example"
+            ],
+            "correctIndex": 1,
+            "explanation": "'As a result' được dùng để chỉ kết quả hệ quả xảy ra sau đó.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ec-3-full-vers-1",
+            "promptVi": "Nói câu: AI giúp tiết kiệm thời gian và tăng năng suất.",
+            "targetPhrase": "AI can help save time and increase productivity",
+            "ipa": "/eɪ aɪ kæn help seɪv taɪm ənd ˈɪnkriːs ˌprɒdʌkˈtɪvəti/",
+            "tip": "Nhấn mạnh vào các từ khóa 'save time', 'increase' và 'productivity'."
+          },
+          {
+            "id": "sp-ec-3-full-vers-2",
+            "promptVi": "Nói câu: Nhờ có AI, các đội ngũ hợp tác tốt hơn.",
+            "targetPhrase": "Thanks to AI teams collaborate more smoothly",
+            "ipa": "/θæŋks tuː eɪ aɪ tiːmz kəˈlæbəreɪt mɔːr ˈsmuːðli/",
+            "tip": "Nối âm mượt mà giữa 'Thanks to' và phát âm rõ từ 'collaborate'."
+          }
+        ]
+      }
+    ]
+  }
+}

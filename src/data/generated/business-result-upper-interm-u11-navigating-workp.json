@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Upper Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:28:08.888Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-receptive",
+      "word": "receptive",
+      "ipa": "/rɪˈseptɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tiếp thu, cởi mở đón nhận",
+      "definitionEn": "willing to listen to or accept new ideas or suggestions",
+      "example": "The team was very receptive to our new proposals for flexible working hours.",
+      "exampleVi": "Nhóm rất cởi mở đón nhận các đề xuất mới của chúng tôi về giờ làm việc linh hoạt.",
+      "usageTip": "Thường đi với giới từ 'to': receptive to new ideas.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-ambivalent",
+      "word": "ambivalent",
+      "ipa": "/æmˈbɪvələnt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có thái độ mâu thuẫn, lưỡng lự",
+      "definitionEn": "having mixed feelings or contradictory ideas about something or someone",
+      "example": "Some employees remain ambivalent about the upcoming structural changes.",
+      "exampleVi": "Một số nhân viên vẫn còn lưỡng lự về những thay đổi cơ cấu sắp tới.",
+      "usageTip": "Dùng để mô tả trạng thái không nghiêng hẳn về bên nào (vừa muốn vừa không).",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-resistance",
+      "word": "resistance",
+      "ipa": "/rɪˈzɪstəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự kháng cự, sự chống đối",
+      "definitionEn": "the refusal to accept or comply with something",
+      "example": "We expect some resistance from senior staff regarding the new management model.",
+      "exampleVi": "Chúng tôi dự đoán sẽ có sự chống đối từ nhân viên cấp cao về mô hình quản lý mới.",
+      "usageTip": "Thường đi với động từ 'face' hoặc 'encounter' (gặp phải sự chống đối).",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-remuneration",
+      "word": "remuneration",
+      "ipa": "/rɪˌmjuːnəˈreɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền thù lao, sự đền bù",
+      "definitionEn": "money paid for work or a service",
+      "example": "Will employees get adequate remuneration for participating in the ideas forum?",
+      "exampleVi": "Nhân viên có nhận được thù lao thỏa đáng khi tham gia diễn đàn ý tưởng không?",
+      "usageTip": "Từ trang trọng hơn so với 'salary' hay 'pay'.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-encrypted",
+      "word": "encrypted",
+      "ipa": "/ɪnˈkrɪptɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "được mã hóa",
+      "definitionEn": "converted into a cipher or code to prevent unauthorized access",
+      "example": "Sensitive customer data like credit card numbers must be encrypted.",
+      "exampleVi": "Dữ liệu nhạy cảm của khách hàng như số thẻ tín dụng phải được mã hóa.",
+      "usageTip": "Tính từ thông dụng trong bảo mật thông tin công nghệ và kinh doanh.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-upper-interm-u11-navigating-workp",
+    "slug": "business-result-upper-interm-u11-navigating-workp",
+    "title": "Navigating Workplace Change & Data",
+    "subtitle": "Làm chủ từ vựng về thay đổi tổ chức và phân tích dữ liệu kinh doanh",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "📊",
+    "sourceInspiration": "Business Result Upper Intermediate Student s Book",
+    "description": "Khám phá cách quản lý thay đổi trong doanh nghiệp, sử dụng thì tương lai với mức độ chắc chắn và thảo luận về bảo mật dữ liệu khách hàng.",
+    "storySetting": "Bạn đang tham gia buổi họp chiến lược của công ty để thảo luận về kế hoạch tái cấu trúc sắp tới và cách quản lý dữ liệu.",
+    "trophyName": "Change Champion",
+    "stages": [
+      {
+        "id": "business-result-upper-interm-u11-navigating-workp-1",
+        "journeyId": "journey-business-result-upper-interm-u11-navigating-workp",
+        "order": 1,
+        "title": "Navigating Workplace Change & Data Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Business Result Upper Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-receptive",
+          "v-business-resul-2-ambivalent",
+          "v-business-resul-3-resistance",
+          "v-business-resul-4-remuneration",
+          "v-business-resul-5-encrypted"
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u11-navigating-workp-2",
+        "journeyId": "journey-business-result-upper-interm-u11-navigating-workp",
+        "order": 2,
+        "title": "Navigating Workplace Change & Data Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "As you all know, decisions will definitely have been made by March.",
+            "meaningVi": "Như tất cả các bạn đã biết, các quyết định chắc chắn sẽ được đưa ra trước tháng Ba.",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "definitely",
+            "options": [
+              "definitely",
+              "probably",
+              "possibly",
+              "doubtfully"
+            ],
+            "hint": "Trạng từ chỉ mức độ chắc chắn 100%."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "We expect some resistance from the opponents of the new policy.",
+            "meaningVi": "Chúng tôi dự kiến sẽ gặp một số sự kháng cự từ những người phản đối chính sách mới.",
+            "speaker": "Consultant (US)",
+            "accent": "en-GB",
+            "blankWord": "resistance",
+            "options": [
+              "resistance",
+              "acceptance",
+              "reception",
+              "assistance"
+            ],
+            "hint": "Danh từ chỉ sự chống đối, phản kháng đối với thay đổi."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "The ambivalent employees may oppose some of the plans at first.",
+            "meaningVi": "Những nhân viên còn lưỡng lự có thể phản đối một số kế hoạch lúc đầu.",
+            "speaker": "Project Lead (UK)",
+            "accent": "en-GB",
+            "blankWord": "ambivalent",
+            "options": [
+              "ambivalent",
+              "receptive",
+              "hostile",
+              "enthusiastic"
+            ],
+            "hint": "Tính từ chỉ người có tâm lý phân vân, chưa chắc chắn."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u11-navigating-workp-3",
+        "journeyId": "journey-business-result-upper-interm-u11-navigating-workp",
+        "order": 3,
+        "title": "Navigating Workplace Change & Data Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Nói rằng qua vài tuần tới, chúng tôi sẽ tổ chức các cuộc họp phòng ban.",
+            "targetSentence": "Over the next few weeks, we'll be hosting departmental meetings.",
+            "chunks": [
+              "Over the next few weeks,",
+              "we'll",
+              "be hosting",
+              "departmental",
+              "meetings."
+            ],
+            "grammarNote": "Sử dụng thì Tương lai tiếp diễn (will be + V-ing) để nói về một hoạt động đang diễn ra tại một thời điểm hoặc trong một khoảng thời gian ở tương lai."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Xác nhận rằng một quyết định cuối cùng sẽ được đưa ra trước tháng Ba.",
+            "targetSentence": "A final decision will definitely have been reached by March.",
+            "chunks": [
+              "A final decision",
+              "will definitely",
+              "have been reached",
+              "by March."
+            ],
+            "grammarNote": "Sử dụng thì Tương lai hoàn thành (will have + V3) để chỉ hành động sẽ hoàn tất trước một thời điểm trong tương lai."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Giải thích rằng chúng tôi đang đề xuất một hệ thống làm việc linh hoạt mới.",
+            "targetSentence": "We're proposing a new system of flexible working hours.",
+            "chunks": [
+              "We're proposing",
+              "a new system",
+              "of flexible",
+              "working hours."
+            ],
+            "grammarNote": "Cấu trúc 'We're proposing + danh từ' dùng rất hiệu quả trong thuyết trình kinh doanh khi đưa ra ý tưởng mới."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u11-navigating-workp-4",
+        "journeyId": "journey-business-result-upper-interm-u11-navigating-workp",
+        "order": 4,
+        "title": "Navigating Workplace Change & Data Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Choose the correct future form: 'By next year, the company _____ its new office model.'",
+            "options": [
+              "will implement",
+              "will have implemented",
+              "will be implementing",
+              "implements"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dùng thì Tương lai hoàn thành (will have implemented) đi với mốc thời gian 'By next year'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "What is the correct noun form for someone who opposes change?",
+            "options": [
+              "opponent",
+              "supporter",
+              "ambivalent",
+              "receptive"
+            ],
+            "correctIndex": 0,
+            "explanation": "Opponent nghĩa là người phản đối, đối thủ trong ngữ cảnh thay đổi tổ chức.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Which word collocates best with 'customer data' to ensure security?",
+            "options": [
+              "opened",
+              "encrypted",
+              "released",
+              "shared"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dữ liệu nhạy cảm cần phải được mã hóa (encrypted) để bảo mật.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "In the sentence 'The changes will affect the workforce', what grammatical category is 'affect'?",
+            "options": [
+              "Noun",
+              "Adjective",
+              "Verb",
+              "Adverb"
+            ],
+            "correctIndex": 2,
+            "explanation": "Affect là động từ (tác động), trong khi effect thường là danh từ.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u11-navigating-workp-5",
+        "journeyId": "journey-business-result-upper-interm-u11-navigating-workp",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Change Champion!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Vận hành",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if you can pitch these changes without facing any resistance!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "It's crucial to get the employees on our side before implementing the new system.",
+            "meaningVi": "Điều quan trọng là phải kéo nhân viên về phe chúng ta trước khi triển khai hệ thống mới.",
+            "speaker": "Director Vance",
+            "accent": "en-GB",
+            "blankWord": "crucial",
+            "options": [
+              "crucial",
+              "trivial",
+              "doubtful",
+              "optional"
+            ],
+            "hint": "Tính từ có nghĩa là cực kỳ quan trọng, sống còn."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Nói với sếp rằng bạn muốn chuyển điểm tiếp theo cho một đồng nghiệp khác.",
+            "targetSentence": "I'd like to pass the next point over to my colleague.",
+            "chunks": [
+              "I'd like to",
+              "pass the next point",
+              "over to",
+              "my colleague."
+            ],
+            "grammarNote": "Cấu trúc chuyên nghiệp dùng để chuyển phần trình bày (handing over) cho người khác trong buổi họp."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Which phrase is best used to refer to audience concerns during a presentation?",
+            "options": [
+              "We're well aware of your concerns regarding...",
+              "Let's ignore your problems...",
+              "You shouldn't worry about anything...",
+              "It doesn't matter what you think..."
+            ],
+            "correctIndex": 0,
+            "explanation": "Cụm từ 'We're well aware of your concerns regarding...' thể hiện sự thấu hiểu và lắng nghe mối lo ngại của người nghe.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Yêu cầu đồng nghiệp lắng nghe và trấn an họ về việc sắp xếp lại cơ cấu.",
+            "targetPhrase": "We'd like to assure you that our plans will benefit everyone.",
+            "ipa": "/wiːd ˈlaɪk tu əˈʃʊə juː ðæt ˈaʊə plænz wɪl ˈbenɪfɪt ˈevriwʌn/",
+            "tip": "Nhấn mạnh vào từ 'assure' và 'benefit' để tạo cảm giác tin cậy, an tâm cho người nghe."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Đề xuất một cuộc họp diễn đàn ý tưởng vào chiều thứ Sáu.",
+            "targetPhrase": "We're hosting a Friday afternoon ideas forum.",
+            "ipa": "/wɪə ˈhəʊstɪŋ ə ˈfraɪdeɪ ˌɑːftəˈnuːn aɪˈdɪəz ˈfɔːrəm/",
+            "tip": "Phát âm rõ cụm 'ideas forum' với ngữ điệu mời gọi, hào hứng."
+          }
+        ]
+      }
+    ]
+  }
+}

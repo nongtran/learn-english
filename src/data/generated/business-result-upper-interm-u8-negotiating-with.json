@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Upper Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:27:42.895Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-negotiate",
+      "word": "negotiate",
+      "ipa": "/nɪˈɡəʊʃieɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thương lượng, đàm phán",
+      "definitionEn": "to discuss something in order to reach an agreement",
+      "example": "We need to negotiate the terms of the new project.",
+      "exampleVi": "Chúng ta cần thương lượng các điều khoản của dự án mới.",
+      "usageTip": "Thường đi kèm với giới từ 'with' (đàm phán với ai) hoặc 'for' (đàm phán cho cái gì).",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-propose",
+      "word": "propose",
+      "ipa": "/prəˈpəʊz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đề xuất, kiến nghị",
+      "definitionEn": "to put forward a plan or suggestion for consideration",
+      "example": "What I propose is that we start early tomorrow.",
+      "exampleVi": "Điều tôi đề xuất là chúng ta bắt đầu sớm vào ngày mai.",
+      "usageTip": "Dùng để đưa ra ý kiến trong các buổi họp trang trọng.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-recap",
+      "word": "recap",
+      "ipa": "/ˈriːkæp/",
+      "partOfSpeech": "noun / verb",
+      "meaningVi": "tóm tắt lại",
+      "definitionEn": "a quick summary of what has been discussed",
+      "example": "Let's do a quick recap of our main points.",
+      "exampleVi": "Hãy cùng tóm tắt nhanh các điểm chính của chúng ta.",
+      "usageTip": "Rất hữu ích khi kết thúc một phần thảo luận trong cuộc họp.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-relocate",
+      "word": "relocate",
+      "ipa": "/ˌriːləʊˈkeɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "chuyển địa điểm, di dời",
+      "definitionEn": "to move to a new place of work or operation",
+      "example": "The company decided to relocate its office to London.",
+      "exampleVi": "Công ty quyết định chuyển văn phòng đến Luân Đôn.",
+      "usageTip": "Phát âm trọng âm rơi vào âm tiết thứ ba [-ˈkeɪt].",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-redundant",
+      "word": "redundant",
+      "ipa": "/rɪˈdʌndənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "dư thừa nhân lực, bị sa thải do mất việc",
+      "definitionEn": "kept without necessity or laid off because there is no work",
+      "example": "Several workers were made redundant last month.",
+      "exampleVi": "Một vài công nhân đã bị cho nghỉ việc vào tháng trước.",
+      "usageTip": "Cụm từ phổ biến: 'be made redundant' (bị sa thải do cơ cấu lại).",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-entrepreneur",
+      "word": "entrepreneur",
+      "ipa": "/ˌɒntrəprəˈnɜː(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà khởi nghiệp, doanh nhân",
+      "definitionEn": "a person who starts a new business and takes on financial risks",
+      "example": "Successful entrepreneurs often spot gaps in the market.",
+      "exampleVi": "Các nhà khởi nghiệp thành công thường nhận ra khoảng trống trên thị trường.",
+      "usageTip": "Lưu ý đuôi [-neur] phát âm giống âm /-ˈnɜː(r)/ trong tiếng Anh Anh.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-upper-interm-u8-negotiating-with",
+    "slug": "business-result-upper-interm-u8-negotiating-with",
+    "title": "Negotiating with Colleagues",
+    "subtitle": "Làm chủ nghệ thuật đàm phán và thương lượng tại nơi làm việc",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "🤝",
+    "sourceInspiration": "Business Result Upper Intermediate Student s Book",
+    "description": "Học cách sử dụng các cấu trúc câu điều kiện và biểu đạt chính để thương lượng hiệu quả với đồng nghiệp trong môi trường công sở.",
+    "storySetting": "Bạn đang tham gia một cuộc họp quan trọng cùng đồng nghiệp để phân bổ nhân sự cho dự án mới.",
+    "trophyName": "Master Negotiator",
+    "stages": [
+      {
+        "id": "business-result-upper-interm-u8-negotiating-with-1",
+        "journeyId": "journey-business-result-upper-interm-u8-negotiating-with",
+        "order": 1,
+        "title": "Negotiating with Colleagues Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Upper Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-negotiate",
+          "v-business-resul-2-propose",
+          "v-business-resul-3-recap",
+          "v-business-resul-4-relocate",
+          "v-business-resul-5-redundant",
+          "v-business-resul-6-entrepreneur"
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u8-negotiating-with-2",
+        "journeyId": "journey-business-result-upper-interm-u8-negotiating-with",
+        "order": 2,
+        "title": "Negotiating with Colleagues Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "What we need to decide on today is the team structure.",
+            "meaningVi": "Điều chúng ta cần quyết định hôm nay là cơ cấu đội ngũ.",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "decide on",
+            "options": [
+              "decide on",
+              "focus on",
+              "rely on",
+              "agree on"
+            ],
+            "hint": "Cụm động từ có nghĩa là đưa ra quyết định về việc gì."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "I'll be happy for Brett to join the team, provided you replace one of the trainees.",
+            "meaningVi": "Tôi sẽ đồng ý để Brett tham gia đội ngũ, với điều kiện bạn thay thế một trong các thực tập sinh.",
+            "speaker": "Colleague (US)",
+            "accent": "en-GB",
+            "blankWord": "provided",
+            "options": [
+              "provided",
+              "unless",
+              "supposing",
+              "although"
+            ],
+            "hint": "Liên từ mang nghĩa 'với điều kiện là'."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "Let's just summarize the situation before we make a final choice.",
+            "meaningVi": "Hãy cùng tóm tắt lại tình hình trước khi chúng ta đưa ra lựa chọn cuối cùng.",
+            "speaker": "Team Leader (UK)",
+            "accent": "en-GB",
+            "blankWord": "summarize",
+            "options": [
+              "summarize",
+              "organize",
+              "recognize",
+              "maximize"
+            ],
+            "hint": "Động từ có nghĩa là tổng kết hoặc tóm tắt."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u8-negotiating-with-3",
+        "journeyId": "journey-business-result-upper-interm-u8-negotiating-with",
+        "order": 3,
+        "title": "Negotiating with Colleagues Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Đề xuất của tôi là chúng ta giữ các tùy chọn mở.",
+            "targetSentence": "What I propose is that we keep our options open.",
+            "chunks": [
+              "What I propose",
+              "is that",
+              "we keep",
+              "our options open."
+            ],
+            "distractors": [
+              "What do I propose"
+            ],
+            "grammarNote": "Sử dụng cấu trúc 'What I propose is that + mệnh đề' để đưa ra đề xuất trong cuộc họp."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Nếu chúng ta làm điều đó, chúng ta sẽ kết thúc với một đội ngũ tốt hơn.",
+            "targetSentence": "If we did that, we would end up with a better team.",
+            "chunks": [
+              "If we did that,",
+              "we would",
+              "end up with",
+              "a better team."
+            ],
+            "distractors": [
+              "we will end up"
+            ],
+            "grammarNote": "Câu điều kiện loại 2 dùng để nói về các tình huống giả định trong hiện thoại/tương lai."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Trừ khi chúng ta gửi danh sách này trước thứ Sáu, chúng ta sẽ không cử ai đi cả.",
+            "targetSentence": "Unless we get this list to HR before Friday, we won't be sending anyone.",
+            "chunks": [
+              "Unless we get",
+              "this list to HR",
+              "before Friday,",
+              "we won't be sending anyone."
+            ],
+            "distractors": [
+              "If we get"
+            ],
+            "grammarNote": "Unless tương đương với 'if not', dùng để nêu điều kiện phủ định."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u8-negotiating-with-4",
+        "journeyId": "journey-business-result-upper-interm-u8-negotiating-with",
+        "order": 4,
+        "title": "Negotiating with Colleagues Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Which phrase is used to outline a point for discussion?",
+            "options": [
+              "What we need to decide on today is ...",
+              "That sounds like a plan!",
+              "I can live with that.",
+              "See you tomorrow."
+            ],
+            "correctIndex": 0,
+            "explanation": "Cụm từ bắt đầu bằng 'What we need to decide on...' dùng để định hình vấn đề cần thảo luận và ra quyết định.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "Choose the correct conditional form: 'If you ____ Brett, I’d let you have Jamie.'",
+            "options": [
+              "guarantee",
+              "guaranteed",
+              "will guarantee",
+              "had guaranteed"
+            ],
+            "correctIndex": 1,
+            "explanation": "Đây là câu điều kiện loại 2, mệnh đề 'if' sử dụng thì Quá khứ đơn (guaranteed).",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "What does 'be made redundant' mean?",
+            "options": [
+              "To get a promotion",
+              "To change department",
+              "To lose your job because it is no longer needed",
+              "To take an early holiday"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Made redundant' chỉ việc nhân viên bị mất việc do công ty cắt giảm nhân sự hoặc vị trí không còn cần thiết.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "Which word can replace 'provided' in negotiations?",
+            "options": [
+              "unless",
+              "if",
+              "although",
+              "because"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Provided' (với điều kiện là) có thể được thay thế bằng 'if' trong nhiều ngữ cảnh thương lượng.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u8-negotiating-with-5",
+        "journeyId": "journey-business-result-upper-interm-u8-negotiating-with",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Master Negotiator!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc nhân sự",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if your negotiation skills are good enough for this promotion!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "Supposing we stretch the budget a little, will you approve the extra training?",
+            "meaningVi": "Giả sử chúng ta co giãn ngân sách một chút, bạn có duyệt khóa đào tạo thêm không?",
+            "speaker": "Senior Manager",
+            "accent": "en-GB",
+            "blankWord": "Supposing",
+            "options": [
+              "Supposing",
+              "Refusing",
+              "Expecting",
+              "Demanding"
+            ],
+            "hint": "Từ dùng để đưa ra giả định, tương đương với 'What if' hoặc 'Imagine'."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Tôi có thể cung cấp cho bạn ba người, nhưng tôi cũng mong đợi ba người từ đội của bạn.",
+            "targetSentence": "I could offer you three, but I’d expect three from your team, too.",
+            "chunks": [
+              "I could offer you three,",
+              "but I’d expect",
+              "three from",
+              "your team, too."
+            ],
+            "grammarNote": "Cấu trúc đưa ra đề nghị và điều kiện đối ứng trong thương lượng công sở."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Which expression shows agreement or compromise in a negotiation?",
+            "options": [
+              "I can live with that.",
+              "It just wouldn’t work.",
+              "We won't send anyone.",
+              "That is impossible."
+            ],
+            "correctIndex": 0,
+            "explanation": "'I can live with that' là thành ngữ công sở diễn tả sự đồng ý hoặc chấp nhận một thỏa hiệp.",
+            "category": "Idiom"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Nói câu đề xuất ý kiến trong cuộc họp",
+            "targetPhrase": "What I propose is that we review the budget.",
+            "ipa": "/wɒt aɪ prəˈpəʊz ɪz ðæt wiː rɪˈvjuː ðə ˈbʌdʒɪt/",
+            "tip": "Nhấn mạnh vào từ 'propose' và ngắt nhịp nhẹ sau từ 'is that'."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Nói câu tóm tắt tình hình thương lượng",
+            "targetPhrase": "Let's just summarize the situation.",
+            "ipa": "/lets dʒʌst ˈsʌməraɪz ðə ˌsɪtʃuˈeɪʃn/",
+            "tip": "Đọc lưu loát cụm 'Let's just' và nhấn mạnh vào từ 'summarize'."
+          }
+        ]
+      }
+    ]
+  }
+}

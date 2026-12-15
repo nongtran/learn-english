@@ -1,0 +1,373 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Pre-Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:25:38.684Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-demand",
+      "word": "demand",
+      "ipa": "/dɪˈmɑːnd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhu cầu",
+      "definitionEn": "the desire of customers for products they want to buy",
+      "example": "We need to meet the growing demand for our new products.",
+      "exampleVi": "Chúng tôi cần đáp ứng nhu cầu ngày càng tăng đối với các sản phẩm mới.",
+      "usageTip": "Thường đi với động từ 'meet' hoặc 'satisfy'.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-stock",
+      "word": "stock",
+      "ipa": "/stɒk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hàng tồn kho, hàng trong kho",
+      "definitionEn": "products in your warehouse or shop available for sale",
+      "example": "I am sorry, but that item is currently out of stock.",
+      "exampleVi": "Tôi rất tiếc, nhưng mặt hàng đó hiện đã hết hàng.",
+      "usageTip": "Cụm từ phổ biến: 'in stock' (còn hàng) và 'out of stock' (hết hàng).",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-quote",
+      "word": "quote",
+      "ipa": "/kwəʊt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "báo giá",
+      "definitionEn": "to say the cost of something before a purchase",
+      "example": "Can you quote a price for 500 units?",
+      "exampleVi": "Bạn có thể báo giá cho 500 chiếc không?",
+      "usageTip": "Danh từ tương ứng là 'quotation' (bản báo giá).",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-shipment",
+      "word": "shipment",
+      "ipa": "/ˈʃɪpmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lô hàng, sự vận chuyển hàng hóa",
+      "definitionEn": "products being transported to a customer",
+      "example": "We expect the shipment to arrive by Friday.",
+      "exampleVi": "Chúng tôi mong đợi lô hàng sẽ đến trước thứ Sáu.",
+      "usageTip": "Động từ gốc là 'ship' (vận chuyển).",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-enquire",
+      "word": "enquire",
+      "ipa": "/ɪnˈkwaɪə(r)/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thức hỏi, dò hỏi thông tin",
+      "definitionEn": "to ask for information about something",
+      "example": "A customer called to enquire about our delivery times.",
+      "exampleVi": "Một khách hàng đã gọi điện để hỏi về thời gian giao hàng của chúng tôi.",
+      "usageTip": "Thường đi với giới từ 'about'.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-guarantee",
+      "word": "guarantee",
+      "ipa": "/ˌɡærənˈtiː/",
+      "partOfSpeech": "verb",
+      "meaningVi": "bảo hành, cam kết",
+      "definitionEn": "to promise that something will be done or of a certain quality",
+      "example": "The product is guaranteed for two years.",
+      "exampleVi": "Sản phẩm được bảo hành trong hai năm.",
+      "usageTip": "Cũng có thể dùng như danh từ: 'have a two-year guarantee'.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-pre-intermed-u8-mastering-orders",
+    "slug": "business-result-pre-intermed-u8-mastering-orders",
+    "title": "Mastering Orders and Passive Voice",
+    "subtitle": "Học cách giao dịch đơn hàng và sử dụng thể bị động trong tiếng Anh thương mại",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "📦",
+    "sourceInspiration": "Business Result Pre-Intermediate Student s Book",
+    "description": "Khám phá quy trình đặt hàng, báo giá và cách sử dụng thể bị động một cách chuyên nghiệp trong môi trường kinh doanh.",
+    "storySetting": "Bạn đang làm việc tại bộ phận dịch vụ khách hàng và quản lý chuỗi cung ứng của một công ty thương mại.",
+    "trophyName": "Order Master",
+    "stages": [
+      {
+        "id": "business-result-pre-intermed-u8-mastering-orders-1",
+        "journeyId": "journey-business-result-pre-intermed-u8-mastering-orders",
+        "order": 1,
+        "title": "Mastering Orders and Passive Voice Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Pre-Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-demand",
+          "v-business-resul-2-stock",
+          "v-business-resul-3-quote",
+          "v-business-resul-4-shipment",
+          "v-business-resul-5-enquire",
+          "v-business-resul-6-guarantee"
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u8-mastering-orders-2",
+        "journeyId": "journey-business-result-pre-intermed-u8-mastering-orders",
+        "order": 2,
+        "title": "Mastering Orders and Passive Voice Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "I am calling about your recent enquiry.",
+            "meaningVi": "Tôi gọi điện về yêu cầu tìm hiểu gần đây của bạn.",
+            "speaker": "Customer (UK)",
+            "accent": "en-GB",
+            "blankWord": "enquiry",
+            "options": [
+              "enquiry",
+              "delivery",
+              "order",
+              "stock"
+            ],
+            "hint": "Từ này có nghĩa là câu hỏi hoặc yêu cầu thông tin."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "And we told you we don't stock that product here.",
+            "meaningVi": "Và chúng tôi đã nói với bạn rằng chúng tôi không trữ sản phẩm đó ở đây.",
+            "speaker": "Supplier (US)",
+            "accent": "en-GB",
+            "blankWord": "stock",
+            "options": [
+              "stock",
+              "ship",
+              "quote",
+              "sell"
+            ],
+            "hint": "Chỉ việc giữ hàng sẵn trong kho."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "Please call me back with a delivery date.",
+            "meaningVi": "Vui lòng gọi lại cho tôi với ngày giao hàng cụ thể.",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "delivery",
+            "options": [
+              "delivery",
+              "payment",
+              "shipping",
+              "invoice"
+            ],
+            "hint": "Ngày mà hàng hóa được giao đến khách hàng."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u8-mastering-orders-3",
+        "journeyId": "journey-business-result-pre-intermed-u8-mastering-orders",
+        "order": 3,
+        "title": "Mastering Orders and Passive Voice Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Đơn hàng được chuyển tự động đến kho.",
+            "targetSentence": "The order is transferred automatically to the warehouse.",
+            "chunks": [
+              "The order",
+              "is transferred",
+              "automatically",
+              "to the warehouse."
+            ],
+            "grammarNote": "Sử dụng thể bị động thì hiện tại đơn (is/am/are + V3/ed)."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Các sản phẩm được gửi đi ngay trong ngày.",
+            "targetSentence": "The products are shipped the same day.",
+            "chunks": [
+              "The products",
+              "are shipped",
+              "the same day."
+            ],
+            "grammarNote": "Chủ ngữ số nhiều 'products' đi với 'are shipped'."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Ô tô của chúng tôi được sản xuất tại Đức.",
+            "targetSentence": "Our cars are made in our German factory.",
+            "chunks": [
+              "Our cars",
+              "are made",
+              "in our German factory."
+            ],
+            "grammarNote": "Thể bị động hiện tại đơn diễn tả sự thật hoặc quy trình thường xuyên."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u8-mastering-orders-4",
+        "journeyId": "journey-business-result-pre-intermed-u8-mastering-orders",
+        "order": 4,
+        "title": "Mastering Orders and Passive Voice Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Khi nào chúng ta thường sử dụng thể bị động (passive voice)?",
+            "options": [
+              "Khi người thực hiện hành động không quan trọng hoặc không rõ",
+              "Khi muốn nhấn mạnh người làm ra hành động đó",
+              "Khi nói về các hành động trong tương lai xa",
+              "Khi viết thư cho bạn bè thân thiết"
+            ],
+            "correctIndex": 0,
+            "explanation": "Thể bị động được dùng khi chúng ta quan tâm nhiều hơn đến hành động hoặc đối tượng chịu tác động hơn là ai làm ra nó.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "Chọn cụm từ đúng để nói về việc sản phẩm có sẵn trong cửa hàng:",
+            "options": [
+              "out of stock",
+              "in stock",
+              "on stock",
+              "at stock"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cụm từ chuẩn xác trong tiếng Anh thương mại là 'in stock' (còn hàng).",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Cấu trúc nào được dùng cho thì quá khứ đơn thể bị động?",
+            "options": [
+              "is / are + past participle",
+              "was / were + past participle",
+              "will be + past participle",
+              "have been + past participle"
+            ],
+            "correctIndex": 1,
+            "explanation": "Quá khứ đơn bị động dùng 'was' hoặc 'were' cộng với động từ phân từ II (V3/ed).",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "Từ nào đồng nghĩa với việc đưa ra mức giá cho khách hàng?",
+            "options": [
+              "to deliver",
+              "to quote",
+              "to ship",
+              "to stock"
+            ],
+            "correctIndex": 1,
+            "explanation": "'To quote' có nghĩa là báo giá hoặc nêu giá của sản phẩm/dịch vụ.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u8-mastering-orders-5",
+        "journeyId": "journey-business-result-pre-intermed-u8-mastering-orders",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Order Master!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Vận hành",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let us see if you can handle real supply chain problems!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "The order was confirmed last Monday.",
+            "meaningVi": "Đơn hàng đã được xác nhận vào thứ Hai tuần trước.",
+            "speaker": "Director Vance",
+            "accent": "en-GB",
+            "blankWord": "confirmed",
+            "options": [
+              "confirmed",
+              "sent",
+              "checked",
+              "placed"
+            ],
+            "hint": "Hành động xác nhận một đơn hàng đã đặt."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Đơn hàng đã được đặt vào tuần trước.",
+            "targetSentence": "The order was placed last week.",
+            "chunks": [
+              "The order",
+              "was placed",
+              "last week."
+            ],
+            "grammarNote": "Thể bị động thì quá khứ đơn với 'was' và động từ cột 3 'placed'."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Chọn câu bị động viết đúng ngữ pháp từ câu chủ động: 'They sent the invoice yesterday.'",
+            "options": [
+              "The invoice sent yesterday.",
+              "The invoice was sent yesterday.",
+              "The invoice is sent yesterday.",
+              "The invoice were sent yesterday."
+            ],
+            "correctIndex": 1,
+            "explanation": "Chủ ngữ 'The invoice' số ít, thì quá khứ đơn dùng 'was' và V3 'sent'.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Yêu cầu báo giá: 'Could you quote a price?'",
+            "targetPhrase": "Could you quote a price for this item?",
+            "ipa": "/kʊd juː kwəʊt ə praɪs fɔː ðɪs ˈaɪtəm/",
+            "tip": "Nhấn mạnh vào từ 'quote' và 'price' để thể hiện sự rõ ràng."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Yêu cầu hành động lịch sự: 'Could you check my order?'",
+            "targetPhrase": "Could you please check my order status?",
+            "ipa": "/kʊd juː pliːz tʃek maɪ ˈɔːdə ˈsteɪtəs/",
+            "tip": "Đọc nối âm 'Could you' thành /kʊdʒuː/ một cách tự nhiên."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,343 @@
+{
+  "meta": {
+    "sourceFile": "COM2 COURSEBOOK (2024)",
+    "generatedAt": "2026-12-15T09:01:13.993Z"
+  },
+  "vocab": [
+    {
+      "id": "v-com2-courseboo-1-availability",
+      "word": "availability",
+      "ipa": "/əˌveɪləˈbɪləti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thời gian rảnh / sự sẵn có",
+      "definitionEn": "The time when someone is free to do something.",
+      "example": "Could you give me your availability for next week?",
+      "exampleVi": "Bạn có thể cho tôi biết thời gian rảnh vào tuần tới không?",
+      "usageTip": "Dùng để hỏi hoặc báo cáo lịch rảnh rỗi trong công việc.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-2-inquiry",
+      "word": "inquiry",
+      "ipa": "/ɪnˈkwaɪəri/",
+      "partOfSpeech": "noun",
+      "meaningVi": "câu hỏi / sự yêu cầu cung cấp thông tin",
+      "definitionEn": "An official request for information.",
+      "example": "We received an inquiry about our conference services.",
+      "exampleVi": "Chúng tôi đã nhận được một yêu cầu tìm hiểu về dịch vụ hội nghị.",
+      "usageTip": "Thường dùng trong văn bản thương mại để chỉ các yêu cầu thông tin.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-4-grateful",
+      "word": "grateful",
+      "ipa": "/ˈɡreɪtfl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "biết ơn",
+      "definitionEn": "Feeling or showing thanks.",
+      "example": "I would be grateful if you could send me the details.",
+      "exampleVi": "Tôi sẽ rất biết ơn nếu bạn có thể gửi cho tôi các chi tiết.",
+      "usageTip": "Dùng trong email trang trọng để yêu cầu lịch sự.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-5-organize",
+      "word": "organize",
+      "ipa": "/ˈɔːɡənaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tổ chức",
+      "definitionEn": "To arrange or plan an event or activity.",
+      "example": "Lowis Engineering is organizing a conference.",
+      "exampleVi": "Công ty Lowis Engineering đang tổ chức một hội nghị.",
+      "usageTip": "Thường đi kèm với các danh từ sự kiện như conference, meeting, party.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-com2-coursebook-2024-u9-mastering-busine",
+    "slug": "com2-coursebook-2024-u9-mastering-busine",
+    "title": "Mastering Business Email Writing",
+    "subtitle": "Học cách viết email công việc và email yêu cầu thông tin chuyên nghiệp",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "✉️",
+    "sourceInspiration": "COM2 COURSEBOOK (2024)",
+    "description": "Nắm vững cấu trúc email trang trọng và thân thiện, cách đặt câu hỏi thông tin và viết email yêu cầu trong môi trường công sở.",
+    "storySetting": "Bạn đang ở văn phòng và cần gửi một email quan trọng cho đối tác để yêu cầu thông tin hội nghị.",
+    "trophyName": "Email Master",
+    "stages": [
+      {
+        "id": "com2-coursebook-2024-u9-mastering-busine-1",
+        "journeyId": "journey-com2-coursebook-2024-u9-mastering-busine",
+        "order": 1,
+        "title": "Mastering Business Email Writing Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ COM2 COURSEBOOK (2024).",
+        "vocabIds": [
+          "v-com2-courseboo-1-availability",
+          "v-com2-courseboo-2-inquiry",
+          "v-com2-courseboo-5-attachment",
+          "v-com2-courseboo-4-grateful",
+          "v-com2-courseboo-5-organize"
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u9-mastering-busine-2",
+        "journeyId": "journey-com2-coursebook-2024-u9-mastering-busine",
+        "order": 2,
+        "title": "Mastering Business Email Writing Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-com2-courseboo-1",
+            "sentence": "Could you give me your availability for next week?",
+            "meaningVi": "Bạn có thể cho tôi biết thời gian rảnh vào tuần tới không?",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "availability",
+            "options": [
+              "availability",
+              "appointment",
+              "arrangement",
+              "agreement"
+            ],
+            "hint": "Chỉ thời gian bạn có thể sắp xếp gặp mặt."
+          },
+          {
+            "id": "l-com2-courseboo-2",
+            "sentence": "I would be grateful if you could send me the brochure.",
+            "meaningVi": "Tôi sẽ rất biết ơn nếu bạn có thể gửi cho tôi tập tài liệu giới thiệu.",
+            "speaker": "Colleague (UK)",
+            "accent": "en-GB",
+            "blankWord": "grateful",
+            "options": [
+              "grateful",
+              "helpful",
+              "careful",
+              "wonderful"
+            ],
+            "hint": "Tính từ thể hiện sự biết ơn, lịch sự khi nhờ vả."
+          },
+          {
+            "id": "l-com2-courseboo-3",
+            "sentence": "Please find attached our proposal for the new project.",
+            "meaningVi": "Vui lòng xem bản đề xuất cho dự án mới ở tệp đính kèm.",
+            "speaker": "Manager (US)",
+            "accent": "en-GB",
+            "blankWord": "attached",
+            "options": [
+              "attached",
+              "included",
+              "addressed",
+              "accepted"
+            ],
+            "hint": "Từ chỉ tài liệu đi kèm theo email."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u9-mastering-busine-3",
+        "journeyId": "journey-com2-coursebook-2024-u9-mastering-busine",
+        "order": 3,
+        "title": "Mastering Business Email Writing Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-com2-courseboo-1",
+            "promptVi": "Tôi viết email này để hỏi về giá cả của bạn.",
+            "targetSentence": "I am writing to ask about your prices.",
+            "chunks": [
+              "I am writing",
+              "to ask about",
+              "your prices."
+            ],
+            "grammarNote": "Dùng thì hiện tại tiếp diễn 'I am writing' để nêu mục đích viết email."
+          },
+          {
+            "id": "s-com2-courseboo-2",
+            "promptVi": "Tôi sẽ rất biết ơn nếu bạn có thể tổ chức một cuộc họp.",
+            "targetSentence": "I would be grateful if you could organize a meeting.",
+            "chunks": [
+              "I would be grateful",
+              "if you could",
+              "organize a meeting."
+            ],
+            "grammarNote": "Mẫu câu lịch sự 'I would be grateful if you could + V' dùng để đưa ra yêu cầu."
+          },
+          {
+            "id": "s-com2-courseboo-3",
+            "promptVi": "Vui lòng cho tôi biết nếu điều này là khả thi đối với bạn.",
+            "targetSentence": "Please let me know if this time is possible for you.",
+            "chunks": [
+              "Please let me know",
+              "if this time",
+              "is possible for you."
+            ],
+            "grammarNote": "Cấu trúc 'Please let me know if...' rất phổ biến để chốt thời gian."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u9-mastering-busine-4",
+        "journeyId": "journey-com2-coursebook-2024-u9-mastering-busine",
+        "order": 4,
+        "title": "Mastering Business Email Writing Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-com2-courseboo-1",
+            "question": "Cụm từ nào phù hợp nhất để mở đầu một email trang trọng khi bạn không biết tên người nhận?",
+            "options": [
+              "Dear Sir or Madam",
+              "Hi there",
+              "Hello my friend",
+              "Dear Tim"
+            ],
+            "correctIndex": 0,
+            "explanation": "Trong tiếng Anh Anh, 'Dear Sir or Madam' dùng khi không rõ tên người nhận trong thư trang trọng.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-com2-courseboo-2",
+            "question": "Thì nào được dùng phổ biến nhất để nêu mục đích viết ngay phần đầu email (ví dụ: I am writing to...)?",
+            "options": [
+              "Present Simple",
+              "Present Continuous",
+              "Past Simple",
+              "Future Simple"
+            ],
+            "correctIndex": 1,
+            "explanation": "Thì Hiện tại tiếp diễn (Present Continuous) được dùng để nói về hành động đang diễn ra ở hiện tại như việc viết email này.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-com2-courseboo-3",
+            "question": "Khi bạn có gửi kèm tài liệu trong email, câu nào sau đây là chính xác và trang trọng?",
+            "options": [
+              "Please look at my attached file",
+              "Please find attached my report",
+              "I give you my file attached",
+              "Here is my attached see"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Please find attached [document]' là công thức chuẩn mực trong văn phong thương mại.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-com2-courseboo-4",
+            "question": "Câu nào thể hiện yêu cầu lịch sự nhất khi muốn người khác gửi thông tin?",
+            "options": [
+              "Send me the information now.",
+              "I want you to send information.",
+              "I would be grateful if you could send the information.",
+              "Give me information please."
+            ],
+            "correctIndex": 2,
+            "explanation": "Sử dụng 'I would be grateful if you could...' giúp câu yêu cầu trở nên lịch sự và chuyên nghiệp.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u9-mastering-busine-5",
+        "journeyId": "journey-com2-coursebook-2024-u9-mastering-busine",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Email Master!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Nhân sự & Đào tạo",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let us see if your business emails can impress my management team!",
+        "listeningItems": [
+          {
+            "id": "b-com2-courseboo-l1",
+            "sentence": "Lowis Engineering is organizing a conference next month.",
+            "meaningVi": "Công ty Lowis Engineering đang tổ chức một hội nghị vào tháng tới.",
+            "speaker": "Director Vance",
+            "accent": "en-GB",
+            "blankWord": "organizing",
+            "options": [
+              "organizing",
+              "planning",
+              "preparing",
+              "arranging"
+            ],
+            "hint": "Động từ dạng V-ing chỉ hành động thiết kế và thực hiện sự kiện."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-com2-courseboo-s1",
+            "promptVi": "Vui lòng cho tôi biết nếu bạn cần thêm thông tin.",
+            "targetSentence": "Please let me know if you need further information.",
+            "chunks": [
+              "Please let me know",
+              "if you need",
+              "further information."
+            ],
+            "grammarNote": "Cấu trúc phản hồi lịch sự để ngỏ khả năng hỗ trợ thêm."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-com2-courseboo-q1",
+            "question": "Điểm khác biệt chính giữa email trang trọng (formal) và thân mật (informal) là gì?",
+            "options": [
+              "Email trang trọng luôn dùng chữ in hoa.",
+              "Email trang trọng dùng dạng đầy đủ (uncontracted forms) và từ ngữ lịch sự.",
+              "Email thân mật không cần tiêu đề (subject).",
+              "Email thân mật không bao giờ có lời chào."
+            ],
+            "correctIndex": 1,
+            "explanation": "Email trang trọng tránh dùng các từ viết tắt (như I'm, I'd) và sử dụng văn phong chuẩn mực hơn.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-com2-courseboo-1",
+            "promptVi": "Nói câu yêu cầu thông tin: Tôi viết thư này để hỏi về các dịch vụ của bạn.",
+            "targetPhrase": "I am writing to ask about your services.",
+            "ipa": "/aɪ əm ˈraɪtɪŋ tuː ɑːsk əˈbaʊt jɔːr ˈsɜːvɪsɪz/",
+            "tip": "Nhấn mạnh vào các từ khóa 'writing', 'ask', 'services' với ngữ điệu lịch sự, chuyên nghiệp."
+          },
+          {
+            "id": "sp-com2-courseboo-2",
+            "promptVi": "Nói câu nhờ vả trang trọng: Tôi sẽ rất biết ơn nếu bạn có thể gửi cho tôi lịch trình.",
+            "targetPhrase": "I would be grateful if you could send me the schedule.",
+            "ipa": "/aɪ wʊd biː ˈɡreɪtfl ɪf juː kʊd sɛnd miː ðə ˈʃɛdjuːl/",
+            "tip": "Đọc nối âm 'send me' và giữ giọng đều đặn, trang trọng ở cuối câu."
+          }
+        ]
+      }
+    ]
+  }
+}

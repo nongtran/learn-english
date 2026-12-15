@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "sourceFile": "COM2 COURSEBOOK (2024)",
+    "generatedAt": "2026-12-15T09:00:38.642Z"
+  },
+  "vocab": [
+    {
+      "id": "v-com2-courseboo-1-comfortable",
+      "word": "comfortable",
+      "ipa": "/ˈkʌmftəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thoải mái",
+      "definitionEn": "providing physical ease and relaxation",
+      "example": "The train is more comfortable than the plane.",
+      "exampleVi": "Đi tàu hỏa thoải mái hơn đi máy bay.",
+      "usageTip": "Tính từ 3 âm tiết, dùng 'more' ở dạng so sánh hơn.",
+      "level": "A2",
+      "topic": "Grammar and Comparison",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-2-convenient",
+      "word": "convenient",
+      "ipa": "/kənˈviːniənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tiện lợi, thuận tiện",
+      "definitionEn": "fitting in well with a person's needs, activities, and plans",
+      "example": "Train stations are more convenient than airports.",
+      "exampleVi": "Các nhà ga xe lửa tiện lợi hơn các sân bay.",
+      "usageTip": "Dùng 'more convenient than' để chỉ sự thuận tiện hơn.",
+      "level": "A2",
+      "topic": "Grammar and Comparison",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-4-tasty",
+      "word": "tasty",
+      "ipa": "/ˈteɪsti/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "ngon miệng",
+      "definitionEn": "having a pleasant flavor",
+      "example": "Healthy food is tastier than fast food.",
+      "exampleVi": "Đồ ăn tốt cho sức khỏe ngon hơn đồ ăn nhanh.",
+      "usageTip": "Tính từ 2 âm tiết kết thúc bằng 'y' đổi 'y' thành '-ier'.",
+      "level": "A2",
+      "topic": "Grammar and Comparison",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-5-better",
+      "word": "better",
+      "ipa": "/ˈbetə(r)/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tốt hơn",
+      "definitionEn": "comparative of good",
+      "example": "The food on the plane is better than on the train.",
+      "exampleVi": "Đồ ăn trên máy bay ngon hơn trên tàu hỏa.",
+      "usageTip": "Đây là dạng so sánh bất quy tắc của tính từ 'good'.",
+      "level": "A2",
+      "topic": "Grammar and Comparison",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-6-worse",
+      "word": "worse",
+      "ipa": "/wɜːs/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "tệ hơn",
+      "definitionEn": "comparative of bad",
+      "example": "His driving is worse than hers.",
+      "exampleVi": "Khả năng lái xe của anh ấy tệ hơn của cô ấy.",
+      "usageTip": "Dạng so sánh bất quy tắc của từ 'bad'.",
+      "level": "A2",
+      "topic": "Grammar and Comparison",
+      "source": "COM2 COURSEBOOK (2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-com2-coursebook-2024-u5-mastering-compar",
+    "slug": "com2-coursebook-2024-u5-mastering-compar",
+    "title": "Mastering Comparative Adjectives",
+    "subtitle": "Học cách so sánh người, vật và địa điểm bằng tiếng Anh",
+    "levelRange": "A2",
+    "primaryLevel": "A2",
+    "theme": "emerald",
+    "emoji": "📊",
+    "sourceInspiration": "COM2 COURSEBOOK (2024)",
+    "description": "Khám phá cách sử dụng tính từ so sánh hơn và so sánh bằng trong tiếng Anh thông qua các bài tập so sánh sản phẩm, dịch vụ và phương tiện di chuyển.",
+    "storySetting": "Bạn đang ở sân bay London chuẩn bị bắt đầu chuyến hành trình so sánh các phương tiện di chuyển và dịch vụ.",
+    "trophyName": "Comparison Pro",
+    "stages": [
+      {
+        "id": "com2-coursebook-2024-u5-mastering-compar-1",
+        "journeyId": "journey-com2-coursebook-2024-u5-mastering-compar",
+        "order": 1,
+        "title": "Mastering Comparative Adjectives Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ COM2 COURSEBOOK (2024).",
+        "vocabIds": [
+          "v-com2-courseboo-1-comfortable",
+          "v-com2-courseboo-2-convenient",
+          "v-com2-courseboo-2-expensive",
+          "v-com2-courseboo-4-tasty",
+          "v-com2-courseboo-5-better",
+          "v-com2-courseboo-6-worse"
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u5-mastering-compar-2",
+        "journeyId": "journey-com2-coursebook-2024-u5-mastering-compar",
+        "order": 2,
+        "title": "Mastering Comparative Adjectives Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-com2-courseboo-1",
+            "sentence": "The food on the plane is better than on the train.",
+            "meaningVi": "Đồ ăn trên máy bay ngon hơn trên tàu hỏa.",
+            "speaker": "Passenger (UK)",
+            "accent": "en-GB",
+            "blankWord": "better",
+            "options": [
+              "good",
+              "better",
+              "best",
+              "worse"
+            ],
+            "hint": "Đây là dạng so sánh bất quy tắc của từ 'good'."
+          },
+          {
+            "id": "l-com2-courseboo-2",
+            "sentence": "Supermarkets are bigger than shops.",
+            "meaningVi": "Các siêu thị thì lớn hơn các cửa hàng.",
+            "speaker": "Guide (UK)",
+            "accent": "en-GB",
+            "blankWord": "bigger",
+            "options": [
+              "big",
+              "bigger",
+              "biggest",
+              "more big"
+            ],
+            "hint": "Tính từ ngắn một âm tiết, gấp đôi phụ âm cuối rồi thêm '-er'."
+          },
+          {
+            "id": "l-com2-courseboo-3",
+            "sentence": "A plane is more expensive than a bus.",
+            "meaningVi": "Máy bay đắt đỏ hơn xe buýt.",
+            "speaker": "Travel Agent (UK)",
+            "accent": "en-GB",
+            "blankWord": "expensive",
+            "options": [
+              "expensive",
+              "expensiver",
+              "more expensive",
+              "most expensive"
+            ],
+            "hint": "Tính từ dài cần thêm 'more' phía trước."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u5-mastering-compar-3",
+        "journeyId": "journey-com2-coursebook-2024-u5-mastering-compar",
+        "order": 3,
+        "title": "Mastering Comparative Adjectives Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-com2-courseboo-1",
+            "promptVi": "Nói rằng: Tàu hỏa thì thoải mái hơn xe buýt.",
+            "targetSentence": "Trains are more comfortable than buses.",
+            "chunks": [
+              "Trains",
+              "are",
+              "more",
+              "comfortable",
+              "than",
+              "buses."
+            ],
+            "grammarNote": "Với tính từ dài, ta dùng 'more + adjective + than'."
+          },
+          {
+            "id": "s-com2-courseboo-2",
+            "promptVi": "Nói rằng: Đồ ăn tốt cho sức khỏe thì ngon hơn đồ ăn nhanh.",
+            "targetSentence": "Healthy food is tastier than fast food.",
+            "chunks": [
+              "Healthy",
+              "food",
+              "is",
+              "tastier",
+              "than",
+              "fast",
+              "food."
+            ],
+            "grammarNote": "Tính từ có 2 âm tiết kết thúc bằng 'y' đổi thành '-ier'."
+          },
+          {
+            "id": "s-com2-courseboo-3",
+            "promptVi": "Nói rằng: Máy bay đắt hơn taxi.",
+            "targetSentence": "Planes are more expensive than taxis.",
+            "chunks": [
+              "Planes",
+              "are",
+              "more",
+              "expensive",
+              "than",
+              "taxis."
+            ],
+            "grammarNote": "Dùng 'than' để nối hai đối tượng khi so sánh."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u5-mastering-compar-4",
+        "journeyId": "journey-com2-coursebook-2024-u5-mastering-compar",
+        "order": 4,
+        "title": "Mastering Comparative Adjectives Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-com2-courseboo-1",
+            "question": "Chọn dạng so sánh đúng của tính từ 'big':",
+            "options": [
+              "biger",
+              "bigger",
+              "more big",
+              "biggest"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Big' là tính từ ngắn kết thúc bằng một nguyên âm và một phụ âm nên ta gấp đôi phụ âm cuối rồi thêm '-er'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-com2-courseboo-2",
+            "question": "Sửa câu sai sau đây: 'Trains are comfortabler than buses.'",
+            "options": [
+              "Trains are more comfortable than buses.",
+              "Trains are comfortabler than buses.",
+              "Trains are most comfortable than buses.",
+              "Trains are comfortest than buses."
+            ],
+            "correctIndex": 0,
+            "explanation": "'Comfortable' là tính từ dài (3 âm tiết), phải dùng 'more comfortable' thay vì thêm '-er'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-com2-courseboo-3",
+            "question": "Dạng so sánh hơn của tính từ bất quy tắc 'good' là gì?",
+            "options": [
+              "gooder",
+              "best",
+              "better",
+              "well"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Good' chuyển thành 'better' trong câu so sánh hơn.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-com2-courseboo-4",
+            "question": "Từ nào dùng để nối giữa hai đối tượng trong câu so sánh hơn?",
+            "options": [
+              "that",
+              "then",
+              "than",
+              "as"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ta luôn dùng 'than' (hơn) để so sánh giữa hai người hoặc vật.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u5-mastering-compar-5",
+        "journeyId": "journey-com2-coursebook-2024-u5-mastering-compar",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Comparison Pro!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Kiểm định",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let us see if you can compare everything correctly!",
+        "listeningItems": [
+          {
+            "id": "b-com2-courseboo-l1",
+            "sentence": "A bus is cheaper than a train.",
+            "meaningVi": "Xe buýt rẻ hơn tàu hỏa.",
+            "speaker": "Director Vance",
+            "accent": "en-GB",
+            "blankWord": "cheaper",
+            "options": [
+              "cheap",
+              "cheaper",
+              "cheapest",
+              "more cheap"
+            ],
+            "hint": "Tính từ ngắn một âm tiết thêm '-er'."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-com2-courseboo-s1",
+            "promptVi": "Sắp xếp thành câu hoàn chỉnh: Nước Pháp lớn hơn nước Anh.",
+            "targetSentence": "France is bigger than England.",
+            "chunks": [
+              "France",
+              "is",
+              "bigger",
+              "than",
+              "England."
+            ],
+            "grammarNote": "Gấp đôi chữ 'g' ở từ 'big' trước khi thêm '-er'."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-com2-courseboo-q1",
+            "question": "Chọn câu đúng ngữ pháp nhất:",
+            "options": [
+              "Buses are more cheaper than taxis.",
+              "Buses are cheaper than taxis.",
+              "Buses are cheapest than taxis.",
+              "Buses are cheap than taxis."
+            ],
+            "correctIndex": 1,
+            "explanation": "Không dùng 'more' trước tính từ ngắn đã thêm '-er'.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-com2-courseboo-1",
+            "promptVi": "Đọc to câu so sánh: The train is more convenient than the plane.",
+            "targetPhrase": "The train is more convenient than the plane.",
+            "ipa": "/ðə treɪn ɪz mɔːr kənˈviːniənt ðæn ðə pleɪn/",
+            "tip": "Nhấn mạnh vào từ 'more' và 'convenient' để câu nói tự nhiên."
+          },
+          {
+            "id": "sp-com2-courseboo-2",
+            "promptVi": "Đọc to câu so sánh ngắn: Supermarkets are bigger than shops.",
+            "targetPhrase": "Supermarkets are bigger than shops.",
+            "ipa": "/ˈsuːpəmɑːkɪts ɑːr ˈbɪɡə(r) ðæn ʃɒps/",
+            "tip": "Phát âm nối âm rõ ràng giữa 'bigger' và 'than'."
+          }
+        ]
+      }
+    ]
+  }
+}

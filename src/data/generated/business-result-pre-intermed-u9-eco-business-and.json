@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Pre-Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:25:47.267Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-carbon-emiss",
+      "word": "carbon emissions",
+      "ipa": "/ˈkɑː.bən ɪˈmɪʃ.ənz/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "Khí thải carbon",
+      "definitionEn": "The production of carbon dioxide released into the atmosphere.",
+      "example": "Carbon emissions are produced from the burning of coal, oil or wood.",
+      "exampleVi": "Khí thải carbon được tạo ra từ việc đốt than, dầu hoặc gỗ.",
+      "usageTip": "Thường đi với các động từ như cut, reduce, hoặc produce.",
+      "level": "B1",
+      "topic": "Environmental Business & Presentations",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-eco-friendly",
+      "word": "eco-friendly",
+      "ipa": "/ˌiː.kəʊˈfrend.li/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "Thân thiện với môi trường",
+      "definitionEn": "Not harmful to the environment.",
+      "example": "An eco-friendly product or action helps to protect the environment.",
+      "exampleVi": "Một sản phẩm hoặc hành động thân thiện với môi trường giúp bảo vệ thiên nhiên.",
+      "usageTip": "Dùng để mô tả sản phẩm, dịch vụ hoặc thói quen sống.",
+      "level": "B1",
+      "topic": "Environmental Business & Presentations",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-renewable",
+      "word": "renewable",
+      "ipa": "/rɪˈnuː.ə.bəl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "Có thể tái tạo",
+      "definitionEn": "Renewable energy comes from natural sources that will never run out.",
+      "example": "The sun and the sea are renewable sources of energy.",
+      "exampleVi": "Mặt trời và biển là những nguồn năng lượng có thể tái tạo.",
+      "usageTip": "Trái nghĩa với 'non-renewable' hoặc 'fossil fuels'.",
+      "level": "B1",
+      "topic": "Environmental Business & Presentations",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-reduce",
+      "word": "reduce",
+      "ipa": "/rɪˈdjuːs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "Giảm bớt",
+      "definitionEn": "To make something smaller or less in amount, degree, or size.",
+      "example": "People who cycle to work help to reduce pollution in cities.",
+      "exampleVi": "Những người đạp xe đi làm giúp giảm ô nhiễm trong các thành phố.",
+      "usageTip": "Kết hợp tốt với consumption, waste, và emissions.",
+      "level": "B1",
+      "topic": "Environmental Business & Presentations",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-global-warmi",
+      "word": "global warming",
+      "ipa": "/ˌɡləʊ.bəl ˈwɔː.mɪŋ/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "Sự nóng lên toàn cầu",
+      "definitionEn": "The gradual increase in world temperatures caused by greenhouse gases.",
+      "example": "Global warming is the regular increase in world temperatures.",
+      "exampleVi": "Sự nóng lên toàn cầu là sự gia tăng đều đặn về nhiệt độ thế giới.",
+      "usageTip": "Một chủ đề phổ biến trong các bài luận và thảo luận kinh doanh xanh.",
+      "level": "B1",
+      "topic": "Environmental Business & Presentations",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-pre-intermed-u9-eco-business-and",
+    "slug": "business-result-pre-intermed-u9-eco-business-and",
+    "title": "Eco Business and Corporate Action",
+    "subtitle": "Thành thạo từ vựng môi trường, câu điều kiện loại 1 và kỹ năng thuyết trình",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "🌱",
+    "sourceInspiration": "Business Result Pre-Intermediate Student s Book",
+    "description": "Khám phá các sáng kiến xanh trong doanh nghiệp, học cách dùng câu điều kiện loại 1 để thảo luận giải pháp và nắm vững kỹ năng thuyết trình trang trọng.",
+    "storySetting": "Bạn đang tham gia buổi họp chiến lược phát triển bền vững của công ty tại văn phòng.",
+    "trophyName": "Green Innovator",
+    "stages": [
+      {
+        "id": "business-result-pre-intermed-u9-eco-business-and-1",
+        "journeyId": "journey-business-result-pre-intermed-u9-eco-business-and",
+        "order": 1,
+        "title": "Eco Business and Corporate Action Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Business Result Pre-Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-carbon-emiss",
+          "v-business-resul-2-eco-friendly",
+          "v-business-resul-3-renewable",
+          "v-business-resul-4-reduce",
+          "v-business-resul-5-global-warmi"
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u9-eco-business-and-2",
+        "journeyId": "journey-business-result-pre-intermed-u9-eco-business-and",
+        "order": 2,
+        "title": "Eco Business and Corporate Action Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "If we choose the bus system, the start-up costs will be much lower.",
+            "meaningVi": "Nếu chúng ta chọn hệ thống xe buýt, chi phí ban đầu sẽ thấp hơn nhiều.",
+            "speaker": "City Planner (UK)",
+            "accent": "en-GB",
+            "blankWord": "will be",
+            "options": [
+              "will be",
+              "are",
+              "were",
+              "would be"
+            ],
+            "hint": "Cấu trúc câu điều kiện loại 1 ở mệnh đề kết quả."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "An eco-friendly product or action helps to protect the environment.",
+            "meaningVi": "Một sản phẩm hoặc hành động thân thiện với môi trường giúp bảo vệ môi trường.",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "eco-friendly",
+            "options": [
+              "eco-friendly",
+              "expensive",
+              "harmful",
+              "polluting"
+            ],
+            "hint": "Tính từ chỉ sản phẩm không gây hại cho thiên nhiên."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "People who cycle to work help to reduce pollution in cities.",
+            "meaningVi": "Những người đạp xe đi làm giúp giảm ô nhiễm ở các thành phố.",
+            "speaker": "Colleague (US)",
+            "accent": "en-GB",
+            "blankWord": "reduce",
+            "options": [
+              "reduce",
+              "increase",
+              "produce",
+              "waste"
+            ],
+            "hint": "Động từ mang nghĩa làm giảm đi."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u9-eco-business-and-3",
+        "journeyId": "journey-business-result-pre-intermed-u9-eco-business-and",
+        "order": 3,
+        "title": "Eco Business and Corporate Action Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Nói rằng nếu chúng ta chọn xe buýt, chi phí sẽ thấp hơn.",
+            "targetSentence": "If we choose the bus system the costs will be lower",
+            "chunks": [
+              "If we choose",
+              "the bus system",
+              "the costs",
+              "will be lower"
+            ],
+            "grammarNote": "Câu điều kiện loại 1: If + hiện tại đơn, will + động từ nguyên thể."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Hỏi xem chúng ta sẽ làm gì nếu hệ thống thua lỗ.",
+            "targetSentence": "What will we do if the system loses money",
+            "chunks": [
+              "What will we do",
+              "if the system",
+              "loses",
+              "money"
+            ],
+            "grammarNote": "Câu hỏi điều kiện loại 1 đặt từ để hỏi ở đầu, mệnh đề if đứng ở sau."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Diễn đạt việc cắt giảm lượng khí thải carbon rất tốt cho lợi nhuận.",
+            "targetSentence": "Cutting carbon emissions is good for your profits",
+            "chunks": [
+              "Cutting",
+              "carbon emissions",
+              "is good",
+              "for your profits"
+            ],
+            "grammarNote": "Dùng danh động từ (Gerund) làm chủ ngữ trong câu."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u9-eco-business-and-4",
+        "journeyId": "journey-business-result-pre-intermed-u9-eco-business-and",
+        "order": 4,
+        "title": "Eco Business and Corporate Action Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Chọn dạng đúng của động từ: 'If we don't have enough passengers, your system ____ cost-effective.'",
+            "options": [
+              "won't be",
+              "isn't",
+              "wasn't",
+              " wouldn't be"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mệnh đề chính trong câu điều kiện loại 1 dùng will / won't + infinitive.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "Cụm từ nào KHÔNG đi chung với động từ 'reduce'?",
+            "options": [
+              "consumption",
+              "carbon emissions",
+              "the environment",
+              "waste"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ta dùng 'protect' hoặc 'pollute' với 'the environment', không dùng 'reduce'.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Nguồn năng lượng nào không bao giờ cạn kiệt?",
+            "options": [
+              "Fossil fuels",
+              "Renewable sources",
+              "Coal and oil",
+              "Gas"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Renewable sources' là nguồn năng lượng tái tạo như mặt trời, gió, nước.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "Biểu thức nào dùng để bắt đầu một bài thuyết trình trang trọng?",
+            "options": [
+              "Goodbye everyone.",
+              "I'm here to tell you about...",
+              "What do you think?",
+              "See you later."
+            ],
+            "correctIndex": 1,
+            "explanation": "'I'm here to tell you about...' là cấu trúc chuẩn để bắt đầu bài thuyết trình.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u9-eco-business-and-5",
+        "journeyId": "journey-business-result-pre-intermed-u9-eco-business-and",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Green Innovator!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Vận hành",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let us see if you can manage our green strategy and first conditional correctly!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "If we don't have enough passengers, your system won't be cost-effective.",
+            "meaningVi": "Nếu chúng ta không có đủ hành khách, hệ thống của bạn sẽ không hiệu quả về mặt chi phí.",
+            "speaker": "Director Vance",
+            "accent": "en-GB",
+            "blankWord": "cost-effective",
+            "options": [
+              "cost-effective",
+              "expensive",
+              "unfriendly",
+              "polluted"
+            ],
+            "hint": "Tính từ chỉ việc mang lại hiệu quả kinh tế cao so với chi phí bỏ ra."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Hoàn thành câu: Nếu chúng ta làm bãi đậu xe đắt hơn, chúng ta sẽ giảm được số lượng ô tô.",
+            "targetSentence": "If we make parking more expensive we will reduce the number of cars",
+            "chunks": [
+              "If we make parking",
+              "more expensive",
+              "we will reduce",
+              "the number of cars"
+            ],
+            "grammarNote": "Áp dụng cấu trúc câu điều kiện loại 1 để nêu nguyên nhân và kết quả giả định."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Khi muốn xin làm rõ thông tin trong cuộc họp, bạn nên nói thế nào?",
+            "options": [
+              "I don't understand you at all.",
+              "Sorry, did you say by the end of this year?",
+              "Stop talking right now.",
+              "Give me more money."
+            ],
+            "correctIndex": 1,
+            "explanation": "Câu hỏi lịch sự dùng cấu trúc 'Sorry, did you say...' để yêu cầu xác nhận thông tin.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Nói câu mở đầu bài thuyết trình: Tôi ở đây để nói về các lợi ích của việc chuyển sang màu xanh.",
+            "targetPhrase": "I'm here to tell you about the advantages of going green",
+            "ipa": "/aɪm hɪər tuː tel juː əˈbaʊt ði ədˈvɑːn.tɪ.ɪz əv ˈɡəʊ.ɪŋ ɡriːn/",
+            "tip": "Nhấn mạnh vào từ 'advantages' và 'going green' để tạo điểm nhấn chuyên nghiệp."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Nói câu yêu cầu làm rõ: Ý bạn là ở bộ phận của tôi hay toàn công ty?",
+            "targetPhrase": "What do you mean in my department or in the whole company",
+            "ipa": "/wɒt duː juː miːn ɪn maɪ dɪˈpɑːt.mənt ɔːr ɪn ðə həʊl ˈkʌm.pə.ni/",
+            "tip": "Đọc với ngữ điệu lên giọng ở cuối vế 'department' và xuống giọng ở cuối câu hỏi lựa chọn."
+          }
+        ]
+      }
+    ]
+  }
+}

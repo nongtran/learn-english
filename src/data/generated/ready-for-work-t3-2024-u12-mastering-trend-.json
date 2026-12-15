@@ -1,0 +1,350 @@
+{
+  "meta": {
+    "sourceFile": "Ready for work. (T3.2024)",
+    "generatedAt": "2026-12-15T09:06:11.118Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ready-for-work-2-reach-a-peak",
+      "word": "reach a peak",
+      "ipa": "/riːtʃ ə piːk/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "đạt mức cao nhất, đạt đỉnh",
+      "definitionEn": "To reach the highest point in a series of numbers or values",
+      "example": "Sales reached a peak of 350 thousand dollars in March.",
+      "exampleVi": "Doanh số đạt đỉnh 350 nghìn đô la vào tháng Ba.",
+      "usageTip": "Có thể dùng tương đương với động từ 'peak at'.",
+      "level": "B1",
+      "topic": "Business Presentation",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-3-remain-stabl",
+      "word": "remain stable",
+      "ipa": "/rɪˈmeɪn ˈsteɪbl/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "giữ nguyên ổn định",
+      "definitionEn": "To stay in the same state without changing much",
+      "example": "In October and November, sales remained stable.",
+      "exampleVi": "Vào tháng Mười và tháng Mười Một, doanh số vẫn giữ nguyên ổn định.",
+      "usageTip": "Có thể dùng cấu trúc 'remain stable at' cộng với con số cụ thể.",
+      "level": "B1",
+      "topic": "Business Presentation",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-4-hit-the-bott",
+      "word": "hit the bottom",
+      "ipa": "/hɪt ðə ˈbɑːtəm/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "chạm đáy, đạt mức thấp nhất",
+      "definitionEn": "To reach the lowest possible level",
+      "example": "The number of visitors hit the bottom in the final year.",
+      "exampleVi": "Số lượng khách tham quan đã chạm đáy vào năm cuối cùng.",
+      "usageTip": "Đồng nghĩa với cụm từ 'hit a low of'.",
+      "level": "B1",
+      "topic": "Business Presentation",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-5-increase-sli",
+      "word": "increase slightly",
+      "ipa": "/ɪnˈkriːs ˈslaɪtli/",
+      "partOfSpeech": "collocation",
+      "meaningVi": "tăng nhẹ",
+      "definitionEn": "To go up by a small amount",
+      "example": "Sales increased slightly by 50,000 units in October.",
+      "exampleVi": "Doanh số đã tăng nhẹ 50.000 đơn vị vào tháng Mười.",
+      "usageTip": "Kết hợp giữa động từ chỉ hướng tăng và trạng từ chỉ mức độ nhỏ.",
+      "level": "B1",
+      "topic": "Business Presentation",
+      "source": "Ready for work. (T3.2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-ready-for-work-t3-2024-u12-mastering-trend-",
+    "slug": "ready-for-work-t3-2024-u12-mastering-trend-",
+    "title": "Mastering Trend Presentations",
+    "subtitle": "Học cách miêu tả biểu đồ và số liệu xu hướng kinh doanh bằng tiếng Anh chuyên nghiệp",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "📊",
+    "sourceInspiration": "Ready for work. (T3.2024)",
+    "description": "Nắm vững từ vựng miêu tả xu hướng, trạng từ chỉ mức độ và cấu trúc ngữ pháp để tự tin thuyết trình số liệu kinh doanh.",
+    "storySetting": "Bạn đang chuẩn bị một bài thuyết trình quan trọng về doanh thu và số liệu thị trường cho cuộc họp sắp tới.",
+    "trophyName": "Trend Presentation Pro",
+    "stages": [
+      {
+        "id": "ready-for-work-t3-2024-u12-mastering-trend--1",
+        "journeyId": "journey-ready-for-work-t3-2024-u12-mastering-trend-",
+        "order": 1,
+        "title": "Mastering Trend Presentations Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Ready for work. (T3.2024).",
+        "vocabIds": [
+          "v-fluctuate",
+          "v-ready-for-work-2-reach-a-peak",
+          "v-ready-for-work-3-remain-stabl",
+          "v-ready-for-work-4-hit-the-bott",
+          "v-ready-for-work-5-increase-sli"
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u12-mastering-trend--2",
+        "journeyId": "journey-ready-for-work-t3-2024-u12-mastering-trend-",
+        "order": 2,
+        "title": "Mastering Trend Presentations Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ready-for-work-1",
+            "sentence": "In March, sales reached a peak of 350 thousand dollars.",
+            "meaningVi": "Vào tháng Ba, doanh số đã đạt đỉnh 350 nghìn đô la.",
+            "speaker": "Presenter (US)",
+            "accent": "en-US",
+            "blankWord": "reached a peak",
+            "options": [
+              "reached a peak",
+              "remained stable",
+              "went down",
+              "hit the bottom"
+            ],
+            "hint": "Cụm từ chỉ thời điểm doanh số lên mức cao nhất."
+          },
+          {
+            "id": "l-ready-for-work-2",
+            "sentence": "Sales in September and October fluctuated around 200 thousand.",
+            "meaningVi": "Doanh số vào tháng Chín và tháng Mười dao động quanh mức 200 nghìn.",
+            "speaker": "Manager (US)",
+            "accent": "en-US",
+            "blankWord": "fluctuated",
+            "options": [
+              "increased",
+              "fluctuated",
+              "declined",
+              "dropped"
+            ],
+            "hint": "Từ chỉ sự lên xuống không đều."
+          },
+          {
+            "id": "l-ready-for-work-3",
+            "sentence": "The number of visitors hit the bottom in the final year.",
+            "meaningVi": "Số lượng khách tham quan đã chạm đáy vào năm cuối cùng.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "hit the bottom",
+            "options": [
+              "hit the bottom",
+              "reached a peak",
+              "remained stable",
+              "went up sharply"
+            ],
+            "hint": "Cụm từ chỉ mức thấp nhất của biểu đồ."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u12-mastering-trend--3",
+        "journeyId": "journey-ready-for-work-t3-2024-u12-mastering-trend-",
+        "order": 3,
+        "title": "Mastering Trend Presentations Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ready-for-work-1",
+            "promptVi": "Doanh số đã tăng nhẹ 50.000 đơn vị vào tháng Mười.",
+            "targetSentence": "Sales increased slightly by 50,000 units in October",
+            "chunks": [
+              "Sales",
+              "increased slightly",
+              "by 50,000 units",
+              "in October"
+            ],
+            "distractors": [
+              "decreased sharply"
+            ],
+            "grammarNote": "Cấu trúc: Chủ ngữ + Động từ + Trạng từ + (khoảng thay đổi) + (thời gian/địa điểm)."
+          },
+          {
+            "id": "s-ready-for-work-2",
+            "promptVi": "Đã có một đợt giảm vừa phải đối với tỷ lệ thất nghiệp.",
+            "targetSentence": "There was a moderate drop in the unemployment rate",
+            "chunks": [
+              "There was",
+              "a moderate drop",
+              "in the",
+              "unemployment rate"
+            ],
+            "grammarNote": "Cấu trúc danh từ: There + be + a/an + tính từ + danh từ + giới từ."
+          },
+          {
+            "id": "s-ready-for-work-3",
+            "promptVi": "Con số về doanh số đã chứng kiến một sự tăng nhẹ vào tháng Mười.",
+            "targetSentence": "The figure for sales witnessed a slight increase",
+            "chunks": [
+              "The figure for sales",
+              "witnessed",
+              "a slight",
+              "increase"
+            ],
+            "grammarNote": "Dùng các động từ như witnessed/experienced để tường thuật số liệu trong biểu đồ."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u12-mastering-trend--4",
+        "journeyId": "journey-ready-for-work-t3-2024-u12-mastering-trend-",
+        "order": 4,
+        "title": "Mastering Trend Presentations Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ready-for-work-1",
+            "question": "Chọn giới từ đúng: Sales peaked ___ 600,000 units in December.",
+            "options": [
+              "in",
+              "at",
+              "on",
+              "to"
+            ],
+            "correctIndex": 1,
+            "explanation": "Động từ 'peak' hoặc cụm 'reach a peak of' khi đi với con số cụ thể thường dùng giới từ 'at'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-2",
+            "question": "Cụm từ nào đồng nghĩa với 'hit the bottom'?",
+            "options": [
+              "Reach a peak",
+              "Hit a low of",
+              "Remain stable",
+              "Go up sharply"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Hit a low of' hoặc 'hit the bottom' đều dùng để chỉ việc chạm mức thấp nhất.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ready-for-work-3",
+            "question": "Điền giới từ thích hợp: There was a significant drop ___ 20% in the percentage.",
+            "options": [
+              "of",
+              "to",
+              "by",
+              "in"
+            ],
+            "correctIndex": 2,
+            "explanation": "Dùng 'by' khi chỉ mức độ thay đổi (giảm 20%).",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-4",
+            "question": "Trạng từ nào dưới đây chỉ mức độ tăng giảm từ từ, chậm rãi?",
+            "options": [
+              "Sharply",
+              "Gradually",
+              "Suddenly",
+              "Significantly"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Gradually' có nghĩa là từ từ, tiệm tiến.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u12-mastering-trend--5",
+        "journeyId": "journey-ready-for-work-t3-2024-u12-mastering-trend-",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Trend Presentation Pro!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc điều hành",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let us see if you can accurately present these difficult trends to the board!",
+        "listeningItems": [
+          {
+            "id": "b-ready-for-work-l1",
+            "sentence": "Sales increased from 250,000 units in September to 300,000 units in October.",
+            "meaningVi": "Doanh số đã tăng từ 250.000 đơn vị vào tháng Chín lên 300.000 đơn vị vào tháng Mười.",
+            "speaker": "Director Vance",
+            "accent": "en-US",
+            "blankWord": "increased",
+            "options": [
+              "increased",
+              "decreased",
+              "fluctuated",
+              "dropped"
+            ],
+            "hint": "Từ chỉ hành động đi lên của doanh số."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ready-for-work-s1",
+            "promptVi": "Giá táo dao động trong khoảng 2 đô la từ năm 1996 đến 2000.",
+            "targetSentence": "The apple price fluctuated between 1996 and 2000",
+            "chunks": [
+              "The apple price",
+              "fluctuated",
+              "between",
+              "1996 and 2000"
+            ],
+            "grammarNote": "Sử dụng thì quá khứ đơn và cấu trúc miêu tả dao động theo khoảng thời gian."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ready-for-work-q1",
+            "question": "Chọn cấu trúc viết đúng ngữ pháp nhất để mô tả xu hướng với chủ ngữ là 'Sales':",
+            "options": [
+              "Sales increased slightly by 50,000 units in October.",
+              "Sales was increased slightly in October.",
+              "Sales did increase slight in October.",
+              "Sales has increase slightly to October."
+            ],
+            "correctIndex": 0,
+            "explanation": "Động từ chỉ hướng trong trường hợp này là nội động từ, chia ở quá khứ đơn không dùng bị động, trạng từ đứng sau động từ.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ready-for-work-1",
+            "promptVi": "Let's now look at the line graph which shows the motorbike sales.",
+            "targetPhrase": "Let's now look at the line graph",
+            "ipa": "/lets naʊ lʊk æt ðə laɪn ɡræf/",
+            "tip": "Nhấn mạnh vào từ 'look' và 'line graph' để thu hút sự chú ý của người nghe vào biểu đồ."
+          },
+          {
+            "id": "sp-ready-for-work-2",
+            "promptVi": "Sales reached a peak of 350 thousand dollars in March.",
+            "targetPhrase": "Sales reached a peak of 350 thousand dollars",
+            "ipa": "/seɪlz riːtʃt ə piːk ɒv ˌθriː hʌndrɪd ənd ˈfɪfti ˈθaʊznd ˈdɑːlərz/",
+            "tip": "Đọc rõ con số và nhấn vào từ 'peak' để làm nổi bật dữ liệu quan trọng."
+          }
+        ]
+      }
+    ]
+  }
+}

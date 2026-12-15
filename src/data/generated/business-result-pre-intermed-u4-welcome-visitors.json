@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Pre-Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:25:01.840Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-appointment",
+      "word": "appointment",
+      "ipa": "/əˈpɔɪntmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc hẹn",
+      "definitionEn": "an arrangement to meet someone at a particular time and place",
+      "example": "I have an appointment with Mr. Davis at 2 PM.",
+      "exampleVi": "Tôi có một cuộc hẹn với ông Davis lúc 2 giờ chiều.",
+      "usageTip": "Dùng cụm 'have an appointment with...' khi đến gặp ai đó có hẹn trước.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-identificati",
+      "word": "identification",
+      "ipa": "/aɪˌdentɪfɪˈkeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "giấy tờ tùy thân",
+      "definitionEn": "official papers or cards that prove who you are",
+      "example": "Can I see some identification, please?",
+      "exampleVi": "Vui lòng cho tôi xem một số giấy tờ tùy thân?",
+      "usageTip": "Thường được rút gọn thành 'ID' trong giao tiếp hàng ngày.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-receptionist",
+      "word": "receptionist",
+      "ipa": "/rɪˈsepʃənɪst/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lễ tân",
+      "definitionEn": "a person whose job is to deal with people arriving at a hotel or office building",
+      "example": "The receptionist gave me a visitor pass.",
+      "exampleVi": "Nhân viên lễ tân đã đưa cho tôi thẻ khách tham quan.",
+      "usageTip": "Nhấn mạnh vào âm tiết thứ hai: ri-SEP-shun-ist.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-customer-loy",
+      "word": "customer loyalty",
+      "ipa": "/ˈkʌstəmər ˈlɔɪəlti/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "lòng trung thành của khách hàng",
+      "definitionEn": "the tendency of a customer to buy products from the same company again",
+      "example": "The ultimate goal of multi-channel service is customer loyalty.",
+      "exampleVi": "Mục tiêu cuối cùng của dịch vụ đa kênh là sự trung thành của khách hàng.",
+      "usageTip": "Là phần thưởng (the prize) cho các công ty làm dịch vụ khách hàng tốt.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-pre-intermed-u4-welcome-visitors",
+    "slug": "business-result-pre-intermed-u4-welcome-visitors",
+    "title": "Welcome Visitors & Customer Care",
+    "subtitle": "Học cách chào đón khách thăm doanh nghiệp và xử lý dịch vụ khách hàng",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "🏢",
+    "sourceInspiration": "Business Result Pre-Intermediate Student s Book",
+    "description": "Nắm vững kỹ năng giao tiếp khi đón tiếp khách, hỏi đáp thông tin chuyên nghiệp và thảo luận về dịch vụ khách hàng đa kênh.",
+    "storySetting": "Bạn đang ở sảnh văn phòng của một tập đoàn lớn, chuẩn bị đón tiếp khách và hướng dẫn họ tham quan các phòng ban.",
+    "trophyName": "Corporate Host Pro",
+    "stages": [
+      {
+        "id": "business-result-pre-intermed-u4-welcome-visitors-1",
+        "journeyId": "journey-business-result-pre-intermed-u4-welcome-visitors",
+        "order": 1,
+        "title": "Welcome Visitors & Customer Care Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Business Result Pre-Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-appointment",
+          "v-business-resul-2-identificati",
+          "v-business-resul-3-receptionist",
+          "v-business-resul-6-department",
+          "v-business-resul-5-customer-loy"
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u4-welcome-visitors-2",
+        "journeyId": "journey-business-result-pre-intermed-u4-welcome-visitors",
+        "order": 2,
+        "title": "Welcome Visitors & Customer Care Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "I have an appointment with Ms. Parker today.",
+            "meaningVi": "Tôi có một cuộc hẹn với cô Parker vào ngày hôm nay.",
+            "speaker": "Visitor (UK)",
+            "accent": "en-US",
+            "blankWord": "appointment",
+            "options": [
+              "appointment",
+              "department",
+              "presentation",
+              "reception"
+            ],
+            "hint": "Từ chỉ lịch hẹn gặp đã được sắp xếp trước."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "Can I see some identification, please?",
+            "meaningVi": "Vui lòng cho tôi xem giấy tờ tùy thân được không?",
+            "speaker": "Receptionist (US)",
+            "accent": "en-US",
+            "blankWord": "identification",
+            "options": [
+              "identification",
+              "information",
+              "organization",
+              "presentation"
+            ],
+            "hint": "Căn cước, chứng minh thư hoặc hộ chiếu."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "Which department do you work in?",
+            "meaningVi": "Bạn làm việc ở phòng ban nào thế?",
+            "speaker": "Host (US)",
+            "accent": "en-US",
+            "blankWord": "department",
+            "options": [
+              "department",
+              "appointment",
+              "management",
+              "investment"
+            ],
+            "hint": "Bộ phận hoặc phòng ban trong công ty."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u4-welcome-visitors-3",
+        "journeyId": "journey-business-result-pre-intermed-u4-welcome-visitors",
+        "order": 3,
+        "title": "Welcome Visitors & Customer Care Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Tôi có một cuộc hẹn với giám đốc nhân sự.",
+            "targetSentence": "I have an appointment with the HR Director.",
+            "chunks": [
+              "I have",
+              "an appointment",
+              "with",
+              "the HR Director."
+            ],
+            "grammarNote": "Sử dụng cấu trúc 'I have an appointment with + [tên/chức vụ]' khi thông báo lý do đến."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Bạn làm việc ở phòng ban nào?",
+            "targetSentence": "Which department do you work in?",
+            "chunks": [
+              "Which",
+              "department",
+              "do you",
+              "work in?"
+            ],
+            "grammarNote": "Dùng 'Which' khi đặt câu hỏi với danh sách lựa chọn có hạn."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Chuyến đi đến công ty của bạn có tốt không?",
+            "targetSentence": "Did you have a good trip?",
+            "chunks": [
+              "Did you",
+              "have",
+              "a good",
+              "trip?"
+            ],
+            "grammarNote": "Thì quá khứ đơn với trợ động từ 'Did' để hỏi về trải nghiệm vừa qua."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u4-welcome-visitors-4",
+        "journeyId": "journey-business-result-pre-intermed-u4-welcome-visitors",
+        "order": 4,
+        "title": "Welcome Visitors & Customer Care Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Choose the correct question form: '...... people work for your company?'",
+            "options": [
+              "How many",
+              "How much",
+              "Which",
+              "What"
+            ],
+            "correctIndex": 0,
+            "explanation": "Dùng 'How many' để hỏi số lượng với danh từ đếm được số nhiều (people).",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "What is the primary goal of improving multi-channel communication?",
+            "options": [
+              "Customer complaints",
+              "Customer loyalty",
+              "Longer holding time",
+              "Higher production costs"
+            ],
+            "correctIndex": 1,
+            "explanation": "Bài đọc chỉ ra rằng phần thưởng cho việc chăm sóc khách hàng tốt là lòng trung thành của họ (customer loyalty).",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Which phrase is used to confirm information politely?",
+            "options": [
+              "You work in IT, right?",
+              "Do you work in IT?",
+              "Where do you work?",
+              "Work in IT, you?"
+            ],
+            "correctIndex": 0,
+            "explanation": "Thêm 'right?' ở cuối câu là một cách phổ biến để xác nhận thông tin.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "Complete the phrase: 'Please take a seat. He'll be ______ there.'",
+            "options": [
+              "right",
+              "good",
+              "fast",
+              "soon"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cụm từ cố định 'be right there' nghĩa là sẽ có mặt ngay lập tức.",
+            "category": "Collocation"
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u4-welcome-visitors-5",
+        "journeyId": "journey-business-result-pre-intermed-u4-welcome-visitors",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Corporate Host Pro!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Vận hành",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if you can handle my visitors and questions like a true professional!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "Did you have any trouble finding us?",
+            "meaningVi": "Bạn có gặp chút rắc rối nào khi tìm đường đến công ty chúng tôi không?",
+            "speaker": "Host (UK)",
+            "accent": "en-US",
+            "blankWord": "trouble",
+            "options": [
+              "trouble",
+              "travel",
+              "traffic",
+              "training"
+            ],
+            "hint": "Từ chỉ khó khăn, rắc rối (trouble finding us)."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Xin vui lòng tự nhiên dùng trà và bánh quy.",
+            "targetSentence": "Help yourself to tea and biscuits.",
+            "chunks": [
+              "Help yourself",
+              "to",
+              "tea and",
+              "biscuits."
+            ],
+            "grammarNote": "Cấu trúc 'Help yourself to...' dùng để mời khách tự nhiên sử dụng đồ ăn thức uống."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Which word is used when there is a limited choice of options?",
+            "options": [
+              "Which",
+              "What",
+              "Who",
+              "Where"
+            ],
+            "correctIndex": 0,
+            "explanation": "Chúng ta dùng 'Which' khi đưa ra lựa chọn trong một phạm vi giới hạn.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Chào bạn, rất vui được gặp lại bạn.",
+            "targetPhrase": "Nice to see you again.",
+            "ipa": "/naɪs tuː siː juː əˈɡen/",
+            "tip": "Nhấn giọng ở từ 'Nice' và 'again' để thể hiện sự thân thiện, hồ hởi."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Tôi có một cuộc hẹn với giám đốc.",
+            "targetPhrase": "I have an appointment with the director.",
+            "ipa": "/aɪ hæv ən əˈpɔɪntmənt wɪð ðə dəˈrektər/",
+            "tip": "Nối âm giữa 'have an' thành 'hæ-vən' khi nói tự nhiên."
+          }
+        ]
+      }
+    ]
+  }
+}

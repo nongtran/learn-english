@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "sourceFile": "Ready for work. (T3.2024)",
+    "generatedAt": "2026-12-15T09:04:47.705Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ready-for-work-1-apply-for",
+      "word": "apply for",
+      "ipa": "/əˈplaɪ fɔːr/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "nộp đơn xin (việc)",
+      "definitionEn": "to make an official request for a job",
+      "example": "I am writing to apply for the role of head chef.",
+      "exampleVi": "Tôi viết thư này để ứng tuyển vào vị trí bếp trưởng.",
+      "usageTip": "Luôn đi với giới từ 'for' khi nói về việc xin việc.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-2-graduate-fro",
+      "word": "graduate from",
+      "ipa": "/ˈɡrædʒuət frɒm/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "tốt nghiệp từ",
+      "definitionEn": "to complete a degree course at a college or university",
+      "example": "I graduated from college in June 2016.",
+      "exampleVi": "Tôi tốt nghiệp đại học vào tháng 6 năm 2016.",
+      "usageTip": "Dùng 'graduate from' kèm tên trường hoặc bậc học.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-3-responsible-",
+      "word": "responsible for",
+      "ipa": "/rɪˈspɒnsəbl fɔːr/",
+      "partOfSpeech": "adjective phrase",
+      "meaningVi": "chịu trách nhiệm về",
+      "definitionEn": "having the duty to take care of somebody or something",
+      "example": "I was responsible for leading a team of five.",
+      "exampleVi": "Tôi chịu trách nhiệm lãnh đạo một đội năm người.",
+      "usageTip": "Theo sau 'responsible' luôn là giới từ 'for' và động từ thêm đuôi -ing.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-4-passionate-a",
+      "word": "passionate about",
+      "ipa": "/ˈpæʃənət əˈbaʊt/",
+      "partOfSpeech": "adjective phrase",
+      "meaningVi": "đam mê về",
+      "definitionEn": "having very strong feelings or enthusiasm for something",
+      "example": "I am passionate about working in the industry.",
+      "exampleVi": "Tôi có niềm đam mê làm việc trong ngành này.",
+      "usageTip": "Dùng 'passionate about' để thể hiện sự nhiệt huyết trong thư xin việc.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-5-amount-to",
+      "word": "amount to",
+      "ipa": "/əˈmaʊnt tuː/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "lên tới (tổng số tiền)",
+      "definitionEn": "to equal a total number or amount",
+      "example": "The sales figures amounted to more than $12 million.",
+      "exampleVi": "Doanh số bán hàng lên tới hơn 12 triệu đô la.",
+      "usageTip": "Thường dùng để báo cáo thành tích tài chính ấn tượng.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-6-look-forward",
+      "word": "look forward to",
+      "ipa": "/lʊk ˈfɔːwəd tuː/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "mong đợi, mong ngóng",
+      "definitionEn": "to wait for something with pleasure",
+      "example": "I look forward to hearing from you.",
+      "exampleVi": "Tôi rất mong nhận được phản hồi từ bạn.",
+      "usageTip": "Sau 'look forward to' là danh từ hoặc động từ thêm -ing.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-ready-for-work-t3-2024-u3-applying-for-a-j",
+    "slug": "ready-for-work-t3-2024-u3-applying-for-a-j",
+    "title": "Applying For A Job",
+    "subtitle": "Thành thạo từ vựng viết thư xin việc và giới từ đi kèm",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "💼",
+    "sourceInspiration": "Ready for work. (T3.2024)",
+    "description": "Học cách viết thư xin việc chuyên nghiệp, sử dụng thành thạo các cụm từ công sở và giới từ phụ thuộc.",
+    "storySetting": "Bạn đang chuẩn bị nộp đơn ứng tuyển cho một vị trí công việc mơ ước tại công ty lớn.",
+    "trophyName": "Job Hunter Pro",
+    "stages": [
+      {
+        "id": "ready-for-work-t3-2024-u3-applying-for-a-j-1",
+        "journeyId": "journey-ready-for-work-t3-2024-u3-applying-for-a-j",
+        "order": 1,
+        "title": "Applying For A Job Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Ready for work. (T3.2024).",
+        "vocabIds": [
+          "v-ready-for-work-1-apply-for",
+          "v-ready-for-work-2-graduate-fro",
+          "v-ready-for-work-3-responsible-",
+          "v-ready-for-work-4-passionate-a",
+          "v-ready-for-work-5-amount-to",
+          "v-ready-for-work-6-look-forward"
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u3-applying-for-a-j-2",
+        "journeyId": "journey-ready-for-work-t3-2024-u3-applying-for-a-j",
+        "order": 2,
+        "title": "Applying For A Job Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ready-for-work-1",
+            "sentence": "I am writing to apply for the position of Senior Travel Representative.",
+            "meaningVi": "Tôi viết thư này để ứng tuyển vào vị trí Đại diện Du lịch Cấp cao.",
+            "speaker": "Hiring Manager (US)",
+            "accent": "en-US",
+            "blankWord": "apply for",
+            "options": [
+              "apply for",
+              "apply to",
+              "apply in",
+              "apply with"
+            ],
+            "hint": "Chọn cụm giới từ đi với việc xin việc."
+          },
+          {
+            "id": "l-ready-for-work-2",
+            "sentence": "I graduated from college in June 2015 with a degree in chemistry.",
+            "meaningVi": "Tôi tốt nghiệp đại học vào tháng 6 năm 2015 với bằng cử nhân hóa học.",
+            "speaker": "Candidate (US)",
+            "accent": "en-US",
+            "blankWord": "graduated from",
+            "options": [
+              "graduated at",
+              "graduated from",
+              "graduated in",
+              "graduated with"
+            ],
+            "hint": "Cấu trúc tốt nghiệp từ một trường."
+          },
+          {
+            "id": "l-ready-for-work-3",
+            "sentence": "My sales figures amounted to more than $12 million last year.",
+            "meaningVi": "Số liệu doanh thu của tôi lên tới hơn 12 triệu đô la vào năm ngoái.",
+            "speaker": "Interviewer (US)",
+            "accent": "en-US",
+            "blankWord": "amounted to",
+            "options": [
+              "amounted in",
+              "amounted by",
+              "amounted up",
+              "amounted to"
+            ],
+            "hint": "Cụm động từ chỉ tổng số tiền đạt được."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u3-applying-for-a-j-3",
+        "journeyId": "journey-ready-for-work-t3-2024-u3-applying-for-a-j",
+        "order": 3,
+        "title": "Applying For A Job Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ready-for-work-1",
+            "promptVi": "Tôi đang viết thư để ứng tuyển vị trí chuyên viên phát triển.",
+            "targetSentence": "I am writing to apply for the position of development officer.",
+            "chunks": [
+              "I am writing",
+              "to apply for",
+              "the position of",
+              "development officer."
+            ],
+            "distractors": [
+              "writing to apply"
+            ],
+            "grammarNote": "Dùng 'I am writing to apply for' để mở đầu thư xin việc."
+          },
+          {
+            "id": "s-ready-for-work-2",
+            "promptVi": "Doanh số cửa hàng của tôi đã lên tới hơn 2 triệu đô la.",
+            "targetSentence": "Sales at my store amounted to more than $2 million.",
+            "chunks": [
+              "Sales at",
+              "my store",
+              "amounted to",
+              "more than $2 million."
+            ],
+            "distractors": [
+              "amounted by"
+            ],
+            "grammarNote": "Động từ 'amount to' dùng để nói về tổng số tiền kinh doanh."
+          },
+          {
+            "id": "s-ready-for-work-3",
+            "promptVi": "Tôi rất mong được nghe phản hồi từ bạn.",
+            "targetSentence": "I look forward to hearing from you.",
+            "chunks": [
+              "I look",
+              "forward to",
+              "hearing",
+              "from you."
+            ],
+            "distractors": [
+              "hear from"
+            ],
+            "grammarNote": "Sau 'look forward to' phải dùng động từ thêm -ing ('hearing')."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u3-applying-for-a-j-4",
+        "journeyId": "journey-ready-for-work-t3-2024-u3-applying-for-a-j",
+        "order": 4,
+        "title": "Applying For A Job Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ready-for-work-1",
+            "question": "Which preposition follows the adjective 'passionate' in a cover letter?",
+            "options": [
+              "for",
+              "about",
+              "with",
+              "in"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tính từ 'passionate' luôn đi với giới từ 'about' (đam mê về cái gì).",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-2",
+            "question": "Choose the correct phrase: 'I report _____ the Production Director.'",
+            "options": [
+              "in",
+              "by",
+              "to",
+              "at"
+            ],
+            "correctIndex": 2,
+            "explanation": "Cấu trúc báo cáo công việc cho ai dùng 'report to someone'.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-ready-for-work-3",
+            "question": "What is the primary purpose of a cover letter?",
+            "options": [
+              "To list your home address only",
+              "To introduce yourself and highlight relevant experience",
+              "To complain about previous jobs",
+              "To state your salary demands immediately"
+            ],
+            "correctIndex": 1,
+            "explanation": "Thư xin việc dùng để giới thiệu bản thân và làm nổi bật kinh nghiệm phù hợp với công việc.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ready-for-work-4",
+            "question": "Which phrase means 'to make an official request for a job'?",
+            "options": [
+              "look after",
+              "amount to",
+              "apply for",
+              "report to"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Apply for' có nghĩa là nộp đơn xin việc.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u3-applying-for-a-j-5",
+        "journeyId": "journey-ready-for-work-t3-2024-u3-applying-for-a-j",
+        "order": 5,
+        "title": "Boss: Director Williams",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Job Hunter Pro!",
+        "bossName": "Director Williams",
+        "bossRole": "Giám đốc Nhân sự",
+        "bossEmoji": "👨‍💼",
+        "bossTaunt": "Let's see if your cover letter and grammar are strong enough for my team!",
+        "listeningItems": [
+          {
+            "id": "b-ready-for-work-l1",
+            "sentence": "Please find attached my résumé and references for your review.",
+            "meaningVi": "Xin vui lòng xem sơ yếu lý lịch và thư giới thiệu đính kèm của tôi.",
+            "speaker": "Boss (US)",
+            "accent": "en-US",
+            "blankWord": "attached",
+            "options": [
+              "attached",
+              "attaching",
+              "attach",
+              "attachment"
+            ],
+            "hint": "Dùng phân từ hai trong cụm 'Please find attached...'."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ready-for-work-s1",
+            "promptVi": "Tôi có nhiều năm kinh nghiệm quản lý các trang web lớn.",
+            "targetSentence": "I have experience managing large commercial websites.",
+            "chunks": [
+              "I have",
+              "experience",
+              "managing",
+              "large commercial websites."
+            ],
+            "grammarNote": "Cấu trúc 'have experience + V-ing' dùng để nêu bật kinh nghiệm làm việc."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ready-for-work-q1",
+            "question": "Choose the correct preposition: 'Our technicians are fully trained _____ all aspects of safety.'",
+            "options": [
+              "to",
+              "with",
+              "in",
+              "on"
+            ],
+            "correctIndex": 2,
+            "explanation": "Tính từ 'trained' đi với giới từ 'in' (được đào tạo chuyên sâu về lĩnh vực gì).",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ready-for-work-1",
+            "promptVi": "Nói câu chào hỏi nhà tuyển dụng chuyên nghiệp.",
+            "targetPhrase": "Dear Hiring Manager,",
+            "ipa": "/dɪər ˈhaɪərɪŋ ˈmænɪdʒər/",
+            "tip": "Đọc rõ ràng, ngắt nghỉ nhẹ giữa 'Hiring' và 'Manager'."
+          },
+          {
+            "id": "sp-ready-for-work-2",
+            "promptVi": "Nói câu bày tỏ mong muốn học hỏi kỹ năng mới.",
+            "targetPhrase": "I would welcome the opportunity to learn new skills.",
+            "ipa": "/aɪ wʊd ˈwɛlkəm ði ˌɒpəˈtjuːnɪti tuː lɜːn nuː skɪlz/",
+            "tip": "Nhấn mạnh vào từ 'opportunity' và 'new skills' để thể hiện sự cầu tiến."
+          }
+        ]
+      }
+    ]
+  }
+}

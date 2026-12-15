@@ -1,0 +1,400 @@
+{
+  "meta": {
+    "sourceFile": "EC 3 full version 2.0",
+    "generatedAt": "2026-12-15T09:03:49.559Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ec-3-full-vers-1-culture-shoc",
+      "word": "culture shock",
+      "ipa": "/ˈkʌltʃər ʃɑːk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sốc văn hóa",
+      "definitionEn": "a feeling of confusion or anxiety when experiencing an unfamiliar culture",
+      "example": "Moving to a new country often causes culture shock.",
+      "exampleVi": "Chuyển đến một đất nước mới thường gây ra sốc văn hóa.",
+      "usageTip": "Dùng để chỉ cảm giác bỡ ngỡ khi mới bước chân sang xứ người.",
+      "level": "B1",
+      "topic": "Studying Abroad",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-2-broaden-your",
+      "word": "broaden your knowledge",
+      "ipa": "/ˈbrɔːdən jʊər ˈnɑːlɪdʒ/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "mở rộng kiến thức",
+      "definitionEn": "to increase your understanding and information about various subjects",
+      "example": "Studying abroad helps you broaden your knowledge.",
+      "exampleVi": "Đi du học giúp bạn mở rộng kiến thức của mình.",
+      "usageTip": "Cụm từ ghi điểm tuyệt đối khi viết luận hoặc thuyết trình.",
+      "level": "B1",
+      "topic": "Studying Abroad",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-3-language-bar",
+      "word": "language barrier",
+      "ipa": "/ˈlæŋɡwɪdʒ ˈbæriər/",
+      "partOfSpeech": "noun",
+      "meaningVi": "rào cản ngôn ngữ",
+      "definitionEn": "a barrier to communication between people who speak different languages",
+      "example": "A language barrier can make it hard to make new friends.",
+      "exampleVi": "Rào cản ngôn ngữ có thể khiến việc kết bạn mới trở nên khó khăn.",
+      "usageTip": "Thường đi kèm với động từ face hoặc overcome.",
+      "level": "B1",
+      "topic": "Studying Abroad",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-4-build-self-c",
+      "word": "build self-confidence",
+      "ipa": "/bɪld self ˈkɑːnfɪdəns/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "xây dựng sự tự tin",
+      "definitionEn": "to develop a sense of belief and trust in one's own abilities",
+      "example": "Living alone in another country helps build self-confidence.",
+      "exampleVi": "Sống một mình ở một quốc gia khác giúp xây dựng sự tự tin.",
+      "usageTip": "Cụm từ hữu ích khi nói về sự phát triển bản thân.",
+      "level": "B1",
+      "topic": "Studying Abroad",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-5-money-proble",
+      "word": "money problems",
+      "ipa": "/ˈmʌni ˈprɑːbləmz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vấn đề tiền bạc",
+      "definitionEn": "financial difficulties or shortage of money",
+      "example": "High school fees can lead to money problems.",
+      "exampleVi": "Học phí cao có thể dẫn đến các vấn đề tiền bạc.",
+      "usageTip": "Dùng khi nói về áp lực tài chính của du học sinh.",
+      "level": "B1",
+      "topic": "Studying Abroad",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-6-get-a-better",
+      "word": "get a better job",
+      "ipa": "/ɡet ə ˈbetər dʒɑːb/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "có được công việc tốt hơn",
+      "definitionEn": "to secure an employment opportunity with higher salary and status",
+      "example": "Having a foreign degree helps you get a better job.",
+      "exampleVi": "Có bằng cấp nước ngoài giúp bạn có được công việc tốt hơn.",
+      "usageTip": "Mục tiêu phổ biến khi quyết định đầu tư học tập.",
+      "level": "B1",
+      "topic": "Studying Abroad",
+      "source": "EC 3 full version 2.0"
+    }
+  ],
+  "journey": {
+    "id": "journey-ec-3-full-version-2-0-u14-study-abroad-deb",
+    "slug": "ec-3-full-version-2-0-u14-study-abroad-deb",
+    "title": "Study Abroad Debate",
+    "subtitle": "Khám phá lợi ích và khó khăn khi du học",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "✈️",
+    "sourceInspiration": "EC 3 full version 2.0",
+    "description": "Nắm vững từ vựng về du học, cấu trúc tranh biện và thảo luận ưu nhược điểm của việc học tập tại nước ngoài.",
+    "storySetting": "Bạn đang chuẩn bị tham gia một buổi tranh biện sôi nổi về việc có nên đi du học hay không.",
+    "trophyName": "Debate Master",
+    "stages": [
+      {
+        "id": "ec-3-full-version-2-0-u14-study-abroad-deb-1",
+        "journeyId": "journey-ec-3-full-version-2-0-u14-study-abroad-deb",
+        "order": 1,
+        "title": "Study Abroad Debate Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ EC 3 full version 2.0.",
+        "vocabIds": [
+          "v-ec-3-full-vers-1-culture-shoc",
+          "v-ec-3-full-vers-2-broaden-your",
+          "v-ec-3-full-vers-3-language-bar",
+          "v-ec-3-full-vers-4-build-self-c",
+          "v-ec-3-full-vers-5-money-proble",
+          "v-ec-3-full-vers-6-get-a-better"
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u14-study-abroad-deb-2",
+        "journeyId": "journey-ec-3-full-version-2-0-u14-study-abroad-deb",
+        "order": 2,
+        "title": "Study Abroad Debate Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ec-3-full-vers-1",
+            "sentence": "First, students can broaden your knowledge by studying abroad.",
+            "meaningVi": "Đầu tiên, học sinh có thể mở rộng kiến thức bằng cách du học.",
+            "speaker": "Speaker (US)",
+            "accent": "en-US",
+            "blankWord": "broaden your knowledge",
+            "options": [
+              "broaden your knowledge",
+              "culture shock",
+              "money problems",
+              "language barrier"
+            ],
+            "hint": "Cụm từ chỉ việc tăng thêm sự hiểu biết."
+          },
+          {
+            "id": "l-ec-3-full-vers-2",
+            "sentence": "Studying abroad also helps them build self-confidence.",
+            "meaningVi": "Du học cũng giúp họ xây dựng sự tự tin.",
+            "speaker": "Presenter (US)",
+            "accent": "en-US",
+            "blankWord": "build self-confidence",
+            "options": [
+              "build self-confidence",
+              "get a better job",
+              "homesickness",
+              "study difficulties"
+            ],
+            "hint": "Cụm từ liên quan đến sự tin tưởng vào năng lực bản thân."
+          },
+          {
+            "id": "l-ec-3-full-vers-3",
+            "sentence": "Also, money problems can make students feel stressed.",
+            "meaningVi": "Ngoài ra, vấn đề tiền bạc có thể khiến học sinh cảm thấy căng thẳng.",
+            "speaker": "Debater (US)",
+            "accent": "en-US",
+            "blankWord": "money problems",
+            "options": [
+              "money problems",
+              "culture shock",
+              "language barrier",
+              "broaden your knowledge"
+            ],
+            "hint": "Nói về khó khăn tài chính."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u14-study-abroad-deb-3",
+        "journeyId": "journey-ec-3-full-version-2-0-u14-study-abroad-deb",
+        "order": 3,
+        "title": "Study Abroad Debate Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ec-3-full-vers-1",
+            "promptVi": "Ý chính của buổi tranh biện hôm nay là gì?",
+            "targetSentence": "The main argument focuses on studying abroad.",
+            "chunks": [
+              "The",
+              "main",
+              "argument",
+              "focuses",
+              "on",
+              "studying",
+              "abroad."
+            ],
+            "grammarNote": "Dùng cấu trúc 'The main argument focuses on + [chủ đề]' để mở đầu một cuộc tranh biện."
+          },
+          {
+            "id": "s-ec-3-full-vers-2",
+            "promptVi": "Tôi hiểu ý bạn, nhưng tôi nghĩ nó rất đắt đỏ.",
+            "targetSentence": "I see your point, but I think it can be expensive.",
+            "chunks": [
+              "I",
+              "see",
+              "your",
+              "point,",
+              "but",
+              "I",
+              "think",
+              "it",
+              "can",
+              "be",
+              "expensive."
+            ],
+            "grammarNote": "Dùng 'I see your point, but...' để phản bác một cách lịch sự trong tranh biện."
+          },
+          {
+            "id": "s-ec-3-full-vers-3",
+            "promptVi": "Hơn nữa, bạn sẽ có được công việc tốt hơn trong tương lai.",
+            "targetSentence": "First, you will get a better job in the future.",
+            "chunks": [
+              "First,",
+              "you",
+              "will",
+              "get",
+              "a",
+              "better",
+              "job",
+              "in",
+              "the",
+              "future."
+            ],
+            "grammarNote": "Dùng 'First' để liệt kê các luận điểm chính."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u14-study-abroad-deb-4",
+        "journeyId": "journey-ec-3-full-version-2-0-u14-study-abroad-deb",
+        "order": 4,
+        "title": "Study Abroad Debate Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ec-3-full-vers-1",
+            "question": "Which phrase describes the feeling of anxiety when moving to a new culture?",
+            "options": [
+              "Culture shock",
+              "Language barrier",
+              "Money problems",
+              "Build self-confidence"
+            ],
+            "correctIndex": 0,
+            "explanation": "Culture shock (sốc văn hóa) là cảm giác bỡ ngỡ hoặc lo lắng khi trải nghiệm một nền văn hóa xa lạ.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-2",
+            "question": "Which phrase is best used to disagree politely in a debate?",
+            "options": [
+              "I agree with you completely.",
+              "I see your point, but I think...",
+              "That is totally wrong.",
+              "Stop talking about that."
+            ],
+            "correctIndex": 1,
+            "explanation": "'I see your point, but I think...' là cách diễn đạt lịch sự để đưa ra ý kiến bất đồng trong tranh biện.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-ec-3-full-vers-3",
+            "question": "Choose the correct collocation for finding employment opportunities.",
+            "options": [
+              "Make a better job",
+              "Do a better job",
+              "Get a better job",
+              "Take a better job"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ta dùng động từ 'get' với cụm từ 'a better job' (có được công việc tốt hơn).",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-ec-3-full-vers-4",
+            "question": "What is the function of the phrase 'To sum up' in a debate?",
+            "options": [
+              "To introduce a new topic",
+              "To disagree with the opponent",
+              "To conclude the argument",
+              "To ask a question"
+            ],
+            "correctIndex": 2,
+            "explanation": "'To sum up' hoặc 'To recap' được dùng để tóm tắt lại vấn đề và đưa ra kết luận.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u14-study-abroad-deb-5",
+        "journeyId": "journey-ec-3-full-version-2-0-u14-study-abroad-deb",
+        "order": 5,
+        "title": "Boss: Debate Master Alex",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Debate Master!",
+        "bossName": "Debate Master Alex",
+        "bossRole": "Trọng tài Tranh biện",
+        "bossEmoji": "👨‍⚖️",
+        "bossTaunt": "Let's see if you can defend your position on studying abroad!",
+        "listeningItems": [
+          {
+            "id": "b-ec-3-full-vers-l1",
+            "sentence": "Studying abroad allows you to broaden your knowledge.",
+            "meaningVi": "Du học cho phép bạn mở rộng kiến thức của mình.",
+            "speaker": "Judge Alex",
+            "accent": "en-US",
+            "blankWord": "broaden your knowledge",
+            "options": [
+              "broaden your knowledge",
+              "culture shock",
+              "money problems",
+              "language barrier"
+            ],
+            "hint": "Cụm từ chỉ việc tích lũy thêm kiến thức khi học tập."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ec-3-full-vers-s1",
+            "promptVi": "Tóm lại, điểm chính là du học giúp bạn phát triển sự nghiệp.",
+            "targetSentence": "To sum up, the main point is studying abroad helps your career.",
+            "chunks": [
+              "To",
+              "sum",
+              "up,",
+              "the",
+              "main",
+              "point",
+              "is",
+              "studying",
+              "abroad",
+              "helps",
+              "your",
+              "career."
+            ],
+            "grammarNote": "Dùng 'To sum up' để đưa ra phần kết luận chốt hạ vấn đề."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ec-3-full-vers-q1",
+            "question": "Which phrase is used to present the most important point?",
+            "options": [
+              "Most importantly, I want to mention that...",
+              "I see your point, but...",
+              "It's good to see you all here.",
+              "To sum up..."
+            ],
+            "correctIndex": 0,
+            "explanation": "'Most importantly, I want to mention that...' dùng để nhấn mạnh ý quan trọng nhất.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ec-3-full-vers-1",
+            "promptVi": "Chào mừng khán giả: It's good to see you all here.",
+            "targetPhrase": "It's good to see you all here.",
+            "ipa": "/ɪts ɡʊd tuː siː juː ɔːl hɪr/",
+            "tip": "Nhấn mạnh vào từ 'good' và 'all' để tạo sự thân thiện, cởi mở khi bắt đầu nói."
+          },
+          {
+            "id": "sp-ec-3-full-vers-2",
+            "promptVi": "Phản bác ý kiến: I see your point, but I think...",
+            "targetPhrase": "I see your point, but I think it's expensive.",
+            "ipa": "/aɪ siː jʊər pɔɪnt, bʌt aɪ θɪŋk ɪts ɪkˈspensɪv/",
+            "tip": "Đọc chậm rãi, hạ giọng ở vế đầu để thể hiện sự tôn trọng đối phương trước khi phản bác."
+          }
+        ]
+      }
+    ]
+  }
+}

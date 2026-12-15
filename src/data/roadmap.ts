@@ -1,4 +1,13 @@
-import { PlacementQuestion, RoadmapTier } from '@/types/learning';
+import { CEFRLevel, PlacementQuestion, RoadmapTier } from '@/types/learning';
+import { GENERATED_JOURNEYS } from './generated';
+
+function generatedIdsForTier(targetLevel: CEFRLevel): string[] {
+  return GENERATED_JOURNEYS.filter((j) =>
+    targetLevel === 'A2'
+      ? j.primaryLevel === 'A1' || j.primaryLevel === 'A2'
+      : j.primaryLevel === targetLevel
+  ).map((j) => j.id);
+}
 
 export const ROADMAP_TIERS: RoadmapTier[] = [
   {
@@ -16,7 +25,7 @@ export const ROADMAP_TIERS: RoadmapTier[] = [
       'Nghe hiểu các đoạn hội thoại đời thường tại nhà ga, quán ăn với giọng Anh & Mỹ.',
       'Tránh các lỗi phát âm kinh điển như âm câm trong "receipt" hay "queue".',
     ],
-    journeyIds: ['journey-london', 'journey-dining'],
+    journeyIds: ['journey-london', 'journey-dining', ...generatedIdsForTier('A2')],
     recommendedArticleId: 'art-coffee-culture',
   },
   {
@@ -34,7 +43,7 @@ export const ROADMAP_TIERS: RoadmapTier[] = [
       'Tự tin làm thủ tục sân bay, quá cảnh, khai báo hải quan khi đi công tác/du lịch.',
       'Nghe hiểu bản tin sức khỏe & đời sống VOA và bàn luận về cân bằng cuộc sống.',
     ],
-    journeyIds: ['journey-workplace', 'journey-travel', 'journey-health'],
+    journeyIds: ['journey-workplace', 'journey-travel', 'journey-health', ...generatedIdsForTier('B1')],
     recommendedArticleId: 'art-voa-sleep',
   },
   {
@@ -52,7 +61,7 @@ export const ROADMAP_TIERS: RoadmapTier[] = [
       'Sử dụng thành ngữ tự nhiên như người bản xứ mà không bị dịch từng chữ ngô nghê.',
       'Mở bài thuyết trình lôi cuốn, khơi dậy tò mò và truyền tải key takeaway chuẩn TED.',
     ],
-    journeyIds: ['journey-tech', 'journey-idioms', 'journey-ted'],
+    journeyIds: ['journey-tech', 'journey-idioms', 'journey-ted', ...generatedIdsForTier('B2')],
     recommendedArticleId: 'art-ted-storytelling',
   },
   {
@@ -70,7 +79,7 @@ export const ROADMAP_TIERS: RoadmapTier[] = [
       'Sử dụng cấu trúc đảo ngữ nhấn mạnh (Not only... did...) và ngôn ngữ khách quan (hedging).',
       'Mô tả biểu đồ, tương quan dữ liệu và bảo vệ luận điểm học thuật ở cấp độ IELTS 7.5–8.0.',
     ],
-    journeyIds: ['journey-global', 'journey-ielts'],
+    journeyIds: ['journey-global', 'journey-ielts', ...generatedIdsForTier('C1')],
     recommendedArticleId: 'art-ielts-urban',
   },
 ];

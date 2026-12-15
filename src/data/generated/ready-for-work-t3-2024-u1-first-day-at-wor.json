@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "sourceFile": "Ready for work. (T3.2024)",
+    "generatedAt": "2026-12-15T09:04:29.586Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ready-for-work-1-background",
+      "word": "background",
+      "ipa": "/ˈbækɡraʊnd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nền tảng, kinh nghiệm",
+      "definitionEn": "the experience and history that someone has",
+      "example": "I come from a background in sales and customer service.",
+      "exampleVi": "Tôi có nền tảng về bán hàng và dịch vụ khách hàng.",
+      "usageTip": "Dùng cấu trúc 'have a background in [lĩnh vực]' để nói về chuyên môn.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-2-expertise",
+      "word": "expertise",
+      "ipa": "/ˌekspɜːˈtiːz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chuyên môn, sự thành thạo",
+      "definitionEn": "expert skill or knowledge in a particular field",
+      "example": "I am excited to contribute my expertise to the team.",
+      "exampleVi": "Tôi rất hào hứng được đóng góp chuyên môn của mình cho đội ngũ.",
+      "usageTip": "Đây là danh từ không đếm được, thường đi với động từ 'contribute'.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-3-dedication",
+      "word": "dedication",
+      "ipa": "/ˌdedɪˈkeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự cống hiến, tận tụy",
+      "definitionEn": "the quality of being dedicated or committed to a task or purpose",
+      "example": "His expertise and dedication will greatly contribute to our success.",
+      "exampleVi": "Chuyên môn và sự cống hiến của anh ấy sẽ đóng góp lớn cho thành công của chúng ta.",
+      "usageTip": "Thường đi kèm với từ 'hard work' hoặc 'expertise' trong môi trường công sở.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-4-exceed",
+      "word": "exceed",
+      "ipa": "/ɪkˈsiːd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "vượt quá (mức kỳ vọng, chỉ tiêu)",
+      "definitionEn": "to be greater in number or size than something, or to go beyond a limit",
+      "example": "John successfully managed client accounts and exceeded sales targets.",
+      "exampleVi": "John đã quản lý thành công các tài khoản khách hàng và vượt chỉ tiêu doanh số.",
+      "usageTip": "Thường kết hợp với các từ như 'targets', 'expectations', 'limits'.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-ready-for-work-t3-2024-u1-first-day-at-wor",
+    "slug": "ready-for-work-t3-2024-u1-first-day-at-wor",
+    "title": "First Day at Work",
+    "subtitle": "Làm chủ kỹ năng tự giới thiệu và chào hỏi chuyên nghiệp nơi công sở",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "💼",
+    "sourceInspiration": "Ready for work. (T3.2024)",
+    "description": "Học cách giới thiệu bản thân, đồng nghiệp và sử dụng thì Hiện tại đơn tự tin trong ngày làm việc đầu tiên.",
+    "storySetting": "Bạn đang bước vào văn phòng hiện đại trong ngày đầu tiên đi làm và gặp gỡ các đồng nghiệp mới.",
+    "trophyName": "Office Pro",
+    "stages": [
+      {
+        "id": "ready-for-work-t3-2024-u1-first-day-at-wor-1",
+        "journeyId": "journey-ready-for-work-t3-2024-u1-first-day-at-wor",
+        "order": 1,
+        "title": "First Day at Work Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Ready for work. (T3.2024).",
+        "vocabIds": [
+          "v-ready-for-work-1-background",
+          "v-ready-for-work-2-expertise",
+          "v-ready-for-work-3-dedication",
+          "v-ready-for-work-4-exceed",
+          "v-business-resul-2-colleague"
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u1-first-day-at-wor-2",
+        "journeyId": "journey-ready-for-work-t3-2024-u1-first-day-at-wor",
+        "order": 2,
+        "title": "First Day at Work Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ready-for-work-1",
+            "sentence": "I’d like to introduce you to Peter from IT.",
+            "meaningVi": "Tôi muốn giới thiệu bạn với Peter bên bộ phận IT.",
+            "speaker": "Manager (UK)",
+            "accent": "en-US",
+            "blankWord": "introduce",
+            "options": [
+              "introduce",
+              "welcome",
+              "meet",
+              "greet"
+            ],
+            "hint": "Dùng khi muốn giới thiệu ai đó với người khác."
+          },
+          {
+            "id": "l-ready-for-work-2",
+            "sentence": "You must be Eric from Madrid.",
+            "meaningVi": "Bạn hẳn là Eric đến từ Madrid.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "must",
+            "options": [
+              "must",
+              "should",
+              "can",
+              "will"
+            ],
+            "hint": "Động từ khuyết thiếu dùng để phỏng đoán chắc chắn."
+          },
+          {
+            "id": "l-ready-for-work-3",
+            "sentence": "It’s a pleasure to meet you.",
+            "meaningVi": "Rất hân hạnh được gặp bạn.",
+            "speaker": "Supervisor (US)",
+            "accent": "en-US",
+            "blankWord": "pleasure",
+            "options": [
+              "pleasure",
+              "happy",
+              "glad",
+              "nice"
+            ],
+            "hint": "Danh từ đi trong câu chào hỏi lịch sự."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u1-first-day-at-wor-3",
+        "journeyId": "journey-ready-for-work-t3-2024-u1-first-day-at-wor",
+        "order": 3,
+        "title": "First Day at Work Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ready-for-work-1",
+            "promptVi": "Tôi đến từ một nền tảng về bán hàng và dịch vụ khách hàng.",
+            "targetSentence": "I come from a background in sales and customer service",
+            "chunks": [
+              "I come",
+              "from a background",
+              "in sales",
+              "and customer service"
+            ],
+            "grammarNote": "Sử dụng thì Hiện tại đơn (Present Simple) để nói về xuất thân, kinh nghiệm nghề nghiệp chung."
+          },
+          {
+            "id": "s-ready-for-work-2",
+            "promptVi": "Hãy để tôi dẫn bạn đi quanh văn phòng.",
+            "targetSentence": "Let me show you around the office",
+            "chunks": [
+              "Let me",
+              "show you",
+              "around",
+              "the office"
+            ],
+            "grammarNote": "Cấu trúc 'Let me + V' dùng để đề nghị giúp đỡ hoặc làm gì đó cho ai một cách lịch sự."
+          },
+          {
+            "id": "s-ready-for-work-3",
+            "promptVi": "Chúng tôi rất tự tin vào sự cống hiến của anh ấy.",
+            "targetSentence": "We are confident in his expertise and dedication",
+            "chunks": [
+              "We are",
+              "confident in",
+              "his expertise",
+              "and dedication"
+            ],
+            "grammarNote": "Sử dụng động từ 'to be' (are) với tính từ 'confident' trong thì Hiện tại đơn."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u1-first-day-at-wor-4",
+        "journeyId": "journey-ready-for-work-t3-2024-u1-first-day-at-wor",
+        "order": 4,
+        "title": "First Day at Work Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ready-for-work-1",
+            "question": "Chọn dạng đúng của động từ: 'He ___ with me in the Lime company.'",
+            "options": [
+              "work",
+              "works",
+              "working",
+              "is work"
+            ],
+            "correctIndex": 1,
+            "explanation": "Chủ ngữ là 'He' (ngôi thứ ba số ít) ở thì Hiện tại đơn nên động từ phải thêm 's' thành 'works'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-2",
+            "question": "Đâu là cụm từ dùng để giới thiệu người khác?",
+            "options": [
+              "My name is John.",
+              "I don't believe we've met.",
+              "I'd like you to meet Sarah.",
+              "How do you do?"
+            ],
+            "correctIndex": 2,
+            "explanation": "'I'd like you to meet [name]' là cấu trúc chuẩn để giới thiệu người khác trong môi trường công sở.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ready-for-work-3",
+            "question": "Điền từ thích hợp vào chỗ trống: 'John consistently ___ sales targets in his previous role.'",
+            "options": [
+              "exceeded",
+              "missed",
+              "lost",
+              "dropped"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cụm từ 'exceed sales targets' có nghĩa là vượt chỉ tiêu doanh số.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-ready-for-work-4",
+            "question": "Chọn câu phủ định đúng ở thì Hiện tại đơn:",
+            "options": [
+              "She doesn't likes music.",
+              "She isn't like music.",
+              "She don't like music.",
+              "She doesn't like music."
+            ],
+            "correctIndex": 3,
+            "explanation": "Với chủ ngữ số ít 'She', dạng phủ định của động từ thường là 'doesn't + V (nguyên mẫu)'.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u1-first-day-at-wor-5",
+        "journeyId": "journey-ready-for-work-t3-2024-u1-first-day-at-wor",
+        "order": 5,
+        "title": "Boss: Director David",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Office Pro!",
+        "bossName": "Director David",
+        "bossRole": "Giám đốc nhân sự khó tính",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if you can handle my introduction test!",
+        "listeningItems": [
+          {
+            "id": "b-ready-for-work-l1",
+            "sentence": "John has excellent communication skills and a keen eye for detail.",
+            "meaningVi": "John có kỹ năng giao tiếp xuất sắc và sự tỉ mỉ sắc bén.",
+            "speaker": "Director David",
+            "accent": "en-US",
+            "blankWord": "communication",
+            "options": [
+              "communication",
+              "presentation",
+              "negotiation",
+              "conversation"
+            ],
+            "hint": "Kỹ năng truyền đạt thông tin và trò chuyện với mọi người."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ready-for-work-s1",
+            "promptVi": "Tôi rất hào hứng được đóng góp chuyên môn của mình.",
+            "targetSentence": "I am excited to contribute my expertise",
+            "chunks": [
+              "I am",
+              "excited to",
+              "contribute",
+              "my expertise"
+            ],
+            "grammarNote": "Cấu trúc 'excited to + V' thể hiện sự hào hứng khi làm việc gì đó."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ready-for-work-q1",
+            "question": "Khi gặp ai đó lần đầu tiên trong công việc, câu nào sau đây là phản hồi lịch sự nhất?",
+            "options": [
+              "Go away.",
+              "It’s a pleasure to meet you.",
+              "Who are you?",
+              "I don't care."
+            ],
+            "correctIndex": 1,
+            "explanation": "'It’s a pleasure to meet you' là câu đáp lại chuẩn mực và lịch sự khi được giới thiệu.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ready-for-work-1",
+            "promptVi": "Chào mọi người, tên tôi là Eric.",
+            "targetPhrase": "Hello everyone, my name is Eric",
+            "ipa": "/həˈləʊ ˈevriwʌn maɪ neɪm ɪz ˈerɪk/",
+            "tip": "Đọc nhấn mạnh vào tên của bạn và giữ nhịp điệu vui vẻ, cởi mở."
+          },
+          {
+            "id": "sp-ready-for-work-2",
+            "promptVi": "Rất hân hạnh được gặp bạn.",
+            "targetPhrase": "Pleased to meet you",
+            "ipa": "/pliːzd tuː miːt juː/",
+            "tip": "Nối âm nhẹ giữa từ 'pleased' và 'to'."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Upper Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:27:51.355Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-start-up-fin",
+      "word": "start-up finance",
+      "ipa": "/ˈstɑːt.ʌp ˈfaɪ.næns/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "vốn khởi nghiệp",
+      "definitionEn": "Money used to set up a new business",
+      "example": "The biggest challenge is to raise enough start-up finance.",
+      "exampleVi": "Thử thách lớn nhất là huy động đủ vốn khởi nghiệp.",
+      "usageTip": "Thường đi với các động từ như 'raise' hoặc 'secure'.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-business-pla",
+      "word": "business plan",
+      "ipa": "/ˈbɪz.nɪs plæn/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "kế hoạch kinh doanh",
+      "definitionEn": "A detailed document describing future business operations and goals",
+      "example": "You need a well-written business plan with financial estimates.",
+      "exampleVi": "Bạn cần một kế hoạch kinh doanh được viết tốt kèm theo các ước tính tài chính.",
+      "usageTip": "Rất quan trọng khi đi vay vốn ngân hàng.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-pop-up",
+      "word": "pop-up",
+      "ipa": "/ˈpɒp.ʌp/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cửa hàng/hoạt động kinh doanh tạm thời",
+      "definitionEn": "A temporary place to sell products for a short period",
+      "example": "Consider doing a pop-up by renting a temporary space.",
+      "exampleVi": "Hãy cân nhắc mở cửa hàng pop-up bằng cách thuê một mặt bằng tạm thời.",
+      "usageTip": "Thường dùng để chỉ các cửa hàng mở ra trong thời gian ngắn để thử nghiệm thị trường.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-angel-invest",
+      "word": "angel investor",
+      "ipa": "/ˈeɪn.dʒəl ɪnˈves.tər/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "nhà đầu tư thiên thần",
+      "definitionEn": "Someone investing in a business in return for part of its profits",
+      "example": "An angel investor can provide both money and valuable experience.",
+      "exampleVi": "Một nhà đầu tư thiên thần có thể cung cấp cả tiền bạc lẫn kinh nghiệm quý báu.",
+      "usageTip": "Nhà đầu tư cá nhân rót vốn vào các start-up giai đoạn đầu.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-collaborate",
+      "word": "collaborate",
+      "ipa": "/kəˈlæb.ə.reɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "hợp tác",
+      "definitionEn": "To work together with someone on a project",
+      "example": "Do you often collaborate with colleagues in other countries?",
+      "exampleVi": "Bạn có thường xuyên hợp tác với các đồng nghiệp ở các quốc gia khác không?",
+      "usageTip": "Đi với giới từ 'with' khi nói hợp tác với ai.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-upper-interm-u9-new-business-net",
+    "slug": "business-result-upper-interm-u9-new-business-net",
+    "title": "New Business & Networking",
+    "subtitle": "Học từ vựng khởi nghiệp và kỹ năng giữ liên lạc chuyên nghiệp",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "🚀",
+    "sourceInspiration": "Business Result Upper Intermediate Student s Book",
+    "description": "Khám phá từ vựng về tài trợ khởi nghiệp, chiến lược kinh doanh và cách duy trì mối quan hệ công việc hiệu quả.",
+    "storySetting": "Bạn đang gặp lại một người đồng nghiệp cũ tại một quán cà phê để trao đổi về cơ hội hợp tác kinh doanh mới.",
+    "trophyName": "Startup Expert",
+    "stages": [
+      {
+        "id": "business-result-upper-interm-u9-new-business-net-1",
+        "journeyId": "journey-business-result-upper-interm-u9-new-business-net",
+        "order": 1,
+        "title": "New Business & Networking Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Business Result Upper Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-start-up-fin",
+          "v-business-resul-2-business-pla",
+          "v-business-resul-3-pop-up",
+          "v-business-resul-4-angel-invest",
+          "v-business-resul-5-collaborate"
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u9-new-business-net-2",
+        "journeyId": "journey-business-result-upper-interm-u9-new-business-net",
+        "order": 2,
+        "title": "New Business & Networking Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "The first challenge is to raise enough start-up finance to set up the business.",
+            "meaningVi": "Thử thách đầu tiên là huy động đủ vốn khởi nghiệp để thành lập doanh nghiệp.",
+            "speaker": "Business Mentor (UK)",
+            "accent": "en-GB",
+            "blankWord": "start-up finance",
+            "options": [
+              "start-up finance",
+              "market research",
+              "office space",
+              "bank loan"
+            ],
+            "hint": "Cụm từ chỉ nguồn tiền ban đầu để thành lập công ty."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "Consider doing a pop-up by renting a temporary space during a busy event.",
+            "meaningVi": "Hãy cân nhắc làm cửa hàng pop-up bằng cách thuê một không gian tạm thời trong sự kiện đông đúc.",
+            "speaker": "Consultant (UK)",
+            "accent": "en-GB",
+            "blankWord": "pop-up",
+            "options": [
+              "pop-up",
+              "branch",
+              "factory",
+              "franchise"
+            ],
+            "hint": "Loại hình kinh doanh hoặc cửa hàng mang tính tạm thời."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "Do you often use video communication tools to collaborate with colleagues?",
+            "meaningVi": "Bạn có thường xuyên sử dụng các công cụ giao tiếp video để cộng tác với đồng nghiệp không?",
+            "speaker": "Survey Coordinator (US)",
+            "accent": "en-GB",
+            "blankWord": "collaborate",
+            "options": [
+              "collaborate",
+              "compete",
+              "argue",
+              "disconnect"
+            ],
+            "hint": "Đồng nghĩa với việc làm việc cùng nhau."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u9-new-business-net-3",
+        "journeyId": "journey-business-result-upper-interm-u9-new-business-net",
+        "order": 3,
+        "title": "New Business & Networking Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Thử thách lớn nhất là huy động đủ vốn.",
+            "targetSentence": "The biggest challenge is to raise enough finance",
+            "chunks": [
+              "The biggest challenge",
+              "is to",
+              "raise",
+              "enough finance"
+            ],
+            "grammarNote": "Dùng cấu trúc 'The challenge is to + verb' để nêu lên một vấn đề cần giải quyết."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Tôi không chắc liệu bạn có nhớ tôi hay không.",
+            "targetSentence": "I am not sure if you remember me",
+            "chunks": [
+              "I am not sure",
+              "if you",
+              "remember",
+              "me"
+            ],
+            "grammarNote": "Mệnh đề gián tiếp với 'if' thường dùng khi bắt đầu cuộc gọi chào hỏi người quen lâu ngày."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Đó thực sự là lý do tại sao tôi gọi điện.",
+            "targetSentence": "That is actually the reason why I am calling",
+            "chunks": [
+              "That is actually",
+              "the reason why",
+              "I am",
+              "calling"
+            ],
+            "grammarNote": "Cụm từ hữu ích để chuyển chủ đề sang mục đích chính của cuộc trò chuyện."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u9-new-business-net-4",
+        "journeyId": "journey-business-result-upper-interm-u9-new-business-net",
+        "order": 4,
+        "title": "New Business & Networking Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Which adverb is typically used with ungradable adjectives like 'perfect' or 'ridiculous'?",
+            "options": [
+              "very",
+              "extremely",
+              "completely",
+              "fairly"
+            ],
+            "correctIndex": 2,
+            "explanation": "Các tính từ không phân độ (ungradable adjectives) thường đi với trạng từ như 'completely', 'totally', 'absolutely'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "What does a pop-up business primarily involve?",
+            "options": [
+              "A permanent large supermarket",
+              "A temporary place to sell products",
+              "An online banking app",
+              "A government tax office"
+            ],
+            "correctIndex": 1,
+            "explanation": "Pop-up nghĩa là một địa điểm hoặc cửa hàng bán hàng tạm thời trong một khoảng thời gian ngắn.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Which expression is best used when you want to politely avoid saying 'no' directly to a request?",
+            "options": [
+              "No, I will never do that.",
+              "I hate this idea.",
+              "Can I get back to you on that one later?",
+              "Stop asking me."
+            ],
+            "correctIndex": 2,
+            "explanation": "Cụm từ 'Can I get back to you on that one later?' là cách lịch sự để hoãn trả lời thay vì từ chối thẳng thừng.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "Choose the correct collocation for starting a new enterprise:",
+            "options": [
+              "raise start-up finance",
+              "make start-up finance",
+              "do start-up finance",
+              "take start-up finance"
+            ],
+            "correctIndex": 0,
+            "explanation": "Động từ chuẩn đi với 'start-up finance' trong kinh doanh là 'raise' (huy động vốn).",
+            "category": "Collocation"
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u9-new-business-net-5",
+        "journeyId": "journey-business-result-upper-interm-u9-new-business-net",
+        "order": 5,
+        "title": "Boss: Mr. Harrison",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Startup Expert!",
+        "bossName": "Mr. Harrison",
+        "bossRole": "Giám đốc Quỹ Đầu tư",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if your business English and startup knowledge are truly investor-ready!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "By working with investors, you get the financial support you need.",
+            "meaningVi": "Bằng cách làm việc với các nhà đầu tư, bạn nhận được sự hỗ trợ tài chính cần thiết.",
+            "speaker": "Investor",
+            "accent": "en-GB",
+            "blankWord": "financial support",
+            "options": [
+              "financial support",
+              "marketing strategy",
+              "office supply",
+              "legal advice"
+            ],
+            "hint": "Cụm từ chỉ sự trợ giúp về tiền bạc."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Tôi không gặp bạn đã lâu quá rồi.",
+            "targetSentence": "I have not seen you for ages",
+            "chunks": [
+              "I have not",
+              "seen you",
+              "for",
+              "ages"
+            ],
+            "grammarNote": "Cấu trúc 'haven't seen someone for ages' dùng để chào hỏi người quen lâu ngày không gặp."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "What is the primary role of an 'angel investor'?",
+            "options": [
+              "To audit company tax records",
+              "To invest money in a business in return for a share of profits",
+              "To manage daily office cleaning",
+              "To provide free legal documents"
+            ],
+            "correctIndex": 1,
+            "explanation": "Angel investor là nhà đầu tư cá nhân rót vốn vào công ty để đổi lấy một phần lợi nhuận hoặc cổ phần.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Nói câu chào hỏi khi tình cờ gặp lại đồng nghiệp cũ.",
+            "targetPhrase": "I haven't seen you for ages.",
+            "ipa": "/aɪ ˈhæv.ənt siːn juː fər ˈeɪ.dʒɪz/",
+            "tip": "Nhấn mạnh vào từ 'ages' với giọng điệu thân thiện, vui vẻ."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Đưa ra lời từ chối khéo léo hoặc xin thời gian suy nghĩ.",
+            "targetPhrase": "Can I get back to you on that one later?",
+            "ipa": "/kæn aɪ ɡet bæk tuː juː ɒn ðæt wʌn ˈleɪ.tər/",
+            "tip": "Giữ ngữ điệu lên giọng nhẹ nhàng ở cuối câu để thể hiện sự cân nhắc."
+          }
+        ]
+      }
+    ]
+  }
+}

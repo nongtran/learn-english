@@ -1,0 +1,380 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Pre-Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:26:21.413Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-meet-deadlin",
+      "word": "meet deadlines",
+      "ipa": "/miːt ˈdedlaɪnz/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "hoàn thành công việc đúng hạn",
+      "definitionEn": "to finish a job or task by the required time",
+      "example": "If we want to impress the client, we must meet deadlines.",
+      "exampleVi": "Nếu muốn gây ấn tượng với khách hàng, chúng ta phải hoàn thành công việc đúng hạn.",
+      "usageTip": "Thường đi kèm với các từ chỉ tiến độ dự án trong môi trường công sở.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-save-time",
+      "word": "save time",
+      "ipa": "/seɪv taɪm/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "tiết kiệm thời gian",
+      "definitionEn": "to prevent time from being wasted or spent uselessly",
+      "example": "We introduced a one-hour limit for meetings to save time.",
+      "exampleVi": "Chúng tôi áp dụng giới hạn một tiếng cho các cuộc họp để tiết kiệm thời gian.",
+      "usageTip": "Cụm từ rất hữu ích khi thảo luận về hiệu suất làm việc.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-run-out-of-t",
+      "word": "run out of time",
+      "ipa": "/rʌn aʊt əv taɪm/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "hết thời gian",
+      "definitionEn": "to have no time left to complete something",
+      "example": "We always run out of time before finishing the report.",
+      "exampleVi": "Chúng tôi luôn bị hết thời gian trước khi hoàn thành báo cáo.",
+      "usageTip": "Dùng khi bạn không còn đủ thời gian để làm việc gì đó.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-allow-time",
+      "word": "allow time",
+      "ipa": "/əˈlaʊ taɪm/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "dành thời gian, dự trù thời gian",
+      "definitionEn": "to set aside enough time for a particular task",
+      "example": "You should allow time to practise your presentation.",
+      "exampleVi": "Bạn nên dành thời gian để luyện tập bài thuyết trình của mình.",
+      "usageTip": "Rất quan trọng khi lập kế hoạch công việc hàng ngày.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-waste-time",
+      "word": "waste time",
+      "ipa": "/weɪst taɪm/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "lãng phí thời gian",
+      "definitionEn": "to use time badly or without any useful result",
+      "example": "I waste so much time answering unnecessary calls.",
+      "exampleVi": "Tôi lãng phí rất nhiều thời gian để trả lời các cuộc gọi không cần thiết.",
+      "usageTip": "Dùng để diễn tả việc sử dụng thời gian kém hiệu quả.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-issue",
+      "word": "issue",
+      "ipa": "/ˈɪʃuː/",
+      "partOfSpeech": "noun",
+      "meaningVi": "vấn đề, sự cố",
+      "definitionEn": "a problem or subject for discussion",
+      "example": "We have an issue with delivery this week.",
+      "exampleVi": "Chúng ta đang gặp một vấn đề với việc giao hàng trong tuần này.",
+      "usageTip": "Từ lịch sự và chuyên nghiệp hơn từ 'problem' trong kinh doanh.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-pre-intermed-u13-mastering-time-a",
+    "slug": "business-result-pre-intermed-u13-mastering-time-a",
+    "title": "Mastering Time and Deadlines",
+    "subtitle": "Học cách quản lý thời gian, câu điều kiện loại 2 và thương lượng điều kiện công việc",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "⏰",
+    "sourceInspiration": "Business Result Pre-Intermediate Student s Book",
+    "description": "Nâng cao kỹ năng quản lý thời gian trong công việc, thực hành câu điều kiện loại 2 để thảo luận giả định và học cách đàm phán hiệu quả.",
+    "storySetting": "Bạn đang chuẩn bị cho một cuộc họp quan trọng với đối tác nước ngoài về tiến độ dự án và đàm phán thời hạn giao hàng.",
+    "trophyName": "Time Management Master",
+    "stages": [
+      {
+        "id": "business-result-pre-intermed-u13-mastering-time-a-1",
+        "journeyId": "journey-business-result-pre-intermed-u13-mastering-time-a",
+        "order": 1,
+        "title": "Mastering Time and Deadlines Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Pre-Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-meet-deadlin",
+          "v-business-resul-2-save-time",
+          "v-business-resul-3-run-out-of-t",
+          "v-business-resul-4-allow-time",
+          "v-business-resul-5-waste-time",
+          "v-business-resul-6-issue"
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u13-mastering-time-a-2",
+        "journeyId": "journey-business-result-pre-intermed-u13-mastering-time-a",
+        "order": 2,
+        "title": "Mastering Time and Deadlines Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "To save time, we've tried introducing a one-hour limit.",
+            "meaningVi": "Để tiết kiệm thời gian, chúng tôi đã thử áp dụng giới hạn một giờ.",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "save time",
+            "options": [
+              "save time",
+              "waste time",
+              "spend time",
+              "take time"
+            ],
+            "hint": "Cụm từ chỉ việc sử dụng thời gian hiệu quả hơn bằng cách giới hạn."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "I know reports take a long time to do, but I never allow time for them.",
+            "meaningVi": "Tôi biết làm báo cáo mất nhiều thời gian, nhưng tôi không bao giờ dành thời gian cho chúng.",
+            "speaker": "Colleague (US)",
+            "accent": "en-GB",
+            "blankWord": "allow time",
+            "options": [
+              "allow time",
+              "make time",
+              "spend time",
+              "save time"
+            ],
+            "hint": "Cụm từ có nghĩa là dự trù hoặc dành sẵn thời gian."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "We always run out of time during our weekly meetings.",
+            "meaningVi": "Chúng tôi luôn bị hết thời gian trong các cuộc họp hàng tuần.",
+            "speaker": "Project Lead",
+            "accent": "en-GB",
+            "blankWord": "run out of time",
+            "options": [
+              "run out of time",
+              "save time",
+              "waste time",
+              "meet deadlines"
+            ],
+            "hint": "Cụm từ diễn tả tình trạng cạn kiệt thời gian."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u13-mastering-time-a-3",
+        "journeyId": "journey-business-result-pre-intermed-u13-mastering-time-a",
+        "order": 3,
+        "title": "Mastering Time and Deadlines Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Nếu tôi sống ở Mỹ, tôi sẽ phát điên mất.",
+            "targetSentence": "I would go crazy if I lived in the USA.",
+            "chunks": [
+              "I would",
+              "go crazy",
+              "if I lived",
+              "in the USA."
+            ],
+            "distractors": [
+              "will go",
+              "if I live"
+            ],
+            "grammarNote": "Câu điều kiện loại 2: Mệnh đề chính dùng 'would + V-inf', mệnh đề 'if' dùng thì quá khứ đơn để chỉ sự việc giả định ở hiện tại."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Bạn sẽ nói gì nếu sếp yêu cầu bạn làm thêm giờ?",
+            "targetSentence": "What would you say if your boss asked you to work longer hours?",
+            "chunks": [
+              "What would you say",
+              "if your boss",
+              "asked you",
+              "to work longer hours?"
+            ],
+            "grammarNote": "Dùng câu điều kiện loại 2 dạng câu hỏi để đặt giả định cho tình huống không có thực ở hiện tại."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Chúng ta có một vấn đề về việc giao hàng.",
+            "targetSentence": "We have an issue with delivery.",
+            "chunks": [
+              "We have",
+              "an issue",
+              "with",
+              "delivery."
+            ],
+            "grammarNote": "Dùng cấu trúc 'have an issue with' để nêu lên vấn đề một cách lịch sự trong đàm phán."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u13-mastering-time-a-4",
+        "journeyId": "journey-business-result-pre-intermed-u13-mastering-time-a",
+        "order": 4,
+        "title": "Mastering Time and Deadlines Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Chọn dạng đúng của động từ cho câu điều kiện loại 2: If they _____ the travel budget, we could go to the conference.",
+            "options": [
+              "increase",
+              "increased",
+              "will increase",
+              "would increase"
+            ],
+            "correctIndex": 1,
+            "explanation": "Trong câu điều kiện loại 2, mệnh đề 'if' sử dụng thì quá khứ đơn (increased).",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "Cụm từ nào nghĩa là 'hoàn thành công việc đúng hạn'?",
+            "options": [
+              "waste time",
+              "meet deadlines",
+              "allow time",
+              "run out of time"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Meet deadlines' là cụm từ chuẩn xác chỉ việc hoàn thành các mốc thời gian công việc đúng hạn.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Khi muốn giới thiệu một vấn đề trong đàm phán công việc, ta có thể dùng câu nào?",
+            "options": [
+              "We have an issue with delivery.",
+              "That would be great.",
+              "I agree completely.",
+              "See you tomorrow."
+            ],
+            "correctIndex": 0,
+            "explanation": "'We have an issue with...' là mẫu câu chuẩn để mô tả vấn đề với đối tác.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "Sự khác biệt giữa 'on time' và 'in time' là gì?",
+            "options": [
+              "Không có sự khác biệt.",
+              "On time là trước khi quá muộn, in time là đúng giờ.",
+              "On time nghĩa là chính xác vào thời điểm đã định, in time nghĩa là trước khi quá muộn.",
+              "In time luôn dùng cho xe buýt."
+            ],
+            "correctIndex": 2,
+            "explanation": "'On time' có nghĩa là chính xác tại thời điểm được hẹn, còn 'in time' có nghĩa là kịp lúc, trước khi quá muộn.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u13-mastering-time-a-5",
+        "journeyId": "journey-business-result-pre-intermed-u13-mastering-time-a",
+        "order": 5,
+        "title": "Boss: Mr. Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Time Management Master!",
+        "bossName": "Mr. Vance",
+        "bossRole": "Giám đốc Vận hành Khắt khe",
+        "bossEmoji": "👨‍💼",
+        "bossTaunt": "Let's see if your time management and negotiation skills are up to standard!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "We delivered the product in time, two days before the deadline.",
+            "meaningVi": "Chúng tôi đã giao sản phẩm kịp lúc, hai ngày trước hạn chót.",
+            "speaker": "Supplier",
+            "accent": "en-GB",
+            "blankWord": "in time",
+            "options": [
+              "in time",
+              "on time",
+              "at time",
+              "by time"
+            ],
+            "hint": "Cụm từ chỉ việc làm gì đó kịp lúc trước khi quá muộn."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Điều gì sẽ xảy ra nếu chúng ta vận chuyển chúng bằng tàu hỏa?",
+            "targetSentence": "What if we transported them by train to the border?",
+            "chunks": [
+              "What if",
+              "we transported them",
+              "by train",
+              "to the border?"
+            ],
+            "grammarNote": "Cấu trúc 'What if + quá khứ đơn' dùng để đề xuất giải pháp trong đàm phán."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Chọn câu trả lời phù hợp nhất khi đối tác đưa ra một đề xuất không thể chấp nhận:",
+            "options": [
+              "Yes, that would be possible.",
+              "Sorry, that wouldn’t be acceptable.",
+              "I think we could do that.",
+              "That is amazing."
+            ],
+            "correctIndex": 1,
+            "explanation": "'Sorry, that wouldn’t be acceptable' là cách từ chối lịch sự nhưng dứt khoát trong thương lượng.",
+            "category": "Collocation"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Đề xuất một giải pháp lịch sự với đối tác",
+            "targetPhrase": "What if we transported them by train?",
+            "ipa": "/wɒt ɪf wiː trænˈspɔːtɪd ðem baɪ treɪn/",
+            "tip": "Nhấn mạnh vào từ 'What if' và ngắt nhịp nhẹ trước 'by train'."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Từ chối một đề xuất chưa hợp lý",
+            "targetPhrase": "Sorry, that wouldn't be acceptable.",
+            "ipa": "/ˈsɒri ðæt ˈwʊdnt biː əkˈseptəbl/",
+            "tip": "Thể hiện thái độ lịch sự nhưng kiên quyết ở cụm từ 'wouldn't be acceptable'."
+          }
+        ]
+      }
+    ]
+  }
+}

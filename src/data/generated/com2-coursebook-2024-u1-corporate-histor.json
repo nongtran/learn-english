@@ -1,0 +1,334 @@
+{
+  "meta": {
+    "sourceFile": "COM2 COURSEBOOK (2024)",
+    "generatedAt": "2026-12-15T09:00:01.063Z"
+  },
+  "vocab": [
+    {
+      "id": "v-com2-courseboo-1-founder",
+      "word": "founder",
+      "ipa": "/ˈfaʊndər/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người sáng lập",
+      "definitionEn": "The person who starts a company.",
+      "example": "The company's founder is 70-year-old Mr Del Vecchio.",
+      "exampleVi": "Người sáng lập công ty là ông Del Vecchio 70 tuổi.",
+      "usageTip": "Dùng để chỉ cá nhân hoặc nhóm khởi nghiệp ban đầu.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-3-profitable",
+      "word": "profitable",
+      "ipa": "/ˈprɒfɪtəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có lợi nhuận, sinh lời",
+      "definitionEn": "A business or product that makes money.",
+      "example": "This market is ten times more profitable than the market in cheap glasses.",
+      "exampleVi": "Thị trường này có lợi nhuận gấp mười lần thị trường kính giá rẻ.",
+      "usageTip": "Dùng để mô tả hoạt động kinh doanh mang lại thu nhập cao.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-4-multinationa",
+      "word": "multinational",
+      "ipa": "/ˌmʌltiˈnæʃnəl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đau quốc gia, đa quốc gia",
+      "definitionEn": "A big company that has shops or factories in several countries.",
+      "example": "A new chairperson could turn Luxottica into a multinational.",
+      "exampleVi": "Một chủ tịch mới có thể biến Luxottica thành một công ty đa quốc gia.",
+      "usageTip": "Dùng để nói về các tập đoàn lớn hoạt động ở nhiều quốc gia.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-com2-coursebook-2024-u1-corporate-histor",
+    "slug": "com2-coursebook-2024-u1-corporate-histor",
+    "title": "Corporate History and Changes",
+    "subtitle": "Thành thạo cách kể chuyện lịch sử doanh nghiệp và báo cáo thay đổi",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "📈",
+    "sourceInspiration": "COM2 COURSEBOOK (2024)",
+    "description": "Học cách nói về lịch sử công ty, sử dụng thì quá khứ đơn, từ vựng kinh doanh và các liên từ nối ý trong báo cáo.",
+    "storySetting": "Bạn đang chuẩn bị bài thuyết trình về lịch sử phát triển và các mốc thay đổi quan trọng của công ty.",
+    "trophyName": "Corporate Historian",
+    "stages": [
+      {
+        "id": "com2-coursebook-2024-u1-corporate-histor-1",
+        "journeyId": "journey-com2-coursebook-2024-u1-corporate-histor",
+        "order": 1,
+        "title": "Corporate History and Changes Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ COM2 COURSEBOOK (2024).",
+        "vocabIds": [
+          "v-com2-courseboo-1-founder",
+          "v-business-resul-1-competitor",
+          "v-com2-courseboo-3-profitable",
+          "v-com2-courseboo-4-multinationa",
+          "v-business-resul-4-increase",
+          "v-business-resul-3-launch"
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u1-corporate-histor-2",
+        "journeyId": "journey-com2-coursebook-2024-u1-corporate-histor",
+        "order": 2,
+        "title": "Corporate History and Changes Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-com2-courseboo-1",
+            "sentence": "The number of employees decreased last year from 3000 to 2000.",
+            "meaningVi": "Số lượng nhân viên đã giảm vào năm ngoái từ 3000 xuống 2000 người.",
+            "speaker": "Manager (US)",
+            "accent": "en-US",
+            "blankWord": "decreased",
+            "options": [
+              "decreased",
+              "increased",
+              "expanded",
+              "changed"
+            ],
+            "hint": "Từ chỉ sự giảm sút về số lượng."
+          },
+          {
+            "id": "l-com2-courseboo-2",
+            "sentence": "Luxottica makes sunglasses and 85% of its factories are in Italy.",
+            "meaningVi": "Luxottica sản xuất kính râm và 85% nhà máy của họ đặt ở Ý.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "factories",
+            "options": [
+              "factories",
+              "shops",
+              "offices",
+              "branches"
+            ],
+            "hint": "Nơi dùng để sản xuất hàng hóa."
+          },
+          {
+            "id": "l-com2-courseboo-3",
+            "sentence": "The company wants to double the number of shops to 500.",
+            "meaningVi": "Công ty muốn tăng gấp đôi số lượng cửa hàng lên 500.",
+            "speaker": "Director (UK)",
+            "accent": "en-US",
+            "blankWord": "shops",
+            "options": [
+              "shops",
+              "factories",
+              "offices",
+              "founders"
+            ],
+            "hint": "Nơi khách hàng đến mua sắm trực tiếp."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u1-corporate-histor-3",
+        "journeyId": "journey-com2-coursebook-2024-u1-corporate-histor",
+        "order": 3,
+        "title": "Corporate History and Changes Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-com2-courseboo-1",
+            "promptVi": "Doanh số đã tăng vì công ty đã tuyển thêm đại diện bán hàng.",
+            "targetSentence": "Sales have increased because the company has recruited new sales representatives.",
+            "chunks": [
+              "Sales have increased",
+              "because",
+              "the company has recruited",
+              "new sales representatives."
+            ],
+            "grammarNote": "Dùng 'because' để chỉ nguyên nhân dẫn đến kết quả ở mệnh đề trước."
+          },
+          {
+            "id": "s-com2-courseboo-2",
+            "promptVi": "Công ty đã mở một chi nhánh mới nhưng doanh số chưa tăng.",
+            "targetSentence": "The company has opened a new branch, but sales have not increased.",
+            "chunks": [
+              "The company has opened",
+              "a new branch,",
+              "but",
+              "sales have not increased."
+            ],
+            "grammarNote": "Dùng 'but' để nối hai ý có sự đối lập nhau."
+          },
+          {
+            "id": "s-com2-courseboo-3",
+            "promptVi": "Công ty đã tuyển hai nhà thiết kế và một quản lý nhân sự mới.",
+            "targetSentence": "The company has recruited two designers and a new personnel manager.",
+            "chunks": [
+              "The company has recruited",
+              "two designers",
+              "and",
+              "a new personnel manager."
+            ],
+            "grammarNote": "Dùng 'and' để bổ sung thêm thông tin cùng chiều."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u1-corporate-histor-4",
+        "journeyId": "journey-com2-coursebook-2024-u1-corporate-histor",
+        "order": 4,
+        "title": "Corporate History and Changes Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-com2-courseboo-1",
+            "question": "Từ nào đồng nghĩa với 'founder' trong bối cảnh doanh nghiệp?",
+            "options": [
+              "The person who starts a company",
+              "The person who buys products",
+              "The main competitor",
+              "The shop assistant"
+            ],
+            "correctIndex": 0,
+            "explanation": "Founder có nghĩa là người sáng lập, người bắt đầu công ty.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-com2-courseboo-2",
+            "question": "Chọn liên từ thích hợp: 'Sales grew 20% last year ......... profits went up.'",
+            "options": [
+              "but",
+              "and",
+              "because",
+              "so"
+            ],
+            "correctIndex": 1,
+            "explanation": "Doanh số tăng và lợi nhuận tăng là hai sự việc bổ sung thuận chiều nên dùng 'and'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-com2-courseboo-3",
+            "question": "Thuật ngữ 'multinational' mô tả công ty như thế nào?",
+            "options": [
+              "A small local shop",
+              "A company with shops or factories in several countries",
+              "A company that only sells online",
+              "A family business with no employees"
+            ],
+            "correctIndex": 1,
+            "explanation": "Multinational là công ty đa quốc gia có chi nhánh hoặc nhà máy ở nhiều nước.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-com2-courseboo-4",
+            "question": "Đâu là dạng quá khứ đúng của động từ 'make'?",
+            "options": [
+              "maked",
+              "make",
+              "made",
+              "making"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Make' là động từ bất quy tắc, dạng quá khứ đơn của nó là 'made'.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u1-corporate-histor-5",
+        "journeyId": "journey-com2-coursebook-2024-u1-corporate-histor",
+        "order": 5,
+        "title": "Boss: Mr Del Vecchio",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Corporate Historian!",
+        "bossName": "Mr Del Vecchio",
+        "bossRole": "Chủ tịch tập đoàn",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let us see if you can manage my global business vocabulary!",
+        "listeningItems": [
+          {
+            "id": "b-com2-courseboo-l1",
+            "sentence": "The company produces glasses for Chanel, Prada, Bulgari and other companies.",
+            "meaningVi": "Công ty sản xuất kính cho Chanel, Prada, Bulgari và các công ty khác.",
+            "speaker": "Executive",
+            "accent": "en-US",
+            "blankWord": "produces",
+            "options": [
+              "produces",
+              "buys",
+              "sells",
+              "leaves"
+            ],
+            "hint": "Hành động chế tạo hoặc làm ra sản phẩm."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-com2-courseboo-s1",
+            "promptVi": "Luxottica bắt đầu như một công ty sản xuất.",
+            "targetSentence": "Luxottica started as a manufacturing company.",
+            "chunks": [
+              "Luxottica",
+              "started",
+              "as a",
+              "manufacturing company."
+            ],
+            "grammarNote": "Sử dụng thì quá khứ đơn với động từ có quy tắc 'started'."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-com2-courseboo-q1",
+            "question": "Lý do nào khiến thị trường kính đắt tiền hấp dẫn hơn kính giá rẻ?",
+            "options": [
+              "It is ten times more profitable.",
+              "It has no competitors.",
+              "It requires fewer factories.",
+              "It is managed by children."
+            ],
+            "correctIndex": 0,
+            "explanation": "Bài đọc nêu rõ thị trường kính giá từ £50 trở lên lợi nhuận gấp 10 lần.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-com2-courseboo-1",
+            "promptVi": "Nói: 'Công ty bắt đầu như một nhà sản xuất.'",
+            "targetPhrase": "The company started as a manufacturing company.",
+            "ipa": "/ðə ˈkʌmpəni ˈstɑːrtɪd æz ə ˈmænfəktʃərɪŋ ˈkʌmpəni/",
+            "tip": "Nhấn mạnh các từ khóa 'started' và 'manufacturing'."
+          },
+          {
+            "id": "sp-com2-courseboo-2",
+            "promptVi": "Nói: 'Đối thủ cạnh tranh chính của chúng tôi là một công ty Ý.'",
+            "targetPhrase": "Our main competitor is an Italian company.",
+            "ipa": "/ˈaʊər meɪn kəmˈpetɪtər ɪz ən ɪˈtæliən ˈkʌmpəni/",
+            "tip": "Đọc nối âm ở cụm 'an Italian'."
+          }
+        ]
+      }
+    ]
+  }
+}

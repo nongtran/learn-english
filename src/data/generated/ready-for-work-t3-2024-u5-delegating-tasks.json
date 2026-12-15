@@ -1,0 +1,343 @@
+{
+  "meta": {
+    "sourceFile": "Ready for work. (T3.2024)",
+    "generatedAt": "2026-12-15T09:05:07.176Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ready-for-work-4-keep-updated",
+      "word": "keep updated",
+      "ipa": "/kiːp ˈʌpdeɪtɪd/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "cập nhật thông tin thường xuyên",
+      "definitionEn": "To make sure someone has the most recent information.",
+      "example": "Please keep me updated on your progress.",
+      "exampleVi": "Hãy cập nhật tiến độ công việc cho tôi nhé.",
+      "usageTip": "Cấu trúc: keep someone updated on something.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-5-run-into-iss",
+      "word": "run into issue",
+      "ipa": "/rʌn ˈɪntuː ˈɪʃuː/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "gặp sự cố, vấn đề",
+      "definitionEn": "To encounter a problem or difficulty.",
+      "example": "Let me know if you run into any issues.",
+      "exampleVi": "Hãy cho tôi biết nếu bạn gặp bất kỳ vấn đề nào nhé.",
+      "usageTip": "Từ 'issue' có thể ở số nhiều tùy theo ngữ cảnh.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-6-on-track",
+      "word": "on track",
+      "ipa": "/ɑːn træk/",
+      "partOfSpeech": "adjective phrase",
+      "meaningVi": "đúng tiến độ",
+      "definitionEn": "Proceeding in a way that is likely to achieve success or the planned goal.",
+      "example": "We must make sure you're on track.",
+      "exampleVi": "Chúng ta phải đảm bảo bạn đang đi đúng tiến độ.",
+      "usageTip": "Dùng để kiểm tra xem công việc có bị chậm trễ hay không.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-ready-for-work-t3-2024-u5-delegating-tasks",
+    "slug": "ready-for-work-t3-2024-u5-delegating-tasks",
+    "title": "Delegating Tasks at Work",
+    "subtitle": "Thành thạo cách phân công công việc và động từ khuyết thiếu chỉ nghĩa vụ",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "📋",
+    "sourceInspiration": "Ready for work. (T3.2024)",
+    "description": "Học cách giao việc cho đồng nghiệp một cách lịch sự, sử dụng các động từ chỉ nghĩa vụ và từ vựng chuyên nghiệp trong môi trường công sở.",
+    "storySetting": "Bạn đang ở văn phòng và cần phân công các nhiệm vụ quan trọng cho các thành viên trong nhóm.",
+    "trophyName": "Master Delegator",
+    "stages": [
+      {
+        "id": "ready-for-work-t3-2024-u5-delegating-tasks-1",
+        "journeyId": "journey-ready-for-work-t3-2024-u5-delegating-tasks",
+        "order": 1,
+        "title": "Delegating Tasks at Work Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Ready for work. (T3.2024).",
+        "vocabIds": [
+          "v-business-resul-6-deadline",
+          "v-business-resul-3-come-up-with",
+          "v-ready-for-work-3-responsible-",
+          "v-ready-for-work-4-keep-updated",
+          "v-ready-for-work-5-run-into-iss",
+          "v-ready-for-work-6-on-track"
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u5-delegating-tasks-2",
+        "journeyId": "journey-ready-for-work-t3-2024-u5-delegating-tasks",
+        "order": 2,
+        "title": "Delegating Tasks at Work Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ready-for-work-1",
+            "sentence": "We have a deadline of next Friday, so you must have the list ready.",
+            "meaningVi": "Chúng ta có hạn chót là thứ Sáu tới, vì vậy bạn phải chuẩn bị sẵn danh sách.",
+            "speaker": "Manager (US)",
+            "accent": "en-US",
+            "blankWord": "deadline",
+            "options": [
+              "deadline",
+              "meeting",
+              "schedule",
+              "target"
+            ],
+            "hint": "Thời điểm cuối cùng phải hoàn thành công việc."
+          },
+          {
+            "id": "l-ready-for-work-2",
+            "sentence": "I need you to research the market and come up with a list of potential clients.",
+            "meaningVi": "Tôi cần bạn nghiên cứu thị trường và lập ra danh sách khách hàng tiềm năng.",
+            "speaker": "Manager (US)",
+            "accent": "en-US",
+            "blankWord": "come up with",
+            "options": [
+              "come up with",
+              "look out for",
+              "run into with",
+              "take care of"
+            ],
+            "hint": "Nghĩa là tạo ra hoặc nghĩ ra một thứ gì đó."
+          },
+          {
+            "id": "l-ready-for-work-3",
+            "sentence": "Please keep me updated on your progress and let me know if you need help.",
+            "meaningVi": "Hãy cập nhật tiến độ cho tôi và cho tôi biết nếu bạn cần giúp đỡ.",
+            "speaker": "Manager (US)",
+            "accent": "en-US",
+            "blankWord": "keep me updated",
+            "options": [
+              "keep me updated",
+              "leave me alone",
+              "let me down",
+              "let me know"
+            ],
+            "hint": "Cung cấp thông tin mới nhất cho ai đó."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u5-delegating-tasks-3",
+        "journeyId": "journey-ready-for-work-t3-2024-u5-delegating-tasks",
+        "order": 3,
+        "title": "Delegating Tasks at Work Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ready-for-work-1",
+            "promptVi": "Bạn phải hoàn thành danh sách này trước thứ Tư.",
+            "targetSentence": "You must have the list ready by Wednesday.",
+            "chunks": [
+              "You must",
+              "have the",
+              "list ready",
+              "by Wednesday."
+            ],
+            "distractors": [
+              "on Wednesday"
+            ],
+            "grammarNote": "Sử dụng 'must' để diễn tả nghĩa vụ hoặc mệnh lệnh bắt buộc từ người quản lý."
+          },
+          {
+            "id": "s-ready-for-work-2",
+            "promptVi": "Chúng ta phải hoàn thành dự án này đúng hạn.",
+            "targetSentence": "We have to finish this project on time.",
+            "chunks": [
+              "We have to",
+              "finish this",
+              "project",
+              "on time."
+            ],
+            "distractors": [
+              "in time"
+            ],
+            "grammarNote": "Dùng 'we' thay vì 'you' khi phân công công việc để tạo cảm giác thân thiện, hợp tác."
+          },
+          {
+            "id": "s-ready-for-work-3",
+            "promptVi": "Bạn có thể giúp tôi việc này được không?",
+            "targetSentence": "Could you look after this for me?",
+            "chunks": [
+              "Could you",
+              "look after",
+              "this",
+              "for me?"
+            ],
+            "distractors": [
+              "Can you"
+            ],
+            "grammarNote": "Sử dụng 'Could/Would you' để nhờ vả một cách lịch sự trong công sở."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u5-delegating-tasks-4",
+        "journeyId": "journey-ready-for-work-t3-2024-u5-delegating-tasks",
+        "order": 4,
+        "title": "Delegating Tasks at Work Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ready-for-work-1",
+            "question": "Chọn câu đúng ngữ pháp khi diễn tả nghĩa vụ ở thể phủ định:",
+            "options": [
+              "You don't have to work late.",
+              "You don't having to work late.",
+              "You mustn't to work late.",
+              "You doesn't have to work late."
+            ],
+            "correctIndex": 0,
+            "explanation": "Cấu trúc phủ định đúng là Subject + don't/doesn't have to + Verb nguyên thể.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-2",
+            "question": "Cụm từ nào đồng nghĩa với 'gặp sự cố/vấn đề'?",
+            "options": [
+              "run into issue",
+              "keep updated",
+              "on track",
+              "come up with"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Run into issue' có nghĩa là gặp phải rắc rối hoặc vấn đề trong công việc.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ready-for-work-3",
+            "question": "Khi muốn giao việc một cách lịch sự và tạo sự gắn kết nhóm, ta thường dùng chủ ngữ nào thay cho 'you'?",
+            "options": [
+              "We",
+              "They",
+              "He",
+              "It"
+            ],
+            "correctIndex": 0,
+            "explanation": "Sử dụng 'we' giúp giảm cảm giác áp đặt và tạo không khí làm việc thân thiện hơn.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-ready-for-work-4",
+            "question": "Điền dạng đúng của động từ: 'She _____ to finish the report today.'",
+            "options": [
+              "needs",
+              "need",
+              "needing",
+              "to need"
+            ],
+            "correctIndex": 0,
+            "explanation": "Chủ ngữ số ít 'She' đi với 'needs to' trong thì hiện tại đơn.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u5-delegating-tasks-5",
+        "journeyId": "journey-ready-for-work-t3-2024-u5-delegating-tasks",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Master Delegator!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc điều hành",
+        "bossEmoji": "👔",
+        "bossTaunt": "Show me that you can handle high-level delegation perfectly!",
+        "listeningItems": [
+          {
+            "id": "b-ready-for-work-l1",
+            "sentence": "We must deliver this project on time, so please make sure you're on track.",
+            "meaningVi": "Chúng ta phải bàn giao dự án này đúng hạn, vì vậy hãy chắc chắn bạn đang đúng tiến độ.",
+            "speaker": "Director Vance",
+            "accent": "en-US",
+            "blankWord": "on time",
+            "options": [
+              "on time",
+              "in time",
+              "at time",
+              "by time"
+            ],
+            "hint": "Cụm từ chỉ việc hoàn thành đúng giờ giấc quy định."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ready-for-work-s1",
+            "promptVi": "Đừng ngần ngại hỏi tôi nếu bạn cần giúp đỡ.",
+            "targetSentence": "Don't hesitate to ask me for help.",
+            "chunks": [
+              "Don't hesitate",
+              "to ask",
+              "me",
+              "for help."
+            ],
+            "grammarNote": "Cấu trúc 'Don't hesitate to + V' dùng để khuyến khích người khác thoải mái làm gì đó."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ready-for-work-q1",
+            "question": "Đâu là câu sử dụng động từ khuyết thiếu chỉ nghĩa vụ đúng?",
+            "options": [
+              "You must reach our sales target.",
+              "You must reaching our sales target.",
+              "You must to reach our sales target.",
+              "You must reaches our sales target."
+            ],
+            "correctIndex": 0,
+            "explanation": "Sau 'must' luôn là động từ nguyên mẫu không 'to' và không chia theo ngôi.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ready-for-work-1",
+            "promptVi": "Tôi cần bạn nghiên cứu thị trường.",
+            "targetPhrase": "I need you to research the market.",
+            "ipa": "/aɪ niːd juː tuː rɪˈsɜːrtʃ ðə ˈmɑːrkɪt/",
+            "tip": "Nhấn mạnh vào từ 'need' và 'research' để làm nổi bật yêu cầu công việc."
+          },
+          {
+            "id": "sp-ready-for-work-2",
+            "promptVi": "Bạn có thể giúp tôi việc này được không?",
+            "targetPhrase": "Could you look after this for me?",
+            "ipa": "/kʊd juː lʊk ˈɑːftər ðɪs fɔːr miː/",
+            "tip": "Đọc với ngữ điệu lên giọng nhẹ nhàng ở cuối câu thể hiện sự lịch sự."
+          }
+        ]
+      }
+    ]
+  }
+}

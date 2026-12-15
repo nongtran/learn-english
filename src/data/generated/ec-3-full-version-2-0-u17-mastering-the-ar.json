@@ -1,0 +1,346 @@
+{
+  "meta": {
+    "sourceFile": "EC 3 full version 2.0",
+    "generatedAt": "2026-12-15T09:04:20.568Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ec-3-full-vers-3-manage-time",
+      "word": "manage time",
+      "ipa": "/ˈmænɪdʒ taɪm/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "quản lý thời gian",
+      "definitionEn": "To use your time effectively or productively.",
+      "example": "Remote employees need to manage time efficiently.",
+      "exampleVi": "Nhân viên làm việc từ xa cần quản lý thời gian hiệu quả.",
+      "usageTip": "Cụm từ đi liền rất phổ biến trong học tập và công việc.",
+      "level": "B1",
+      "topic": "Debate and Public Speaking",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-5-improve-perf",
+      "word": "improve performance",
+      "ipa": "/ɪmˈpruːv pəˈfɔːməns/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "cải thiện hiệu suất",
+      "definitionEn": "To make how well someone does a job or task better.",
+      "example": "Good management tools can improve performance.",
+      "exampleVi": "Các công cụ quản lý tốt có thể cải thiện hiệu suất làm việc.",
+      "usageTip": "Thường dùng trong môi trường công sở hoặc học thuật.",
+      "level": "B1",
+      "topic": "Debate and Public Speaking",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-6-with-purpose",
+      "word": "with purpose",
+      "ipa": "/wɪð ˈpɜː.pəs/",
+      "partOfSpeech": "prepositional phrase",
+      "meaningVi": "có mục đích",
+      "definitionEn": "Done intentionally and with a clear aim in mind.",
+      "example": "Speakers with style use their hands with purpose.",
+      "exampleVi": "Những diễn giả phong cách sử dụng đôi tay của họ một cách có mục đích.",
+      "usageTip": "Diễn tả hành động có chủ đích, không thừa thãi.",
+      "level": "B1",
+      "topic": "Debate and Public Speaking",
+      "source": "EC 3 full version 2.0"
+    }
+  ],
+  "journey": {
+    "id": "journey-ec-3-full-version-2-0-u17-mastering-the-ar",
+    "slug": "ec-3-full-version-2-0-u17-mastering-the-ar",
+    "title": "Mastering the Art of Debate",
+    "subtitle": "Học cách lập luận, thuyết trình và bảo vệ quan điểm tự tin",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "🗣️",
+    "sourceInspiration": "EC 3 full version 2.0",
+    "description": "Nâng cao kỹ năng tranh biện chuyên nghiệp với cấu trúc lập luận rõ ràng, ngôn ngữ cơ thể tự tin và kỹ năng phản biện sắc bén.",
+    "storySetting": "Bạn đang bước lên sân khấu chính của giải vô địch tranh biện trường học để thể hiện kỹ năng hùng biện xuất sắc của mình.",
+    "trophyName": "Master Debater",
+    "stages": [
+      {
+        "id": "ec-3-full-version-2-0-u17-mastering-the-ar-1",
+        "journeyId": "journey-ec-3-full-version-2-0-u17-mastering-the-ar",
+        "order": 1,
+        "title": "Mastering the Art of Debate Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ EC 3 full version 2.0.",
+        "vocabIds": [
+          "v-ec-3-full-vers-1-remote-work",
+          "v-ec-3-full-vers-3-flexible-sch",
+          "v-ec-3-full-vers-3-manage-time",
+          "v-ec-3-full-vers-6-strengths-an",
+          "v-ec-3-full-vers-5-improve-perf",
+          "v-ec-3-full-vers-6-with-purpose"
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u17-mastering-the-ar-2",
+        "journeyId": "journey-ec-3-full-version-2-0-u17-mastering-the-ar",
+        "order": 2,
+        "title": "Mastering the Art of Debate Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ec-3-full-vers-1",
+            "sentence": "All speakers with style speak clearly and engage their audience.",
+            "meaningVi": "Tất cả các diễn giả có phong cách đều nói rõ ràng và thu hút khán giả của họ.",
+            "speaker": "Judge (UK)",
+            "accent": "en-US",
+            "blankWord": "clearly",
+            "options": [
+              "clearly",
+              "loudly",
+              "quickly",
+              "softly"
+            ],
+            "hint": "Trạng từ chỉ cách thức nói rõ ràng."
+          },
+          {
+            "id": "l-ec-3-full-vers-2",
+            "sentence": "Many employees prefer remote work for better flexibility.",
+            "meaningVi": "Nhiều nhân viên thích làm việc từ xa để có tính linh hoạt tốt hơn.",
+            "speaker": "Debater (US)",
+            "accent": "en-US",
+            "blankWord": "remote work",
+            "options": [
+              "remote work",
+              "office work",
+              "hard work",
+              "team work"
+            ],
+            "hint": "Cụm danh từ chỉ hình thức làm việc ngoài văn phòng."
+          },
+          {
+            "id": "l-ec-3-full-vers-3",
+            "sentence": "We must evaluate the strengths and weaknesses of both teams.",
+            "meaningVi": "Chúng ta phải đánh giá điểm mạnh và điểm yếu của cả hai đội.",
+            "speaker": "Head Judge (US)",
+            "accent": "en-US",
+            "blankWord": "weaknesses",
+            "options": [
+              "weaknesses",
+              "strengths",
+              "arguments",
+              "rebuttals"
+            ],
+            "hint": "Từ đi kèm với strengths trong phần đánh giá."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u17-mastering-the-ar-3",
+        "journeyId": "journey-ec-3-full-version-2-0-u17-mastering-the-ar",
+        "order": 3,
+        "title": "Mastering the Art of Debate Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ec-3-full-vers-1",
+            "promptVi": "Tôi muốn bắt đầu bằng cách nói rằng công việc từ xa rất linh hoạt.",
+            "targetSentence": "I would like to start by saying that remote work is flexible.",
+            "chunks": [
+              "I would like",
+              "to start by saying that",
+              "remote work",
+              "is flexible."
+            ],
+            "distractors": [
+              "we strongly believe",
+              "about this issue"
+            ],
+            "grammarNote": "Dùng cấu trúc 'I would like to start by saying that...' để mở đầu phần lập luận một cách lịch sự."
+          },
+          {
+            "id": "s-ec-3-full-vers-2",
+            "promptVi": "Một lý do mạnh mẽ cho việc này là chúng ta có thể quản lý thời gian.",
+            "targetSentence": "One strong reason for this is that we can manage time.",
+            "chunks": [
+              "One strong reason",
+              "for this is that",
+              "we can",
+              "manage time."
+            ],
+            "distractors": [
+              "remote work is",
+              "another key point"
+            ],
+            "grammarNote": "Dùng cụm 'One strong reason for this is that' để đưa ra lý lẽ bảo vệ quan điểm."
+          },
+          {
+            "id": "s-ec-3-full-vers-3",
+            "promptVi": "Tóm lại, quan điểm của chúng tôi là công việc từ xa rất hiệu quả.",
+            "targetSentence": "To sum up, our opinion is that remote work is effective.",
+            "chunks": [
+              "To sum up,",
+              "our opinion is that",
+              "remote work",
+              "is effective."
+            ],
+            "distractors": [
+              "good morning",
+              "thank you"
+            ],
+            "grammarNote": "Cụm từ 'To sum up' dùng để tổng kết lại vấn đề ở phần cuối bài thuyết trình."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u17-mastering-the-ar-4",
+        "journeyId": "journey-ec-3-full-version-2-0-u17-mastering-the-ar",
+        "order": 4,
+        "title": "Mastering the Art of Debate Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ec-3-full-vers-1",
+            "question": "Trong phần tranh biện, cụm từ nào dùng để giới thiệu lý do đầu tiên?",
+            "options": [
+              "First of all,... / One strong reason for this is...",
+              "To sum up,...",
+              "Good morning...",
+              "However, our viewpoint is..."
+            ],
+            "correctIndex": 0,
+            "explanation": "Cụm từ 'First of all' hoặc 'One strong reason for this is' được sử dụng chuẩn xác trong sách để nêu bật lý do ủng hộ lập luận.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-ec-3-full-vers-2",
+            "question": "Chọn từ đồng nghĩa hoặc phù hợp nhất với cụm 'flexible schedule':",
+            "options": [
+              "A rigid timetable",
+              "A schedule that allows altering arrival/departure times",
+              "A fixed salary",
+              "An office desk"
+            ],
+            "correctIndex": 1,
+            "explanation": "Flexible schedule định nghĩa là lịch trình cho phép thay đổi thời gian đến và đi.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-3",
+            "question": "Khi đối thủ đưa ra ý kiến và bạn muốn phản hồi lịch sự, bạn có thể dùng:",
+            "options": [
+              "You can’t be serious!",
+              "I understand your point, but I believe that...",
+              "Shut up.",
+              "I don't care at all."
+            ],
+            "correctIndex": 1,
+            "explanation": "Cấu trúc 'I understand your point, but I believe that...' thể hiện sự tôn trọng đối phương nhưng vẫn kiên định với lập luận của đội mình.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-ec-3-full-vers-4",
+            "question": "Điền cụm từ đúng vào chỗ trống: Speakers with style use their hands ______ to illustrate arguments.",
+            "options": [
+              "randomly",
+              "with purpose",
+              "rigidly",
+              "loudly"
+            ],
+            "correctIndex": 1,
+            "explanation": "Theo bài học, diễn giả có phong cách sử dụng tay 'with purpose' (có mục đích) để minh họa cho luận điểm của họ.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u17-mastering-the-ar-5",
+        "journeyId": "journey-ec-3-full-version-2-0-u17-mastering-the-ar",
+        "order": 5,
+        "title": "Boss: Head Judge Marcus",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Master Debater!",
+        "bossName": "Head Judge Marcus",
+        "bossRole": "Trưởng Ban Giám Khảo Tranh Biện",
+        "bossEmoji": "⚖️",
+        "bossTaunt": "Let's see if your arguments can survive my final evaluation sheet!",
+        "listeningItems": [
+          {
+            "id": "b-ec-3-full-vers-l1",
+            "sentence": "Speakers with style demonstrate purposeful body language.",
+            "meaningVi": "Những diễn giả có phong cách thể hiện ngôn ngữ cơ thể có mục đích.",
+            "speaker": "Head Judge (UK)",
+            "accent": "en-US",
+            "blankWord": "purposeful",
+            "options": [
+              "purposeful",
+              "confused",
+              "careless",
+              "random"
+            ],
+            "hint": "Tính từ chỉ hành động có mục đích rõ ràng."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ec-3-full-vers-s1",
+            "promptVi": "Về vấn đề này, chúng tôi tin tưởng mạnh mẽ rằng công việc từ xa tốt hơn.",
+            "targetSentence": "About this issue, we strongly believe that remote work is better.",
+            "chunks": [
+              "About this issue,",
+              "we strongly believe that",
+              "remote work",
+              "is better."
+            ],
+            "grammarNote": "Mẫu câu đưa ra quan điểm mạnh mẽ trong tranh biện."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ec-3-full-vers-q1",
+            "question": "Trong bảng đánh giá của giám khảo (Judge's Evaluation Sheet), phần nào dùng để trả lời và chứng minh ý kiến đội kia là sai hoặc yếu?",
+            "options": [
+              "Introduction",
+              "Refutation",
+              "Speaker Style",
+              "Organization"
+            ],
+            "correctIndex": 1,
+            "explanation": "Refutation (Sự phản biện) là phần trả lời các ý tưởng của đội đối thủ và chỉ ra điểm yếu của họ bằng thực tế, logic hoặc cảm xúc.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ec-3-full-vers-1",
+            "promptVi": "Nói câu mở đầu cuộc tranh biện thay mặt cho Đội 1.",
+            "targetPhrase": "Good morning. The topic we are discussing today is remote work.",
+            "ipa": "/ɡʊd ˈmɔː.nɪŋ. ðə ˈtɒp.ɪk wi ɑː dɪˈskʌs.ɪŋ təˈdeɪ ɪz rɪˈməʊt wɜːk/",
+            "tip": "Phát âm rõ ràng, ngắt nhịp ở dấu chấm để tạo sự tự tin và thu hút người nghe."
+          },
+          {
+            "id": "sp-ec-3-full-vers-2",
+            "promptVi": "Nói câu tóm tắt ý kiến của đội bạn ở phần kết luận.",
+            "targetPhrase": "To sum up, our opinion is that remote work is much better.",
+            "ipa": "/tu sʌm ʌp, ˈaʊə.r əˈpɪn.jən ɪz ðæt rɪˈməʊt wɜːk ɪz mʌtʃ ˈbet.ə/",
+            "tip": "Nhấn mạnh vào cụm 'To sum up' và từ khóa chính 'remote work'."
+          }
+        ]
+      }
+    ]
+  }
+}

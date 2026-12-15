@@ -1,0 +1,395 @@
+{
+  "meta": {
+    "sourceFile": "EC 3 full version 2.0",
+    "generatedAt": "2026-12-15T09:03:12.500Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ec-3-full-vers-1-rehearse",
+      "word": "rehearse",
+      "ipa": "/rɪˈhɜːrs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "luyện tập, tổng duyệt",
+      "definitionEn": "to practice a play, piece of music, etc. in order to prepare it for public performance",
+      "example": "Rehearsing can help you improve your fluency and confidence.",
+      "exampleVi": "Luyện tập có thể giúp bạn cải thiện độ trôi chảy và sự tự tin.",
+      "usageTip": "Dùng từ này khi nói về việc tập dượt trước khi thuyết trình hoặc biểu diễn.",
+      "level": "B1",
+      "topic": "Public Speaking",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-2-fluency",
+      "word": "fluency",
+      "ipa": "/ˈfluːənsi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự trôi chảy",
+      "definitionEn": "the quality of speaking or writing in a smooth and easy way",
+      "example": "Daily practice will increase your speech fluency.",
+      "exampleVi": "Luyện tập hàng ngày sẽ làm tăng độ trôi chảy khi nói của bạn.",
+      "usageTip": "Thường đi kèm với các từ như improve hoặc develop.",
+      "level": "B1",
+      "topic": "Public Speaking",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-3-transition",
+      "word": "transition",
+      "ipa": "/trænˈzɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự chuyển giao, phần chuyển ý",
+      "definitionEn": "the process or a period of changing from one state or condition to another",
+      "example": "Practice the transition between presenters carefully.",
+      "exampleVi": "Hãy luyện tập kỹ phần chuyển giao giữa các thuyết trình viên.",
+      "usageTip": "Rất quan trọng trong các bài thuyết trình nhóm để giữ mạch bài nói.",
+      "level": "B1",
+      "topic": "Public Speaking",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-4-acknowledge",
+      "word": "acknowledge",
+      "ipa": "/əkˈnɑːlɪdʒ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "công nhận, cảm ơn, thừa nhận",
+      "definitionEn": "to accept, admit, or recognize something, or to thank someone",
+      "example": "It is always a good idea to acknowledge people who helped you.",
+      "exampleVi": "Luôn là một ý kiến hay khi gửi lời cảm ơn đến những người đã giúp đỡ bạn.",
+      "usageTip": "Dùng ở phần cuối bài thuyết trình để tri ân đồng đội hoặc người hỗ trợ.",
+      "level": "B1",
+      "topic": "Public Speaking",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-5-body-languag",
+      "word": "body language",
+      "ipa": "/ˈbɑːdi ˈlæŋɡwɪdʒ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngôn ngữ cơ thể",
+      "definitionEn": "the movements or positions of your body that show other people how you are feeling",
+      "example": "Good body language includes making eye contact and using gestures.",
+      "exampleVi": "Ngôn ngữ cơ thể tốt bao gồm việc giao tiếp bằng mắt và sử dụng cử chỉ.",
+      "usageTip": "Giúp tăng sự thu hút và tự tin khi đứng trước đám đông.",
+      "level": "B1",
+      "topic": "Public Speaking",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-6-logical",
+      "word": "logical",
+      "ipa": "/ˈlɑːdʒɪkl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "hợp lý, logic",
+      "definitionEn": "following or able to follow the rules of logic in a way that makes sense",
+      "example": "Organize the content into a logical and coherent flow.",
+      "exampleVi": "Hãy sắp xếp nội dung thành một luồng mạch lạc và logic.",
+      "usageTip": "Dùng để mô tả cấu trúc bài nói rõ ràng, dễ hiểu.",
+      "level": "B1",
+      "topic": "Public Speaking",
+      "source": "EC 3 full version 2.0"
+    }
+  ],
+  "journey": {
+    "id": "journey-ec-3-full-version-2-0-u10-mastering-group-",
+    "slug": "ec-3-full-version-2-0-u10-mastering-group-",
+    "title": "Mastering Group Presentations",
+    "subtitle": "Bí quyết thuyết trình nhóm chuyên nghiệp và hiệu quả",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "📊",
+    "sourceInspiration": "EC 3 full version 2.0",
+    "description": "Học cách tổ chức nội dung, luyện tập kỹ năng diễn thuyết và tỏa sáng trong các bài thuyết trình nhóm bằng tiếng Anh.",
+    "storySetting": "Bạn đang chuẩn bị cho một bài thuyết trình nhóm quan trọng trước lớp học và cần hoàn thiện từng kỹ năng.",
+    "trophyName": "Presentation Pro",
+    "stages": [
+      {
+        "id": "ec-3-full-version-2-0-u10-mastering-group--1",
+        "journeyId": "journey-ec-3-full-version-2-0-u10-mastering-group-",
+        "order": 1,
+        "title": "Mastering Group Presentations Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ EC 3 full version 2.0.",
+        "vocabIds": [
+          "v-ec-3-full-vers-1-rehearse",
+          "v-ec-3-full-vers-2-fluency",
+          "v-ec-3-full-vers-3-transition",
+          "v-ec-3-full-vers-4-acknowledge",
+          "v-ec-3-full-vers-5-body-languag",
+          "v-ec-3-full-vers-6-logical"
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u10-mastering-group--2",
+        "journeyId": "journey-ec-3-full-version-2-0-u10-mastering-group-",
+        "order": 2,
+        "title": "Mastering Group Presentations Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ec-3-full-vers-1",
+            "sentence": "In this article, we will share some tips on how to structure a group presentation effectively.",
+            "meaningVi": "Trong bài viết này, chúng tôi sẽ chia sẻ một số mẹo về cách cấu trúc một bài thuyết trình nhóm hiệu quả.",
+            "speaker": "Instructor (US)",
+            "accent": "en-US",
+            "blankWord": "effectively",
+            "options": [
+              "effectively",
+              "quickly",
+              "badly",
+              "loudly"
+            ],
+            "hint": "Trạng từ chỉ cách thức, nghĩa là 'một cách hiệu quả'."
+          },
+          {
+            "id": "l-ec-3-full-vers-2",
+            "sentence": "The second is to rehearse the delivery of your speech.",
+            "meaningVi": "Điều thứ hai là luyện tập cách truyền đạt bài phát biểu của bạn.",
+            "speaker": "Presenter (US)",
+            "accent": "en-US",
+            "blankWord": "rehearse",
+            "options": [
+              "rehearse",
+              "ignore",
+              "forget",
+              "write"
+            ],
+            "hint": "Động từ chỉ hành động tập dượt trước khi biểu diễn."
+          },
+          {
+            "id": "l-ec-3-full-vers-3",
+            "sentence": "Organize the content into a logical and coherent flow.",
+            "meaningVi": "Hãy sắp xếp nội dung thành một luồng logic và mạch lạc.",
+            "speaker": "Teacher (US)",
+            "accent": "en-US",
+            "blankWord": "logical",
+            "options": [
+              "logical",
+              "confusing",
+              "random",
+              "boring"
+            ],
+            "hint": "Tính từ chỉ sự sắp xếp hợp lý, có trước có sau."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u10-mastering-group--3",
+        "journeyId": "journey-ec-3-full-version-2-0-u10-mastering-group-",
+        "order": 3,
+        "title": "Mastering Group Presentations Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ec-3-full-vers-1",
+            "promptVi": "Sắp xếp lại câu để nói về việc luyện tập phát biểu.",
+            "targetSentence": "Rehearsing helps you improve your fluency and confidence.",
+            "chunks": [
+              "Rehearsing",
+              "helps",
+              "you",
+              "improve",
+              "your",
+              "fluency",
+              "and",
+              "confidence."
+            ],
+            "distractors": [
+              "helped",
+              "badly"
+            ],
+            "grammarNote": "Cấu trúc 'help someone do something' hoặc 'help someone improve something'."
+          },
+          {
+            "id": "s-ec-3-full-vers-2",
+            "promptVi": "Sắp xếp lại câu để nhắc nhở về ngôn ngữ cơ thể.",
+            "targetSentence": "Practice your body language and eye contact.",
+            "chunks": [
+              "Practice",
+              "your",
+              "body language",
+              "and",
+              "eye contact."
+            ],
+            "distractors": [
+              "practicing"
+            ],
+            "grammarNote": "Câu mệnh lệnh bắt đầu bằng động từ nguyên thể ở đầu câu."
+          },
+          {
+            "id": "s-ec-3-full-vers-3",
+            "promptVi": "Sắp xếp lại câu để nói về việc cảm ơn người hỗ trợ.",
+            "targetSentence": "Always acknowledge people who helped you.",
+            "chunks": [
+              "Always",
+              "acknowledge",
+              "people",
+              "who",
+              "helped",
+              "you."
+            ],
+            "distractors": [
+              "whom"
+            ],
+            "grammarNote": "Mệnh đề quan hệ 'who helped you' dùng để bổ nghĩa cho 'people'."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u10-mastering-group--4",
+        "journeyId": "journey-ec-3-full-version-2-0-u10-mastering-group-",
+        "order": 4,
+        "title": "Mastering Group Presentations Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ec-3-full-vers-1",
+            "question": "What is the primary benefit of rehearsing before a presentation?",
+            "options": [
+              "To memorize every single word blindly",
+              "To improve fluency, clarity, and confidence",
+              "To make the presentation longer",
+              "To avoid working with teammates"
+            ],
+            "correctIndex": 1,
+            "explanation": "Luyện tập giúp bạn nâng cao độ trôi chảy, sự rõ ràng và tự tin khi thuyết trình.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-2",
+            "question": "Which format is commonly suggested to organize presentation content?",
+            "options": [
+              "Conclusion-Body-Introduction",
+              "Introduction-Body-Conclusion",
+              "Body-Conclusion-Introduction",
+              "Random order"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cấu trúc phổ biến và hiệu quả nhất là Mở bài - Thân bài - Kết luận.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-ec-3-full-vers-3",
+            "question": "Why should group members dress up nicely or coordinate clothing choices?",
+            "options": [
+              "To look like a professional team",
+              "To distract the audience",
+              "To make the teacher happy",
+              "It is not important at all"
+            ],
+            "correctIndex": 0,
+            "explanation": "Ăn mặc đồng bộ giúp nhóm trông chuyên nghiệp và thể hiện sự tôn trọng với khán giả.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-4",
+            "question": "Choose the correct collocation for maintaining audience engagement.",
+            "options": [
+              "make eye contact",
+              "do eye contact",
+              "give eye contact",
+              "take eye contact"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cụm từ chuẩn xác trong tiếng Anh là 'make eye contact' (giao tiếp bằng mắt).",
+            "category": "Collocation"
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u10-mastering-group--5",
+        "journeyId": "journey-ec-3-full-version-2-0-u10-mastering-group-",
+        "order": 5,
+        "title": "Boss: Professor Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Presentation Pro!",
+        "bossName": "Professor Vance",
+        "bossRole": "Giám khảo Thuyết trình Khắt khe",
+        "bossEmoji": "👨‍🏫",
+        "bossTaunt": "Let's see if your presentation skills are truly ready for the real world!",
+        "listeningItems": [
+          {
+            "id": "b-ec-3-full-vers-l1",
+            "sentence": "Groups should discuss clothing choices so that members look like a team.",
+            "meaningVi": "Các nhóm nên thảo luận về lựa chọn trang phục để các thành viên trông giống một đội.",
+            "speaker": "Professor Vance (US)",
+            "accent": "en-US",
+            "blankWord": "clothing choices",
+            "options": [
+              "clothing choices",
+              "food choices",
+              "music choices",
+              "color choices"
+            ],
+            "hint": "Cụm từ chỉ việc lựa chọn trang phục mặc chung cho nhóm."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ec-3-full-vers-s1",
+            "promptVi": "Hoàn thành câu nói về phần mở đầu bài thuyết trình.",
+            "targetSentence": "Greet the audience and introduce yourselves clearly.",
+            "chunks": [
+              "Greet",
+              "the audience",
+              "and",
+              "introduce",
+              "yourselves",
+              "clearly."
+            ],
+            "grammarNote": "Dùng động từ nguyên thể ở đầu câu để đưa ra lời khuyên hoặc hướng dẫn."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ec-3-full-vers-q1",
+            "question": "What should be included at the very end of your presentation conclusion?",
+            "options": [
+              "Introducing completely new arguments",
+              "A call to action and saying thanks",
+              "Arguing with the audience",
+              "Leaving the room silently"
+            ],
+            "correctIndex": 1,
+            "explanation": "Phần kết luận nên đưa ra lời kêu gọi hành động hoặc khuyến nghị và gửi lời cảm ơn.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ec-3-full-vers-1",
+            "promptVi": "Nói câu chào khán giả và giới thiệu bản thân.",
+            "targetPhrase": "Good morning everyone, let me introduce my team.",
+            "ipa": "/ɡʊd ˈmɔːrnɪŋ ˈevriwʌn, let mi ˌɪntrəˈduːs maɪ tiːm/",
+            "tip": "Nhấn mạnh vào các từ khóa 'morning', 'introduce' và 'team' để tạo âm điệu tự nhiên."
+          },
+          {
+            "id": "sp-ec-3-full-vers-2",
+            "promptVi": "Nói câu chuyển giao phần thuyết trình cho đồng đội.",
+            "targetPhrase": "Now, I will hand over to my teammate.",
+            "ipa": "/naʊ, aɪ wɪl hænd ˈoʊvər tuː maɪ ˈtiːmmeɪt/",
+            "tip": "Đọc chậm và rõ ở cụm 'hand over' để người nghe dễ theo dõi phần chuyển ý."
+          }
+        ]
+      }
+    ]
+  }
+}

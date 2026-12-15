@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Upper Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:27:59.907Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-look-into",
+      "word": "look into",
+      "ipa": "/lʊk ˈɪntu/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "điều tra, xem xét sự việc",
+      "definitionEn": "to investigate or examine a problem or situation",
+      "example": "I'll look into the order delay right away.",
+      "exampleVi": "Tôi sẽ xem xét vấn đề đơn hàng bị chậm ngay lập tức.",
+      "usageTip": "Thường dùng khi hứa hẹn sẽ tìm hiểu nguyên nhân của một vấn đề với khách hàng hoặc đồng nghiệp.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-get-back-to",
+      "word": "get back to",
+      "ipa": "/ɡet bæk tu/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "liên hệ lại với ai sau",
+      "definitionEn": "to communicate with someone again later, typically to give information",
+      "example": "I'll get back to you shortly with the update.",
+      "exampleVi": "Tôi sẽ liên hệ lại với bạn sớm khi có thông tin cập nhật.",
+      "usageTip": "Dùng rất phổ biến trong giao tiếp công sở để chốt thời điểm phản hồi.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-break-up",
+      "word": "break up",
+      "ipa": "/breɪk ʌp/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "tín hiệu điện thoại bị rè, ngắt quãng",
+      "definitionEn": "when a phone connection becomes poor and words cannot be heard clearly",
+      "example": "Sorry, you're breaking up. Can you repeat that?",
+      "exampleVi": "Xin lỗi, tín hiệu đang bị rè quá. Bạn có thể nhắc lại không?",
+      "usageTip": "Dùng chuyên để mô tả lỗi sóng di động hoặc kết nối kém.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-implement",
+      "word": "implement",
+      "ipa": "/ˈɪmplɪment/",
+      "partOfSpeech": "verb",
+      "meaningVi": "triển khai, thực hiện",
+      "definitionEn": "to put a decision, plan, agreement, etc. into effect",
+      "example": "We need to implement the new software next week.",
+      "exampleVi": "Chúng ta cần triển khai phần mềm mới vào tuần tới.",
+      "usageTip": "Thường đi kèm với các danh từ như plan, policy, change.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-resist",
+      "word": "resist",
+      "ipa": "/rɪˈzɪst/",
+      "partOfSpeech": "verb",
+      "meaningVi": "kháng cự, chống lại",
+      "definitionEn": "to stop yourself from doing something, or to fight against something",
+      "example": "Employees often resist changes in company policy.",
+      "exampleVi": "Nhân viên thường chống lại những thay đổi trong chính sách công ty.",
+      "usageTip": "Từ vựng cốt lõi trong mô hình quản lý sự thay đổi ADKAR.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-clarify",
+      "word": "clarify",
+      "ipa": "/ˈklærɪfaɪ/",
+      "partOfSpeech": "verb",
+      "meaningVi": "làm rõ, xác thực thông tin",
+      "definitionEn": "to make something clearer or easier to understand",
+      "example": "Could I just clarify what you're saying?",
+      "exampleVi": "Tôi có thể xin phép làm rõ lại những gì bạn vừa nói không?",
+      "usageTip": "Hữu ích khi bạn cần kiểm tra lại thông tin quan trọng qua điện thoại.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-upper-interm-u10-mastering-phone-",
+    "slug": "business-result-upper-interm-u10-mastering-phone-",
+    "title": "Mastering Phone & Change Communications",
+    "subtitle": "Kỹ năng giao tiếp qua điện thoại và quản lý thay đổi trong công việc",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "📞",
+    "sourceInspiration": "Business Result Upper Intermediate Student s Book",
+    "description": "Nâng cao kỹ năng xử lý tình huống phát sinh qua điện thoại, giải quyết sự cố và thảo luận về quản lý sự thay đổi trong môi trường kinh doanh quốc tế.",
+    "storySetting": "Bạn đang làm việc tại một văn phòng quốc tế ở châu Âu và cần giải quyết các vấn đề phát sinh qua điện thoại với đồng nghiệp.",
+    "trophyName": "Communication Pro",
+    "stages": [
+      {
+        "id": "business-result-upper-interm-u10-mastering-phone--1",
+        "journeyId": "journey-business-result-upper-interm-u10-mastering-phone-",
+        "order": 1,
+        "title": "Mastering Phone & Change Communications Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Upper Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-look-into",
+          "v-business-resul-2-get-back-to",
+          "v-business-resul-3-break-up",
+          "v-business-resul-4-implement",
+          "v-business-resul-5-resist",
+          "v-business-resul-6-clarify"
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u10-mastering-phone--2",
+        "journeyId": "journey-business-result-upper-interm-u10-mastering-phone-",
+        "order": 2,
+        "title": "Mastering Phone & Change Communications Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "What seems to be the problem today?",
+            "meaningVi": "Vấn đề gặp phải hôm nay là gì vậy?",
+            "speaker": "Customer Services (UK)",
+            "accent": "en-GB",
+            "blankWord": "problem",
+            "options": [
+              "problem",
+              "solution",
+              "question",
+              "message"
+            ],
+            "hint": "Từ này chỉ sự cố hoặc rắc rối mà khách hàng đang gặp phải."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "I'll look into the issue and get back to you shortly.",
+            "meaningVi": "Tôi sẽ xem xét vấn đề và phản hồi lại bạn sớm thôi.",
+            "speaker": "IT Support (US)",
+            "accent": "en-GB",
+            "blankWord": "shortly",
+            "options": [
+              "shortly",
+              "eventually",
+              "rarely",
+              "hardly"
+            ],
+            "hint": "Trạng từ chỉ một khoảng thời gian ngắn sắp tới."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "Sorry, you're breaking up. I didn't catch that last bit.",
+            "meaningVi": "Xin lỗi, điện thoại của bạn đang bị rè. Tôi không nghe rõ đoạn cuối.",
+            "speaker": "Colleague (UK)",
+            "accent": "en-GB",
+            "blankWord": "breaking up",
+            "options": [
+              "breaking up",
+              "calling back",
+              "hanging up",
+              "looking in"
+            ],
+            "hint": "Cụm động từ chỉ tín hiệu điện thoại bị chập chờn, ngắt quãng."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u10-mastering-phone--3",
+        "journeyId": "journey-business-result-upper-interm-u10-mastering-phone-",
+        "order": 3,
+        "title": "Mastering Phone & Change Communications Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Yêu cầu người gọi cung cấp số đơn hàng.",
+            "targetSentence": "Could you give me the order number?",
+            "chunks": [
+              "Could you",
+              "give me",
+              "the order",
+              "number?"
+            ],
+            "distractors": [
+              "Can you told"
+            ],
+            "grammarNote": "Dùng 'Could you + verb' để đưa ra lời yêu cầu lịch sự qua điện thoại."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Diễn đạt ý bạn sẽ điều tra và gọi lại ngay.",
+            "targetSentence": "As soon as I've looked into it, I'll call you back.",
+            "chunks": [
+              "As soon as",
+              "I've looked into it,",
+              "I'll call",
+              "you back."
+            ],
+            "distractors": [
+              "As soon I will"
+            ],
+            "grammarNote": "Mệnh đề thời gian với 'As soon as' dùng thì hiện tại hoàn thành để chỉ hành động xảy ra trước."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Xác nhận lại thông tin vừa nghe từ đối phương.",
+            "targetSentence": "If I understand you correctly, the screen goes blank.",
+            "chunks": [
+              "If I understand",
+              "you correctly,",
+              "the screen",
+              "goes blank."
+            ],
+            "distractors": [
+              "If I understood"
+            ],
+            "grammarNote": "Cấu trúc 'If I understand you correctly...' giúp xác nhận lại facts để tránh hiểu lầm."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u10-mastering-phone--4",
+        "journeyId": "journey-business-result-upper-interm-u10-mastering-phone-",
+        "order": 4,
+        "title": "Mastering Phone & Change Communications Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Which phrase is best used when checking facts on a phone call?",
+            "options": [
+              "Let me get this straight.",
+              "Hang up the phone.",
+              "Put off the meeting.",
+              "Break up the connection."
+            ],
+            "correctIndex": 0,
+            "explanation": "'Let me get this straight' là cụm từ chuẩn xác để tóm tắt và xác nhận lại thông tin.",
+            "category": "Idiom"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "What is the correct meaning of 'look into' in business contexts?",
+            "options": [
+              "to ignore a problem",
+              "to investigate or examine",
+              "to look out of a window",
+              "to finish a task quickly"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Look into' đồng nghĩa với investigate (điều tra, kiểm tra kỹ vấn đề).",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Choose the correct preposition: I need the final report ___ Friday at the latest.",
+            "options": [
+              "until",
+              "by",
+              "since",
+              "for"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dùng 'by' để chỉ hạn chót hoặc thời điểm muộn nhất một việc phải hoàn thành.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "What does an employee do when they 'resist' a change in the workplace?",
+            "options": [
+              "support and welcome it enthusiastically",
+              "ignore it completely",
+              "try to stop it from happening or not accept it",
+              "implement it immediately"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Resist' nghĩa là kháng cự, không chấp nhận và tìm cách ngăn cản sự thay đổi.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u10-mastering-phone--5",
+        "journeyId": "journey-business-result-upper-interm-u10-mastering-phone-",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Communication Pro!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Vận hành Quốc tế",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if you can handle high-pressure calls and change management!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "I need you to look into this matter by tomorrow morning.",
+            "meaningVi": "Tôi cần bạn xem xét vấn đề này trước sáng mai.",
+            "speaker": "Operations Director (UK)",
+            "accent": "en-GB",
+            "blankWord": "matter",
+            "options": [
+              "matter",
+              "market",
+              "meeting",
+              "margin"
+            ],
+            "hint": "Từ này đồng nghĩa với issue hoặc problem trong công việc."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Hứa hẹn sẽ liên hệ lại với giám đốc sau khi kiểm tra.",
+            "targetSentence": "I'll look into it and get back to you shortly.",
+            "chunks": [
+              "I'll look",
+              "into it",
+              "and get back",
+              "to you shortly."
+            ],
+            "grammarNote": "Kết hợp hai phrasal verb quan trọng 'look into' và 'get back to' trong một câu hoàn chỉnh."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Which statement indicates a poor phone connection?",
+            "options": [
+              "What can I do for you today?",
+              "You're breaking up. I didn't catch that.",
+              "I'll look into it right away.",
+              "Let me get this straight."
+            ],
+            "correctIndex": 1,
+            "explanation": "'You're breaking up' là câu cửa miệng khi sóng điện thoại bị chập chờn.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Yêu cầu giải thích rõ hơn về vấn đề.",
+            "targetPhrase": "Could you explain exactly what the problem is?",
+            "ipa": "/kʊd ju ɪkˈspleɪn ɪɡˈzæktli wɒt ðə ˈprɒbləm ɪz/",
+            "tip": "Nhấn mạnh vào từ 'explain' và 'problem' để thể hiện sự quan tâm chuyên nghiệp."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Nói rõ mốc thời gian hoàn thành công việc (deadline).",
+            "targetPhrase": "I need the report by Friday at the latest.",
+            "ipa": "/aɪ niːd ðə rɪˈpɔːt baɪ ˈfraɪdeɪ ət ðə ˈleɪtɪst/",
+            "tip": "Đọc rõ ràng cụm 'by Friday at the latest' để sếp hoặc đồng nghiệp ghi nhớ chính xác."
+          }
+        ]
+      }
+    ]
+  }
+}

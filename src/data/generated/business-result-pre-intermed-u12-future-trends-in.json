@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Pre-Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:26:12.412Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-rising-deman",
+      "word": "rising demand",
+      "ipa": "/ˈraɪzɪŋ dɪˈmɑːnd/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "nhu cầu đang gia tăng",
+      "definitionEn": "an increase in the need for something",
+      "example": "There is a rising demand for oil from countries like China.",
+      "exampleVi": "Có một nhu cầu đang gia tăng đối với dầu mỏ từ các nước như Trung Quốc.",
+      "usageTip": "Thường dùng với giới từ 'for' (rising demand for something).",
+      "level": "B1",
+      "topic": "Business Trends",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-global-crisi",
+      "word": "global crisis",
+      "ipa": "/ˈɡləʊbl ˈkraɪsɪs/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "khủng hoảng toàn cầu",
+      "definitionEn": "a very difficult situation in the world",
+      "example": "This global crisis would really affect the automobile industry.",
+      "exampleVi": "Cuộc khủng hoảng toàn cầu này sẽ thực sự ảnh hưởng đến ngành công nghiệp ô tô.",
+      "usageTip": "Nhấn mạnh vào từ 'global' khi muốn nói đến quy mô toàn cầu.",
+      "level": "B1",
+      "topic": "Business Trends",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-restructure",
+      "word": "restructure",
+      "ipa": "/ˌriːˈstrʌktʃə(r)/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tái cấu trúc",
+      "definitionEn": "to organize something such as a company or system in a new and different way",
+      "example": "Managers may need to restructure their companies.",
+      "exampleVi": "Các nhà quản lý có thể cần tái cấu trúc các công ty của họ.",
+      "usageTip": "Trọng âm rơi vào âm tiết thứ hai: re-STRUC-ture.",
+      "level": "B1",
+      "topic": "Business Trends",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-work-life-ba",
+      "word": "work-life balance",
+      "ipa": "/ˌwɜːk ˈlaɪf ˈbæləns/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "sự cân bằng giữa công việc và cuộc sống",
+      "definitionEn": "the amount of time you spend doing your job compared with the amount of time you spend with your family and doing things you enjoy",
+      "example": "Employees want a better work-life balance in modern offices.",
+      "exampleVi": "Nhân viên muốn cân bằng tốt hơn giữa công việc và cuộc sống trong các văn phòng hiện đại.",
+      "usageTip": "Cụm từ rất phổ biến trong môi trường làm việc hiện đại.",
+      "level": "B1",
+      "topic": "Business Trends",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-multitask",
+      "word": "multitask",
+      "ipa": "/ˌmʌltiˈtɑːsk/",
+      "partOfSpeech": "verb",
+      "meaningVi": "làm nhiều việc cùng lúc",
+      "definitionEn": "to deal with more than one task at the same time",
+      "example": "We have all learnt to multitask because we feel we don’t have enough time.",
+      "exampleVi": "Tất cả chúng ta đều học cách làm nhiều việc cùng lúc vì chúng ta cảm thấy không có đủ thời gian.",
+      "usageTip": "Danh từ tương ứng là multitasking.",
+      "level": "B1",
+      "topic": "Business Trends",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-deadline",
+      "word": "deadline",
+      "ipa": "/ˈdedlaɪn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "hạn chót",
+      "definitionEn": "a point in time by which something must be done",
+      "example": "We all have to meet deadlines, but is multitasking really the solution?",
+      "exampleVi": "Tất cả chúng ta đều phải hoàn thành hạn chót, nhưng làm việc đa nhiệm có thực sự là giải pháp không?",
+      "usageTip": "Thường đi với động từ 'meet' hoặc 'miss'.",
+      "level": "B1",
+      "topic": "Business Trends",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-pre-intermed-u12-future-trends-in",
+    "slug": "business-result-pre-intermed-u12-future-trends-in",
+    "title": "Future Trends in the Workplace",
+    "subtitle": "Thành thạo dự đoán tương lai và xu hướng công sở tại nơi làm việc",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "📈",
+    "sourceInspiration": "Business Result Pre-Intermediate Student s Book",
+    "description": "Khám phá cách đưa ra dự đoán về xu hướng tương lai, công nghệ và nghệ thuật quản lý thời gian trong môi trường công sở.",
+    "storySetting": "Bạn đang tham gia buổi họp chiến lược về các xu hướng tương lai tại văn phòng tập đoàn.",
+    "trophyName": "Future Forecaster",
+    "stages": [
+      {
+        "id": "business-result-pre-intermed-u12-future-trends-in-1",
+        "journeyId": "journey-business-result-pre-intermed-u12-future-trends-in",
+        "order": 1,
+        "title": "Future Trends in the Workplace Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Pre-Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-rising-deman",
+          "v-business-resul-2-global-crisi",
+          "v-business-resul-3-restructure",
+          "v-business-resul-4-work-life-ba",
+          "v-business-resul-5-multitask",
+          "v-business-resul-6-deadline"
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u12-future-trends-in-2",
+        "journeyId": "journey-business-result-pre-intermed-u12-future-trends-in",
+        "order": 2,
+        "title": "Future Trends in the Workplace Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "How will this growth affect oil prices?",
+            "meaningVi": "Sự tăng trưởng này sẽ ảnh hưởng như thế nào đến giá dầu?",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "affect",
+            "options": [
+              "affect",
+              "effect",
+              "effort",
+              "aspect"
+            ],
+            "hint": "Động từ có nghĩa là tác động hoặc ảnh hưởng."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "Our employees will definitely feel more motivated.",
+            "meaningVi": "Nhân viên của chúng ta chắc chắn sẽ cảm thấy có động lực hơn.",
+            "speaker": "Colleague (US)",
+            "accent": "en-GB",
+            "blankWord": "definitely",
+            "options": [
+              "definitely",
+              "probably",
+              "possibly",
+              "likely"
+            ],
+            "hint": "Trạng từ chỉ sự chắc chắn (chắc chắn là)."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "The office is unlikely to close completely.",
+            "meaningVi": "Văn phòng không có khả năng đóng cửa hoàn toàn.",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "unlikely",
+            "options": [
+              "unlikely",
+              "likely",
+              "probably",
+              "definitely"
+            ],
+            "hint": "Tính từ chỉ điều ít có khả năng xảy ra."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u12-future-trends-in-3",
+        "journeyId": "journey-business-result-pre-intermed-u12-future-trends-in",
+        "order": 3,
+        "title": "Future Trends in the Workplace Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Sắp xếp thành câu hoàn chỉnh dự đoán về tương lai.",
+            "targetSentence": "Advances in technology will mean that employees won't need their own desk.",
+            "chunks": [
+              "Advances in technology",
+              "will mean that",
+              "employees won't need",
+              "their own desk."
+            ],
+            "distractors": [
+              "will have to"
+            ],
+            "grammarNote": "Dùng 'will mean that' để nêu kết quả tất yếu của sự phát triển công nghệ."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Sắp xếp thành câu nói về sự linh hoạt của nhà quản lý.",
+            "targetSentence": "Managers will have to be more flexible in order to keep their staff.",
+            "chunks": [
+              "Managers will have to",
+              "be more flexible",
+              "in order to",
+              "keep their staff."
+            ],
+            "distractors": [
+              "might not want"
+            ],
+            "grammarNote": "Cấu trúc 'have to' dùng để diễn tả nghĩa vụ hoặc sự cần thiết trong tương lai."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Sắp xếp câu dự đoán về việc làm việc tại nhà.",
+            "targetSentence": "More people will work from home so colleagues may see each other less often.",
+            "chunks": [
+              "More people will work",
+              "from home so",
+              "colleagues may see",
+              "each other less often."
+            ],
+            "distractors": [
+              "because of"
+            ],
+            "grammarNote": "Dùng từ nối 'so' để chỉ kết quả của hành động làm việc tại nhà."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u12-future-trends-in-4",
+        "journeyId": "journey-business-result-pre-intermed-u12-future-trends-in",
+        "order": 4,
+        "title": "Future Trends in the Workplace Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Choose the correct prediction verb phrase: We are sure something will happen.",
+            "options": [
+              "will",
+              "might",
+              "may not",
+              "won't"
+            ],
+            "correctIndex": 0,
+            "explanation": "Dùng 'will + infinitive' khi chắc chắn điều gì đó sẽ xảy ra.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "What does the expression 'get + adjective' mean when talking about trends?",
+            "options": [
+              "stay",
+              "become",
+              "stop",
+              "remain"
+            ],
+            "correctIndex": 1,
+            "explanation": "Trong ngữ cảnh này, 'get' đi với tính từ mang nghĩa là trở nên (become).",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Which word is used to show a result in linking ideas?",
+            "options": [
+              "However",
+              "In addition",
+              "Therefore",
+              "Although"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Therefore' được dùng để chỉ kết quả (do đó, vì vậy).",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "According to the text on multitasking, what is the main effect on the brain?",
+            "options": [
+              "The brain works much faster.",
+              "The brain is less efficient when performing similar tasks.",
+              "The brain stops working completely.",
+              "The brain remembers everything."
+            ],
+            "correctIndex": 1,
+            "explanation": "Bài đọc chỉ ra rằng não bộ kém hiệu quả hơn khi thực hiện các nhiệm vụ tương tự cùng lúc.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u12-future-trends-in-5",
+        "journeyId": "journey-business-result-pre-intermed-u12-future-trends-in",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Future Forecaster!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Nhân sự",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if you can predict future workplace trends correctly!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "We expect the new scheme will save the company at least €20,000.",
+            "meaningVi": "Chúng tôi kỳ vọng kế hoạch mới sẽ giúp công ty tiết kiệm ít nhất 20.000 euro.",
+            "speaker": "Director Vance",
+            "accent": "en-GB",
+            "blankWord": "expect",
+            "options": [
+              "expect",
+              "except",
+              "accept",
+              "expert"
+            ],
+            "hint": "Động từ mang nghĩa kỳ vọng hoặc mong đợi."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Hoàn thành câu dự đoán về năng suất làm việc.",
+            "targetSentence": "Do you expect to see an increase in productivity?",
+            "chunks": [
+              "Do you expect",
+              "to see",
+              "an increase in",
+              "productivity?"
+            ],
+            "grammarNote": "Cấu trúc hỏi dự đoán với 'Do you expect to...' rất phổ biến trong môi trường kinh doanh."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Which phrase is used to ask for predictions?",
+            "options": [
+              "Is it likely to rain?",
+              "Is ... likely to ...?",
+              "Do you like working?",
+              "Are you work from home?"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cấu trúc 'Is/Are ... likely to ...?' là mẫu câu chuẩn để yêu cầu đưa ra dự đoán.",
+            "category": "Collocation"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Nói câu hỏi dự đoán về sự linh hoạt:",
+            "targetPhrase": "Are employees likely to work from home?",
+            "ipa": "/ɑːr ɪmˈplɔɪiːz ˈlaɪkli tuː wɜːk frɒm həʊm/",
+            "tip": "Nhấn mạnh vào từ 'likely' và lên giọng ở cuối câu hỏi."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Nói câu dự đoán về chi phí công ty:",
+            "targetPhrase": "We will definitely save money.",
+            "ipa": "/wiː wɪl ˈdefɪnətli seɪv ˈmʌni/",
+            "tip": "Phát âm rõ từ 'definitely' để thể hiện sự chắc chắn."
+          }
+        ]
+      }
+    ]
+  }
+}

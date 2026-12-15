@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "sourceFile": "COM2 COURSEBOOK (2024)",
+    "generatedAt": "2026-12-15T09:00:09.343Z"
+  },
+  "vocab": [
+    {
+      "id": "v-com2-courseboo-1-graduate",
+      "word": "graduate",
+      "ipa": "/ˈɡrædʒuət/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tốt nghiệp",
+      "definitionEn": "to successfully complete a degree or course at a school, college, or university",
+      "example": "He graduated from Yale in 2002.",
+      "exampleVi": "Anh ấy tốt nghiệp trường Yale vào năm 2002.",
+      "usageTip": "Dùng cấu trúc 'graduate from + nơi học' hoặc 'graduate in + chuyên ngành'.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-2-advertising-",
+      "word": "advertising agency",
+      "ipa": "/ˈædvətaɪzɪŋ ˈeɪdʒənsi/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "công ty quảng cáo",
+      "definitionEn": "a business that creates, plans, and handles advertising for its clients",
+      "example": "She worked for an advertising agency for nine years.",
+      "exampleVi": "Cô ấy đã làm việc cho một công ty quảng cáo trong chín năm.",
+      "usageTip": "Nhớ dùng giới từ 'for' khi nói làm việc cho một công ty cụ thể.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-3-run-your-own",
+      "word": "run your own business",
+      "ipa": "/rʌn jɔːr oʊn ˈbɪznəs/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "tự kinh doanh / tự làm chủ",
+      "definitionEn": "to manage and operate a company that belongs to you",
+      "example": "Would you like to run your own business one day?",
+      "exampleVi": "Bạn có muốn tự kinh doanh một ngày nào đó không?",
+      "usageTip": "Động từ 'run' ở đây mang nghĩa là vận hành, quản lý.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-4-study-abroad",
+      "word": "study abroad",
+      "ipa": "/ˈstʌdi əˈbrɔːd/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "du học",
+      "definitionEn": "to attend an educational institution in another country",
+      "example": "Many students want to study abroad after finishing school.",
+      "exampleVi": "Nhiều học sinh muốn đi du học sau khi tốt nghiệp phổ thông.",
+      "usageTip": "Không dùng giới từ 'to' trước 'abroad'.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-5-qualificatio",
+      "word": "qualification",
+      "ipa": "/ˌkwɒlɪfɪˈkeɪʃən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bằng cấp, chứng chỉ",
+      "definitionEn": "an official record showing that you have achieved a certain level of training or knowledge",
+      "example": "What qualification did you get from the course?",
+      "exampleVi": "Bạn đã nhận được bằng cấp gì từ khóa học đó?",
+      "usageTip": "Thường đi kèm với động từ 'do' hoặc 'get'.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-com2-coursebook-2024-u2-talking-about-yo",
+    "slug": "com2-coursebook-2024-u2-talking-about-yo",
+    "title": "Talking About Your Career",
+    "subtitle": "Thành thạo giới từ chỉ thời gian và thì quá khứ khi nói về sự nghiệp",
+    "levelRange": "A2",
+    "primaryLevel": "A2",
+    "theme": "emerald",
+    "emoji": "💼",
+    "sourceInspiration": "COM2 COURSEBOOK (2024)",
+    "description": "Khám phá cách kể chuyện nghề nghiệp, học cách dùng giới từ chỉ thời gian (at, in, on) và các cấu trúc quá khứ đơn chuẩn xác.",
+    "storySetting": "Bạn đang chuẩn bị phỏng vấn xin việc và cần chia sẻ rõ ràng về học vấn cũng như kinh nghiệm làm việc bằng tiếng Anh.",
+    "trophyName": "Career Expert",
+    "stages": [
+      {
+        "id": "com2-coursebook-2024-u2-talking-about-yo-1",
+        "journeyId": "journey-com2-coursebook-2024-u2-talking-about-yo",
+        "order": 1,
+        "title": "Talking About Your Career Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ COM2 COURSEBOOK (2024).",
+        "vocabIds": [
+          "v-com2-courseboo-1-graduate",
+          "v-com2-courseboo-2-advertising-",
+          "v-com2-courseboo-3-run-your-own",
+          "v-com2-courseboo-4-study-abroad",
+          "v-com2-courseboo-5-qualificatio"
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u2-talking-about-yo-2",
+        "journeyId": "journey-com2-coursebook-2024-u2-talking-about-yo",
+        "order": 2,
+        "title": "Talking About Your Career Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-com2-courseboo-1",
+            "sentence": "She finished school in 1987.",
+            "meaningVi": "Cô ấy hoàn thành việc học phổ thông vào năm 1987.",
+            "speaker": "Teacher (US)",
+            "accent": "en-US",
+            "blankWord": "school",
+            "options": [
+              "school",
+              "college",
+              "university",
+              "company"
+            ],
+            "hint": "Nơi học phổ thông."
+          },
+          {
+            "id": "l-com2-courseboo-2",
+            "sentence": "He graduated from Yale in 2002.",
+            "meaningVi": "Anh ấy tốt nghiệp trường Yale vào năm 2002.",
+            "speaker": "Manager (US)",
+            "accent": "en-US",
+            "blankWord": "graduated",
+            "options": [
+              "graduated",
+              "started",
+              "worked",
+              "studied"
+            ],
+            "hint": "Hành động hoàn thành việc học đại học."
+          },
+          {
+            "id": "l-com2-courseboo-3",
+            "sentence": "She worked for an advertising agency.",
+            "meaningVi": "Cô ấy đã làm việc cho một công ty quảng cáo.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "agency",
+            "options": [
+              "agency",
+              "firm",
+              "store",
+              "bank"
+            ],
+            "hint": "Từ đi kèm với 'advertising' để chỉ công ty chuyên về quảng cáo."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u2-talking-about-yo-3",
+        "journeyId": "journey-com2-coursebook-2024-u2-talking-about-yo",
+        "order": 3,
+        "title": "Talking About Your Career Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-com2-courseboo-1",
+            "promptVi": "Cô ấy đã tốt nghiệp chuyên ngành Kinh tế học.",
+            "targetSentence": "She graduated in Economics.",
+            "chunks": [
+              "She",
+              "graduated",
+              "in",
+              "Economics."
+            ],
+            "grammarNote": "Dùng cấu trúc 'graduate in + môn học/chuyên ngành'."
+          },
+          {
+            "id": "s-com2-courseboo-2",
+            "promptVi": "Tôi đã làm việc ở Mỹ từ năm 2002 đến năm 2004.",
+            "targetSentence": "I worked in the USA from 2002 to 2004.",
+            "chunks": [
+              "I",
+              "worked",
+              "in the USA",
+              "from 2002",
+              "to 2004."
+            ],
+            "grammarNote": "Dùng cặp giới từ 'from ... to ...' để chỉ khoảng thời gian trong quá khứ."
+          },
+          {
+            "id": "s-com2-courseboo-3",
+            "promptVi": "Chuyến bay đi Luân Đôn của chúng tôi khởi hành vào ngày mùng 2 tháng 7.",
+            "targetSentence": "Our flight to London leaves on the second of July.",
+            "chunks": [
+              "Our flight to London",
+              "leaves",
+              "on",
+              "the second of July."
+            ],
+            "grammarNote": "Dùng giới từ 'on' trước ngày tháng cụ thể."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u2-talking-about-yo-4",
+        "journeyId": "journey-com2-coursebook-2024-u2-talking-about-yo",
+        "order": 4,
+        "title": "Talking About Your Career Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-com2-courseboo-1",
+            "question": "Chọn giới từ đúng: My grandfather was born _______ 1953.",
+            "options": [
+              "at",
+              "in",
+              "on",
+              "to"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dùng giới từ 'in' trước các năm.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-com2-courseboo-2",
+            "question": "Chọn cấu trúc đúng khi nói về nơi chốn tốt nghiệp:",
+            "options": [
+              "graduate at Harvard",
+              "graduate in Harvard",
+              "graduate from Harvard",
+              "graduate to Harvard"
+            ],
+            "correctIndex": 2,
+            "explanation": "Động từ 'graduate' đi với giới từ 'from' khi chỉ trường đại học.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-com2-courseboo-3",
+            "question": "Chọn giới từ đúng đi với thời gian trong ngày: He gets up early _______ the morning.",
+            "options": [
+              "at",
+              "in",
+              "on",
+              "by"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cụm từ cố định 'in the morning', 'in the afternoon', 'in the evening'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-com2-courseboo-4",
+            "question": "Từ nào đồng nghĩa với việc tự quản lý công ty riêng của bạn?",
+            "options": [
+              "study abroad",
+              "run your own business",
+              "work in a factory",
+              "leave a company"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Run your own business' có nghĩa là tự kinh doanh, làm chủ.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u2-talking-about-yo-5",
+        "journeyId": "journey-com2-coursebook-2024-u2-talking-about-yo",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Career Expert!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Nhân sự",
+        "bossEmoji": "👨‍💼",
+        "bossTaunt": "Let us see if you can handle career English perfectly!",
+        "listeningItems": [
+          {
+            "id": "b-com2-courseboo-l1",
+            "sentence": "My grandfather was born in 1953.",
+            "meaningVi": "Ông tôi sinh năm 1953.",
+            "speaker": "Director Vance",
+            "accent": "en-US",
+            "blankWord": "born",
+            "options": [
+              "born",
+              "started",
+              "worked",
+              "graduated"
+            ],
+            "hint": "Từ chỉ sự ra đời."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-com2-courseboo-s1",
+            "promptVi": "Cô ấy làm việc cho một công ty quần áo.",
+            "targetSentence": "She worked for a clothes company.",
+            "chunks": [
+              "She",
+              "worked",
+              "for",
+              "a clothes company."
+            ],
+            "grammarNote": "Dùng 'work for' khi chỉ công ty mà bạn làm việc."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-com2-courseboo-q1",
+            "question": "Chọn giới từ đúng cho ngày trong tuần: Would you like to join us for dinner _______ Thursday?",
+            "options": [
+              "in",
+              "at",
+              "on",
+              "to"
+            ],
+            "correctIndex": 2,
+            "explanation": "Dùng giới từ 'on' trước các thứ trong tuần.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-com2-courseboo-1",
+            "promptVi": "Nói: 'Tôi đã tốt nghiệp chuyên ngành Marketing.'",
+            "targetPhrase": "I graduated in Marketing.",
+            "ipa": "/aɪ ˈɡrædʒuətɪd ɪn ˈmɑːrkɪtɪŋ/",
+            "tip": "Nhấn mạnh vào từ 'graduated' và 'Marketing'."
+          },
+          {
+            "id": "sp-com2-courseboo-2",
+            "promptVi": "Nói: 'Chuyến bay của chúng tôi khởi hành vào nửa đêm.'",
+            "targetPhrase": "We went to bed at midnight.",
+            "ipa": "/wi went tu bed ət ˈmɪdnaɪt/",
+            "tip": "Dùng 'at' trước 'midnight'."
+          }
+        ]
+      }
+    ]
+  }
+}

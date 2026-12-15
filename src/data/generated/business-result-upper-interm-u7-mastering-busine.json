@@ -1,0 +1,346 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Upper Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:27:33.358Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-2-overheads",
+      "word": "overheads",
+      "ipa": "/ˈəʊvəhedz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chi phí chung, chi phí vận hành",
+      "definitionEn": "the regular and necessary costs of running a business",
+      "example": "Outsourcing helps companies to lower their overheads.",
+      "exampleVi": "Thuê ngoài giúp các công ty cắt giảm chi phí vận hành.",
+      "usageTip": "Luôn ở dạng số nhiều khi chỉ chi phí cố định của doanh nghiệp.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-core-activit",
+      "word": "core activities",
+      "ipa": "/kɔːr ækˈtɪvətiz/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "hoạt động cốt lõi",
+      "definitionEn": "the main and most important areas of work for a company",
+      "example": "This allows the firm to free up resources for its core activities.",
+      "exampleVi": "Điều này cho phép hãng giải phóng nguồn lực cho các hoạt động cốt lõi.",
+      "usageTip": "Cụm từ phổ biến trong chiến lược tái cấu trúc doanh nghiệp.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-competitive-",
+      "word": "competitive edge",
+      "ipa": "/kəmˈpetɪtɪv edʒ/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "lợi thế cạnh tranh",
+      "definitionEn": "an advantage that makes a company more successful than its rivals",
+      "example": "How can a company gain a competitive edge over rival companies?",
+      "exampleVi": "Làm thế nào một công ty có thể đạt được lợi thế cạnh tranh trước các đối thủ?",
+      "usageTip": "Thường đi kèm với động từ 'gain' hoặc 'have'.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-food-for-tho",
+      "word": "food for thought",
+      "ipa": "/fuːd fɔː θɔːt/",
+      "partOfSpeech": "idiom",
+      "meaningVi": "điều đáng suy ngẫm",
+      "definitionEn": "something that makes you think carefully about a subject",
+      "example": "I'd like to leave you with some food for thought.",
+      "exampleVi": "Tôi muốn để lại cho quý vị một vài điều đáng suy ngẫm.",
+      "usageTip": "Thường dùng ở cuối bài thuyết trình trước khi kết thúc.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-upper-interm-u7-mastering-busine",
+    "slug": "business-result-upper-interm-u7-mastering-busine",
+    "title": "Mastering Business Outsourcing",
+    "subtitle": "Khám phá từ vựng và kỹ năng thuyết trình kinh doanh chuyên nghiệp",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "💼",
+    "sourceInspiration": "Business Result Upper Intermediate Student s Book",
+    "description": "Nâng cao kỹ năng tiếng Anh thương mại với chủ đề thuê ngoài (outsourcing), thuyết trình dữ liệu và cấu trúc câu bị động.",
+    "storySetting": "Bạn đang tham gia buổi hội thảo về chiến lược thuê ngoài và thuyết trình kinh doanh tại Bỉ.",
+    "trophyName": "Outsourcing Expert",
+    "stages": [
+      {
+        "id": "business-result-upper-interm-u7-mastering-busine-1",
+        "journeyId": "journey-business-result-upper-interm-u7-mastering-busine",
+        "order": 1,
+        "title": "Mastering Business Outsourcing Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Business Result Upper Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-5-outsourcing",
+          "v-business-resul-2-overheads",
+          "v-business-resul-3-core-activit",
+          "v-business-resul-4-competitive-",
+          "v-business-resul-5-food-for-tho"
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u7-mastering-busine-2",
+        "journeyId": "journey-business-result-upper-interm-u7-mastering-busine",
+        "order": 2,
+        "title": "Mastering Business Outsourcing Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "The company is considering outsourcing its IT department to a cheaper location.",
+            "meaningVi": "Công ty đang xem xét việc thuê ngoài bộ phận CNTT đến một địa điểm rẻ hơn.",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "outsourcing",
+            "options": [
+              "outsourcing",
+              "recruiting",
+              "manufacturing",
+              "expanding"
+            ],
+            "hint": "Hành động giao việc cho nhà cung cấp bên ngoài."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "How do companies that outsource achieve lower overheads?",
+            "meaningVi": "Làm thế nào các công ty thực hiện thuê ngoài đạt được chi phí chung thấp hơn?",
+            "speaker": "Colleague (US)",
+            "accent": "en-GB",
+            "blankWord": "overheads",
+            "options": [
+              "overheads",
+              "profits",
+              "salaries",
+              "budgets"
+            ],
+            "hint": "Từ chỉ các chi phí vận hành thường xuyên của doanh nghiệp."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "Investment in Bangalore has resulted in dramatic lifestyle changes for its people.",
+            "meaningVi": "Đầu tư vào Bangalore đã dẫn đến những thay đổi đáng kể về lối sống cho người dân nơi đây.",
+            "speaker": "Presenter (UK)",
+            "accent": "en-GB",
+            "blankWord": "resulted",
+            "options": [
+              "resulted",
+              "caused",
+              "led",
+              "created"
+            ],
+            "hint": "Đi kèm với giới từ 'in' để chỉ nguyên nhân kết quả."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u7-mastering-busine-3",
+        "journeyId": "journey-business-result-upper-interm-u7-mastering-busine",
+        "order": 3,
+        "title": "Mastering Business Outsourcing Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Hàng ngàn công việc văn phòng ở châu Âu đã được chuyển ra ngoài nước.",
+            "targetSentence": "Thousands of European back-office jobs have been outsourced to India.",
+            "chunks": [
+              "Thousands of",
+              "European",
+              "back-office jobs",
+              "have been outsourced",
+              "to India."
+            ],
+            "grammarNote": "Sử dụng cấu trúc câu bị động ở thì hiện tại hoàn thành (have been + V3/ed)."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Tôi muốn chuyển sự chú ý của chúng ta sang một số sự thật cụ thể.",
+            "targetSentence": "Let's turn our attention to some specific facts.",
+            "chunks": [
+              "Let's",
+              "turn our attention",
+              "to some",
+              "specific facts."
+            ],
+            "grammarNote": "Cụm từ hữu ích trong thuyết trình để chuyển sang nội dung mới."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Các viện giáo dục của Bangalore đã được công nhận quốc tế.",
+            "targetSentence": "Bangalore's educational institutions have been awarded international recognition.",
+            "chunks": [
+              "Bangalore's educational institutions",
+              "have been awarded",
+              "international recognition."
+            ],
+            "grammarNote": "Dùng thể bị động để tập trung vào thành tựu thay vì ai là người trao giải."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u7-mastering-busine-4",
+        "journeyId": "journey-business-result-upper-interm-u7-mastering-busine",
+        "order": 4,
+        "title": "Mastering Business Outsourcing Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Which phrase is commonly used to introduce something for the audience to think about carefully?",
+            "options": [
+              "Food for thought",
+              "Piece of cake",
+              "Point of view",
+              "Line of work"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Food for thought' là thành ngữ chỉ những thông tin đáng suy ngẫm.",
+            "category": "Idiom"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "Choose the correct passive form for: 'EU companies outsourced thousands of jobs.'",
+            "options": [
+              "Thousands of jobs are outsourced by EU companies.",
+              "Thousands of jobs have been outsourced by EU companies.",
+              "Thousands of jobs were outsourced to EU companies.",
+              "Thousands of jobs had outsourced by EU companies."
+            ],
+            "correctIndex": 1,
+            "explanation": "Thì quá khứ đơn trong câu chủ động chuyển thành bị động ở quá khứ hoặc hiện tại hoàn thành tùy ngữ cảnh, ở đây câu gốc dùng dạng hoàn thành trong bài đọc.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "What does a company aim to reduce when they look for cheaper operational locations?",
+            "options": [
+              "Overheads",
+              "Outsourcing",
+              "Synergies",
+              "Networking"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Overheads' là chi phí vận hành chung mà các công ty luôn muốn cắt giảm.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "Which verb collocates best with 'a competitive edge'?",
+            "options": [
+              "Make",
+              "Gain",
+              "Take",
+              "Do"
+            ],
+            "correctIndex": 1,
+            "explanation": "Collocation chuẩn trong kinh doanh là 'gain a competitive edge' (đạt được lợi thế cạnh tranh).",
+            "category": "Collocation"
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u7-mastering-busine-5",
+        "journeyId": "journey-business-result-upper-interm-u7-mastering-busine",
+        "order": 5,
+        "title": "Boss: Director Sanjit",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Outsourcing Expert!",
+        "bossName": "Director Sanjit",
+        "bossRole": "Giám đốc Dự án Thuyết trình",
+        "bossEmoji": "👔",
+        "bossTaunt": "Prove your mastery of business English before closing this deal!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "Before I finish today, I’d like to leave you with some food for thought.",
+            "meaningVi": "Trước khi tôi kết thúc ngày hôm nay, tôi muốn để lại cho quý vị một vài điều suy ngẫm.",
+            "speaker": "Sanjit",
+            "accent": "en-GB",
+            "blankWord": "finish",
+            "options": [
+              "finish",
+              "start",
+              "talk",
+              "present"
+            ],
+            "hint": "Động từ có nghĩa là kết thúc hoặc hoàn thành bài thuyết trình."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Đầu tư vào Bangalore đã mang lại những thay đổi lớn về lối sống.",
+            "targetSentence": "Investment in Bangalore has resulted in dramatic lifestyle changes.",
+            "chunks": [
+              "Investment in Bangalore",
+              "has resulted in",
+              "dramatic lifestyle changes."
+            ],
+            "grammarNote": "Cấu trúc 'result in' dùng để diễn tả nguyên nhân dẫn đến kết quả."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Why do companies typically engage in outsourcing?",
+            "options": [
+              "To increase overheads and reduce core activities",
+              "To lower overheads and focus on core activities",
+              "To eliminate all employees worldwide",
+              "To avoid international recognition"
+            ],
+            "correctIndex": 1,
+            "explanation": "Mục đích chính của outsourcing là giảm chi phí chung và tập trung vào hoạt động cốt lõi.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Tôi muốn chuyển sự chú ý của chúng ta sang một số sự thật cụ thể.",
+            "targetPhrase": "Let's turn our attention to some specific facts.",
+            "ipa": "/lets tɜːn aʊr əˈtenʃən tuː sʌm spəˈsɪfɪk fækts/",
+            "tip": "Nhấn mạnh vào các từ khóa 'turn', 'attention', 'specific facts' để bài thuyết trình thêm phần cuốn hút."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Tôi muốn để lại cho quý vị một vài điều đáng suy ngẫm.",
+            "targetPhrase": "I'd like to leave you with some food for thought.",
+            "ipa": "/aɪd laɪk tuː liːv juː wɪð sʌm fuːd fɔː θɔːt/",
+            "tip": "Đọc chậm rãi và dừng lại một nhịp trước cụm 'food for thought' để tạo điểm nhấn."
+          }
+        ]
+      }
+    ]
+  }
+}

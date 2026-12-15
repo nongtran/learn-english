@@ -1,0 +1,388 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Upper Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:26:57.933Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-upfront-plan",
+      "word": "upfront planning",
+      "ipa": "/ʌpˈfrʌnt ˈplænɪŋ/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "Lập kế hoạch trước/từ đầu",
+      "definitionEn": "Planning done before a project starts to avoid problems later.",
+      "example": "To avoid problems later on, let's start with some upfront planning.",
+      "exampleVi": "Để tránh các rắc rối sau này, hãy bắt đầu bằng việc lập kế hoạch từ đầu.",
+      "usageTip": "Dùng để nhấn mạnh tầm quan trọng của việc chuẩn bị kỹ càng trước khi bắt đầu.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-realistic-bu",
+      "word": "realistic budget",
+      "ipa": "/ˌriːəˈlɪstɪk ˈbʌdʒɪt/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "Ngân sách thực tế/hợp lý",
+      "definitionEn": "An amount of money allocated that is sensible and achievable.",
+      "example": "Do we have a realistic budget for this project?",
+      "exampleVi": "Chúng ta có một ngân sách thực tế cho dự án này không?",
+      "usageTip": "Dùng khi thảo luận về khả năng tài chính trước khi thực hiện dự án.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-budget-const",
+      "word": "budget constraints",
+      "ipa": "/ˈbʌdʒɪt kənˈstreɪnts/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "Hạn chế về ngân sách",
+      "definitionEn": "Limitations on the amount of money that can be spent.",
+      "example": "We have to finish on time despite the budget constraints.",
+      "exampleVi": "Chúng ta phải hoàn thành đúng hạn dù có những hạn chế về ngân sách.",
+      "usageTip": "Thuật ngữ phổ biến trong quản lý dự án khi nói về giới hạn tài chính.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-accurate-for",
+      "word": "accurate forecast",
+      "ipa": "/ˈækjərət ˈfɔːkɑːst/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "Dự báo chính xác",
+      "definitionEn": "A correct prediction about future timings and costs.",
+      "example": "I need an accurate forecast before I give the go-ahead.",
+      "exampleVi": "Tôi cần một dự báo chính xác trước khi phê duyệt.",
+      "usageTip": "Thường dùng trong báo cáo tài chính và lập kế hoạch thời gian.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-fall-behind-",
+      "word": "fall behind schedule",
+      "ipa": "/fɔːl bɪˈhaɪnd ˈʃedjuːl/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "Chậm tiến độ",
+      "definitionEn": "To progress more slowly than originally planned.",
+      "example": "The project started to fall behind schedule due to technical issues.",
+      "exampleVi": "Dự án bắt đầu chậm tiến độ do các vấn đề kỹ thuật.",
+      "usageTip": "Dùng 'fall behind' khi dự án không bắt kịp mốc thời gian đã đề ra.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-go-over-budg",
+      "word": "go over budget",
+      "ipa": "/ɡəʊ ˈəʊvə ˈbʌdʒɪt/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "Vượt quá ngân sách",
+      "definitionEn": "To spend more money than was originally planned.",
+      "example": "The total cost of the work has gone over the original budget.",
+      "exampleVi": "Tổng chi phí công việc đã vượt quá ngân sách ban đầu.",
+      "usageTip": "Cụm từ cố định đi với động từ 'go' khi chi phí thực tế cao hơn dự kiến.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-upper-interm-u3-on-schedule-proj",
+    "slug": "business-result-upper-interm-u3-on-schedule-proj",
+    "title": "On Schedule & Project Updates",
+    "subtitle": "Làm chủ tiếng Anh giao tiếp quản lý dự án và cập nhật tiến độ công việc",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "📊",
+    "sourceInspiration": "Business Result Upper Intermediate Student s Book",
+    "description": "Học cách thảo luận về tiến độ dự án, sử dụng các cụm từ chuyên nghiệp để cập nhật công việc và thành thạo thì Hiện tại hoàn thành với Quá khứ đơn.",
+    "storySetting": "Bạn đang tham gia cuộc họp cập nhật tiến độ dự án quan trọng tại văn phòng.",
+    "trophyName": "Project Master",
+    "stages": [
+      {
+        "id": "business-result-upper-interm-u3-on-schedule-proj-1",
+        "journeyId": "journey-business-result-upper-interm-u3-on-schedule-proj",
+        "order": 1,
+        "title": "On Schedule & Project Updates Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Upper Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-upfront-plan",
+          "v-business-resul-2-realistic-bu",
+          "v-business-resul-3-budget-const",
+          "v-business-resul-4-accurate-for",
+          "v-business-resul-5-fall-behind-",
+          "v-business-resul-6-go-over-budg"
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u3-on-schedule-proj-2",
+        "journeyId": "journey-business-result-upper-interm-u3-on-schedule-proj",
+        "order": 2,
+        "title": "On Schedule & Project Updates Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "To avoid problems later on, let's start with some upfront planning.",
+            "meaningVi": "Để tránh rắc rối sau này, hãy bắt đầu với việc lập kế hoạch từ đầu.",
+            "speaker": "Project Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "upfront planning",
+            "options": [
+              "upfront planning",
+              "accurate forecast",
+              "budget constraints",
+              "realistic budget"
+            ],
+            "hint": "Cụm từ chỉ việc chuẩn bị trước khi bắt đầu."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "The total cost of the work has gone over budget.",
+            "meaningVi": "Tổng chi phí của công việc đã vượt quá ngân sách.",
+            "speaker": "Finance Director (UK)",
+            "accent": "en-GB",
+            "blankWord": "gone over budget",
+            "options": [
+              "gone over budget",
+              "stayed on track",
+              "met the deadline",
+              "made the schedule"
+            ],
+            "hint": "Cụm từ chỉ việc chi tiêu vượt mức dự kiến."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "We've hit a problem with the handset battery life.",
+            "meaningVi": "Chúng ta đã gặp sự cố với thời lượng pin của điện thoại.",
+            "speaker": "Colleague (US)",
+            "accent": "en-GB",
+            "blankWord": "hit a problem",
+            "options": [
+              "hit a problem",
+              "made a plan",
+              "set the date",
+              "run smoothly"
+            ],
+            "hint": "Cụm từ diễn tả việc gặp phải một khó khăn bất ngờ."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u3-on-schedule-proj-3",
+        "journeyId": "journey-business-result-upper-interm-u3-on-schedule-proj",
+        "order": 3,
+        "title": "On Schedule & Project Updates Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Sắp xếp lại câu để nói về ngày ra mắt sản phẩm.",
+            "targetSentence": "Up to now the launch date has been set for November.",
+            "chunks": [
+              "Up to now",
+              "the launch date",
+              "has been set",
+              "for November."
+            ],
+            "distractors": [
+              "yesterday",
+              "will be"
+            ],
+            "grammarNote": "Dùng thì Hiện tại hoàn thành với cụm 'Up to now' để diễn tả tình trạng tính đến thời điểm hiện tại."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Sắp xếp câu để hỏi về tình hình tiến độ công việc.",
+            "targetSentence": "How is your side of things looking?",
+            "chunks": [
+              "How is",
+              "your side",
+              "of things",
+              "looking?"
+            ],
+            "distractors": [
+              "What are",
+              "you doing"
+            ],
+            "grammarNote": "Đây là câu hỏi quen thuộc trong công việc để yêu cầu cập nhật tổng quan."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Sắp xếp câu để thông báo về việc chưa hoàn thành nhiệm vụ.",
+            "targetSentence": "I haven't made a final choice yet.",
+            "chunks": [
+              "I haven't",
+              "made",
+              "a final choice",
+              "yet."
+            ],
+            "distractors": [
+              "already",
+              "made"
+            ],
+            "grammarNote": "Dùng 'yet' ở cuối câu phủ định trong thì Hiện tại hoàn thành."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u3-on-schedule-proj-4",
+        "journeyId": "journey-business-result-upper-interm-u3-on-schedule-proj",
+        "order": 4,
+        "title": "On Schedule & Project Updates Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Which tense is most suitable for a finished action with a stated time in the past?",
+            "options": [
+              "Present Perfect",
+              "Past Simple",
+              "Present Continuous",
+              "Past Continuous"
+            ],
+            "correctIndex": 1,
+            "explanation": "Quá khứ đơn được dùng cho các hành động đã kết thúc và biết rõ thời gian xảy ra.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "Which phrase collocates correctly with 'budget' when spending exceeds the limit?",
+            "options": [
+              "go over budget",
+              "run on budget",
+              "make the budget",
+              "staying budget"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Go over budget' là cụm từ chuẩn xác để chỉ việc tiêu vượt mức ngân sách cho phép.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "What does the word 'yet' typically indicate when used in present perfect sentences?",
+            "options": [
+              "Something happened earlier than expected",
+              "We expect that something will take place",
+              "An action happened a long time ago",
+              "A repeated action in the past"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Yet' thường dùng trong câu phủ định và nghi vấn của hiện tại hoàn thành để chỉ điều gì đó được mong đợi sẽ xảy ra.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "Choose the correct expression to soften a critical question:",
+            "options": [
+              "You are completely wrong about this.",
+              "I'm sorry, but I'm not sure I agree.",
+              "This idea is terrible.",
+              "That makes no sense at all."
+            ],
+            "correctIndex": 1,
+            "explanation": "Thêm 'I'm sorry, but I'm not sure I agree' giúp câu phản biện trở nên lịch sự và bớt gay gắt hơn.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u3-on-schedule-proj-5",
+        "journeyId": "journey-business-result-upper-interm-u3-on-schedule-proj",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Project Master!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Dự án Cấp cao",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if your project management English is ready for the board meeting!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "Things aren't running as smoothly as I'd hoped.",
+            "meaningVi": "Mọi việc không diễn ra suôn sẻ như tôi đã hy vọng.",
+            "speaker": "Project Director",
+            "accent": "en-GB",
+            "blankWord": "running as smoothly",
+            "options": [
+              "running as smoothly",
+              "moving very slowly",
+              "going quite badly",
+              "staying on track"
+            ],
+            "hint": "Cụm từ diễn tả mức độ trôi chảy của công việc."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Sắp xếp câu để đưa ra đề xuất lịch sự.",
+            "targetSentence": "We could look at what we can reschedule.",
+            "chunks": [
+              "We could",
+              "look at",
+              "what we can",
+              "reschedule."
+            ],
+            "grammarNote": "Dùng modal verb 'could' để đưa ra gợi ý mang tính xây dựng và lịch sự."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Which time expression is typically used with the Present Perfect to mean 'recently'?",
+            "options": [
+              "yesterday",
+              "last week",
+              "just",
+              "two days ago"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Just' dùng với hiện tại hoàn thành để chỉ hành động vừa mới xảy ra.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Nói câu hỏi cập nhật tiến độ công việc.",
+            "targetPhrase": "How's the project coming along?",
+            "ipa": "/haʊz ðə ˈprɒdʒekt ˈkʌmɪŋ əˈlɒŋ/",
+            "tip": "Đọc nối âm giữa 'coming' và 'along', ngữ điệu lên ở cuối câu hỏi."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Nói câu đưa ra một ý kiến phản hồi lịch sự.",
+            "targetPhrase": "That's a good idea, but is it the only way forward?",
+            "ipa": "/ðæts ə ɡʊd aɪˈdɪə bʌt ɪz ɪt ði ˈəʊnli weɪ ˈfɔːwəd/",
+            "tip": "Nhấn mạnh từ 'good' và dừng nhẹ ở liên từ 'but' để làm dịu sắc thái."
+          }
+        ]
+      }
+    ]
+  }
+}

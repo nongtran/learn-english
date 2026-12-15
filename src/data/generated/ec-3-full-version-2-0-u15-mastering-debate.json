@@ -1,0 +1,373 @@
+{
+  "meta": {
+    "sourceFile": "EC 3 full version 2.0",
+    "generatedAt": "2026-12-15T09:03:59.767Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ec-3-full-vers-1-demeanor",
+      "word": "demeanor",
+      "ipa": "/dɪˈmiːnər/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Phong thái, cách cư xử",
+      "definitionEn": "The way you behave or carry yourself during a debate.",
+      "example": "Maintain a calm and professional demeanor during the debate.",
+      "exampleVi": "Giữ phong thái bình tĩnh và chuyên nghiệp trong suốt buổi tranh biện.",
+      "usageTip": "Thường đi kèm với các tính từ như calm, professional.",
+      "level": "B1",
+      "topic": "Debate Skills",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-2-counter",
+      "word": "counter",
+      "ipa": "/ˈkaʊntər/",
+      "partOfSpeech": "verb",
+      "meaningVi": "Phản bác, đối phó",
+      "definitionEn": "To disagree with or respond to an argument.",
+      "example": "Develop stronger arguments and be able to counter opposing viewpoints.",
+      "exampleVi": "Phát triển lập luận mạnh mẽ hơn và có khả năng phản bác các quan điểm trái chiều.",
+      "usageTip": "Dùng để chỉ hành động đưa ra ý kiến ngược lại để bác bỏ quan điểm đối phương.",
+      "level": "B1",
+      "topic": "Debate Skills",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-3-flaws",
+      "word": "flaws",
+      "ipa": "/flɔːz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Lỗi sai, điểm yếu",
+      "definitionEn": "Mistakes or weaknesses in someone's argument or reasoning.",
+      "example": "Pinpoint flaws in their arguments and use them against them.",
+      "exampleVi": "Chỉ ra các điểm yếu trong lập luận của họ và dùng chúng để chống lại họ.",
+      "usageTip": "Thường dùng số nhiều khi nói về các lỗ hổng trong bài thuyết trình hoặc tranh biện.",
+      "level": "B1",
+      "topic": "Debate Skills",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-4-rebuttals",
+      "word": "rebuttals",
+      "ipa": "/rɪˈbʌtəlz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Lời bác bỏ, sự phản biện",
+      "definitionEn": "A response that challenges or disproves the other person's argument.",
+      "example": "Prepare for potential rebuttals and be ready to defend your arguments.",
+      "exampleVi": "Chuẩn bị cho các lời phản bác tiềm năng và sẵn sàng bảo vệ lập luận của bạn.",
+      "usageTip": "Dùng để chỉ phần trả lời nhằm chứng minh lập luận đối phương là sai.",
+      "level": "B1",
+      "topic": "Debate Skills",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-5-pauses",
+      "word": "pauses",
+      "ipa": "/pɔːzɪz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Khoảng dừng, ngắt nhịp",
+      "definitionEn": "A short break in speech to think or let the audience understand.",
+      "example": "Using strategic pauses can help you control the flow of the debate.",
+      "exampleVi": "Sử dụng khoảng dừng chiến lược có thể giúp bạn kiểm soát nhịp điệu của cuộc tranh biện.",
+      "usageTip": "Giúp người nói có thời gian suy nghĩ và tạo điểm nhấn cho người nghe.",
+      "level": "B1",
+      "topic": "Debate Skills",
+      "source": "EC 3 full version 2.0"
+    },
+    {
+      "id": "v-ec-3-full-vers-6-pacing",
+      "word": "pacing",
+      "ipa": "/ˈpeɪsɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Nhịp điệu nói, tốc độ nói",
+      "definitionEn": "The speed at which you speak.",
+      "example": "Varied pacing can be useful to control the flow of the debate.",
+      "exampleVi": "Nhịp điệu nói đa dạng có thể hữu ích để kiểm soát dòng chảy của cuộc tranh biện.",
+      "usageTip": "Kiểm soát tốc độ nói giúp bài nói rõ ràng và thuyết phục hơn.",
+      "level": "B1",
+      "topic": "Debate Skills",
+      "source": "EC 3 full version 2.0"
+    }
+  ],
+  "journey": {
+    "id": "journey-ec-3-full-version-2-0-u15-mastering-debate",
+    "slug": "ec-3-full-version-2-0-u15-mastering-debate",
+    "title": "Mastering Debate Tactics",
+    "subtitle": "Học từ vựng và chiến thuật tranh biện chuyên nghiệp",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "🎙️",
+    "sourceInspiration": "EC 3 full version 2.0",
+    "description": "Khám phá cấu trúc, từ vựng và kỹ năng lập luận sắc bén để tự tin tranh biện bằng tiếng Anh.",
+    "storySetting": "Bạn đang chuẩn bị tham gia một buổi tranh biện quan trọng tại lớp học.",
+    "trophyName": "Master Debater",
+    "stages": [
+      {
+        "id": "ec-3-full-version-2-0-u15-mastering-debate-1",
+        "journeyId": "journey-ec-3-full-version-2-0-u15-mastering-debate",
+        "order": 1,
+        "title": "Mastering Debate Tactics Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ EC 3 full version 2.0.",
+        "vocabIds": [
+          "v-ec-3-full-vers-1-demeanor",
+          "v-ec-3-full-vers-2-counter",
+          "v-ec-3-full-vers-3-flaws",
+          "v-ec-3-full-vers-4-rebuttals",
+          "v-ec-3-full-vers-5-pauses",
+          "v-ec-3-full-vers-6-pacing"
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u15-mastering-debate-2",
+        "journeyId": "journey-ec-3-full-version-2-0-u15-mastering-debate",
+        "order": 2,
+        "title": "Mastering Debate Tactics Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ec-3-full-vers-1",
+            "sentence": "Develop stronger arguments and be able to counter opposing viewpoints effectively.",
+            "meaningVi": "Phát triển lập luận mạnh mẽ hơn và có khả năng phản bác các quan điểm trái chiều một cách hiệu quả.",
+            "speaker": "Instructor (US)",
+            "accent": "en-US",
+            "blankWord": "counter",
+            "options": [
+              "counter",
+              "support",
+              "ignore",
+              "accept"
+            ],
+            "hint": "Hành động đối phó hoặc phản bác lại quan điểm."
+          },
+          {
+            "id": "l-ec-3-full-vers-2",
+            "sentence": "Pinpoint flaws in their arguments and use them against them later on.",
+            "meaningVi": "Chỉ ra các điểm yếu trong lập luận của họ và sử dụng chúng để chống lại họ sau đó.",
+            "speaker": "Debate Coach (US)",
+            "accent": "en-US",
+            "blankWord": "flaws",
+            "options": [
+              "flaws",
+              "strengths",
+              "merits",
+              "features"
+            ],
+            "hint": "Những điểm yếu hoặc lỗi sai trong lập luận."
+          },
+          {
+            "id": "l-ec-3-full-vers-3",
+            "sentence": "Maintain a calm and professional demeanor during the debate.",
+            "meaningVi": "Duy trì phong thái bình tĩnh và chuyên nghiệp trong suốt buổi tranh biện.",
+            "speaker": "Judge (US)",
+            "accent": "en-US",
+            "blankWord": "demeanor",
+            "options": [
+              "demeanor",
+              "attitude",
+              "emotion",
+              "expression"
+            ],
+            "hint": "Cách cư xử và phong thái bề ngoài."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u15-mastering-debate-3",
+        "journeyId": "journey-ec-3-full-version-2-0-u15-mastering-debate",
+        "order": 3,
+        "title": "Mastering Debate Tactics Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ec-3-full-vers-1",
+            "promptVi": "Tôi tin rằng chúng ta phải đi du học để thành công.",
+            "targetSentence": "I believe that we must study abroad to be successful.",
+            "chunks": [
+              "I believe that",
+              "we must study abroad",
+              "to be successful."
+            ],
+            "grammarNote": "Dùng cấu trúc 'I believe that + mệnh đề' để đưa ra quan điểm cá nhân một cách lịch sự nhưng kiên quyết."
+          },
+          {
+            "id": "s-ec-3-full-vers-2",
+            "promptVi": "Họ nói rằng nó đắt đỏ, nhưng tôi nghĩ nó đáng giá.",
+            "targetSentence": "They say it is expensive, but I think it's worth it.",
+            "chunks": [
+              "They say it is expensive,",
+              "but I think",
+              "it's worth it."
+            ],
+            "grammarNote": "Sử dụng 'but' để chuyển ý và phản bác lại luận điểm của đối phương."
+          },
+          {
+            "id": "s-ec-3-full-vers-3",
+            "promptVi": "Tranh biện giúp học sinh cải thiện kỹ năng tiếng Anh.",
+            "targetSentence": "Studying abroad helps students improve their language skills.",
+            "chunks": [
+              "Studying abroad",
+              "helps students",
+              "improve their",
+              "language skills."
+            ],
+            "grammarNote": "Cấu trúc 'help someone do something' rất thông dụng trong văn phong học thuật."
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u15-mastering-debate-4",
+        "journeyId": "journey-ec-3-full-version-2-0-u15-mastering-debate",
+        "order": 4,
+        "title": "Mastering Debate Tactics Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ec-3-full-vers-1",
+            "question": "Từ nào đồng nghĩa với 'mistakes or weaknesses in an argument'?",
+            "options": [
+              "Flaws",
+              "Rebuttals",
+              "Demeanor",
+              "Pacing"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Flaws' chỉ các lỗi sai hoặc điểm yếu trong lập luận.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ec-3-full-vers-2",
+            "question": "Cụm từ nào dùng để bắt đầu một phản biện yếu điểm của đối phương?",
+            "options": [
+              "This argument is weak because...",
+              "I totally agree with you...",
+              "Thank you for your question...",
+              "Let's move on to..."
+            ],
+            "correctIndex": 0,
+            "explanation": "'This argument is weak because...' là cấu trúc dùng để phản bác và chỉ ra điểm yếu.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-ec-3-full-vers-3",
+            "question": "Mục đích của việc sử dụng 'strategic pauses' trong tranh biện là gì?",
+            "options": [
+              "Để kiểm soát nhịp điệu và có thời gian suy nghĩ",
+              "Để làm gián đoạn đối thủ",
+              "Để kết thúc bài nói ngay lập tức",
+              "Để biểu lộ sự tức giận"
+            ],
+            "correctIndex": 0,
+            "explanation": "Khoảng dừng chiến lược giúp kiểm soát luồng tranh biện và cho bạn thời gian chuẩn bị câu trả lời.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-ec-3-full-vers-4",
+            "question": "Đâu là thành phần không thể thiếu của một bài tranh biện đội Negative?",
+            "options": [
+              "Nói 'No, we disagree' và đưa ra lý do phản đối",
+              "Luôn luôn đồng ý hoàn toàn với đội Affirmative",
+              "Chỉ kể chuyện cười",
+              "Không cần chuẩn bị bằng chứng"
+            ],
+            "correctIndex": 0,
+            "explanation": "Đội Negative (tiêu cực/phản đối) bắt đầu bằng việc không đồng tình với chủ đề và đưa ra lý do.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "ec-3-full-version-2-0-u15-mastering-debate-5",
+        "journeyId": "journey-ec-3-full-version-2-0-u15-mastering-debate",
+        "order": 5,
+        "title": "Boss: Chief Arbiter",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Master Debater!",
+        "bossName": "Chief Arbiter",
+        "bossRole": "Trọng tài trưởng tranh biện",
+        "bossEmoji": "⚖️",
+        "bossTaunt": "Show me your debating skills and prove your arguments are flawless!",
+        "listeningItems": [
+          {
+            "id": "b-ec-3-full-vers-l1",
+            "sentence": "Prepare for potential rebuttals and be ready to defend your arguments.",
+            "meaningVi": "Chuẩn bị cho các lời phản bác tiềm năng và sẵn sàng bảo vệ lập luận của bạn.",
+            "speaker": "Chief Arbiter (US)",
+            "accent": "en-US",
+            "blankWord": "rebuttals",
+            "options": [
+              "rebuttals",
+              "questions",
+              "speeches",
+              "agreements"
+            ],
+            "hint": "Những lời phản bác hoặc bác bỏ lập luận."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ec-3-full-vers-s1",
+            "promptVi": "Duy trì phong thái bình tĩnh và chuyên nghiệp trong suốt cuộc tranh biện.",
+            "targetSentence": "Maintain a calm and professional demeanor during the debate.",
+            "chunks": [
+              "Maintain a calm",
+              "and professional demeanor",
+              "during the debate."
+            ],
+            "grammarNote": "Câu mệnh lệnh trực tiếp dùng để đưa ra lời khuyên hoặc hướng dẫn."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ec-3-full-vers-q1",
+            "question": "Khi bạn muốn phản hồi ý kiến của đối phương một cách lịch sự nhưng kiên quyết, bạn nên dùng:",
+            "options": [
+              "I see your idea, however...",
+              "You are completely wrong about everything...",
+              "I don't care what you think...",
+              "Stop talking right now..."
+            ],
+            "correctIndex": 0,
+            "explanation": "'I see your idea, however...' là cách nói lịch sự và chuyên nghiệp để bắt đầu phản biện.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ec-3-full-vers-1",
+            "promptVi": "Nói câu thể hiện quan điểm cá nhân: 'Tôi tin rằng chúng ta phải đi du học để thành công.'",
+            "targetPhrase": "I believe that we must study abroad to be successful.",
+            "ipa": "/aɪ bɪˈliːv ðæt wi mʌst ˈstʌdi əˈbrɔːd tu bi səkˈsesfəl/",
+            "tip": "Nhấn mạnh vào các từ khóa 'believe', 'must', 'study abroad' để tăng tính thuyết phục."
+          },
+          {
+            "id": "sp-ec-3-full-vers-2",
+            "promptVi": "Nói câu phản bác: 'Lập luận này yếu vì nó quên mất rằng không phải ai cũng giống nhau.'",
+            "targetPhrase": "This argument is weak because not everyone is like that.",
+            "ipa": "/ðɪs ˈɑːrɡjumənt ɪz wiːk bɪˈkəz nɑːt ˈevriwʌn ɪz laɪk ðæt/",
+            "tip": "Đọc chậm và rõ ở cụm 'is weak because' để gây chú ý với giám khảo."
+          }
+        ]
+      }
+    ]
+  }
+}

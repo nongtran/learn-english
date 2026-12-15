@@ -1,0 +1,378 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Pre-Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:24:45.713Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-supplier",
+      "word": "supplier",
+      "ipa": "/səˈplaɪər/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà cung cấp",
+      "definitionEn": "A company or person that provides goods or services.",
+      "example": "We are looking for a reliable supplier for office furniture.",
+      "exampleVi": "Chúng tôi đang tìm kiếm một nhà cung cấp đáng tin cậy cho nội thất văn phòng.",
+      "usageTip": "Thường đi kèm với các từ như reliable hoặc local.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-colleague",
+      "word": "colleague",
+      "ipa": "/ˈkɒliːɡ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đồng nghiệp",
+      "definitionEn": "A person that you work with.",
+      "example": "I am discussing the new project with my colleague.",
+      "exampleVi": "Tôi đang thảo luận dự án mới với đồng nghiệp của mình.",
+      "usageTip": "Phát âm âm /ɡ/ ở cuối, tránh nhầm với college (trường cao đẳng).",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-consultant",
+      "word": "consultant",
+      "ipa": "/kənˈsʌltənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "chuyên gia tư vấn",
+      "definitionEn": "An expert outside the company who helps you with problems.",
+      "example": "We hired a financial consultant to review our budget.",
+      "exampleVi": "Chúng tôi đã thuê một chuyên gia tư vấn tài chính để xem xét ngân sách.",
+      "usageTip": "Dùng để chỉ chuyên gia độc lập bên ngoài doanh nghiệp.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-reliable",
+      "word": "reliable",
+      "ipa": "/rɪˈlaɪəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "đáng tin cậy",
+      "definitionEn": "Able to be trusted or believed.",
+      "example": "Most customers want to buy from reliable companies.",
+      "exampleVi": "Hầu hết khách hàng muốn mua hàng từ các công ty đáng tin cậy.",
+      "usageTip": "Trái nghĩa với unreliable.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-user-friendl",
+      "word": "user-friendly",
+      "ipa": "/ˌjuːzər ˈfrendli/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "dễ sử dụng",
+      "definitionEn": "Easy for people to use or understand.",
+      "example": "Most people want user-friendly products and services.",
+      "exampleVi": "Hầu hết mọi người đều muốn các sản phẩm và dịch vụ thân thiện với người dùng.",
+      "usageTip": "Rất phổ biến khi mô tả phần mềm hoặc thiết bị công nghệ.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-workload",
+      "word": "workload",
+      "ipa": "/ˈwɜːrkloʊd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khối lượng công việc",
+      "definitionEn": "The amount of work to have to do.",
+      "example": "What would you change in your present job to reduce your workload?",
+      "exampleVi": "Bạn sẽ thay đổi điều gì trong công việc hiện tại để giảm bớt khối lượng công việc?",
+      "usageTip": "Thường kết hợp với các động từ như reduce hoặc increase.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-pre-intermed-u2-business-contact",
+    "slug": "business-result-pre-intermed-u2-business-contact",
+    "title": "Business Contacts & Work",
+    "subtitle": "Học cách mô tả công việc, dùng hiện tại tiếp diễn và giao tiếp điện thoại",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "📞",
+    "sourceInspiration": "Business Result Pre-Intermediate Student s Book",
+    "description": "Nâng cao kỹ năng tiếng Anh công sở qua các chủ đề về liên lạc, mô tả sản phẩm, và đàm thoại qua điện thoại.",
+    "storySetting": "Bạn đang ở văn phòng và chuẩn bị gọi điện thoại giao dịch với đối tác quốc tế.",
+    "trophyName": "Business Contact Pro",
+    "stages": [
+      {
+        "id": "business-result-pre-intermed-u2-business-contact-1",
+        "journeyId": "journey-business-result-pre-intermed-u2-business-contact",
+        "order": 1,
+        "title": "Business Contacts & Work Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Pre-Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-supplier",
+          "v-business-resul-2-colleague",
+          "v-business-resul-3-consultant",
+          "v-business-resul-4-reliable",
+          "v-business-resul-5-user-friendl",
+          "v-business-resul-6-workload"
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u2-business-contact-2",
+        "journeyId": "journey-business-result-pre-intermed-u2-business-contact",
+        "order": 2,
+        "title": "Business Contacts & Work Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "I work for a company that develops software.",
+            "meaningVi": "Tôi làm việc cho một công ty phát triển phần mềm.",
+            "speaker": "Simon (UK)",
+            "accent": "en-GB",
+            "blankWord": "software",
+            "options": [
+              "hardware",
+              "software",
+              "firmware",
+              "malware"
+            ],
+            "hint": "Chương trình chạy trên máy tính."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "Most people want user-friendly products and services.",
+            "meaningVi": "Hầu hết mọi người muốn sản phẩm và dịch vụ dễ sử dụng.",
+            "speaker": "Manager (US)",
+            "accent": "en-GB",
+            "blankWord": "user-friendly",
+            "options": [
+              "user-friendly",
+              "eco-friendly",
+              "cost-friendly",
+              "time-friendly"
+            ],
+            "hint": "Tính từ chỉ sự dễ thao tác, sử dụng."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "Could I speak to Alex, please?",
+            "meaningVi": "Cho tôi xin nói chuyện với Alex được không?",
+            "speaker": "Caller (US)",
+            "accent": "en-GB",
+            "blankWord": "speak",
+            "options": [
+              "talk",
+              "speak",
+              "say",
+              "tell"
+            ],
+            "hint": "Động từ đi kèm với 'to' khi muốn trò chuyện với ai qua điện thoại."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u2-business-contact-3",
+        "journeyId": "journey-business-result-pre-intermed-u2-business-contact",
+        "order": 3,
+        "title": "Business Contacts & Work Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Tôi đang cố gắng truy cập vào các tệp khách hàng của mình.",
+            "targetSentence": "I am trying to access my customer files.",
+            "chunks": [
+              "I am",
+              "trying",
+              "to access",
+              "my customer",
+              "files."
+            ],
+            "grammarNote": "Sử dụng thì hiện tại tiếp diễn (am trying) cho hành động đang diễn ra tại thời điểm nói."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Tôi có thể gọi điện thoại cho bạn vào ngày mai được không?",
+            "targetSentence": "Can I call you back tomorrow?",
+            "chunks": [
+              "Can I",
+              "call",
+              "you back",
+              "tomorrow?"
+            ],
+            "grammarNote": "Dùng 'Can I...' để đưa ra lời đề nghị lịch sự khi gọi điện."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Bạn đang làm việc trong bộ phận nào?",
+            "targetSentence": "Which department do you work in?",
+            "chunks": [
+              "Which department",
+              "do you",
+              "work",
+              "in?"
+            ],
+            "grammarNote": "Câu hỏi sử dụng thì hiện tại đơn để hỏi về thông tin công việc cố định."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u2-business-contact-4",
+        "journeyId": "journey-business-result-pre-intermed-u2-business-contact",
+        "order": 4,
+        "title": "Business Contacts & Work Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Choose the correct preposition: 'Which company do you work ____?'",
+            "options": [
+              "in",
+              "at",
+              "for",
+              "on"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ta dùng 'work for' khi muốn nói về công ty hoặc tổ chức mà mình làm thuê.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "Which tense is used to talk about an action happening at the moment of speaking?",
+            "options": [
+              "Present simple",
+              "Present continuous",
+              "Past simple",
+              "Future simple"
+            ],
+            "correctIndex": 1,
+            "explanation": "Thì hiện tại tiếp diễn (Present continuous) diễn tả hành động đang xảy ra ngay lúc nói.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "What does a 'supplier' do?",
+            "options": [
+              "Sells products to retailers or companies",
+              "Finds new employees for you",
+              "Helps you with financial problems outside",
+              "Buys your products only"
+            ],
+            "correctIndex": 0,
+            "explanation": "Supplier là nhà cung cấp hàng hóa hoặc dịch vụ cho các công ty hoặc nhà bán lẻ.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "When spelling phone numbers in English, how do we say '0' in American English?",
+            "options": [
+              "oh",
+              "zero",
+              "null",
+              "nothing"
+            ],
+            "correctIndex": 1,
+            "explanation": "Trong tiếng Anh-Mỹ, người ta thường dùng 'zero' thay vì 'oh' cho số 0.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u2-business-contact-5",
+        "journeyId": "journey-business-result-pre-intermed-u2-business-contact",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Business Contact Pro!",
+        "bossName": "Director Vance",
+        "bossRole": "Trưởng phòng Kinh doanh",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if you can handle professional business calls and grammar!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "Who am I speaking to?",
+            "meaningVi": "Tôi đang nói chuyện với ai vậy?",
+            "speaker": "Director Vance",
+            "accent": "en-GB",
+            "blankWord": "speaking",
+            "options": [
+              "talking",
+              "speaking",
+              "saying",
+              "calling"
+            ],
+            "hint": "Cụm từ cố định khi hỏi danh tính người gọi điện."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Tôi đang gọi điện để cung cấp cho bạn một mức giá đặc biệt.",
+            "targetSentence": "I am calling to offer you a special price.",
+            "chunks": [
+              "I am calling",
+              "to offer",
+              "you",
+              "a special",
+              "price."
+            ],
+            "grammarNote": "Dùng 'I am calling to...' để nêu lý do khi gọi điện thoại."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Which expression is correct when asking to speak to someone on the phone?",
+            "options": [
+              "Could I speak to Mr. Davis, please?",
+              "Do I speak to Mr. Davis?",
+              "Can you speaking Mr. Davis?",
+              "I want speak to Mr. Davis."
+            ],
+            "correctIndex": 0,
+            "explanation": "'Could I speak to [name], please?' là câu lịch sự tiêu chuẩn khi yêu cầu gặp ai đó qua điện thoại.",
+            "category": "Collocation"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Yêu cầu nói chuyện với ai đó: 'Could I speak to Sarah, please?'",
+            "targetPhrase": "Could I speak to Sarah, please?",
+            "ipa": "/kʊd aɪ spiːk tuː ˈsærə pliːz/",
+            "tip": "Đọc nối âm giữa 'speak' và 'to', ngữ điệu lên giọng ở cuối câu 'please'."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Nêu lý do gọi điện: 'I'm calling to discuss the new project.'",
+            "targetPhrase": "I'm calling to discuss the new project.",
+            "ipa": "/aɪm ˈkɔːlɪŋ tuː dɪˈskʌs ðə nuː ˈprɒdʒekt/",
+            "tip": "Nhấn mạnh vào từ 'calling' và 'discuss' để người nghe nắm rõ mục đích."
+          }
+        ]
+      }
+    ]
+  }
+}

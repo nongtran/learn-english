@@ -1,0 +1,376 @@
+{
+  "meta": {
+    "sourceFile": "Ready for work. (T3.2024)",
+    "generatedAt": "2026-12-15T09:06:28.718Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ready-for-work-1-root-cause",
+      "word": "root cause",
+      "ipa": "/ruːt kɔːz/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "nguyên nhân gốc rễ",
+      "definitionEn": "The fundamental reason for the occurrence of a problem.",
+      "example": "We need to find the root cause of this issue.",
+      "exampleVi": "Chúng ta cần tìm ra nguyên nhân gốc rễ của vấn đề này.",
+      "usageTip": "Thường đi kèm với động từ 'find' hoặc 'identify'.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-2-pinpoint",
+      "word": "pinpoint",
+      "ipa": "/ˈpɪnpɔɪnt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xác định chính xác",
+      "definitionEn": "To find or identify something with great precision.",
+      "example": "Can you pinpoint the exact error in the report?",
+      "exampleVi": "Bạn có thể xác định chính xác lỗi trong báo cáo không?",
+      "usageTip": "Dùng khi muốn nói đến việc tìm ra điểm mấu chốt hoặc lỗi sai rất cụ thể.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-3-tackle",
+      "word": "tackle",
+      "ipa": "/ˈtækl/",
+      "partOfSpeech": "verb",
+      "meaningVi": "giải quyết, xử lý",
+      "definitionEn": "To make a determined effort to deal with a difficult problem.",
+      "example": "We need to tackle this problem right away.",
+      "exampleVi": "Chúng ta cần giải quyết vấn đề này ngay lập tức.",
+      "usageTip": "Rất hay đi kèm với các từ như 'problem', 'issue', 'challenge'.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-4-get-out-of-h",
+      "word": "get out of hand",
+      "ipa": "/ɡet aʊt əv hænd/",
+      "partOfSpeech": "idiom",
+      "meaningVi": "mất kiểm soát",
+      "definitionEn": "To become difficult or impossible to control.",
+      "example": "The situation started to get out of hand.",
+      "exampleVi": "Tình hình bắt đầu trở nên mất kiểm soát.",
+      "usageTip": "Dùng để mô tả tình huống tồi tệ hơn và vượt khỏi tầm kiểm soát.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-5-throw-out-id",
+      "word": "throw out ideas",
+      "ipa": "/θroʊ aʊt aɪˈdiːəz/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "đưa ra ý tưởng tự do, động não",
+      "definitionEn": "To freely propose ideas without formal filtering.",
+      "example": "Let's throw out ideas and see what works best.",
+      "exampleVi": "Hãy cùng đưa ra các ý tưởng và xem cái nào hiệu quả nhất.",
+      "usageTip": "Thường dùng trong các buổi họp brainstorm nhóm.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-6-alternative",
+      "word": "alternative",
+      "ipa": "/ɔːlˈtɜːrnətɪv/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phương án thay thế",
+      "definitionEn": "A thing that you can choose to do or use instead of something else.",
+      "example": "We should look for an alternative supplier.",
+      "exampleVi": "Chúng ta nên tìm một nhà cung cấp thay thế.",
+      "usageTip": "Thường dùng trong cụm từ 'find an alternative' hoặc 'alternative supplier'.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-ready-for-work-t3-2024-u14-mastering-workpl",
+    "slug": "ready-for-work-t3-2024-u14-mastering-workpl",
+    "title": "Mastering Workplace Meeting Strategies",
+    "subtitle": "Học cách nêu vấn đề, đưa ra gợi ý tích cực và đề xuất trong cuộc họp",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "💼",
+    "sourceInspiration": "Ready for work. (T3.2024)",
+    "description": "Nâng cao kỹ năng giao tiếp công sở bằng cách học cách nêu vấn đề, đề xuất giải pháp và đưa ra khuyến nghị chuyên nghiệp.",
+    "storySetting": "Bạn đang tham gia một cuộc họp quan trọng với ban lãnh đạo và các đồng nghiệp để giải quyết các vấn đề vận hành.",
+    "trophyName": "Meeting Master",
+    "stages": [
+      {
+        "id": "ready-for-work-t3-2024-u14-mastering-workpl-1",
+        "journeyId": "journey-ready-for-work-t3-2024-u14-mastering-workpl",
+        "order": 1,
+        "title": "Mastering Workplace Meeting Strategies Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Ready for work. (T3.2024).",
+        "vocabIds": [
+          "v-ready-for-work-1-root-cause",
+          "v-ready-for-work-2-pinpoint",
+          "v-ready-for-work-3-tackle",
+          "v-ready-for-work-4-get-out-of-h",
+          "v-ready-for-work-5-throw-out-id",
+          "v-ready-for-work-6-alternative"
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u14-mastering-workpl-2",
+        "journeyId": "journey-ready-for-work-t3-2024-u14-mastering-workpl",
+        "order": 2,
+        "title": "Mastering Workplace Meeting Strategies Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ready-for-work-1",
+            "sentence": "We need to tackle this problem right away.",
+            "meaningVi": "Chúng ta cần giải quyết vấn đề này ngay lập tức.",
+            "speaker": "Manager (UK)",
+            "accent": "en-US",
+            "blankWord": "tackle",
+            "options": [
+              "tackle",
+              "ignore",
+              "avoid",
+              "delay"
+            ],
+            "hint": "Bắt đầu bằng chữ 't', nghĩa là giải quyết hoặc xử lý một vấn đề khó khăn."
+          },
+          {
+            "id": "l-ready-for-work-2",
+            "sentence": "I suggest that we ask for another meeting with the supplier.",
+            "meaningVi": "Tôi đề xuất chúng ta yêu cầu một cuộc họp khác với nhà cung cấp.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "supplier",
+            "options": [
+              "supplier",
+              "customer",
+              "client",
+              "manager"
+            ],
+            "hint": "Bên cung cấp hàng hóa hoặc dịch vụ cho công ty."
+          },
+          {
+            "id": "l-ready-for-work-3",
+            "sentence": "We're going to look at a fairly pressing problem today.",
+            "meaningVi": "Hôm nay chúng ta sẽ xem xét một vấn đề khá cấp bách.",
+            "speaker": "Director (UK)",
+            "accent": "en-US",
+            "blankWord": "pressing",
+            "options": [
+              "pressing",
+              "trivial",
+              "minor",
+              "distant"
+            ],
+            "hint": "Tính từ chỉ vấn đề mang tính khẩn thiết, cần giải quyết gấp."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u14-mastering-workpl-3",
+        "journeyId": "journey-ready-for-work-t3-2024-u14-mastering-workpl",
+        "order": 3,
+        "title": "Mastering Workplace Meeting Strategies Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ready-for-work-1",
+            "promptVi": "Chúng ta cần giải quyết vấn đề này ngay lập tức.",
+            "targetSentence": "We need to tackle this problem right away.",
+            "chunks": [
+              "We need",
+              "to tackle",
+              "this problem",
+              "right away."
+            ],
+            "grammarNote": "Cấu trúc 'need to + V' dùng để diễn tả sự cần thiết phải làm gì."
+          },
+          {
+            "id": "s-ready-for-work-2",
+            "promptVi": "Tôi đề nghị chúng ta yêu cầu một cuộc họp khác.",
+            "targetSentence": "I suggest that we ask for another meeting.",
+            "chunks": [
+              "I suggest",
+              "that we",
+              "ask for",
+              "another meeting."
+            ],
+            "grammarNote": "Cấu trúc đưa ra gợi ý: 'I suggest that + S + V (nguyên thể)'."
+          },
+          {
+            "id": "s-ready-for-work-3",
+            "promptVi": "Tại sao chúng ta không liên hệ với nhà cung cấp thay thế nhỉ?",
+            "targetSentence": "Why don't we contact an alternative supplier?",
+            "chunks": [
+              "Why don't",
+              "we contact",
+              "an alternative",
+              "supplier?"
+            ],
+            "grammarNote": "Dùng 'Why don't we + V' để đưa ra lời mời gọi hoặc gợi ý nhẹ nhàng."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u14-mastering-workpl-4",
+        "journeyId": "journey-ready-for-work-t3-2024-u14-mastering-workpl",
+        "order": 4,
+        "title": "Mastering Workplace Meeting Strategies Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ready-for-work-1",
+            "question": "Which phrase means 'the hidden reason for something'?",
+            "options": [
+              "root cause",
+              "surface problem",
+              "alternative supplier",
+              "meeting agenda"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Root cause' dịch là nguyên nhân gốc rễ, là lý do cốt lõi ẩn sau vấn đề.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ready-for-work-2",
+            "question": "Choose the correct structure to make a suggestion:",
+            "options": [
+              "I suggest we to ask for a meeting.",
+              "I suggest that we ask for a meeting.",
+              "I suggesting we asking for a meeting.",
+              "I suggest ask a meeting."
+            ],
+            "correctIndex": 1,
+            "explanation": "Sau 'I suggest that we', động từ phải ở dạng nguyên thể không chia.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-3",
+            "question": "What does 'to get out of hand' mean?",
+            "options": [
+              "To control everything successfully",
+              "To become uncontrollable",
+              "To finish a task early",
+              "To hand over a document"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Get out of hand' là thành ngữ chỉ tình huống trở nên vượt ngoài tầm kiểm soát.",
+            "category": "Idiom"
+          },
+          {
+            "id": "q-ready-for-work-4",
+            "question": "Which phrase expresses a strong recommendation?",
+            "options": [
+              "Perhaps we could consider...",
+              "Maybe we should think about...",
+              "I strongly recommend...",
+              "It's just an idea, but..."
+            ],
+            "correctIndex": 2,
+            "explanation": "'I strongly recommend...' thể hiện mức độ khuyến nghị mạnh mẽ nhất trong các lựa chọn.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u14-mastering-workpl-5",
+        "journeyId": "journey-ready-for-work-t3-2024-u14-mastering-workpl",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Meeting Master!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Vận hành",
+        "bossEmoji": "⚡",
+        "bossTaunt": "Let's see if your meeting strategies can handle my tough problems!",
+        "listeningItems": [
+          {
+            "id": "b-ready-for-work-l1",
+            "sentence": "It is time to pinpoint the root cause of the delay.",
+            "meaningVi": "Đã đến lúc xác định chính xác nguyên nhân gốc rễ của sự chậm trễ.",
+            "speaker": "Boss",
+            "accent": "en-US",
+            "blankWord": "pinpoint",
+            "options": [
+              "pinpoint",
+              "ignore",
+              "forget",
+              "delay"
+            ],
+            "hint": "Động từ mang nghĩa tìm ra hoặc xác định một cách cực kỳ chính xác."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ready-for-work-s1",
+            "promptVi": "Có lẽ chúng ta nên cân nhắc tìm kiếm một nhà cung cấp thay thế.",
+            "targetSentence": "Perhaps we could consider finding an alternative supplier.",
+            "chunks": [
+              "Perhaps we",
+              "could consider",
+              "finding",
+              "an alternative supplier."
+            ],
+            "grammarNote": "Dùng 'consider + V-ing' để đề xuất một ý tưởng mang tính cân nhắc nhẹ nhàng."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ready-for-work-q1",
+            "question": "Which choice is the most formal way to make a suggestion?",
+            "options": [
+              "Let's do this!",
+              "Why don't we try?",
+              "I propose we evaluate the contract.",
+              "How about if we look at it?"
+            ],
+            "correctIndex": 2,
+            "explanation": "'I propose...' là từ vựng trang trọng thường dùng trong môi trường họp cấp cao.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ready-for-work-1",
+            "promptVi": "Nói câu đề xuất giải quyết vấn đề ngay:",
+            "targetPhrase": "We need to tackle this problem right away.",
+            "ipa": "/wiː niːd tuː ˈtækl ðɪs ˈprɑːbləm raɪt əˈweɪ/",
+            "tip": "Nhấn mạnh vào các từ khóa 'tackle', 'problem', và 'right away'."
+          },
+          {
+            "id": "sp-ready-for-work-2",
+            "promptVi": "Nói câu đưa ra gợi ý tích cực:",
+            "targetPhrase": "I suggest that we ask for another meeting.",
+            "ipa": "/aɪ səˈdʒest ðæt wiː æsk fɔːr əˈnʌðər ˈmiːtɪŋ/",
+            "tip": "Đọc lưu loát, ngắt nhịp nhẹ sau từ 'suggest that'."
+          }
+        ]
+      }
+    ]
+  }
+}

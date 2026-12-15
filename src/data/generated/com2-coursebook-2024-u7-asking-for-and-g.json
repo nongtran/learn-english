@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "sourceFile": "COM2 COURSEBOOK (2024)",
+    "generatedAt": "2026-12-15T09:00:56.562Z"
+  },
+  "vocab": [
+    {
+      "id": "v-com2-courseboo-1-advice",
+      "word": "advice",
+      "ipa": "/ədˈvaɪs/",
+      "partOfSpeech": "noun",
+      "meaningVi": "lời khuyên",
+      "definitionEn": "An opinion or recommendation offered as a guide to action.",
+      "example": "Could you give me some advice?",
+      "exampleVi": "Bạn có thể cho tôi vài lời khuyên được không?",
+      "usageTip": "Lưu ý 'advice' là danh từ không đếm được, không dùng 'an advice'.",
+      "level": "A2",
+      "topic": "Communication & Advice",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-2-suggestion",
+      "word": "suggestion",
+      "ipa": "/səˈdʒestʃən/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự gợi ý, đề xuất",
+      "definitionEn": "An idea or plan put forward for consideration.",
+      "example": "He made a great suggestion for the trip.",
+      "exampleVi": "Anh ấy đưa ra một gợi ý tuyệt vời cho chuyến đi.",
+      "usageTip": "Thường đi với động từ make hoặc give.",
+      "level": "A2",
+      "topic": "Communication & Advice",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-3-stressed",
+      "word": "stressed",
+      "ipa": "/strest/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "căng thẳng, áp lực",
+      "definitionEn": "Suffering from mental or emotional strain.",
+      "example": "Mary looks stressed. She should take a holiday.",
+      "exampleVi": "Mary trông có vẻ căng thẳng. Cô ấy nên đi nghỉ mát.",
+      "usageTip": "Dùng tính từ này để chỉ trạng thái mệt mỏi vì áp lực công việc hoặc cuộc sống.",
+      "level": "A2",
+      "topic": "Communication & Advice",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-4-overweight",
+      "word": "overweight",
+      "ipa": "/ˌəʊvəˈweɪt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thừa cân",
+      "definitionEn": "Above a weight considered normal or desirable.",
+      "example": "He should exercise more if he wants to lose weight.",
+      "exampleVi": "Anh ấy nên tập thể dục nhiều hơn nếu muốn giảm cân.",
+      "usageTip": "Dùng để miêu tả tình trạng cơ thể nặng hơn mức bình thường.",
+      "level": "A2",
+      "topic": "Communication & Advice",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-5-stomach-ache",
+      "word": "stomach ache",
+      "ipa": "/ˈstʌmək eɪk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "đau bụng",
+      "definitionEn": "Pain in the stomach or belly area.",
+      "example": "You shouldn't eat so much or you will get a stomach ache.",
+      "exampleVi": "Bạn không nên ăn quá nhiều nếu không sẽ bị đau bụng.",
+      "usageTip": "Cấu trúc 'have a + bệnh' rất phổ biến khi nói về sức khỏe.",
+      "level": "A2",
+      "topic": "Communication & Advice",
+      "source": "COM2 COURSEBOOK (2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-com2-coursebook-2024-u7-asking-for-and-g",
+    "slug": "com2-coursebook-2024-u7-asking-for-and-g",
+    "title": "Asking for and Giving Advice",
+    "subtitle": "Học cách đưa ra lời khuyên và gợi ý hiệu quả trong tiếng Anh",
+    "levelRange": "A2",
+    "primaryLevel": "A2",
+    "theme": "emerald",
+    "emoji": "💡",
+    "sourceInspiration": "COM2 COURSEBOOK (2024)",
+    "description": "Nắm vững các cấu trúc should, why don't you, how about để đưa ra lời khuyên và giải quyết tình huống giao tiếp hàng ngày.",
+    "storySetting": "Bạn đang lắng nghe đồng nghiệp và bạn bè chia sẻ những rắc rối cá nhân để đưa ra lời khuyên phù hợp.",
+    "trophyName": "Advice Master",
+    "stages": [
+      {
+        "id": "com2-coursebook-2024-u7-asking-for-and-g-1",
+        "journeyId": "journey-com2-coursebook-2024-u7-asking-for-and-g",
+        "order": 1,
+        "title": "Asking for and Giving Advice Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ COM2 COURSEBOOK (2024).",
+        "vocabIds": [
+          "v-com2-courseboo-1-advice",
+          "v-com2-courseboo-2-suggestion",
+          "v-com2-courseboo-3-stressed",
+          "v-com2-courseboo-4-overweight",
+          "v-com2-courseboo-5-stomach-ache"
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u7-asking-for-and-g-2",
+        "journeyId": "journey-com2-coursebook-2024-u7-asking-for-and-g",
+        "order": 2,
+        "title": "Asking for and Giving Advice Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-com2-courseboo-1",
+            "sentence": "Mary looks stressed. She should take a holiday.",
+            "meaningVi": "Mary trông có vẻ căng thẳng. Cô ấy nên đi nghỉ mát.",
+            "speaker": "Colleague (UK)",
+            "accent": "en-GB",
+            "blankWord": "stressed",
+            "options": [
+              "stressed",
+              "relaxed",
+              "happy",
+              "excited"
+            ],
+            "hint": "Từ chỉ trạng thái mệt mỏi, áp lực tinh thần."
+          },
+          {
+            "id": "l-com2-courseboo-2",
+            "sentence": "Could you give me some advice about my job?",
+            "meaningVi": "Bạn có thể cho tôi vài lời khuyên về công việc của tôi được không?",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "advice",
+            "options": [
+              "advice",
+              "advise",
+              "suggestion",
+              "letter"
+            ],
+            "hint": "Danh từ chỉ ý kiến khuyên bảo."
+          },
+          {
+            "id": "l-com2-courseboo-3",
+            "sentence": "What do you think I should do about this problem?",
+            "meaningVi": "Bạn nghĩ tôi nên làm gì về vấn đề này?",
+            "speaker": "Friend (US)",
+            "accent": "en-GB",
+            "blankWord": "problem",
+            "options": [
+              "problem",
+              "holiday",
+              "party",
+              "lesson"
+            ],
+            "hint": "Từ chỉ rắc rối hoặc vấn đề cần giải quyết."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u7-asking-for-and-g-3",
+        "journeyId": "journey-com2-coursebook-2024-u7-asking-for-and-g",
+        "order": 3,
+        "title": "Asking for and Giving Advice Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-com2-courseboo-1",
+            "promptVi": "Bạn nên đi nghỉ mát.",
+            "targetSentence": "You should take a holiday",
+            "chunks": [
+              "You",
+              "should",
+              "take",
+              "a",
+              "holiday"
+            ],
+            "grammarNote": "Dùng 'should + V nguyên thể' để đưa ra lời khuyên."
+          },
+          {
+            "id": "s-com2-courseboo-2",
+            "promptVi": "Tại sao chúng ta không đi công viên nhỉ?",
+            "targetSentence": "Why don't we go to the park",
+            "chunks": [
+              "Why",
+              "don't",
+              "we",
+              "go",
+              "to",
+              "the",
+              "park"
+            ],
+            "grammarNote": "Cấu trúc 'Why don't we + V' dùng để rủ rê, gợi ý làm gì cùng nhau."
+          },
+          {
+            "id": "s-com2-courseboo-3",
+            "promptVi": "Nếu tôi là bạn, tôi sẽ nghỉ việc.",
+            "targetSentence": "If I were you I would quit",
+            "chunks": [
+              "If",
+              "I",
+              "were",
+              "you",
+              "I",
+              "would",
+              "quit"
+            ],
+            "grammarNote": "Cấu trúc câu điều kiện loại 2 giả định 'If I were you, I would...' rất lịch sự để khuyên bảo."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u7-asking-for-and-g-4",
+        "journeyId": "journey-com2-coursebook-2024-u7-asking-for-and-g",
+        "order": 4,
+        "title": "Asking for and Giving Advice Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-com2-courseboo-1",
+            "question": "Cấu trúc nào sau đây KHÔNG dùng để đưa ra lời khuyên?",
+            "options": [
+              "You should go",
+              "Why don't you go",
+              "If I were you I would go",
+              "What time do you go"
+            ],
+            "correctIndex": 3,
+            "explanation": "'What time do you go' là câu hỏi về thời gian, không phải lời khuyên.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-com2-courseboo-2",
+            "question": "Sau cấu trúc 'How about' hoặc 'What about', chúng ta dùng dạng động từ nào?",
+            "options": [
+              "To V",
+              "V_ing",
+              "V nguyên thể",
+              "V_ed"
+            ],
+            "correctIndex": 1,
+            "explanation": "How about và What about luôn đi với động từ thêm đuôi -ing.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-com2-courseboo-3",
+            "question": "Chọn từ đúng điền vào câu: 'Mary looks tired. She .......... go to bed early.'",
+            "options": [
+              "should",
+              "shouldn't",
+              "are",
+              "do"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mệt mỏi thì nên đi ngủ sớm, do đó dùng 'should'.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-com2-courseboo-4",
+            "question": "Từ nào đồng nghĩa với 'advice' khi muốn nói đến các ý tưởng được đề xuất?",
+            "options": [
+              "suggestion",
+              "problem",
+              "mistake",
+              "question"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Suggestion' có nghĩa là sự gợi ý, đồng nghĩa với việc đưa ra ý kiến giúp đỡ.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u7-asking-for-and-g-5",
+        "journeyId": "journey-com2-coursebook-2024-u7-asking-for-and-g",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Advice Master!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Nhân sự khó tính",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if your advice can solve my office problems!",
+        "listeningItems": [
+          {
+            "id": "b-com2-courseboo-l1",
+            "sentence": "If I were you, I would take some medicine.",
+            "meaningVi": "Nếu tôi là bạn, tôi sẽ uống chút thuốc.",
+            "speaker": "Director Vance",
+            "accent": "en-GB",
+            "blankWord": "medicine",
+            "options": [
+              "medicine",
+              "holiday",
+              "coffee",
+              "water"
+            ],
+            "hint": "Thứ bạn uống khi bị ốm hoặc cảm lạnh."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-com2-courseboo-s1",
+            "promptVi": "Bạn không nên ăn quá nhiều đồ ngọt.",
+            "targetSentence": "You shouldn't eat so much sugar",
+            "chunks": [
+              "You",
+              "shouldn't",
+              "eat",
+              "so",
+              "much",
+              "sugar"
+            ],
+            "grammarNote": "Dùng 'shouldn't + V' để đưa ra lời khuyên ngăn cản việc không tốt cho sức khỏe."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-com2-courseboo-q1",
+            "question": "Chọn câu đúng ngữ pháp nhất để đưa ra gợi ý:",
+            "options": [
+              "Let's go to the restaurant.",
+              "Let's going to the restaurant.",
+              "Let's to go to the restaurant.",
+              "Let's goes to the restaurant."
+            ],
+            "correctIndex": 0,
+            "explanation": "Cấu trúc 'Let's' luôn đi trực tiếp với động từ nguyên thể không 'to'.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-com2-courseboo-1",
+            "promptVi": "Nói câu khuyên bạn bè nên đi nghỉ mát",
+            "targetPhrase": "You should take a holiday.",
+            "ipa": "/juː ʃʊd teɪk ə ˈhɒlədeɪ/",
+            "tip": "Nhấn mạnh từ 'should' và 'holiday' để câu nói tự nhiên."
+          },
+          {
+            "id": "sp-com2-courseboo-2",
+            "promptVi": "Đưa ra gợi ý bằng cấu trúc What about",
+            "targetPhrase": "What about going out for dinner?",
+            "ipa": "/wɒt əˈbaʊt ˈɡəʊɪŋ aʊt fɔːr ˈdɪnə/",
+            "tip": "Nối âm giữa 'What' và 'about', phát âm rõ đuôi -ing của 'going'."
+          }
+        ]
+      }
+    ]
+  }
+}

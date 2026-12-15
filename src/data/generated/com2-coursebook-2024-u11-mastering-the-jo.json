@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "sourceFile": "COM2 COURSEBOOK (2024)",
+    "generatedAt": "2026-12-15T09:01:31.783Z"
+  },
+  "vocab": [
+    {
+      "id": "v-com2-courseboo-1-cover-letter",
+      "word": "cover letter",
+      "ipa": "/ˈkʌv.ə ˌlet.ə/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thư xin việc",
+      "definitionEn": "A letter sent with your CV to explain why you are applying for a job.",
+      "example": "I have attached my cover letter and my CV for your review.",
+      "exampleVi": "Tôi đã đính kèm thư xin việc và sơ yếu lý lịch để anh/chị xem xét.",
+      "usageTip": "Thường được gửi kèm theo CV khi ứng tuyển công việc mới.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-2-self-motivat",
+      "word": "self-motivated",
+      "ipa": "/ˌself ˈməʊ.tɪ.veɪ.tɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có động lực tự thân, chủ động",
+      "definitionEn": "Motivated to do or achieve something because of one's own enthusiasm or interest.",
+      "example": "She is a self-motivated person who rarely needs supervision.",
+      "exampleVi": "Cô ấy là một người chủ động và hiếm khi cần sự giám sát.",
+      "usageTip": "Từ vựng ghi điểm cao khi miêu tả tính cách trong phỏng vấn.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-3-tight-deadli",
+      "word": "tight deadline",
+      "ipa": "/taɪt ˈded.laɪn/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "hạn chót gấp gáp",
+      "definitionEn": "A strict and short amount of time to finish something.",
+      "example": "I am comfortable working under pressure and meeting tight deadlines.",
+      "exampleVi": "Tôi cảm thấy thoải mái khi làm việc dưới áp lực và đáp ứng hạn chót gấp gáp.",
+      "usageTip": "Thường đi chung với động từ 'work to' hoặc 'meet'.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-4-punctuality",
+      "word": "punctuality",
+      "ipa": "/ˌpʌŋk.tʃuˈæl.ə.ti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự đúng giờ",
+      "definitionEn": "The fact or habit of arriving at the expected time.",
+      "example": "Punctuality is crucial when attending a job interview.",
+      "exampleVi": "Sự đúng giờ là vô cùng quan trọng khi đi phỏng vấn xin việc.",
+      "usageTip": "Danh từ rất hữu ích khi nói về tác phong làm việc chuyên nghiệp.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-5-establish-a-",
+      "word": "establish a rapport",
+      "ipa": "/ɪˈstæb.lɪʃ ə ræˈpɔːr/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "tạo dựng mối quan hệ tốt, sự thấu hiểu",
+      "definitionEn": "To build a good, friendly relationship with someone.",
+      "example": "Try to establish a rapport with the interviewer using a warm smile.",
+      "exampleVi": "Hãy cố gắng tạo dựng mối quan hệ tốt với người phỏng vấn bằng một nụ cười ấm áp.",
+      "usageTip": "Dùng để diễn tả kỹ năng giao tiếp tạo thiện cảm ban đầu.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-com2-coursebook-2024-u11-mastering-the-jo",
+    "slug": "com2-coursebook-2024-u11-mastering-the-jo",
+    "title": "Mastering The Job Interview",
+    "subtitle": "Tự tin chinh phục nhà tuyển dụng với từ vựng và kỹ năng phỏng vấn chuyên nghiệp.",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "💼",
+    "sourceInspiration": "COM2 COURSEBOOK (2024)",
+    "description": "Học cách viết thư xin việc, trả lời các câu hỏi phỏng vấn phổ biến và thể hiện năng lực bản thân bằng tiếng Anh.",
+    "storySetting": "Bạn đang chuẩn bị bước vào phòng phỏng vấn quan trọng cho vị trí mơ ước tại Style House.",
+    "trophyName": "Interview Master",
+    "stages": [
+      {
+        "id": "com2-coursebook-2024-u11-mastering-the-jo-1",
+        "journeyId": "journey-com2-coursebook-2024-u11-mastering-the-jo",
+        "order": 1,
+        "title": "Mastering The Job Interview Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ COM2 COURSEBOOK (2024).",
+        "vocabIds": [
+          "v-com2-courseboo-1-cover-letter",
+          "v-com2-courseboo-2-self-motivat",
+          "v-com2-courseboo-3-tight-deadli",
+          "v-com2-courseboo-4-punctuality",
+          "v-com2-courseboo-5-establish-a-"
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u11-mastering-the-jo-2",
+        "journeyId": "journey-com2-coursebook-2024-u11-mastering-the-jo",
+        "order": 2,
+        "title": "Mastering The Job Interview Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-com2-courseboo-1",
+            "sentence": "I would like to apply for the post of Marketing Executive advertised in this week's Fashion News.",
+            "meaningVi": "Tôi muốn ứng tuyển vào vị trí Giám đốc Tiếp thị được đăng quảng cáo trên tờ Fashion News tuần này.",
+            "speaker": "Candidate",
+            "accent": "en-GB",
+            "blankWord": "apply",
+            "options": [
+              "apply",
+              "appoint",
+              "approve",
+              "appear"
+            ],
+            "hint": "Động từ đi với giới từ 'for' có nghĩa là xin việc hoặc nộp đơn."
+          },
+          {
+            "id": "l-com2-courseboo-2",
+            "sentence": "Although I do not have a degree, I have good qualifications from school and excellent computer skills.",
+            "meaningVi": "Mặc dù tôi không có bằng đại học, nhưng tôi có bằng cấp tốt từ trường học và kỹ năng máy tính xuất sắc.",
+            "speaker": "Candidate",
+            "accent": "en-GB",
+            "blankWord": "degree",
+            "options": [
+              "degree",
+              "diploma",
+              "certificate",
+              "license"
+            ],
+            "hint": "Từ chỉ văn bằng cử nhân đại học."
+          },
+          {
+            "id": "l-com2-courseboo-3",
+            "sentence": "Being late for your interview could make the interviewer think that punctuality isn't important for you.",
+            "meaningVi": "Đi muộn trong buổi phỏng vấn có thể khiến nhà tuyển dụng nghĩ rằng sự đúng giờ không quan trọng đối với bạn.",
+            "speaker": "Interviewer",
+            "accent": "en-GB",
+            "blankWord": "punctuality",
+            "options": [
+              "punctuality",
+              "personality",
+              "popularity",
+              "productivity"
+            ],
+            "hint": "Danh từ chỉ tính chất luôn đến đúng giờ."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u11-mastering-the-jo-3",
+        "journeyId": "journey-com2-coursebook-2024-u11-mastering-the-jo",
+        "order": 3,
+        "title": "Mastering The Job Interview Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-com2-courseboo-1",
+            "promptVi": "Tôi có kỹ năng giao tiếp tốt và có thể làm việc độc lập.",
+            "targetSentence": "I have good communication skills and am able to work independently.",
+            "chunks": [
+              "I have",
+              "good communication skills",
+              "and am able to",
+              "work independently."
+            ],
+            "grammarNote": "Sử dụng cấu trúc 'be able to + V' để diễn tả năng lực và kỹ năng cá nhân."
+          },
+          {
+            "id": "s-com2-courseboo-2",
+            "promptVi": "Vui lòng tìm bản sơ yếu lý lịch của tôi được đính kèm.",
+            "targetSentence": "Please find enclosed my CV.",
+            "chunks": [
+              "Please",
+              "find enclosed",
+              "my",
+              "CV."
+            ],
+            "grammarNote": "Thành ngữ trang trọng dùng trong thư tín thương mại khi gửi kèm tài liệu."
+          },
+          {
+            "id": "s-com2-courseboo-3",
+            "promptVi": "Hãy cố gắng đến sớm từ 10 đến 15 phút.",
+            "targetSentence": "Aim to arrive 10 to 15 minutes early.",
+            "chunks": [
+              "Aim to",
+              "arrive",
+              "10 to 15 minutes",
+              "early."
+            ],
+            "grammarNote": "Cấu trúc 'aim to + V' thể hiện mục tiêu hoặc hướng hành động nên làm."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u11-mastering-the-jo-4",
+        "journeyId": "journey-com2-coursebook-2024-u11-mastering-the-jo",
+        "order": 4,
+        "title": "Mastering The Job Interview Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-com2-courseboo-1",
+            "question": "Which word is a synonym for 'punctuality' in the context of job interviews?",
+            "options": [
+              "Being on time",
+              "Being creative",
+              "Working hard",
+              "Traveling often"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Punctuality' có nghĩa là sự đúng giờ, đồng nghĩa với việc 'being on time'.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-com2-courseboo-2",
+            "question": "What should you NOT do during a job interview according to the text?",
+            "options": [
+              "Pause slightly before answering",
+              "Say negative things about past employers",
+              "Establish a rapport with the interviewer",
+              "Listen to questions carefully"
+            ],
+            "correctIndex": 1,
+            "explanation": "Bài đọc khuyên bạn không bao giờ nên nói những điều tiêu cực về công việc hoặc người chủ cũ.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-com2-courseboo-3",
+            "question": "Choose the correct preposition: 'I am very interested _____ the world of fashion.'",
+            "options": [
+              "on",
+              "in",
+              "at",
+              "with"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tính từ 'interested' đi kèm với giới từ 'in' để chỉ sự quan tâm đến lĩnh vực nào đó.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-com2-courseboo-4",
+            "question": "What does 'work to tight deadlines' mean?",
+            "options": [
+              "Working very slowly",
+              "Working with strict time limits",
+              "Working without a schedule",
+              "Working only at night"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Tight deadlines' chỉ các mốc thời gian hoàn thành công việc rất gấp và ngặt nghèo.",
+            "category": "Collocation"
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u11-mastering-the-jo-5",
+        "journeyId": "journey-com2-coursebook-2024-u11-mastering-the-jo",
+        "order": 5,
+        "title": "Boss: Director Chase",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Interview Master!",
+        "bossName": "Director Chase",
+        "bossRole": "Giám đốc Nhân sự",
+        "bossEmoji": "👩‍💼",
+        "bossTaunt": "Let us see if you truly have what it takes to join our company!",
+        "listeningItems": [
+          {
+            "id": "b-com2-courseboo-l1",
+            "sentence": "If you require any further information, please do not hesitate to contact me.",
+            "meaningVi": "Nếu anh/chị cần thêm bất kỳ thông tin nào, xin vui lòng liên hệ với tôi.",
+            "speaker": "Kate Campbell",
+            "accent": "en-GB",
+            "blankWord": "hesitate",
+            "options": [
+              "hesitate",
+              "wait",
+              "delay",
+              "pause"
+            ],
+            "hint": "Động từ trong cụm 'do not hesitate' có nghĩa là chần chừ, ngần ngại."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-com2-courseboo-s1",
+            "promptVi": "Tôi rất mong sớm nhận được hồi âm từ anh/chị.",
+            "targetSentence": "I look forward to hearing from you.",
+            "chunks": [
+              "I look forward",
+              "to",
+              "hearing",
+              "from you."
+            ],
+            "grammarNote": "Cụm 'look forward to' luôn đi với danh từ hoặc động từ thêm đuôi '-ing'."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-com2-courseboo-q1",
+            "question": "How early should you aim to arrive for your job interview?",
+            "options": [
+              "1 to 2 minutes early",
+              "10 to 15 minutes early",
+              "1 hour early",
+              "Exactly on time"
+            ],
+            "correctIndex": 1,
+            "explanation": "Bài học nhấn mạnh bạn nên đặt mục tiêu đến sớm từ 10 đến 15 phút để thể hiện sự chuyên nghiệp.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-com2-courseboo-1",
+            "promptVi": "Tôi là người chủ động và có thể làm việc dưới áp lực.",
+            "targetPhrase": "I am self-motivated and can work to tight deadlines.",
+            "ipa": "/aɪ əm ˌself ˈməʊ.tɪ.veɪ.tɪd ənd kən wɜːk tuː taɪt ˈded.laɪnz/",
+            "tip": "Nhấn mạnh vào các từ khóa 'self-motivated' và 'tight deadlines' để thể hiện năng lực."
+          },
+          {
+            "id": "sp-com2-courseboo-2",
+            "promptVi": "Tôi rất mong sớm nhận được phản hồi từ quý công ty.",
+            "targetPhrase": "I look forward to hearing from you.",
+            "ipa": "/aɪ lʊk ˈfɔː.wəd tuː ˈhɪə.rɪŋ frəm juː/",
+            "tip": "Đọc nối âm mượt mà ở cụm 'look forward to hearing'."
+          }
+        ]
+      }
+    ]
+  }
+}

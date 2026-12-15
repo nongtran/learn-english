@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "sourceFile": "Ready for work. (T3.2024)",
+    "generatedAt": "2026-12-15T09:05:15.770Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ready-for-work-1-work-overtim",
+      "word": "work overtime",
+      "ipa": "/wɜːrk ˈoʊvərtaɪm/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "làm thêm giờ",
+      "definitionEn": "to spend more time working than usual",
+      "example": "I have to work overtime to finish the report.",
+      "exampleVi": "Tôi phải làm thêm giờ để hoàn thành báo cáo.",
+      "usageTip": "Thường dùng trong các tình huống ca làm việc kéo dài.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-2-meet-the-tig",
+      "word": "meet the tight deadline",
+      "ipa": "/miːt ðə taɪt ˈdedlaɪn/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "đáp ứng hạn chót gấp",
+      "definitionEn": "to finish a task before a very strict time limit",
+      "example": "We are rushing to meet the tight deadline.",
+      "exampleVi": "Chúng tôi đang hối hả để kịp thời hạn gấp.",
+      "usageTip": "Cụm từ rất phổ biến khi nói về áp lực thời gian.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-3-heavy-worklo",
+      "word": "heavy workload",
+      "ipa": "/ˈhevi ˈwɜːrkloʊd/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "khối lượng công việc lớn",
+      "definitionEn": "a large amount of work to be done",
+      "example": "She is stressed because of her heavy workload.",
+      "exampleVi": "Cô ấy bị căng thẳng vì khối lượng công việc quá lớn.",
+      "usageTip": "Đi kèm với động từ 'handle' hoặc 'manage'.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-4-demanding-cl",
+      "word": "demanding clients",
+      "ipa": "/dɪˈmændɪŋ ˈklaɪənts/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "khách hàng khó tính, đòi hỏi cao",
+      "definitionEn": "clients who are difficult to please and require a lot of attention",
+      "example": "Dealing with demanding clients takes a lot of patience.",
+      "exampleVi": "Làm việc với khách hàng khó tính đòi hỏi rất nhiều sự kiên nhẫn.",
+      "usageTip": "Tính từ 'demanding' bổ nghĩa cho danh từ chỉ người.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-5-delegate-tas",
+      "word": "delegate tasks",
+      "ipa": "/ˈdelɪɡeɪt tæsks/",
+      "partOfSpeech": "verb phrase",
+      "meaningVi": "ủy quyền, phân chia công việc",
+      "definitionEn": "to give part of your work to other people",
+      "example": "You should delegate tasks to your team members.",
+      "exampleVi": "Bạn nên phân chia công việc cho các thành viên trong đội.",
+      "usageTip": "Giải pháp tốt khi bị quá tải công việc.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-ready-for-work-t3-2024-u6-giving-advice-an",
+    "slug": "ready-for-work-t3-2024-u6-giving-advice-an",
+    "title": "Giving Advice and Suggestions",
+    "subtitle": "Làm chủ ngữ pháp đưa ra lời khuyên và gợi ý trong môi trường công sở",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "💼",
+    "sourceInspiration": "Ready for work. (T3.2024)",
+    "description": "Học cách nhận diện áp lực công việc, sử dụng các động từ khuyết thiếu để đưa ra lời khuyên hiệu quả và đưa ra gợi ý giao tiếp chuyên nghiệp.",
+    "storySetting": "Bạn đang trò chuyện với một đồng nghiệp kiệt sức tại văn phòng vào lúc 8 giờ tối.",
+    "trophyName": "Workplace Advisor",
+    "stages": [
+      {
+        "id": "ready-for-work-t3-2024-u6-giving-advice-an-1",
+        "journeyId": "journey-ready-for-work-t3-2024-u6-giving-advice-an",
+        "order": 1,
+        "title": "Giving Advice and Suggestions Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Ready for work. (T3.2024).",
+        "vocabIds": [
+          "v-ready-for-work-1-work-overtim",
+          "v-ready-for-work-2-meet-the-tig",
+          "v-ready-for-work-3-heavy-worklo",
+          "v-ready-for-work-4-demanding-cl",
+          "v-ready-for-work-5-delegate-tas"
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u6-giving-advice-an-2",
+        "journeyId": "journey-ready-for-work-t3-2024-u6-giving-advice-an",
+        "order": 2,
+        "title": "Giving Advice and Suggestions Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ready-for-work-1",
+            "sentence": "You should go home now and take a break.",
+            "meaningVi": "Bạn nên về nhà ngay bây giờ và nghỉ ngơi đi.",
+            "speaker": "Lisa (Colleague)",
+            "accent": "en-US",
+            "blankWord": "should",
+            "options": [
+              "should",
+              "must",
+              "could",
+              "might"
+            ],
+            "hint": "Dùng động từ khuyết thiếu để đưa ra lời khuyên nhẹ nhàng."
+          },
+          {
+            "id": "l-ready-for-work-2",
+            "sentence": "You must talk to your manager about your dedication.",
+            "meaningVi": "Bạn phải nói chuyện với quản lý về sự cống hiến của mình.",
+            "speaker": "Manager (UK)",
+            "accent": "en-US",
+            "blankWord": "must",
+            "options": [
+              "must",
+              "should",
+              "can",
+              "will"
+            ],
+            "hint": "Thể hiện một sự cần thiết hoặc lời khuyên mạnh mẽ."
+          },
+          {
+            "id": "l-ready-for-work-3",
+            "sentence": "Why don’t you delegate tasks to your team?",
+            "meaningVi": "Tại sao bạn không phân chia công việc cho đội của mình?",
+            "speaker": "Lisa (Colleague)",
+            "accent": "en-US",
+            "blankWord": "delegate",
+            "options": [
+              "delegate",
+              "handle",
+              "meet",
+              "take"
+            ],
+            "hint": "Cấu trúc gợi ý đi với từ chỉ việc phân công công việc."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u6-giving-advice-an-3",
+        "journeyId": "journey-ready-for-work-t3-2024-u6-giving-advice-an",
+        "order": 3,
+        "title": "Giving Advice and Suggestions Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ready-for-work-1",
+            "promptVi": "Bạn nên về nhà và nghỉ ngơi.",
+            "targetSentence": "You should go home and take a break.",
+            "chunks": [
+              "You",
+              "should",
+              "go home",
+              "and",
+              "take a break."
+            ],
+            "grammarNote": "Cấu trúc S + should + V-inf dùng để đưa ra lời khuyên."
+          },
+          {
+            "id": "s-ready-for-work-2",
+            "promptVi": "Tại sao bạn không giao việc cho nhóm của mình?",
+            "targetSentence": "Why don't you delegate tasks to your team?",
+            "chunks": [
+              "Why don't",
+              "you",
+              "delegate tasks",
+              "to",
+              "your team?"
+            ],
+            "grammarNote": "Cấu trúc 'Why don't you + V-inf?' dùng để đưa ra gợi ý lịch sự."
+          },
+          {
+            "id": "s-ready-for-work-3",
+            "promptVi": "Bạn có thể hỏi khách hàng thêm thời gian.",
+            "targetSentence": "You could ask the clients for more time.",
+            "chunks": [
+              "You",
+              "could",
+              "ask the clients",
+              "for",
+              "more time."
+            ],
+            "grammarNote": "S + could + V-inf giúp đưa ra gợi ý hoặc lời khuyên mang tính lựa chọn."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u6-giving-advice-an-4",
+        "journeyId": "journey-ready-for-work-t3-2024-u6-giving-advice-an",
+        "order": 4,
+        "title": "Giving Advice and Suggestions Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ready-for-work-1",
+            "question": "Which modal verb expresses the strongest advice?",
+            "options": [
+              "could",
+              "should",
+              "must",
+              "might"
+            ],
+            "correctIndex": 2,
+            "explanation": "Must diễn tả sự bắt buộc hoặc lời khuyên mạnh mẽ nhất trong nhóm.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-2",
+            "question": "Choose the correct collocation for dealing with strict time limits:",
+            "options": [
+              "meet the tight deadline",
+              "make a heavy workload",
+              "handle overtime",
+              "delegate a client"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cụm từ chuẩn xác trong tiếng Anh công sở là 'meet the tight deadline'.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-ready-for-work-3",
+            "question": "Which phrase is used to make a suggestion?",
+            "options": [
+              "You should to go",
+              "Why don't you delegate",
+              "Must you working",
+              "Ought work"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cấu trúc 'Why don't you + V-inf' là cách đưa ra gợi ý thông dụng.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-4",
+            "question": "What does 'work overtime' mean?",
+            "options": [
+              "Nghỉ làm sớm",
+              "Làm việc ngoài giờ",
+              "Làm việc ở nhà",
+              "Đổi ca làm việc"
+            ],
+            "correctIndex": 1,
+            "explanation": "Work overtime có nghĩa là làm thêm giờ so với quy định.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u6-giving-advice-an-5",
+        "journeyId": "journey-ready-for-work-t3-2024-u6-giving-advice-an",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Workplace Advisor!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc điều hành",
+        "bossEmoji": "👔",
+        "bossTaunt": "Show me your advisory skills before the next deadline!",
+        "listeningItems": [
+          {
+            "id": "b-ready-for-work-l1",
+            "sentence": "You ought to make a list of all your tasks.",
+            "meaningVi": "Bạn nên lập một danh sách tất cả các nhiệm vụ của mình.",
+            "speaker": "Director Vance",
+            "accent": "en-US",
+            "blankWord": "ought",
+            "options": [
+              "ought",
+              "should",
+              "must",
+              "could"
+            ],
+            "hint": "Cấu trúc 'S + ought to + V-inf' tương đương với should."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ready-for-work-s1",
+            "promptVi": "Bạn nên nói chuyện với quản lý của mình.",
+            "targetSentence": "You must talk to your manager.",
+            "chunks": [
+              "You",
+              "must",
+              "talk to",
+              "your manager."
+            ],
+            "grammarNote": "S + must + V-inf nhấn mạnh sự cần thiết phải làm gì."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ready-for-work-q1",
+            "question": "Which suggestion structure is followed by a verb with '-ing'?",
+            "options": [
+              "Why don't you",
+              "How about",
+              "You should",
+              "You must"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sau 'How about' hoặc 'What about' ta dùng động từ thêm đuôi -ing.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ready-for-work-1",
+            "promptVi": "Đề xuất làm việc từ nhà vào thứ Sáu",
+            "targetPhrase": "What about working from home on Friday?",
+            "ipa": "/wʌt əˈbaʊt ˈwɜːrkɪŋ frəm hoʊm ɑːn ˈfraɪdeɪ/",
+            "tip": "Đọc nối âm 'What about' và nhấn mạnh từ 'working'."
+          },
+          {
+            "id": "sp-ready-for-work-2",
+            "promptVi": "Khuyên đồng nghiệp về nhà nghỉ ngơi",
+            "targetPhrase": "You should go home and take a break.",
+            "ipa": "/juː ʃʊd ɡoʊ hoʊm ənd teɪk ə breɪk/",
+            "tip": "Phát âm rõ từ 'should' và ngắt nhẹ trước 'and'."
+          }
+        ]
+      }
+    ]
+  }
+}

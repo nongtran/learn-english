@@ -1,0 +1,354 @@
+{
+  "meta": {
+    "sourceFile": "Ready for work. (T3.2024)",
+    "generatedAt": "2026-12-15T09:05:23.279Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ready-for-work-1-hard-skills",
+      "word": "hard skills",
+      "ipa": "/hɑːrd skɪlz/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "kỹ năng cứng",
+      "definitionEn": "Concrete skills that are specific to your job and necessary to do your work.",
+      "example": "Creating computer programs is a crucial hard skill.",
+      "exampleVi": "Tạo ra các chương trình máy tính là một kỹ năng cứng quan trọng.",
+      "usageTip": "Dùng để chỉ các kỹ năng chuyên môn có thể đo lường và học qua đào tạo.",
+      "level": "A2",
+      "topic": "Workplace Skills",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-2-soft-skills",
+      "word": "soft skills",
+      "ipa": "/sɔːft skɪlz/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "kỹ năng mềm",
+      "definitionEn": "People skills that can be used in every job, such as communication.",
+      "example": "Good soft skills help you get along with colleagues.",
+      "exampleVi": "Kỹ năng mềm tốt giúp bạn hòa hợp với đồng nghiệp.",
+      "usageTip": "Liên quan đến tính cách và khả năng giao tiếp, tương tác với mọi người.",
+      "level": "A2",
+      "topic": "Workplace Skills",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-3-potential",
+      "word": "potential",
+      "ipa": "/pəˈtenʃl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tiềm năng",
+      "definitionEn": "Qualities that can be developed to lead to future success.",
+      "example": "She has great potential to lead the sales team.",
+      "exampleVi": "Cô ấy có tiềm năng lớn để dẫn dắt đội ngũ bán hàng.",
+      "usageTip": "Thường đi kèm với các động từ như 'could' hoặc 'would'.",
+      "level": "A2",
+      "topic": "Workplace Skills",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-4-mentor",
+      "word": "mentor",
+      "ipa": "/ˈmentɔːr/",
+      "partOfSpeech": "noun",
+      "meaningVi": "người hướng dẫn, người cố vấn",
+      "definitionEn": "An experienced person who advises and helps less experienced employees.",
+      "example": "He would make a great mentor to talented young chefs.",
+      "exampleVi": "Anh ấy sẽ là một người cố vấn tuyệt vời cho các đầu bếp trẻ tài năng.",
+      "usageTip": "Dùng để chỉ người truyền đạt kinh nghiệm thực tế trong công việc.",
+      "level": "A2",
+      "topic": "Workplace Skills",
+      "source": "Ready for work. (T3.2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-ready-for-work-t3-2024-u7-talking-about-wo",
+    "slug": "ready-for-work-t3-2024-u7-talking-about-wo",
+    "title": "Talking About Workplace Abilities",
+    "subtitle": "Làm chủ kỹ năng cứng, kỹ năng mềm và cách nói về năng lực",
+    "levelRange": "A2",
+    "primaryLevel": "A2",
+    "theme": "emerald",
+    "emoji": "💼",
+    "sourceInspiration": "Ready for work. (T3.2024)",
+    "description": "Khám phá cách nói về năng lực hiện-quá khứ và tiềm năng tương lai trong môi trường làm việc chuyên nghiệp.",
+    "storySetting": "Bạn đang chuẩn bị phỏng vấn và thảo luận về các kỹ năng công sở với đồng nghiệp tại văn phòng.",
+    "trophyName": "Skill Master",
+    "stages": [
+      {
+        "id": "ready-for-work-t3-2024-u7-talking-about-wo-1",
+        "journeyId": "journey-ready-for-work-t3-2024-u7-talking-about-wo",
+        "order": 1,
+        "title": "Talking About Workplace Abilities Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Ready for work. (T3.2024).",
+        "vocabIds": [
+          "v-ready-for-work-1-hard-skills",
+          "v-ready-for-work-2-soft-skills",
+          "v-ready-for-work-3-potential",
+          "v-ready-for-work-4-mentor",
+          "v-ready-for-work-5-colleague"
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u7-talking-about-wo-2",
+        "journeyId": "journey-ready-for-work-t3-2024-u7-talking-about-wo",
+        "order": 2,
+        "title": "Talking About Workplace Abilities Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ready-for-work-1",
+            "sentence": "Alastair has excellent IT skills. He can create computer programs and apps.",
+            "meaningVi": "Alastair có kỹ năng CNTT xuất sắc. Anh ấy có thể tạo ra các chương trình máy tính và ứng dụng.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "can",
+            "options": [
+              "can",
+              "can't",
+              "could",
+              "would"
+            ],
+            "hint": "Chỉ khả năng ở hiện tại khi có kỹ năng tốt."
+          },
+          {
+            "id": "l-ready-for-work-2",
+            "sentence": "I used to be so nervous that I couldn't speak in public.",
+            "meaningVi": "Tôi từng rất lo lắng đến mức không thể nói trước công chúng.",
+            "speaker": "Manager (US)",
+            "accent": "en-US",
+            "blankWord": "couldn't",
+            "options": [
+              "can",
+              "could",
+              "couldn't",
+              "would"
+            ],
+            "hint": "Diễn tả sự bất lực trong quá khứ."
+          },
+          {
+            "id": "l-ready-for-work-3",
+            "sentence": "Kim is good at training people. She would make an excellent team leader.",
+            "meaningVi": "Kim giỏi đào tạo mọi người. Cô ấy sẽ trở thành một trưởng nhóm xuất sắc.",
+            "speaker": "Colleague (US)",
+            "accent": "en-US",
+            "blankWord": "would",
+            "options": [
+              "can",
+              "could",
+              "would",
+              "can't"
+            ],
+            "hint": "Dùng 'would' để nói về tiềm năng chắc chắn hơn trong tương lai."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u7-talking-about-wo-3",
+        "journeyId": "journey-ready-for-work-t3-2024-u7-talking-about-wo",
+        "order": 3,
+        "title": "Talking About Workplace Abilities Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ready-for-work-1",
+            "promptVi": "Kim có thể tạo ra các cắm hoa nghệ thuật đẹp mắt.",
+            "targetSentence": "Kim can create beautiful flower arrangements.",
+            "chunks": [
+              "Kim",
+              "can",
+              "create",
+              "beautiful",
+              "flower",
+              "arrangements."
+            ],
+            "grammarNote": "Cấu trúc hiện tại: S + can + V-infinitive."
+          },
+          {
+            "id": "s-ready-for-work-2",
+            "promptVi": "Tôi không thể nói trước công chúng trước đây.",
+            "targetSentence": "I couldn't speak in public.",
+            "chunks": [
+              "I",
+              "couldn't",
+              "speak",
+              "in",
+              "public."
+            ],
+            "grammarNote": "Cấu trúc quá khứ phủ định: S + couldn't + V-infinitive."
+          },
+          {
+            "id": "s-ready-for-work-3",
+            "promptVi": "Cô ấy sẽ làm tốt trong bộ phận dịch vụ khách hàng.",
+            "targetSentence": "She would do well in customer services.",
+            "chunks": [
+              "She",
+              "would",
+              "do",
+              "well",
+              "in",
+              "customer",
+              "services."
+            ],
+            "grammarNote": "Dùng 'would' để chỉ tiềm năng hoặc khả năng xảy ra cao trong tương lai."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u7-talking-about-wo-4",
+        "journeyId": "journey-ready-for-work-t3-2024-u7-talking-about-wo",
+        "order": 4,
+        "title": "Talking About Workplace Abilities Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ready-for-work-1",
+            "question": "Which modal verb is used to talk about present ability?",
+            "options": [
+              "could",
+              "can",
+              "would",
+              "should"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dùng 'can' để diễn tả khả năng ở hiện tại.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-2",
+            "question": "What kind of skills are communication and teamwork?",
+            "options": [
+              "Hard skills",
+              "Soft skills",
+              "Technical skills",
+              "Manual skills"
+            ],
+            "correctIndex": 1,
+            "explanation": "Giao tiếp và làm việc nhóm thuộc về kỹ năng mềm (soft skills).",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ready-for-work-3",
+            "question": "Choose the correct past form of 'can':",
+            "options": [
+              "could",
+              "would",
+              "should",
+              "might"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Could' là dạng quá khứ của 'can' dùng để nói về năng lực trong quá khứ.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-ready-for-work-4",
+            "question": "Which word means a person who advises less experienced employees?",
+            "options": [
+              "Colleague",
+              "Mentor",
+              "Assistant",
+              "Manager"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Mentor' có nghĩa là người hướng dẫn, cố vấn.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u7-talking-about-wo-5",
+        "journeyId": "journey-ready-for-work-t3-2024-u7-talking-about-wo",
+        "order": 5,
+        "title": "Boss: Director David",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Skill Master!",
+        "bossName": "Director David",
+        "bossRole": "Giám đốc Tuyển dụng",
+        "bossEmoji": "👨‍💼",
+        "bossTaunt": "Prove your skills and show me your workplace potential!",
+        "listeningItems": [
+          {
+            "id": "b-ready-for-work-l1",
+            "sentence": "He would make a great mentor to talented young chefs.",
+            "meaningVi": "Anh ấy sẽ là một người cố vấn tuyệt vời cho các đầu bếp trẻ tài năng.",
+            "speaker": "Director David",
+            "accent": "en-US",
+            "blankWord": "mentor",
+            "options": [
+              "mentor",
+              "manager",
+              "colleague",
+              "assistant"
+            ],
+            "hint": "Từ chỉ người truyền đạt kinh nghiệm."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ready-for-work-s1",
+            "promptVi": "Anh ấy có thể tạo ra các thực đơn thú vị.",
+            "targetSentence": "He can create interesting menus.",
+            "chunks": [
+              "He",
+              "can",
+              "create",
+              "interesting",
+              "menus."
+            ],
+            "grammarNote": "Sử dụng cấu trúc 'can + V-infinitive' để nói về năng lực hiện tại."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ready-for-work-q1",
+            "question": "Which modal verb suggests a stronger likelihood for future potential?",
+            "options": [
+              "can",
+              "could",
+              "would",
+              "might"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Would' mạnh hơn 'could' và cho thấy một việc có khả năng xảy ra cao hơn.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ready-for-work-1",
+            "promptVi": "Nói rằng bạn có thể viết báo cáo rõ ràng.",
+            "targetPhrase": "I can write reports clearly.",
+            "ipa": "/aɪ kæn raɪt rɪˈpɔːrts ˈklɪrli/",
+            "tip": "Nhấn mạnh vào các từ chính 'write', 'reports' và 'clearly'."
+          },
+          {
+            "id": "sp-ready-for-work-2",
+            "promptVi": "Nói rằng đồng nghiệp của bạn sẽ trở thành một trưởng nhóm xuất sắc.",
+            "targetPhrase": "She would make an excellent team leader.",
+            "ipa": "/ʃi wʊd meɪk ən ˈeksələnt tiːm ˈliːdər/",
+            "tip": "Phát âm mượt cụm từ 'would make' với ngữ điệu tự nhiên."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Upper Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:26:48.976Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-incentive",
+      "word": "incentive",
+      "ipa": "/ɪnˈsentɪv/",
+      "partOfSpeech": "noun",
+      "meaningVi": "khích lệ, phần thưởng khuyến khích",
+      "definitionEn": "something offered that makes you want to work harder or do better",
+      "example": "The company offers financial incentives for high performance.",
+      "exampleVi": "Công ty cung cấp các khoản khích lệ tài chính cho thành tích cao.",
+      "usageTip": "Thường đi kèm với các từ như 'financial' hoặc 'offer'.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-autonomy",
+      "word": "autonomy",
+      "ipa": "/ɔːˈtɒnəmi/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự tự chủ",
+      "definitionEn": "the ability to make your own decisions without being controlled by anyone else",
+      "example": "Employees appreciate having autonomy in their daily tasks.",
+      "exampleVi": "Nhân viên đánh giá cao việc có quyền tự chủ trong các nhiệm vụ hàng ngày.",
+      "usageTip": "Đây là một lợi ích phi vật chất (non-material benefit) rất quan trọng.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-recognition",
+      "word": "recognition",
+      "ipa": "/ˌrekəɡˈnɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự công nhận, sự thừa nhận",
+      "definitionEn": "public praise and reward for someone's work or actions",
+      "example": "Public recognition of hard work boosts team morale.",
+      "exampleVi": "Sự công nhận công khai đối với công việc chăm chỉ giúp thúc đẩy tinh thần đội ngũ.",
+      "usageTip": "Phân biệt với praise (lời khen ngợi cụ thể).",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-fulfilment",
+      "word": "fulfilment",
+      "ipa": "/fʊlˈfɪlmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự thỏa mãn, cảm giác trọn vẹn",
+      "definitionEn": "a feeling of happiness and satisfaction with your life and work",
+      "example": "Job fulfilment is often more important than a high salary for many.",
+      "exampleVi": "Sự thỏa mãn trong công việc thường quan trọng hơn mức lương cao đối với nhiều người.",
+      "usageTip": "Thuộc nhóm lợi ích phi vật chất trong công việc.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-brainstormin",
+      "word": "brainstorming",
+      "ipa": "/ˈbreɪnstɔːmɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự động não, thảo luận sáng tạo",
+      "definitionEn": "a group discussion to produce ideas or solve problems",
+      "example": "Phase one of the project begins with brainstorming.",
+      "exampleVi": "Giai đoạn một của dự án bắt đầu bằng việc động não ý tưởng.",
+      "usageTip": "Dùng phổ biến trong giai đoạn lên kế hoạch dự án.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-outsource",
+      "word": "outsource",
+      "ipa": "/ˈaʊtsɔːs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thuê ngoài",
+      "definitionEn": "to arrange for somebody outside a company to do work or provide services",
+      "example": "Many parts of the manufacturing process are outsourced.",
+      "exampleVi": "Nhiều phần của quy trình sản xuất được thuê ngoài.",
+      "usageTip": "Thường dùng trong quản lý dự án và kinh doanh.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-upper-interm-u2-mastering-workpl",
+    "slug": "business-result-upper-interm-u2-mastering-workpl",
+    "title": "Mastering Workplace Motivation & Small Talk",
+    "subtitle": "Nâng cao kỹ năng giao tiếp công sở và đàm thoại",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "🎯",
+    "sourceInspiration": "Business Result Upper Intermediate Student s Book",
+    "description": "Khám phá cách tạo động lực làm việc, thành thạo nghệ thuật trò chuyện xã giao và cấu trúc câu hỏi nâng cao.",
+    "storySetting": "Bạn đang tham dự sự kiện tri ân thường niên trên một chuyến du thuyền sang trọng dành cho các nhân viên xuất sắc.",
+    "trophyName": "Motivation Master",
+    "stages": [
+      {
+        "id": "business-result-upper-interm-u2-mastering-workpl-1",
+        "journeyId": "journey-business-result-upper-interm-u2-mastering-workpl",
+        "order": 1,
+        "title": "Mastering Workplace Motivation & Small Talk Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Upper Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-incentive",
+          "v-business-resul-2-autonomy",
+          "v-business-resul-3-recognition",
+          "v-business-resul-4-fulfilment",
+          "v-business-resul-5-brainstormin",
+          "v-business-resul-6-outsource"
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u2-mastering-workpl-2",
+        "journeyId": "journey-business-result-upper-interm-u2-mastering-workpl",
+        "order": 2,
+        "title": "Mastering Workplace Motivation & Small Talk Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "The company offers financial incentives for high performance.",
+            "meaningVi": "Công ty cung cấp các khoản khích lệ tài chính cho thành tích cao.",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "incentives",
+            "options": [
+              "incentives",
+              "agreements",
+              "departments",
+              "environments"
+            ],
+            "hint": "Từ chỉ những thứ được đưa ra để khiến bạn muốn làm việc chăm chỉ hơn."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "Employees appreciate having autonomy in their daily tasks.",
+            "meaningVi": "Nhân viên đánh giá cao việc có quyền tự chủ trong các nhiệm vụ hàng ngày.",
+            "speaker": "Colleague (US)",
+            "accent": "en-GB",
+            "blankWord": "autonomy",
+            "options": [
+              "autonomy",
+              "economy",
+              "anatomy",
+              "astronomy"
+            ],
+            "hint": "Sự tự lập, tự chủ trong công việc."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "Phase one of the project begins with brainstorming.",
+            "meaningVi": "Giai đoạn một của dự án bắt đầu bằng việc động não ý tưởng.",
+            "speaker": "Project Director",
+            "accent": "en-GB",
+            "blankWord": "brainstorming",
+            "options": [
+              "brainstorming",
+              "budgeting",
+              "broadcasting",
+              "balancing"
+            ],
+            "hint": "Hoạt động thảo luận nhóm để đưa ra ý tưởng ban đầu."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u2-mastering-workpl-3",
+        "journeyId": "journey-business-result-upper-interm-u2-mastering-workpl",
+        "order": 3,
+        "title": "Mastering Workplace Motivation & Small Talk Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Viết lại câu hỏi sau dạng câu hỏi đuôi: Bạn đến từ Milan phải không?",
+            "targetSentence": "You come from Milan, don't you?",
+            "chunks": [
+              "You",
+              "come",
+              "from",
+              "Milan,",
+              "don't",
+              "you?"
+            ],
+            "grammarNote": "Với thì hiện tại đơn khẳng định, câu hỏi đuôi sử dụng trợ động từ phủ định 'don't'."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Biến đổi thành câu hỏi gián tiếp: Tôi muốn biết phòng có giá bao nhiêu mỗi đêm.",
+            "targetSentence": "I'd like to know how much the room is per night.",
+            "chunks": [
+              "I'd",
+              "like",
+              "to",
+              "know",
+              "how much",
+              "the room is",
+              "per night."
+            ],
+            "grammarNote": "Trong câu hỏi gián tiếp, động từ nằm sau chủ ngữ (the room is thay vì is the room)."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Đặt câu hỏi với từ để hỏi: Bạn có thể cho tôi biết phòng thuyết trình ở phòng nào không?",
+            "targetSentence": "Can you tell me which room the presentation is in?",
+            "chunks": [
+              "Can",
+              "you",
+              "tell",
+              "me",
+              "which room",
+              "the presentation is in?"
+            ],
+            "grammarNote": "Cấu trúc 'Can you tell me + từ để hỏi + chủ ngữ + động từ'."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u2-mastering-workpl-4",
+        "journeyId": "journey-business-result-upper-interm-u2-mastering-workpl",
+        "order": 4,
+        "title": "Mastering Workplace Motivation & Small Talk Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Choose the correct question tag: 'You were with Unilever for a few years, ______?'",
+            "options": [
+              "were you",
+              "aren't you",
+              "weren't you",
+              "did you"
+            ],
+            "correctIndex": 2,
+            "explanation": "Mệnh đề chính dùng thì quá khứ đơn khẳng định 'were', nên câu hỏi đuôi phải dùng 'weren't you'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "Which of the following is considered a non-material benefit?",
+            "options": [
+              "Company car",
+              "Autonomy",
+              "Private medical insurance",
+              "Staff discount"
+            ],
+            "correctIndex": 1,
+            "explanation": "Autonomy (sự tự chủ) là lợi ích phi vật chất, trong khi các lựa chọn còn lại là lợi ích vật chất.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "What is the primary purpose of 'brainstorming' in phase one of a project?",
+            "options": [
+              "To calculate exact budgets",
+              "To generate creative ideas without constraints",
+              "To test safety features",
+              "To outsource specialist tasks"
+            ],
+            "correctIndex": 1,
+            "explanation": "Giai đoạn brainstorming tập trung tạo ra ý tưởng tự do mà chưa bị ràng buộc bởi ngân sách.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "In indirect questions, what is the correct word order after the introductory phrase?",
+            "options": [
+              "Verb comes before subject",
+              "Verb comes after subject",
+              "Auxiliary verb is omitted entirely",
+              "Main verb changes to past participle"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sau cụm mở đầu gián tiếp, cấu trúc câu quay về trật tự khẳng định: chủ ngữ đứng trước động từ.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u2-mastering-workpl-5",
+        "journeyId": "journey-business-result-upper-interm-u2-mastering-workpl",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Motivation Master!",
+        "bossName": "Director Vance",
+        "bossRole": "Trưởng ban Quản lý Dự án",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if you can manage both small talk and project timelines perfectly!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "Assuming the construction phase stays on track, safety testing begins.",
+            "meaningVi": "Giả sử giai đoạn xây dựng bám sát tiến độ, việc kiểm tra an toàn sẽ bắt đầu.",
+            "speaker": "Senior Manager",
+            "accent": "en-GB",
+            "blankWord": "Assuming",
+            "options": [
+              "Assuming",
+              "Approving",
+              "Adjusting",
+              "Attending"
+            ],
+            "hint": "Từ bắt đầu bằng chữ A dùng để đưa ra giả định."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Sắp xếp thành câu hoàn chỉnh: Bạn có thể cho tôi biết triển lãm mở cửa lúc mấy giờ không?",
+            "targetSentence": "Could you tell me what time the exhibition hall opens?",
+            "chunks": [
+              "Could",
+              "you",
+              "tell",
+              "me",
+              "what time",
+              "the exhibition hall opens?"
+            ],
+            "grammarNote": "Câu hỏi lịch sự gián tiếp sử dụng 'Could you tell me' kết hợp với trật tự từ trực tiếp."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Which word is best used when you want to change the direction of a conversation topic?",
+            "options": [
+              "Well",
+              "So",
+              "Because",
+              "Although"
+            ],
+            "correctIndex": 1,
+            "explanation": "'So' thường được dùng để chỉ ra rằng bạn đang chuyển hướng sang một chủ đề trò chuyện mới.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Nói câu mở lời lịch sự khi gặp lại ai đó: Chúng ta đã gặp nhau trước đây rồi phải không?",
+            "targetPhrase": "We've met before, haven't we?",
+            "ipa": "/wiːv met bɪˈfɔːr ˈhævnt wi/",
+            "tip": "Nhấn giọng ở từ 'met' và lên giọng nhẹ ở phần đuôi câu 'haven't we'."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Nói câu xin phép kết thúc cuộc trò chuyện lịch sự: Xin lỗi, nhưng tôi hẹn gặp người khác rồi.",
+            "targetPhrase": "Sorry, but I promised to meet someone.",
+            "ipa": "/ˈsɒri bʌt aɪ ˈprɒmɪst tuː miːt ˈsʌmwʌn/",
+            "tip": "Đọc tự nhiên, dừng nhẹ sau 'Sorry, but' để tạo sự lịch sự và chân thành."
+          }
+        ]
+      }
+    ]
+  }
+}

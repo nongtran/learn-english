@@ -31,7 +31,8 @@ export interface VocabItem {
     | 'ESL Lab'
     | 'ELLLO'
     | 'News in Levels'
-    | 'All Ears English';
+    | 'All Ears English'
+    | (string & {});
 }
 
 export interface ResourceLink {

@@ -1,0 +1,379 @@
+{
+  "meta": {
+    "sourceFile": "pronunciation exercises",
+    "generatedAt": "2026-12-15T09:06:38.505Z"
+  },
+  "vocab": [
+    {
+      "id": "v-pronunciation--1-pronunciatio",
+      "word": "pronunciation",
+      "ipa": "/prəˌnʌnsiˈeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cách phát âm",
+      "definitionEn": "The way in which a word is pronounced.",
+      "example": "Good pronunciation helps you communicate clearly.",
+      "exampleVi": "Phát âm tốt giúp bạn giao tiếp rõ ràng hơn.",
+      "usageTip": "Nhấn mạnh vào âm tiết thứ tư (-nci-).",
+      "level": "B1",
+      "topic": "Pronunciation",
+      "source": "pronunciation exercises"
+    },
+    {
+      "id": "v-pronunciation--2-intonation",
+      "word": "intonation",
+      "ipa": "/ˌɪntəˈneɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "ngữ điệu",
+      "definitionEn": "The rise and fall of the voice in speaking.",
+      "example": "Her intonation showed she was surprised.",
+      "exampleVi": "Ngữ điệu của cô ấy cho thấy cô ấy rất ngạc nhiên.",
+      "usageTip": "Chú ý độ lên xuống giọng ở cuối câu hỏi hoặc liệt kê.",
+      "level": "B1",
+      "topic": "Pronunciation",
+      "source": "pronunciation exercises"
+    },
+    {
+      "id": "v-pronunciation--3-stress",
+      "word": "stress",
+      "ipa": "/stres/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trọng âm",
+      "definitionEn": "Emphasis given to a particular syllable or word.",
+      "example": "Word stress can change the meaning of a sentence.",
+      "exampleVi": "Trọng âm từ có thể làm thay đổi nghĩa của câu.",
+      "usageTip": "Phát âm to và rõ hơn ở âm tiết được nhấn trọng âm.",
+      "level": "B1",
+      "topic": "Pronunciation",
+      "source": "pronunciation exercises"
+    },
+    {
+      "id": "v-pronunciation--4-monophthong",
+      "word": "monophthong",
+      "ipa": "/ˈmɒnəfθɒŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nguyên âm đơn",
+      "definitionEn": "A vowel sound that has the same perceived quality throughout.",
+      "example": "The sound /i:/ is a monophthong.",
+      "exampleVi": "Âm /i:/ là một nguyên âm đơn.",
+      "usageTip": "Giữ khẩu hình miệng cố định khi phát âm nguyên âm đơn.",
+      "level": "B1",
+      "topic": "Pronunciation",
+      "source": "pronunciation exercises"
+    },
+    {
+      "id": "v-pronunciation--5-diphthong",
+      "word": "diphthong",
+      "ipa": "/ˈdɪfθɒŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "nguyên âm đôi",
+      "definitionEn": "A sound formed by the combination of two vowels in a single syllable.",
+      "example": "The sound /aɪ/ in 'my' is a diphthong.",
+      "exampleVi": "Âm /aɪ/ trong từ 'my' là một nguyên âm đôi.",
+      "usageTip": "Trượt mượt mà từ nguyên âm thứ nhất sang nguyên âm thứ hai.",
+      "level": "B1",
+      "topic": "Pronunciation",
+      "source": "pronunciation exercises"
+    },
+    {
+      "id": "v-pronunciation--6-misunderstan",
+      "word": "misunderstanding",
+      "ipa": "/ˌmɪsʌndəˈstændɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự hiểu lầm",
+      "definitionEn": "A failure to understand something correctly.",
+      "example": "Mispronunciation can lead to serious misunderstandings.",
+      "exampleVi": "Phát âm sai có thể dẫn đến những hiểu lầm nghiêm trọng.",
+      "usageTip": "Nhấn mạnh vào âm tiết '-stand-'.",
+      "level": "B1",
+      "topic": "Pronunciation",
+      "source": "pronunciation exercises"
+    }
+  ],
+  "journey": {
+    "id": "journey-pronunciation-exercises",
+    "slug": "pronunciation-exercises",
+    "title": "Mastering English Pronunciation",
+    "subtitle": "Học phát âm, trọng âm và ngữ điệu chuẩn xác",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "🗣️",
+    "sourceInspiration": "pronunciation exercises",
+    "description": "Khám phá bí quyết phát âm tiếng Anh từ nguyên âm, phụ âm đến trọng âm và ngữ điệu tự nhiên.",
+    "storySetting": "Bạn đang tham gia một lớp học ngữ âm đặc biệt để hoàn thiện kỹ năng phát âm tiếng Anh của mình.",
+    "trophyName": "Pronunciation Pro",
+    "stages": [
+      {
+        "id": "pronunciation-exercises-1",
+        "journeyId": "journey-pronunciation-exercises",
+        "order": 1,
+        "title": "Mastering English Pronunciation Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ pronunciation exercises.",
+        "vocabIds": [
+          "v-pronunciation--1-pronunciatio",
+          "v-pronunciation--2-intonation",
+          "v-pronunciation--3-stress",
+          "v-pronunciation--4-monophthong",
+          "v-pronunciation--5-diphthong",
+          "v-pronunciation--6-misunderstan"
+        ]
+      },
+      {
+        "id": "pronunciation-exercises-2",
+        "journeyId": "journey-pronunciation-exercises",
+        "order": 2,
+        "title": "Mastering English Pronunciation Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-pronunciation--1",
+            "sentence": "Good pronunciation helps you communicate clearly.",
+            "meaningVi": "Phát âm tốt giúp bạn giao tiếp rõ ràng.",
+            "speaker": "Teacher (UK)",
+            "accent": "en-GB",
+            "blankWord": "pronunciation",
+            "options": [
+              "pronunciation",
+              "conversation",
+              "translation",
+              "organization"
+            ],
+            "hint": "Từ chỉ cách phát âm từ ngữ."
+          },
+          {
+            "id": "l-pronunciation--2",
+            "sentence": "Word stress can change the meaning of a sentence.",
+            "meaningVi": "Trọng âm từ có thể thay đổi nghĩa của câu.",
+            "speaker": "Teacher (UK)",
+            "accent": "en-GB",
+            "blankWord": "stress",
+            "options": [
+              "stress",
+              "speed",
+              "style",
+              "space"
+            ],
+            "hint": "Độ nhấn mạnh vào âm tiết."
+          },
+          {
+            "id": "l-pronunciation--3",
+            "sentence": "Mispronunciation can lead to serious misunderstandings.",
+            "meaningVi": "Phát âm sai có thể dẫn đến hiểu lầm nghiêm trọng.",
+            "speaker": "Teacher (UK)",
+            "accent": "en-GB",
+            "blankWord": "misunderstandings",
+            "options": [
+              "misunderstandings",
+              "pronunciations",
+              "conversations",
+              "explanations"
+            ],
+            "hint": "Sự việc xảy ra khi không hiểu đúng ý nhau."
+          }
+        ]
+      },
+      {
+        "id": "pronunciation-exercises-3",
+        "journeyId": "journey-pronunciation-exercises",
+        "order": 3,
+        "title": "Mastering English Pronunciation Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-pronunciation--1",
+            "promptVi": "Phát âm tốt giúp bạn giao tiếp rõ ràng hơn.",
+            "targetSentence": "Good pronunciation helps you communicate clearly",
+            "chunks": [
+              "Good",
+              "pronunciation",
+              "helps you",
+              "communicate",
+              "clearly"
+            ],
+            "grammarNote": "Động từ 'help' theo sau có thể là tân ngữ rồi đến động từ nguyên mẫu không 'to'."
+          },
+          {
+            "id": "s-pronunciation--2",
+            "promptVi": "Trọng âm từ có thể thay đổi nghĩa của câu.",
+            "targetSentence": "Word stress can change the meaning",
+            "chunks": [
+              "Word",
+              "stress",
+              "can change",
+              "the",
+              "meaning"
+            ],
+            "grammarNote": "Động từ khuyết thiếu 'can' đi với động từ nguyên mẫu."
+          },
+          {
+            "id": "s-pronunciation--3",
+            "promptVi": "Nguyên âm đôi là âm gồm hai thành phần.",
+            "targetSentence": "A diphthong contains two vowel elements",
+            "chunks": [
+              "A diphthong",
+              "contains",
+              "two vowel",
+              "elements"
+            ],
+            "grammarNote": "Chủ ngữ số ít 'A diphthong' đi với động từ thêm 's'."
+          }
+        ]
+      },
+      {
+        "id": "pronunciation-exercises-4",
+        "journeyId": "journey-pronunciation-exercises",
+        "order": 4,
+        "title": "Mastering English Pronunciation Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-pronunciation--1",
+            "question": "Thành phần nào không thuộc về hệ thống phát âm cơ bản trong tiếng Anh?",
+            "options": [
+              "Sound",
+              "Grammar",
+              "Stress",
+              "Intonation"
+            ],
+            "correctIndex": 1,
+            "explanation": "Grammar (ngữ pháp) là thành phần riêng biệt bên cạnh vocabulary và pronunciation.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-pronunciation--2",
+            "question": "Âm /i:/ trong từ 'seat' được phân loại là gì?",
+            "options": [
+              "Monophthong",
+              "Diphthong",
+              "Consonant",
+              "Stress pattern"
+            ],
+            "correctIndex": 0,
+            "explanation": "/i:/ là một nguyên âm đơn (monophthong).",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-pronunciation--3",
+            "question": "Hiện tượng nào có thể xảy ra nếu bạn phát âm sai từ 'seat' thành 'sheet'?",
+            "options": [
+              "Perfect fluency",
+              "Misunderstanding",
+              "Better intonation",
+              "Faster reading"
+            ],
+            "correctIndex": 1,
+            "explanation": "Phát âm sai dễ dẫn đến việc người nghe hiểu lầm (misunderstanding).",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-pronunciation--4",
+            "question": "Khi liệt kê các mục trong một danh sách 'closed list', ngữ điệu ở cuối câu thường là gì?",
+            "options": [
+              "Rise-fall pattern",
+              "High flat",
+              "Whisper",
+              "No change"
+            ],
+            "correctIndex": 0,
+            "explanation": "Danh sách đóng (closed list) thường dùng ngữ điệu lên-xuống (rise-fall) ở mục cuối.",
+            "category": "Collocation"
+          }
+        ]
+      },
+      {
+        "id": "pronunciation-exercises-5",
+        "journeyId": "journey-pronunciation-exercises",
+        "order": 5,
+        "title": "Boss: Professor Phonetics",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Pronunciation Pro!",
+        "bossName": "Professor Phonetics",
+        "bossRole": "Bậc thầy Ngữ âm",
+        "bossEmoji": "🧙‍♂️",
+        "bossTaunt": "Let's see if your pronunciation can survive my test!",
+        "listeningItems": [
+          {
+            "id": "b-pronunciation--l1",
+            "sentence": "Language has three components: grammar, vocabulary, and pronunciation.",
+            "meaningVi": "Ngôn ngữ có ba thành phần: ngữ pháp, từ vựng và phát âm.",
+            "speaker": "Professor Phonetics",
+            "accent": "en-GB",
+            "blankWord": "components",
+            "options": [
+              "components",
+              "competitions",
+              "conversations",
+              "connections"
+            ],
+            "hint": "Các bộ phận cấu thành một hệ thống."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-pronunciation--s1",
+            "promptVi": "Ngữ điệu thể hiện cảm xúc và thái độ.",
+            "targetSentence": "Intonation tells emotion and passion",
+            "chunks": [
+              "Intonation",
+              "tells",
+              "emotion",
+              "and",
+              "passion"
+            ],
+            "grammarNote": "Sử dụng động từ 'tell' để diễn tả ý nghĩa hoặc biểu hiện."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-pronunciation--q1",
+            "question": "Đâu là định nghĩa chính xác nhất của một 'diphthong' (nguyên âm đôi)?",
+            "options": [
+              "A single unchanging vowel sound",
+              "A vowel sound containing two elements",
+              "A type of consonant cluster",
+              "An unstressed syllable sound"
+            ],
+            "correctIndex": 1,
+            "explanation": "Nguyên âm đôi là âm gồm hai thành phần mà lưỡi, hàm và môi thay đổi vị trí.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-pronunciation--1",
+            "promptVi": "Hãy đọc câu sau: Good pronunciation helps you communicate clearly.",
+            "targetPhrase": "Good pronunciation helps you communicate clearly.",
+            "ipa": "/ɡʊd prəˌnʌnsiˈeɪʃn helps ju kəˈmjuːnɪkeɪt ˈklɪəli/",
+            "tip": "Nhấn mạnh vào từ 'Good', 'pronunciation' và 'clearly'."
+          },
+          {
+            "id": "sp-pronunciation--2",
+            "promptVi": "Hãy đọc câu sau: Word stress can change the meaning.",
+            "targetPhrase": "Word stress can change the meaning.",
+            "ipa": "/wɜːd stres kən tʃeɪndʒ ðə ˈmiːnɪŋ/",
+            "tip": "Đọc nối âm nhẹ giữa 'can' và 'change'."
+          }
+        ]
+      }
+    ]
+  }
+}

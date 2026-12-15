@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Pre-Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:26:28.853Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-appraisal",
+      "word": "appraisal",
+      "ipa": "/əˈpreɪzl/",
+      "partOfSpeech": "noun",
+      "meaningVi": "buổi đánh giá năng lực",
+      "definitionEn": "a meeting in which an employee is discussed by management",
+      "example": "When was your last annual appraisal?",
+      "exampleVi": "Buổi đánh giá năng lực hàng năm gần đây nhất của bạn là khi nào?",
+      "usageTip": "Thường dùng trong cụm từ 'annual appraisal' (đánh giá thường niên).",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-objective",
+      "word": "objective",
+      "ipa": "/əbˈdʒektɪv/",
+      "partOfSpeech": "noun",
+      "meaningVi": "mục tiêu",
+      "definitionEn": "something that you plan to achieve",
+      "example": "My objective is to become a team leader.",
+      "exampleVi": "Mục tiêu của tôi là trở thành đội trưởng.",
+      "usageTip": "Phân biệt với 'goal': objective thường cụ thể hơn về thời gian và kết quả.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-feedback",
+      "word": "feedback",
+      "ipa": "/ˈfiːdbæk/",
+      "partOfSpeech": "noun",
+      "meaningVi": "phản hồi",
+      "definitionEn": "advice or criticism about how successful or useful something is",
+      "example": "You should give positive feedback first.",
+      "exampleVi": "Bạn nên đưa ra phản hồi tích cực trước.",
+      "usageTip": "Là danh từ không đếm được (không dùng 'feedbacks').",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-promote",
+      "word": "promote",
+      "ipa": "/prəˈməʊt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thăng chức, thúc đẩy",
+      "definitionEn": "to raise someone to a higher position or rank",
+      "example": "What other ways are there to move up in the company?",
+      "exampleVi": "Có những cách nào khác để thăng tiến trong công ty?",
+      "usageTip": "Có thể dùng bị động khi được thăng chức ('get promoted').",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-constructive",
+      "word": "constructive",
+      "ipa": "/kənˈstrʌktɪv/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "mang tính xây dựng",
+      "definitionEn": "helpful and intended to help or improve something",
+      "example": "You must offer constructive help when goals aren't achieved.",
+      "exampleVi": "Bạn phải đưa ra sự trợ giúp mang tính xây dựng khi không đạt được mục tiêu.",
+      "usageTip": "Thường đi kèm với 'feedback' hoặc 'help'.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-pre-intermed-u14-mastering-workpl",
+    "slug": "business-result-pre-intermed-u14-mastering-workpl",
+    "title": "Mastering Workplace Training and Feedback",
+    "subtitle": "Học cách đưa ra lời khuyên, phản hồi tích cực và lập kế hoạch mục tiêu trong công việc.",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "🎯",
+    "sourceInspiration": "Business Result Pre-Intermediate Student s Book",
+    "description": "Nâng cao kỹ năng giao tiếp công sở, đưa ra phản hồi mang tính xây dựng và thảo luận các khóa học phát triển nghề nghiệp.",
+    "storySetting": "Bạn đang tham gia buổi đánh giá năng lực thường niên và thảo luận mục tiêu phát triển với quản lý.",
+    "trophyName": "Training Pro Badge",
+    "stages": [
+      {
+        "id": "business-result-pre-intermed-u14-mastering-workpl-1",
+        "journeyId": "journey-business-result-pre-intermed-u14-mastering-workpl",
+        "order": 1,
+        "title": "Mastering Workplace Training and Feedback Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Business Result Pre-Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-appraisal",
+          "v-business-resul-2-objective",
+          "v-business-resul-3-feedback",
+          "v-business-resul-4-promote",
+          "v-business-resul-5-constructive"
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u14-mastering-workpl-2",
+        "journeyId": "journey-business-result-pre-intermed-u14-mastering-workpl",
+        "order": 2,
+        "title": "Mastering Workplace Training and Feedback Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "When was your last annual appraisal?",
+            "meaningVi": "Buổi đánh giá năng lực hàng năm gần đây nhất của bạn là khi nào?",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "appraisal",
+            "options": [
+              "appraisal",
+              "approval",
+              "appeal",
+              "appointment"
+            ],
+            "hint": "Từ chỉ buổi đánh giá công việc định kỳ."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "You should give positive feedback first.",
+            "meaningVi": "Bạn nên đưa ra phản hồi tích cực trước.",
+            "speaker": "HR Director (UK)",
+            "accent": "en-GB",
+            "blankWord": "feedback",
+            "options": [
+              "feedback",
+              "feedforward",
+              "forecast",
+              "framework"
+            ],
+            "hint": "Nhận xét, đánh giá về công việc."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "You must offer constructive help when goals haven't been achieved.",
+            "meaningVi": "Bạn phải đưa ra sự giúp đỡ mang tính xây dựng khi các mục tiêu chưa đạt được.",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "constructive",
+            "options": [
+              "constructive",
+              "destructive",
+              "creative",
+              "competitive"
+            ],
+            "hint": "Tính từ chỉ sự giúp đỡ có ích, mang tính xây dựng."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u14-mastering-workpl-3",
+        "journeyId": "journey-business-result-pre-intermed-u14-mastering-workpl",
+        "order": 3,
+        "title": "Mastering Workplace Training and Feedback Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Bạn nên đưa ra phản hồi tích cực trước.",
+            "targetSentence": "You should give positive feedback first.",
+            "chunks": [
+              "You",
+              "should",
+              "give",
+              "positive",
+              "feedback",
+              "first."
+            ],
+            "grammarNote": "Dùng 'should' để đưa ra lời khuyên hoặc gợi ý hợp lý."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Nếu quan trọng, bạn phải làm điều đó.",
+            "targetSentence": "If it is really important, you must do it.",
+            "chunks": [
+              "If",
+              "it is",
+              "really",
+              "important,",
+              "you must do it."
+            ],
+            "grammarNote": "Dùng 'must' để chỉ nghĩa vụ hoặc việc bắt buộc phải làm."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Tôi đề nghị bạn gửi cho mỗi người một email.",
+            "targetSentence": "I suggest you send each person an email.",
+            "chunks": [
+              "I suggest",
+              "you send",
+              "each person",
+              "an email."
+            ],
+            "grammarNote": "Cấu trúc 'suggest + mệnh đề' dùng để đưa ra đề xuất lịch sự."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u14-mastering-workpl-4",
+        "journeyId": "journey-business-result-pre-intermed-u14-mastering-workpl",
+        "order": 4,
+        "title": "Mastering Workplace Training and Feedback Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Which modal verb expresses that something is a very bad idea?",
+            "options": [
+              "mustn't",
+              "should",
+              "could",
+              "have to"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mustn't dùng để chỉ hành động không được phép hoặc là ý rất tồi.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "What is the primary difference between a goal and an objective?",
+            "options": [
+              "Goals are always short-term.",
+              "Objectives are generally more specific in terms of what you want and when.",
+              "Goals are only used in sports.",
+              "There is no difference at all."
+            ],
+            "correctIndex": 1,
+            "explanation": "Objective thường cụ thể hơn về mặt thời gian và chi tiết kết quả mong muốn.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Choose the correct collocation for giving advice on performance:",
+            "options": [
+              "do feedback",
+              "make feedback",
+              "give feedback",
+              "say feedback"
+            ],
+            "correctIndex": 2,
+            "explanation": "Động từ đi chung chính xác với feedback là 'give'.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "What does a manager use during an 'annual appraisal'?",
+            "options": [
+              "To review employee performance over the past year",
+              "To fire employees immediately",
+              "To celebrate a birthday",
+              "To sell company products"
+            ],
+            "correctIndex": 0,
+            "explanation": "Appraisal là buổi đánh giá hiệu suất làm việc của nhân viên trong một năm.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u14-mastering-workpl-5",
+        "journeyId": "journey-business-result-pre-intermed-u14-mastering-workpl",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Training Pro Badge!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc nhân sự khắt khe",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if you truly understand how to manage performance and give feedback!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "I suggest you start with motivation.",
+            "meaningVi": "Tôi đề nghị bạn bắt đầu bằng động lực làm việc.",
+            "speaker": "Business Coach",
+            "accent": "en-GB",
+            "blankWord": "motivation",
+            "options": [
+              "motivation",
+              "hesitation",
+              "frustration",
+              "relaxation"
+            ],
+            "hint": "Danh từ chỉ sự khích lệ, động lực."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Bạn có thể bắt đầu với một vài câu hỏi về đời sống cá nhân.",
+            "targetSentence": "You could start with one or two questions about the employee's personal life.",
+            "chunks": [
+              "You could start",
+              "with one or two questions",
+              "about the employee's",
+              "personal life."
+            ],
+            "grammarNote": "Dùng 'could' để gợi ý hành động mang tính khả thi và nhẹ nhàng."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Which response to a suggestion is quite positive?",
+            "options": [
+              "I don’t think that would work.",
+              "Well, I’m not sure about that.",
+              "Yes, that might work.",
+              "This is a terrible idea."
+            ],
+            "correctIndex": 2,
+            "explanation": "'Yes, that might work' thể hiện thái độ khá tích cực và cởi mở với gợi ý.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Bạn thực sự làm rất tốt việc này.",
+            "targetPhrase": "You did a really good job.",
+            "ipa": "/juː dɪd ə ˈriəli gʊd dʒɒb/",
+            "tip": "Nhấn mạnh vào từ 'really' và 'good' để thể hiện sự khen ngợi chân thành."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Cảm ơn phản hồi của bạn. Tôi rất vui vì bạn thích nó.",
+            "targetPhrase": "Thanks for the feedback. I’m glad you like it.",
+            "ipa": "/θæŋks fɔː ðə ˈfiːdbæk. aɪm glæd juː laɪk ɪt/",
+            "tip": "Đọc nối âm 'glad you' và giữ ngữ điệu tươi vui, chuyên nghiệp."
+          }
+        ]
+      }
+    ]
+  }
+}

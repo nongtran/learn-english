@@ -1,0 +1,383 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Pre-Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:26:04.469Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-1-workplace-di",
+      "word": "workplace diversity",
+      "ipa": "/ˈwɜːkpleɪs daɪˈvɜːsəti/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "sự đa dạng nơi làm việc",
+      "definitionEn": "The inclusion of people from a range of different social and ethnic backgrounds in a workplace.",
+      "example": "We are open to both sexes and all races, believing strongly in workplace diversity.",
+      "exampleVi": "Chúng tôi cởi mở với cả hai giới và mọi chủng tộc, tin tưởng mạnh mẽ vào sự đa dạng nơi làm việc.",
+      "usageTip": "Cụm từ này thường xuất hiện trong các báo cáo nhân sự và chiến lược phát triển công ty.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-2-socially-res",
+      "word": "socially responsible",
+      "ipa": "/ˈsəʊʃəli rɪˈspɒnsəbl/",
+      "partOfSpeech": "adjective phrase",
+      "meaningVi": "có trách nhiệm với xã hội",
+      "definitionEn": "Ethically acting to benefit society and protect nature.",
+      "example": "We protect people and nature because we are socially responsible.",
+      "exampleVi": "Chúng tôi bảo vệ con người và thiên nhiên vì chúng tôi có trách nhiệm với xã hội.",
+      "usageTip": "Thường đi kèm với động từ 'to be' khi nói về triết lý kinh doanh của công ty.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-3-reputation",
+      "word": "reputation",
+      "ipa": "/ˌrepjuˈteɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "uy tín, danh tiếng",
+      "definitionEn": "The beliefs or opinions that are generally held about someone or something.",
+      "example": "People like us and respect us because we have a good reputation.",
+      "exampleVi": "Mọi người yêu quý và tôn trọng chúng tôi vì chúng tôi có uy tín tốt.",
+      "usageTip": "Dùng tính từ đi kèm như 'good', 'bad', hoặc 'build a reputation'.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-increase",
+      "word": "increase",
+      "ipa": "/ɪnˈkriːs/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tăng lên",
+      "definitionEn": "To become or make greater in size, amount, or degree.",
+      "example": "Since 2014, our business has increased by nearly 20%.",
+      "exampleVi": "Từ năm 2014, việc kinh doanh của chúng tôi đã tăng gần 20%.",
+      "usageTip": "Là động từ chỉ xu hướng đi lên trong biểu đồ kinh tế.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-5-decline",
+      "word": "decline",
+      "ipa": "/dɪˈklaɪn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "suy giảm",
+      "definitionEn": "To become smaller, fewer, or worse.",
+      "example": "Production began to decline after reaching a peak in 2010.",
+      "exampleVi": "Sản lượng bắt đầu suy giảm sau khi đạt đỉnh vào năm 2010.",
+      "usageTip": "Đồng nghĩa với fall, decrease khi nói về biểu đồ xu hướng xuống.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-water-shorta",
+      "word": "water shortage",
+      "ipa": "/ˈwɔːtə(r) ˈʃɔːtɪdʒ/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "tình trạng thiếu nước",
+      "definitionEn": "A situation where available water is insufficient to meet demand.",
+      "example": "Many countries are facing a serious water shortage due to climate change.",
+      "exampleVi": "Nhiều quốc gia đang đối mặt với tình trạng thiếu nước nghiêm trọng do biến đổi khí hậu.",
+      "usageTip": "Cụm từ cốt lõi khi bàn luận về các vấn đề môi trường toàn cầu.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Business Result Pre-Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-pre-intermed-u11-business-perform",
+    "slug": "business-result-pre-intermed-u11-business-perform",
+    "title": "Business Performance and Trends",
+    "subtitle": "Thành thạo từ vựng về hiệu suất kinh doanh, mô tả xu hướng và thì hiện tại hoàn thành",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "📈",
+    "sourceInspiration": "Business Result Pre-Intermediate Student s Book",
+    "description": "Khám phá cách đánh giá hiệu suất doanh nghiệp, miêu tả các biểu đồ xu hướng kinh tế và làm chủ thì hiện tại hoàn thành với for và since.",
+    "storySetting": "Bạn đang tham gia một hội nghị kinh doanh quốc tế và cần thảo luận về hiệu quả hoạt động cũng như các xu hướng thị trường.",
+    "trophyName": "Performance Pro",
+    "stages": [
+      {
+        "id": "business-result-pre-intermed-u11-business-perform-1",
+        "journeyId": "journey-business-result-pre-intermed-u11-business-perform",
+        "order": 1,
+        "title": "Business Performance and Trends Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Pre-Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-workplace-di",
+          "v-business-resul-2-socially-res",
+          "v-business-resul-3-reputation",
+          "v-business-resul-4-increase",
+          "v-business-resul-5-decline",
+          "v-business-resul-6-water-shorta"
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u11-business-perform-2",
+        "journeyId": "journey-business-result-pre-intermed-u11-business-perform",
+        "order": 2,
+        "title": "Business Performance and Trends Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "We protect people and nature. We are socially responsible.",
+            "meaningVi": "Chúng tôi bảo vệ con người và thiên nhiên. Chúng tôi có trách nhiệm với xã hội.",
+            "speaker": "Manager (UK)",
+            "accent": "en-GB",
+            "blankWord": "socially responsible",
+            "options": [
+              "socially responsible",
+              "financially unstable",
+              "economically weak",
+              "market competitive"
+            ],
+            "hint": "Cụm từ chỉ trách nhiệm đối với cộng đồng và môi trường."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "Since 2014, our business has increased by nearly 20%.",
+            "meaningVi": "Từ năm 2014, công việc kinh doanh của chúng tôi đã tăng gần 20%.",
+            "speaker": "Colleague (US)",
+            "accent": "en-GB",
+            "blankWord": "increased",
+            "options": [
+              "decreased",
+              "increased",
+              "dropped",
+              "fallen"
+            ],
+            "hint": "Động từ chỉ sự phát triển đi lên (gần 20%)."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "In years to come, it is likely that the world’s water supply will no longer be able to meet the demand.",
+            "meaningVi": "Trong những năm tới, có khả năng nguồn cung nước của thế giới sẽ không còn đủ đáp ứng nhu cầu.",
+            "speaker": "Expert (UK)",
+            "accent": "en-GB",
+            "blankWord": "supply",
+            "options": [
+              "supply",
+              "shortage",
+              "consumption",
+              "price"
+            ],
+            "hint": "Từ chỉ nguồn cung cấp nước toàn cầu."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u11-business-perform-3",
+        "journeyId": "journey-business-result-pre-intermed-u11-business-perform",
+        "order": 3,
+        "title": "Business Performance and Trends Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Viết câu: Kể từ năm 2014, doanh nghiệp của chúng tôi đã tăng trưởng gần 20%.",
+            "targetSentence": "Since 2014, our business has increased by nearly 20%.",
+            "chunks": [
+              "Since",
+              "2014,",
+              "our business",
+              "has increased",
+              "by nearly",
+              "20%."
+            ],
+            "grammarNote": "Dùng thì hiện tại hoàn thành với 'Since' để chỉ hành động bắt đầu trong quá khứ và kéo dài đến hiện tại."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Viết câu: Tôi đã ở Dubai được ba năm rồi.",
+            "targetSentence": "I have been in Dubai for three years now.",
+            "chunks": [
+              "I",
+              "have been",
+              "in Dubai",
+              "for",
+              "three years",
+              "now."
+            ],
+            "grammarNote": "Dùng 'for' cộng với khoảng thời gian để chỉ độ dài thời gian của hành động."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Viết câu: Chi phí của chúng tôi đã tăng 10%, từ 20 triệu đô la lên 22 triệu đô la.",
+            "targetSentence": "Our costs rose by 10%, from $20 million to $22 million.",
+            "chunks": [
+              "Our costs",
+              "rose by 10%,",
+              "from $20 million",
+              "to",
+              "$22 million."
+            ],
+            "grammarNote": "Sử dụng cấu trúc 'from ... to ...' để chỉ sự thay đổi khoảng giá trị."
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u11-business-perform-4",
+        "journeyId": "journey-business-result-pre-intermed-u11-business-perform",
+        "order": 4,
+        "title": "Business Performance and Trends Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Chọn dạng đúng của động từ: 'We _____ our first sales office in 2012.'",
+            "options": [
+              "have opened",
+              "opened",
+              "open",
+              "opening"
+            ],
+            "correctIndex": 1,
+            "explanation": "Có mốc thời gian cụ thể trong quá khứ 'in 2012' nên ta dùng thì Quá khứ đơn.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "Tính từ nào điền vào chỗ trống: 'It's very _____. I really thought I had a big future here.'",
+            "options": [
+              "disappointed",
+              "disappointing",
+              "encouraged",
+              "encouraging"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dùng tính từ đuôi -ing để miêu tả sự việc gây cảm giác thất vọng cho người nói.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Cụm từ nào đồng nghĩa với 'not good, not bad' khi đánh giá hiệu suất?",
+            "options": [
+              "excellent",
+              "poor",
+              "average",
+              "satisfactory"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Average' có nghĩa là trung bình, không quá tốt cũng không quá tệ.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "Chọn giới từ đúng: 'The price remained stable _____ about 10 million.'",
+            "options": [
+              "in",
+              "at",
+              "on",
+              "by"
+            ],
+            "correctIndex": 1,
+            "explanation": "Ta dùng giới từ 'at' khi muốn nói một mức giá hoặc con số ổn định tại một điểm cố định.",
+            "category": "Collocation"
+          }
+        ]
+      },
+      {
+        "id": "business-result-pre-intermed-u11-business-perform-5",
+        "journeyId": "journey-business-result-pre-intermed-u11-business-perform",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Performance Pro!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc Vận hành",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if you can handle real corporate performance data and economic trends!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "We've had a really excellent year, much better than we expected.",
+            "meaningVi": "Chúng tôi đã có một năm thực sự xuất sắc, tốt hơn nhiều so với chúng tôi mong đợi.",
+            "speaker": "Director Vance",
+            "accent": "en-GB",
+            "blankWord": "excellent",
+            "options": [
+              "poor",
+              "average",
+              "excellent",
+              "disappointing"
+            ],
+            "hint": "Tính từ chỉ một năm kết quả kinh doanh cực kỳ tốt."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Sắp xếp lại câu: Sản lượng giảm từ 10.8 xuống 9.6 triệu giữa năm 2005 và 2010.",
+            "targetSentence": "Production fell from 10.8 to 9.6 million between 2005 and 2010.",
+            "chunks": [
+              "Production",
+              "fell",
+              "from 10.8",
+              "to 9.6 million",
+              "between",
+              "2005 and 2010."
+            ],
+            "grammarNote": "Mô tả sự giảm sút số liệu qua các mốc thời gian dùng 'fell from ... to ...'."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Khi nào chúng ta dùng 'Since' với thì hiện tại hoàn thành?",
+            "options": [
+              "Để chỉ điểm bắt đầu của một hành động",
+              "Để chỉ tổng độ dài khoảng thời gian",
+              "Để miêu tả một hành động đã hoàn toàn kết thúc trong quá khứ",
+              "Để nói về một sự việc trong tương lai"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Since' được dùng với hiện tại hoàn thành để chỉ điểm bắt đầu thời gian (ví dụ: since 2014).",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Nói câu mô tả sự tăng trưởng doanh số: 'Our sales rose and increased significantly.'",
+            "targetPhrase": "Our sales rose and increased significantly.",
+            "ipa": "/ˈaʊə seɪlz rəʊz ænd ɪnˈkriːst sɪɡˈnɪfɪkəntli/",
+            "tip": "Nhấn mạnh vào các động từ chỉ xu hướng 'rose' và 'increased' để làm nổi bật thông tin."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Nói câu hỏi về khoảng thời gian: 'How long has Dubai invested in its services?'",
+            "targetPhrase": "How long has Dubai invested in its services?",
+            "ipa": "/haʊ lɒŋ hæz duːˈbaɪ ɪnˈvestɪd ɪn ɪts ˈsɜːvɪsɪz/",
+            "tip": "Lên giọng ở cuối câu hỏi 'How long' và nhấn mạnh từ 'invested'."
+          }
+        ]
+      }
+    ]
+  }
+}

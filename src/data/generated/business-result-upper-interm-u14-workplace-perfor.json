@@ -1,0 +1,334 @@
+{
+  "meta": {
+    "sourceFile": "Business Result Upper Intermediate Student s Book",
+    "generatedAt": "2026-12-15T09:28:34.453Z"
+  },
+  "vocab": [
+    {
+      "id": "v-business-resul-2-constructive",
+      "word": "constructive feedback",
+      "ipa": "/kənˈstrʌk.tɪv ˈfiːd.bæk/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "phản hồi mang tính xây dựng",
+      "definitionEn": "useful advice or criticism that helps someone improve",
+      "example": "Managers should always provide constructive feedback during reviews.",
+      "exampleVi": "Người quản lý nên luôn đưa ra phản hồi mang tính xây dựng trong các buổi đánh giá.",
+      "usageTip": "Cụm từ cốt lõi trong giao tiếp quản lý nhân sự chuyên nghiệp.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-4-constraint",
+      "word": "constraint",
+      "ipa": "/kənˈstreɪnt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự hạn chế, trở ngại",
+      "definitionEn": "a limitation or restriction",
+      "example": "Were there any constraints that affected your performance?",
+      "exampleVi": "Có những trở ngại nào ảnh hưởng đến hiệu suất làm việc của bạn không?",
+      "usageTip": "Dùng khi thảo luận về những khó khăn hoặc giới hạn về thời gian, ngân sách.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    },
+    {
+      "id": "v-business-resul-6-restructurin",
+      "word": "restructuring",
+      "ipa": "/riːˈstrʌk.tʃər.ɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự tái cơ cấu",
+      "definitionEn": "the corporate management term for reorganizing a company",
+      "example": "The company underwent major restructuring last year.",
+      "exampleVi": "Công ty đã trải qua đợt tái cơ cấu lớn vào năm ngoái.",
+      "usageTip": "Thường đi kèm trong các thông báo thay đổi nhân sự.",
+      "level": "B2",
+      "topic": "Business Communication",
+      "source": "Business Result Upper Intermediate Student s Book"
+    }
+  ],
+  "journey": {
+    "id": "journey-business-result-upper-interm-u14-workplace-perfor",
+    "slug": "business-result-upper-interm-u14-workplace-perfor",
+    "title": "Workplace Performance and Appraisals",
+    "subtitle": "Nắm vững từ vựng và cấu trúc ngữ pháp đánh giá hiệu suất công việc tại công sở",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "📊",
+    "sourceInspiration": "Business Result Upper Intermediate Student s Book",
+    "description": "Khám phá cách tiến hành đánh giá nhân sự chuyên nghiệp, đưa ra phản hồi xây dựng và sử dụng câu điều kiện hỗn hợp.",
+    "storySetting": "Bạn đang tham gia buổi họp đánh giá hiệu suất định kỳ tại một công ty quốc tế.",
+    "trophyName": "Performance Pro",
+    "stages": [
+      {
+        "id": "business-result-upper-interm-u14-workplace-perfor-1",
+        "journeyId": "journey-business-result-upper-interm-u14-workplace-perfor",
+        "order": 1,
+        "title": "Workplace Performance and Appraisals Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ Business Result Upper Intermediate Student s Book.",
+        "vocabIds": [
+          "v-business-resul-1-appraisal",
+          "v-business-resul-2-constructive",
+          "v-business-resul-2-objective",
+          "v-business-resul-4-constraint",
+          "v-business-resul-5-redundant",
+          "v-business-resul-6-restructurin"
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u14-workplace-perfor-2",
+        "journeyId": "journey-business-result-upper-interm-u14-workplace-perfor",
+        "order": 2,
+        "title": "Workplace Performance and Appraisals Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-business-resul-1",
+            "sentence": "I must say, we're very happy with your overall performance.",
+            "meaningVi": "Tôi phải nói rằng, chúng tôi rất hài lòng với hiệu suất tổng thể của bạn.",
+            "speaker": "Manager",
+            "accent": "en-US",
+            "blankWord": "performance",
+            "options": [
+              "performance",
+              "attendance",
+              "experience",
+              "appearance"
+            ],
+            "hint": "Từ chỉ kết quả làm việc chung."
+          },
+          {
+            "id": "l-business-resul-2",
+            "sentence": "Were there any constraints that affected your performance?",
+            "meaningVi": "Có bất kỳ trở ngại nào ảnh hưởng đến hiệu suất làm việc của bạn không?",
+            "speaker": "Manager",
+            "accent": "en-US",
+            "blankWord": "constraints",
+            "options": [
+              "constraints",
+              "complaints",
+              "comments",
+              "contacts"
+            ],
+            "hint": "Chỉ các giới hạn hoặc khó khăn gặp phải."
+          },
+          {
+            "id": "l-business-resul-3",
+            "sentence": "If I’d known that, I might have done it differently.",
+            "meaningVi": "Nếu tôi biết điều đó, có lẽ tôi đã làm khác đi.",
+            "speaker": "Employee",
+            "accent": "en-US",
+            "blankWord": "known",
+            "options": [
+              "known",
+              "shown",
+              "grown",
+              "thrown"
+            ],
+            "hint": "Dạng quá khứ phân từ của động từ biết."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u14-workplace-perfor-3",
+        "journeyId": "journey-business-result-upper-interm-u14-workplace-perfor",
+        "order": 3,
+        "title": "Workplace Performance and Appraisals Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-business-resul-1",
+            "promptVi": "Nếu Katy không rời đi, tôi có lẽ đã tham gia khóa học đó.",
+            "targetSentence": "If Katy hadn't left, I probably would have done the course.",
+            "chunks": [
+              "If Katy hadn't left,",
+              "I probably",
+              "would have done",
+              "the course."
+            ],
+            "grammarNote": "Câu điều kiện loại 3 diễn tả một hành động và kết quả giả định trong quá khứ."
+          },
+          {
+            "id": "s-business-resul-2",
+            "promptVi": "Bạn thực sự nên tham gia khóa học đó.",
+            "targetSentence": "You really should have done that course.",
+            "chunks": [
+              "You really",
+              "should have done",
+              "that",
+              "course."
+            ],
+            "grammarNote": "Cấu trúc modal hoàn thành 'should have done' dùng để đưa ra lời chỉ trích hoặc gợi ý trong quá khứ."
+          },
+          {
+            "id": "s-business-resul-3",
+            "promptVi": "Nếu bạn bắt đầu học ngoại ngữ khi đó, bây giờ bạn đã thành thạo rồi.",
+            "targetSentence": "If you'd started a language course then, you'd be quite proficient now.",
+            "chunks": [
+              "If you'd started a language course then,",
+              "you'd be quite",
+              "proficient",
+              "now."
+            ],
+            "grammarNote": "Câu điều kiện hỗn hợp kết nối quá khứ (mệnh đề If) với hiện tại (mệnh đề chính)."
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u14-workplace-perfor-4",
+        "journeyId": "journey-business-result-upper-interm-u14-workplace-perfor",
+        "order": 4,
+        "title": "Workplace Performance and Appraisals Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-business-resul-1",
+            "question": "Which sentence is a third conditional describing an imagined past action and result?",
+            "options": [
+              "If Katy hadn't left, I probably would have done the course.",
+              "If you start now, you will finish on time.",
+              "If water reaches 100 degrees, it boils.",
+              "If I were you, I would take the job."
+            ],
+            "correctIndex": 0,
+            "explanation": "Câu điều kiện loại 3 dùng cấu trúc 'If + had V3, would have V3' để nói về quá khứ giả định.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-business-resul-2",
+            "question": "What does the phrase 'constructive feedback' mean?",
+            "options": [
+              "Harsh criticism with no purpose",
+              "Useful advice that helps someone improve",
+              "A formal financial report",
+              "An annual salary increase"
+            ],
+            "correctIndex": 1,
+            "explanation": "Constructive feedback là ý kiến đóng góp mang tính xây dựng và giúp người nghe tiến bộ.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-business-resul-3",
+            "question": "Choose the best word to complete: 'We could do ___ some training on the new program.'",
+            "options": [
+              "with",
+              "for",
+              "in",
+              "on"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cụm từ 'could do with' có nghĩa là cần cái gì đó.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-business-resul-4",
+            "question": "Which modal phrase expresses criticism or irritation about a past action?",
+            "options": [
+              "might have done",
+              "should have done",
+              "will do",
+              "can do"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cấu trúc 'should have done' thường dùng để bày tỏ sự tiếc nuối hoặc chỉ trích ai đó vì đã không làm gì trong quá khứ.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "business-result-upper-interm-u14-workplace-perfor-5",
+        "journeyId": "journey-business-result-upper-interm-u14-workplace-perfor",
+        "order": 5,
+        "title": "Boss: Director Angelina",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Performance Pro!",
+        "bossName": "Director Angelina",
+        "bossRole": "Giám đốc nhân sự nghiêm khắc",
+        "bossEmoji": "👩‍💼",
+        "bossTaunt": "Let us see if you can handle a tough appraisal review!",
+        "listeningItems": [
+          {
+            "id": "b-business-resul-l1",
+            "sentence": "I'm going to get straight to the point.",
+            "meaningVi": "Tôi sẽ đi thẳng vào vấn đề nhé.",
+            "speaker": "Director Angelina",
+            "accent": "en-US",
+            "blankWord": "straight",
+            "options": [
+              "straight",
+              "right",
+              "direct",
+              "flat"
+            ],
+            "hint": "Cụm từ 'get straight to the point' có nghĩa là nói thẳng vào vấn đề chính."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-business-resul-s1",
+            "promptVi": "Tôi phải nói rằng, chúng tôi rất hài lòng với hiệu suất tổng thể của bạn.",
+            "targetSentence": "I must say, we're very happy with your overall performance.",
+            "chunks": [
+              "I must say,",
+              "we're very happy",
+              "with your overall",
+              "performance."
+            ],
+            "grammarNote": "Sử dụng 'I must say' để tăng tính nhấn mạnh cho lời khen ngợi."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-business-resul-q1",
+            "question": "Which phrase is best used when raising a difficult issue delicately?",
+            "options": [
+              "This is rather delicate, but...",
+              "You always make mistakes!",
+              "I don't care about this.",
+              "Forget about the problem."
+            ],
+            "correctIndex": 0,
+            "explanation": "Cụm 'This is rather delicate, but...' là cách nói khéo léo khi đề cập đến một vấn đề nhạy cảm.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-business-resul-1",
+            "promptVi": "Nói: 'Tôi phải nói rằng, chúng tôi rất hài lòng với hiệu suất của bạn.'",
+            "targetPhrase": "I must say, we're very happy with your performance.",
+            "ipa": "/aɪ mʌst seɪ wiːər ˈver.i ˈhæp.i wɪð jɔːr pəˈfɔː.məns/",
+            "tip": "Nhấn mạnh vào từ 'must' và 'very' để thể hiện sự chân thành và đánh giá cao."
+          },
+          {
+            "id": "sp-business-resul-2",
+            "promptVi": "Nói: 'Có những trở ngại nào ảnh hưởng đến hiệu suất của bạn không?'",
+            "targetPhrase": "Were there any constraints that affected your performance?",
+            "ipa": "/wɜːr ðer ˈen.i kənˈstreɪnts ðæt əˈfek.tɪd jɔːr pəˈfɔː.məns/",
+            "tip": "Lên giọng nhẹ ở cuối câu hỏi Yes/No."
+          }
+        ]
+      }
+    ]
+  }
+}

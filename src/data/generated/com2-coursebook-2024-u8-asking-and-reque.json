@@ -1,0 +1,390 @@
+{
+  "meta": {
+    "sourceFile": "COM2 COURSEBOOK (2024)",
+    "generatedAt": "2026-12-15T09:01:05.169Z"
+  },
+  "vocab": [
+    {
+      "id": "v-com2-courseboo-1-permission",
+      "word": "permission",
+      "ipa": "/pəˈmɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự cho phép",
+      "definitionEn": "The official allowance to do something.",
+      "example": "You need permission to leave early.",
+      "exampleVi": "Bạn cần sự cho phép để về sớm.",
+      "usageTip": "Thường dùng trong cụm 'ask for permission' (xin phép).",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-2-request",
+      "word": "request",
+      "ipa": "/rɪˈkwest/",
+      "partOfSpeech": "noun/verb",
+      "meaningVi": "lời thỉnh cầu, yêu cầu",
+      "definitionEn": "An act of asking politely or formally for something.",
+      "example": "I have a small request to ask you.",
+      "exampleVi": "Tôi có một yêu cầu nhỏ muốn nhờ bạn.",
+      "usageTip": "Phân biệt với 'demand' (đòi hỏi gay gắt), request mang tính lịch sự hơn.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-3-possible",
+      "word": "possible",
+      "ipa": "/ˈpɒsəbl/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có thể, khả thi",
+      "definitionEn": "Able to be done or achieved.",
+      "example": "I am afraid that is not possible today.",
+      "exampleVi": "Tôi e rằng điều đó không khả thi vào hôm nay.",
+      "usageTip": "Dùng trong cấu trúc từ chối lịch sự 'I'm afraid that's not possible'.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-4-afraid",
+      "word": "afraid",
+      "ipa": "/əˈfreɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "e rằng, sợ rằng",
+      "definitionEn": "Used to politely express regret or a negative answer.",
+      "example": "I'm afraid you can't park here.",
+      "exampleVi": "Tôi e rằng bạn không thể đậu xe ở đây.",
+      "usageTip": "Dùng 'I'm afraid...' để làm dịu đi lời từ chối.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-5-attachment",
+      "word": "attachment",
+      "ipa": "/əˈtætʃmənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "tệp đính kèm (trong email)",
+      "definitionEn": "A file sent along with an email message.",
+      "example": "Please check the email attachments I sent.",
+      "exampleVi": "Vui lòng kiểm tra các tệp đính kèm email tôi đã gửi.",
+      "usageTip": "Rất phổ biến trong văn phong viết email công sở.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-6-salary-rise",
+      "word": "salary rise",
+      "ipa": "/ˈsæləri raɪz/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "sự tăng lương",
+      "definitionEn": "An increase in the amount of money you earn for your job.",
+      "example": "Do you think you could give me a salary rise?",
+      "exampleVi": "Bạn có nghĩ rằng bạn có thể tăng lương cho tôi không?",
+      "usageTip": "Dùng khi thương lượng hoặc đề xuất về tài chính với cấp trên.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-com2-coursebook-2024-u8-asking-and-reque",
+    "slug": "com2-coursebook-2024-u8-asking-and-reque",
+    "title": "Asking and Requesting Masterclass",
+    "subtitle": "Thành thạo cách xin phép, đưa ra yêu cầu lịch sự và viết email",
+    "levelRange": "A2",
+    "primaryLevel": "A2",
+    "theme": "emerald",
+    "emoji": "✉️",
+    "sourceInspiration": "COM2 COURSEBOOK (2024)",
+    "description": "Khám phá các cấu trúc xin phép, nhờ vả và từ chối khéo léo trong môi trường giao tiếp hàng ngày và công sở.",
+    "storySetting": "Bạn đang ở văn phòng và cần xin phép sếp nghỉ phép cũng như nhờ đồng nghiệp hỗ trợ công việc.",
+    "trophyName": "Polite Pro",
+    "stages": [
+      {
+        "id": "com2-coursebook-2024-u8-asking-and-reque-1",
+        "journeyId": "journey-com2-coursebook-2024-u8-asking-and-reque",
+        "order": 1,
+        "title": "Asking and Requesting Masterclass Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ COM2 COURSEBOOK (2024).",
+        "vocabIds": [
+          "v-com2-courseboo-1-permission",
+          "v-com2-courseboo-2-request",
+          "v-com2-courseboo-3-possible",
+          "v-com2-courseboo-4-afraid",
+          "v-com2-courseboo-5-attachment",
+          "v-com2-courseboo-6-salary-rise"
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u8-asking-and-reque-2",
+        "journeyId": "journey-com2-coursebook-2024-u8-asking-and-reque",
+        "order": 2,
+        "title": "Asking and Requesting Masterclass Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-com2-courseboo-1",
+            "sentence": "Do you mind if I use your phone?",
+            "meaningVi": "Bạn có phiền nếu tôi dùng điện thoại của bạn không?",
+            "speaker": "Harry (UK)",
+            "accent": "en-GB",
+            "blankWord": "mind",
+            "options": [
+              "mind",
+              "think",
+              "feel",
+              "care"
+            ],
+            "hint": "Cấu trúc hỏi ý kiến: Do you ______ if I...?"
+          },
+          {
+            "id": "l-com2-courseboo-2",
+            "sentence": "I'm afraid that's not possible today.",
+            "meaningVi": "Tôi e rằng điều đó không khả thi vào hôm nay.",
+            "speaker": "Mr Powell (UK)",
+            "accent": "en-GB",
+            "blankWord": "possible",
+            "options": [
+              "possible",
+              "probable",
+              "available",
+              "capable"
+            ],
+            "hint": "Từ chỉ khả năng thực hiện."
+          },
+          {
+            "id": "l-com2-courseboo-3",
+            "sentence": "Would you mind sending those email attachments again?",
+            "meaningVi": "Bạn có phiền gửi lại các tệp đính kèm email đó không?",
+            "speaker": "Nicole (US)",
+            "accent": "en-GB",
+            "blankWord": "attachments",
+            "options": [
+              "attachments",
+              "documents",
+              "messages",
+              "letters"
+            ],
+            "hint": "Tài liệu được gửi kèm theo email."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u8-asking-and-reque-3",
+        "journeyId": "journey-com2-coursebook-2024-u8-asking-and-reque",
+        "order": 3,
+        "title": "Asking and Requesting Masterclass Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-com2-courseboo-1",
+            "promptVi": "Xin phép mở cửa sổ được không?",
+            "targetSentence": "May I open the window, please?",
+            "chunks": [
+              "May",
+              "I",
+              "open",
+              "the window,",
+              "please?"
+            ],
+            "distractors": [
+              "Can you"
+            ],
+            "grammarNote": "Dùng 'May I...' để xin phép một cách rất lịch sự."
+          },
+          {
+            "id": "s-com2-courseboo-2",
+            "promptVi": "Bạn có phiền giúp tôi không?",
+            "targetSentence": "Do you mind helping me?",
+            "chunks": [
+              "Do",
+              "you",
+              "mind",
+              "helping",
+              "me?"
+            ],
+            "distractors": [
+              "to help"
+            ],
+            "grammarNote": "Sau 'Do you mind' luôn đi với động từ thêm đuôi -ing."
+          },
+          {
+            "id": "s-com2-courseboo-3",
+            "promptVi": "Tôi e rằng bạn không thể làm thế.",
+            "targetSentence": "I'm afraid, but you can't.",
+            "chunks": [
+              "I'm",
+              "afraid,",
+              "but",
+              "you",
+              "can't."
+            ],
+            "distractors": [
+              "surely"
+            ],
+            "grammarNote": "Cách từ chối lịch sự trong giao tiếp hàng ngày."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u8-asking-and-reque-4",
+        "journeyId": "journey-com2-coursebook-2024-u8-asking-and-reque",
+        "order": 4,
+        "title": "Asking and Requesting Masterclass Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-com2-courseboo-1",
+            "question": "Chọn câu trả lời đúng để đồng ý cho phép ai đó:",
+            "options": [
+              "I'm afraid not.",
+              "Sure, go ahead.",
+              "That's not possible.",
+              "No, you can't."
+            ],
+            "correctIndex": 1,
+            "explanation": "'Sure, go ahead.' là cách nói đồng ý cho phép người khác làm gì đó một cách tự nhiên và thoải mái.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-com2-courseboo-2",
+            "question": "Sau cấu trúc 'Do you mind...', động từ thường ở dạng nào?",
+            "options": [
+              "To-infinitive",
+              "Bare infinitive",
+              "V-ing",
+              "Past participle"
+            ],
+            "correctIndex": 2,
+            "explanation": "Ta luôn dùng V-ing sau cụm từ 'Do you mind...?' (ví dụ: Do you mind opening...).",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-com2-courseboo-3",
+            "question": "Cụm từ nào dùng để từ chối một cách lịch sự?",
+            "options": [
+              "No way!",
+              "I'm afraid, but you can't.",
+              "Stop it right now.",
+              "You are wrong."
+            ],
+            "correctIndex": 1,
+            "explanation": "'I'm afraid, but you can't' thể hiện sự tiếc nuối và từ chối lịch sự.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-com2-courseboo-4",
+            "question": "Điền từ thích hợp: '______ I borrow your pen, please?'",
+            "options": [
+              "Must",
+              "Should",
+              "May",
+              "Do"
+            ],
+            "correctIndex": 2,
+            "explanation": "'May I...' là lời xin phép lịch sự.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u8-asking-and-reque-5",
+        "journeyId": "journey-com2-coursebook-2024-u8-asking-and-reque",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Polite Pro!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc điều hành khó tính",
+        "bossEmoji": "👨‍💼",
+        "bossTaunt": "Let's see if your English is polite enough for my office!",
+        "listeningItems": [
+          {
+            "id": "b-com2-courseboo-l1",
+            "sentence": "Is it OK if I take a day off tomorrow?",
+            "meaningVi": "Tôi nghỉ phép vào ngày mai có được không?",
+            "speaker": "James (UK)",
+            "accent": "en-GB",
+            "blankWord": "tomorrow",
+            "options": [
+              "tomorrow",
+              "yesterday",
+              "tonight",
+              "today"
+            ],
+            "hint": "Trạng từ chỉ thời gian ngày mai."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-com2-courseboo-s1",
+            "promptVi": "Bạn có thể gửi lại tệp đính kèm không?",
+            "targetSentence": "Would you mind sending those email attachments again?",
+            "chunks": [
+              "Would",
+              "you",
+              "mind",
+              "sending",
+              "those email attachments",
+              "again?"
+            ],
+            "grammarNote": "Mẫu câu nhờ vả cực kỳ lịch sự trong công sở với 'Would you mind + V-ing'."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-com2-courseboo-q1",
+            "question": "Chọn câu sai khi dùng modal verb xin phép:",
+            "options": [
+              "Can I go out?",
+              "Could I open the door?",
+              "May I borrow this?",
+              "Must I open the window?"
+            ],
+            "correctIndex": 3,
+            "explanation": "'Must I...' mang nghĩa bắt buộc phải làm gì, không dùng để xin phép lịch sự.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-com2-courseboo-1",
+            "promptVi": "Nói câu xin phép ra ngoài:",
+            "targetPhrase": "Can I go out, please?",
+            "ipa": "/kæn aɪ ɡəʊ aʊt pliːz/",
+            "tip": "Nhấn mạnh từ 'out' và lên giọng ở cuối câu 'please?'."
+          },
+          {
+            "id": "sp-com2-courseboo-2",
+            "promptVi": "Nói câu nhờ giúp đỡ:",
+            "targetPhrase": "Could you help me?",
+            "ipa": "/kʊd juː help miː/",
+            "tip": "Đọc nối âm 'Could you' thành /kʊdʒuː/ nghe tự nhiên hơn."
+          }
+        ]
+      }
+    ]
+  }
+}

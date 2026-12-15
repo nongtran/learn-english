@@ -1,0 +1,336 @@
+{
+  "meta": {
+    "sourceFile": "Ready for work. (T3.2024)",
+    "generatedAt": "2026-12-15T09:06:20.273Z"
+  },
+  "vocab": [
+    {
+      "id": "v-ready-for-work-1-convinced",
+      "word": "convinced",
+      "ipa": "/kənˈvɪnst/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bị thuyết phục, tin chắc",
+      "definitionEn": "completely certain about something",
+      "example": "I'm not convinced by that idea.",
+      "exampleVi": "Tôi không bị thuyết phục bởi ý tưởng đó.",
+      "usageTip": "Dùng cụm 'I'm not convinced' để thể hiện sự hoài nghi một cách lịch sự.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-3-fit-the-brie",
+      "word": "fit the brief",
+      "ipa": "/fɪt ðə briːf/",
+      "partOfSpeech": "collocation",
+      "meaningVi": "đáp ứng đúng yêu cầu/tiêu chí đề ra",
+      "definitionEn": "to satisfy the requirements or instructions given for a project",
+      "example": "I like them, but I don't think they fit the brief.",
+      "exampleVi": "Tôi thích chúng, nhưng tôi không nghĩ chúng đáp ứng đúng yêu cầu đề bài.",
+      "usageTip": "Rất hữu ích trong các cuộc họp đánh giá thiết kế hoặc dự án.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    },
+    {
+      "id": "v-ready-for-work-4-got-a-point",
+      "word": "got a point",
+      "ipa": "/ɡɒt ə pɔɪnt/",
+      "partOfSpeech": "idiom",
+      "meaningVi": "có lý, có điểm hợp lý",
+      "definitionEn": "to have a valid or correct idea or argument",
+      "example": "Maybe you've got a point there.",
+      "exampleVi": "Có lẽ bạn có lý ở điểm đó.",
+      "usageTip": "Dùng khi bạn muốn thừa nhận một phần ý kiến đúng của người đối diện.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Ready for work. (T3.2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-ready-for-work-t3-2024-u13-at-the-meeting-e",
+    "slug": "ready-for-work-t3-2024-u13-at-the-meeting-e",
+    "title": "At the Meeting: Expressing Opinions",
+    "subtitle": "Làm chủ kỹ năng đồng tình và bất đồng trong các cuộc họp chuyên nghiệp",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "💼",
+    "sourceInspiration": "Ready for work. (T3.2024)",
+    "description": "Học cách bày tỏ quan điểm, đưa ra lý lẽ, đồng tình và phản bác lịch sự trong môi trường công sở.",
+    "storySetting": "Bạn đang tham gia một cuộc họp nhóm thiết kế quan trọng tại văn phòng để thảo luận về dự án mới.",
+    "trophyName": "Meeting Master",
+    "stages": [
+      {
+        "id": "ready-for-work-t3-2024-u13-at-the-meeting-e-1",
+        "journeyId": "journey-ready-for-work-t3-2024-u13-at-the-meeting-e",
+        "order": 1,
+        "title": "At the Meeting: Expressing Opinions Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Ready for work. (T3.2024).",
+        "vocabIds": [
+          "v-ready-for-work-1-convinced",
+          "v-ec-3-full-vers-3-disagree",
+          "v-ready-for-work-3-fit-the-brie",
+          "v-ready-for-work-4-got-a-point",
+          "v-ec-3-full-vers-1-productivity"
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u13-at-the-meeting-e-2",
+        "journeyId": "journey-ready-for-work-t3-2024-u13-at-the-meeting-e",
+        "order": 2,
+        "title": "At the Meeting: Expressing Opinions Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-ready-for-work-1",
+            "sentence": "I am not convinced by that idea.",
+            "meaningVi": "Tôi không bị thuyết phục bởi ý tưởng đó.",
+            "speaker": "Colleague",
+            "accent": "en-US",
+            "blankWord": "convinced",
+            "options": [
+              "convinced",
+              "pleased",
+              "surprised",
+              "confused"
+            ],
+            "hint": "Chọn tính từ thể hiện sự tin tưởng hoặc bị thuyết phục."
+          },
+          {
+            "id": "l-ready-for-work-2",
+            "sentence": "Don't get me wrong, I like your design.",
+            "meaningVi": "Đừng hiểu lầm ý tôi nhé, tôi thích thiết kế của bạn.",
+            "speaker": "Manager",
+            "accent": "en-US",
+            "blankWord": "wrong",
+            "options": [
+              "wrong",
+              "bad",
+              "late",
+              "lost"
+            ],
+            "hint": "Thành ngữ 'Don't get me...' dùng để tránh bị hiểu nhầm."
+          },
+          {
+            "id": "l-ready-for-work-3",
+            "sentence": "Maybe you've got a point there.",
+            "meaningVi": "Có lẽ bạn có lý ở điểm đó.",
+            "speaker": "Colleague",
+            "accent": "en-US",
+            "blankWord": "point",
+            "options": [
+              "point",
+              "idea",
+              "part",
+              "choice"
+            ],
+            "hint": "Cụm từ chỉ việc ai đó nói đúng ý/có lập luận hợp lý."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u13-at-the-meeting-e-3",
+        "journeyId": "journey-ready-for-work-t3-2024-u13-at-the-meeting-e",
+        "order": 3,
+        "title": "At the Meeting: Expressing Opinions Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-ready-for-work-1",
+            "promptVi": "Tôi không bị thuyết phục bởi ý tưởng đó.",
+            "targetSentence": "I am not convinced by that idea.",
+            "chunks": [
+              "I am",
+              "not",
+              "convinced",
+              "by",
+              "that",
+              "idea."
+            ],
+            "grammarNote": "Dùng cấu trúc 'be not convinced by + [noun]' để thể hiện sự hoài nghi."
+          },
+          {
+            "id": "s-ready-for-work-2",
+            "promptVi": "Đừng hiểu lầm nhé, nhưng tôi không nghĩ chúng phù hợp.",
+            "targetSentence": "Don't get me wrong, but I don't think they fit.",
+            "chunks": [
+              "Don't get",
+              "me wrong,",
+              "but I",
+              "don't think",
+              "they fit."
+            ],
+            "grammarNote": "Dùng 'Don't get me wrong' trước khi đưa ra lời nhận xét chê bai để giữ hòa khí."
+          },
+          {
+            "id": "s-ready-for-work-3",
+            "promptVi": "Có lẽ bạn có lý ở điểm đó.",
+            "targetSentence": "Maybe you've got a point there.",
+            "chunks": [
+              "Maybe",
+              "you've",
+              "got a point",
+              "there."
+            ],
+            "grammarNote": "Dùng 'You've got a point' để công nhận ý kiến hợp lý của người khác."
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u13-at-the-meeting-e-4",
+        "journeyId": "journey-ready-for-work-t3-2024-u13-at-the-meeting-e",
+        "order": 4,
+        "title": "At the Meeting: Expressing Opinions Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-ready-for-work-1",
+            "question": "Cụm từ nào dùng để thể hiện sự đồng tình một phần?",
+            "options": [
+              "I completely disagree.",
+              "I agree up to a point.",
+              "I don't think that's true.",
+              "I'm afraid I can't agree."
+            ],
+            "correctIndex": 1,
+            "explanation": "'I agree up to a point' có nghĩa là tôi đồng ý tới một mức độ/điểm nào đó mà thôi.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-ready-for-work-2",
+            "question": "Điền từ thích hợp vào câu: 'I'm not so ______.'",
+            "options": [
+              "sure",
+              "right",
+              "true",
+              "clear"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cụm từ 'I'm not so sure' dùng để bày tỏ sự lưỡng lự hoặc không hoàn toàn đồng ý.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-ready-for-work-3",
+            "question": "Khi bạn muốn nói thiết kế không đáp ứng đúng yêu cầu đề bài, bạn dùng cụm nào?",
+            "options": [
+              "fit the job",
+              "fit the brief",
+              "match the plan",
+              "suit the paper"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Fit the brief' là thành ngữ chuẩn trong công việc nghĩa là đáp ứng đúng yêu cầu dự án.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-ready-for-work-4",
+            "question": "Câu nào dưới đây dùng để đưa ra ví dụ giải thích rõ hơn cho ý kiến?",
+            "options": [
+              "For example, here, there’s too much going on.",
+              "I completely disagree with you.",
+              "So we’re happy with this now?",
+              "What do you think about it?"
+            ],
+            "correctIndex": 0,
+            "explanation": "'For example' là cách mở đầu chuẩn xác khi cần đưa dẫn chứng cụ thể.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "ready-for-work-t3-2024-u13-at-the-meeting-e-5",
+        "journeyId": "journey-ready-for-work-t3-2024-u13-at-the-meeting-e",
+        "order": 5,
+        "title": "Boss: Director Vance",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Meeting Master!",
+        "bossName": "Director Vance",
+        "bossRole": "Giám đốc điều hành",
+        "bossEmoji": "👨‍💼",
+        "bossTaunt": "Let's see if your opinions can convince me in this meeting!",
+        "listeningItems": [
+          {
+            "id": "b-ready-for-work-l1",
+            "sentence": "I agree up to a point, but we need to consider the cost.",
+            "meaningVi": "Tôi đồng ý đến một mức độ nào đó, nhưng chúng ta cần cân nhắc chi phí.",
+            "speaker": "Director Vance",
+            "accent": "en-US",
+            "blankWord": "point",
+            "options": [
+              "point",
+              "fact",
+              "view",
+              "idea"
+            ],
+            "hint": "Cụm từ chỉ sự đồng tình một phần ('up to a ...')."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-ready-for-work-s1",
+            "promptVi": "Tôi nghĩ chúng ta nên xem xét lại bản thiết kế này.",
+            "targetSentence": "I think we should reconsider this design.",
+            "chunks": [
+              "I think",
+              "we should",
+              "reconsider",
+              "this design."
+            ],
+            "grammarNote": "Dùng 'I think we should' để đưa ra đề xuất lịch sự trong cuộc họp."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-ready-for-work-q1",
+            "question": "Chọn câu phản bác lịch sự nhất khi không đồng tình với đồng nghiệp:",
+            "options": [
+              "You are completely wrong.",
+              "I'm afraid I can't agree with you there.",
+              "That is a very bad idea.",
+              "Stop talking nonsense."
+            ],
+            "correctIndex": 1,
+            "explanation": "'I'm afraid I can't agree with you there' là cách nói lịch sự, chuyên nghiệp khi bất đồng quan điểm.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-ready-for-work-1",
+            "promptVi": "Nói câu thể hiện sự không chắc chắn",
+            "targetPhrase": "I'm not so sure about that.",
+            "ipa": "/aɪm nɒt soʊ ʃʊər əˈbaʊt ðæt/",
+            "tip": "Đọc chậm và nhấn mạnh từ 'sure' để thể hiện sự lưỡng lự nhẹ nhàng."
+          },
+          {
+            "id": "sp-ready-for-work-2",
+            "promptVi": "Nói câu công nhận ý kiến người khác",
+            "targetPhrase": "Maybe you've got a point there.",
+            "ipa": "/ˈmeɪbi juːv ɡɒt ə pɔɪnt ðeər/",
+            "tip": "Nói với ngữ điệu cởi mở, thân thiện ở cuối câu."
+          }
+        ]
+      }
+    ]
+  }
+}

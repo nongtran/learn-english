@@ -1,0 +1,381 @@
+{
+  "meta": {
+    "sourceFile": "COM2 COURSEBOOK (2024)",
+    "generatedAt": "2026-12-15T09:00:17.972Z"
+  },
+  "vocab": [
+    {
+      "id": "v-com2-courseboo-1-experience",
+      "word": "experience",
+      "ipa": "/ɪkˈspɪəriəns/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trải nghiệm, kinh nghiệm",
+      "definitionEn": "Knowledge or skill acquired over time from doing things.",
+      "example": "Talking about your experiences in the interview is important.",
+      "exampleVi": "Nói về những trải nghiệm của bạn trong buổi phỏng vấn rất quan trọng.",
+      "usageTip": "Dùng ở dạng số nhiều 'experiences' khi kể về các sự kiện đã trải qua.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-2-abroad",
+      "word": "abroad",
+      "ipa": "/əˈbrɔːd/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "ở nước ngoài, ra nước ngoài",
+      "definitionEn": "In or to a foreign country.",
+      "example": "Kai has never lived abroad.",
+      "exampleVi": "Kai chưa từng sống ở nước ngoài.",
+      "usageTip": "Không dùng giới từ 'to' hay 'in' trước từ abroad.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-3-ever",
+      "word": "ever",
+      "ipa": "/ˈevər/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "từng, đã từng",
+      "definitionEn": "At any time in the past.",
+      "example": "Have you ever worked in Africa?",
+      "exampleVi": "Bạn đã từng làm việc ở Châu Phi chưa?",
+      "usageTip": "Thường dùng trong câu hỏi và câu phủ định với thì hiện tại hoàn thành.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-4-never",
+      "word": "never",
+      "ipa": "/ˈnevər/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "chưa bao giờ",
+      "definitionEn": "Not at any time in the past.",
+      "example": "I have never travelled outside Europe.",
+      "exampleVi": "Tôi chưa bao giờ đi du lịch bên ngoài Châu Âu.",
+      "usageTip": "Mang nghĩa phủ định sẵn có, không dùng thêm 'not'.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-5-gone",
+      "word": "gone",
+      "ipa": "/ɡɒn/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đã đi (và hiện chưa về)",
+      "definitionEn": "To have traveled somewhere and still be there.",
+      "example": "Sorry, Ricardo's not here. He's gone to a meeting.",
+      "exampleVi": "Xin lỗi, Ricardo không có ở đây. Anh ấy đã đi họp rồi.",
+      "usageTip": "Khác với 'been', 'gone' chỉ người vẫn chưa quay trở lại điểm đến.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    },
+    {
+      "id": "v-com2-courseboo-6-graduated",
+      "word": "graduated",
+      "ipa": "/ˈɡrædʒuətɪd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tốt nghiệp",
+      "definitionEn": "Completed a degree or course at a school or university.",
+      "example": "I graduated in 1995.",
+      "exampleVi": "Tôi tốt nghiệp năm 1995.",
+      "usageTip": "Luôn đi với thì quá khứ đơn khi có mốc thời gian rõ ràng.",
+      "level": "A2",
+      "topic": "Business Communication",
+      "source": "COM2 COURSEBOOK (2024)"
+    }
+  ],
+  "journey": {
+    "id": "journey-com2-coursebook-2024-u3-career-experienc",
+    "slug": "com2-coursebook-2024-u3-career-experienc",
+    "title": "Career Experiences and Milestones",
+    "subtitle": "Thành thạo thì hiện tại hoàn thành và quá khứ đơn để nói về trải nghiệm nghề nghiệp.",
+    "levelRange": "A2",
+    "primaryLevel": "A2",
+    "theme": "emerald",
+    "emoji": "💼",
+    "sourceInspiration": "COM2 COURSEBOOK (2024)",
+    "description": "Khám phá cách sử dụng Present Perfect cho trải nghiệm sống và Past Simple khi nhắc đến thời gian cụ thể.",
+    "storySetting": "Bạn đang tham gia một buổi phỏng vấn xin việc bằng tiếng Anh đầy thú vị.",
+    "trophyName": "Career Explorer Badge",
+    "stages": [
+      {
+        "id": "com2-coursebook-2024-u3-career-experienc-1",
+        "journeyId": "journey-com2-coursebook-2024-u3-career-experienc",
+        "order": 1,
+        "title": "Career Experiences and Milestones Vocab",
+        "subtitle": "Flashcard Forge • 6 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 6 từ/cụm từ quan trọng nhất trích từ COM2 COURSEBOOK (2024).",
+        "vocabIds": [
+          "v-com2-courseboo-1-experience",
+          "v-com2-courseboo-2-abroad",
+          "v-com2-courseboo-3-ever",
+          "v-com2-courseboo-4-never",
+          "v-com2-courseboo-5-gone",
+          "v-com2-courseboo-6-graduated"
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u3-career-experienc-2",
+        "journeyId": "journey-com2-coursebook-2024-u3-career-experienc",
+        "order": 2,
+        "title": "Career Experiences and Milestones Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-com2-courseboo-1",
+            "sentence": "Have you ever run your own business?",
+            "meaningVi": "Bạn đã bao giờ tự điều hành doanh nghiệp của riêng mình chưa?",
+            "speaker": "Interviewer",
+            "accent": "en-US",
+            "blankWord": "ever",
+            "options": [
+              "ever",
+              "never",
+              "always",
+              "just"
+            ],
+            "hint": "Từ dùng để hỏi về trải nghiệm tại bất kỳ thời điểm nào trong quá khứ."
+          },
+          {
+            "id": "l-com2-courseboo-2",
+            "sentence": "I've never travelled outside Europe.",
+            "meaningVi": "Tôi chưa bao giờ đi du lịch bên ngoài Châu Âu.",
+            "speaker": "Candidate",
+            "accent": "en-US",
+            "blankWord": "never",
+            "options": [
+              "ever",
+              "never",
+              "always",
+              "already"
+            ],
+            "hint": "Chỉ một việc chưa từng xảy ra trong đời."
+          },
+          {
+            "id": "l-com2-courseboo-3",
+            "sentence": "Sorry, Ricardo's not here. He's gone to a meeting.",
+            "meaningVi": "Xin lỗi, Ricardo không có ở đây. Anh ấy đã đi họp rồi.",
+            "speaker": "Colleague",
+            "accent": "en-US",
+            "blankWord": "gone",
+            "options": [
+              "gone",
+              "been",
+              "went",
+              "visited"
+            ],
+            "hint": "Anh ấy hiện tại vẫn đang ở trong cuộc họp và chưa về."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u3-career-experienc-3",
+        "journeyId": "journey-com2-coursebook-2024-u3-career-experienc",
+        "order": 3,
+        "title": "Career Experiences and Milestones Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-com2-courseboo-1",
+            "promptVi": "Kai chưa từng sống ở nước ngoài trước đây.",
+            "targetSentence": "Kai has never lived abroad.",
+            "chunks": [
+              "Kai",
+              "has",
+              "never",
+              "lived",
+              "abroad."
+            ],
+            "grammarNote": "Dùng hiện tại hoàn thành với 'never' để nói về kinh nghiệm sống chưa từng có."
+          },
+          {
+            "id": "s-com2-courseboo-2",
+            "promptVi": "Bạn đã bao giờ làm việc ở Châu Phi chưa?",
+            "targetSentence": "Have you ever worked in Africa?",
+            "chunks": [
+              "Have",
+              "you",
+              "ever",
+              "worked",
+              "in",
+              "Africa?"
+            ],
+            "grammarNote": "Cấu trúc câu hỏi trải nghiệm: Have + chủ ngữ + ever + V3/ed?"
+          },
+          {
+            "id": "s-com2-courseboo-3",
+            "promptVi": "Tôi đã đến nước Anh cách đây 2 năm.",
+            "targetSentence": "I went there 2 years ago.",
+            "chunks": [
+              "I",
+              "went",
+              "there",
+              "2",
+              "years",
+              "ago."
+            ],
+            "grammarNote": "Dùng thì quá khứ đơn khi có mốc thời gian cụ thể trong quá khứ."
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u3-career-experienc-4",
+        "journeyId": "journey-com2-coursebook-2024-u3-career-experienc",
+        "order": 4,
+        "title": "Career Experiences and Milestones Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-com2-courseboo-1",
+            "question": "Khi nào chúng ta nên sử dụng thì Quá khứ đơn thay vì Hiện tại hoàn thành?",
+            "options": [
+              "Khi nói về một mốc thời gian xác định trong quá khứ.",
+              "Khi không biết rõ thời điểm xảy ra sự việc.",
+              "Khi nói về trải nghiệm chung chung trong đời.",
+              "Khi nhấn mạnh kết quả ở hiện tại."
+            ],
+            "correctIndex": 0,
+            "explanation": "Quá khứ đơn được dùng khi đề cập đến một thời gian cụ thể, xác định trong quá khứ.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-com2-courseboo-2",
+            "question": "Chọn câu đúng ngữ pháp:",
+            "options": [
+              "Anna hasn't never been to Russia.",
+              "Anna has never been to Russia.",
+              "Anna ever has been to Russia.",
+              "Anna didn't never been to Russia."
+            ],
+            "correctIndex": 1,
+            "explanation": "Không dùng hai từ phủ định (hasn't + never) trong cùng một mệnh đề. 'Has never' là chuẩn xác.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-com2-courseboo-3",
+            "question": "Sự khác biệt giữa 'been' và 'gone' là gì?",
+            "options": [
+              "Been nghĩa là đã đi và đã về; Gone nghĩa là đã đi và hiện vẫn đang ở đó.",
+              "Been dùng cho tương lai, Gone dùng cho quá khứ.",
+              "Không có sự khác biệt nào cả.",
+              "Gone dùng cho chủ ngữ số ít, Been dùng cho số nhiều."
+            ],
+            "correctIndex": 0,
+            "explanation": "'He has gone' nghĩa là anh ấy vẫn chưa về, còn 'He has been' nghĩa là anh ấy đã đi và đã quay lại.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-com2-courseboo-4",
+            "question": "Chọn đáp án đúng điền vào chỗ trống: 'I ______ working at this company for five years.'",
+            "options": [
+              "have been",
+              "did",
+              "was",
+              "has"
+            ],
+            "correctIndex": 0,
+            "explanation": "Chủ ngữ 'I' đi với trợ động từ 'have', kết hợp với 'been working' cho thì hiện tại hoàn thành tiếp diễn.",
+            "category": "Collocation"
+          }
+        ]
+      },
+      {
+        "id": "com2-coursebook-2024-u3-career-experienc-5",
+        "journeyId": "journey-com2-coursebook-2024-u3-career-experienc",
+        "order": 5,
+        "title": "Boss: Director Philippe",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Career Explorer Badge!",
+        "bossName": "Director Philippe",
+        "bossRole": "Giám đốc Nhân sự Khắt khe",
+        "bossEmoji": "👔",
+        "bossTaunt": "Let's see if your grammar skills can survive my job interview!",
+        "listeningItems": [
+          {
+            "id": "b-com2-courseboo-l1",
+            "sentence": "Have you worked for an American company?",
+            "meaningVi": "Bạn đã từng làm việc cho một công ty của Mỹ chưa?",
+            "speaker": "Director Philippe",
+            "accent": "en-US",
+            "blankWord": "American",
+            "options": [
+              "American",
+              "British",
+              "French",
+              "German"
+            ],
+            "hint": "Quốc tịch của công ty được nhắc đến trong bài phỏng vấn."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-com2-courseboo-s1",
+            "promptVi": "Tôi đã làm việc ở Cannings.",
+            "targetSentence": "I worked at Cannings.",
+            "chunks": [
+              "I",
+              "worked",
+              "at",
+              "Cannings."
+            ],
+            "grammarNote": "Dùng thì quá khứ đơn để tường thuật lại nơi làm việc cũ trong một thời điểm cụ thể."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-com2-courseboo-q1",
+            "question": "Chọn câu điền đúng cho đoạn hội thoại: 'A: Did you ever work in a factory? B: Yes, I ____.'",
+            "options": [
+              "did",
+              "have",
+              "worked",
+              "was"
+            ],
+            "correctIndex": 0,
+            "explanation": "Câu hỏi bắt đầu bằng trợ động từ 'Did' thì câu trả lời ngắn phải dùng 'did'.",
+            "category": "Grammar"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-com2-courseboo-1",
+            "promptVi": "Nói câu hỏi: Bạn đã bao giờ sống ở nước ngoài chưa?",
+            "targetPhrase": "Have you ever lived abroad?",
+            "ipa": "/hæv juː ˈevər lɪvd əˈbrɔːd/",
+            "tip": "Nối âm từ 'have' với 'you' và nhấn mạnh vào từ 'ever' và 'abroad'."
+          },
+          {
+            "id": "sp-com2-courseboo-2",
+            "promptVi": "Nói câu trả lời: Tôi đã sống ở đó từ năm 1998 đến 2002.",
+            "targetPhrase": "I lived abroad from 1998 to 2002.",
+            "ipa": "/aɪ lɪvd əˈbrɔːd frɒm naɪnˈtiːn naɪnti eɪt tuː tuːˈpaʊzənd ænd tuː/",
+            "tip": "Phát âm rõ đuôi '-ed' trong từ 'lived' và ngắt nhịp tự nhiên ở các con số năm."
+          }
+        ]
+      }
+    ]
+  }
+}

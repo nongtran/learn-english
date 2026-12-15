@@ -1,4 +1,5 @@
 import { Journey } from '@/types/learning';
+import { GENERATED_JOURNEYS } from './generated';
 
 export const JOURNEYS: Journey[] = [
   // =========================================================================
@@ -2058,6 +2059,7 @@ export const JOURNEYS: Journey[] = [
       },
     ],
   },
+  ...GENERATED_JOURNEYS,
 ];
 
 export const ALL_STAGES = JOURNEYS.flatMap((j) => j.stages);
