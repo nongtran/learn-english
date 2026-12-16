@@ -1,0 +1,305 @@
+{
+  "meta": {
+    "sourceFile": "Unit12 Selling and Advertising",
+    "generatedAt": "2026-12-16T15:16:06.195Z"
+  },
+  "vocab": [
+    {
+      "id": "v-unit12-selling-3-billboard",
+      "word": "billboard",
+      "ipa": "/ˈbɪlbɔːd/",
+      "partOfSpeech": "noun",
+      "meaningVi": "biển quảng cáo ngoài trời",
+      "definitionEn": "a large outdoor advertising board",
+      "example": "They put a huge billboard on the highway.",
+      "exampleVi": "Họ đặt một tấm biển quảng cáo lớn trên đường cao tốc.",
+      "usageTip": "Nhấn âm tiết đầu /ˈbɪl/.",
+      "level": "B1",
+      "topic": "Business Communication",
+      "source": "Unit12 Selling and Advertising"
+    }
+  ],
+  "journey": {
+    "id": "journey-unit12-selling-and-advertising",
+    "slug": "unit12-selling-and-advertising",
+    "title": "Mastering Sales and Advertising",
+    "subtitle": "Làm chủ từ vựng và chiến lược quảng cáo",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "📢",
+    "sourceInspiration": "Unit12 Selling and Advertising",
+    "description": "Khám phá thế giới marketing, từ cách xây dựng thương hiệu đến việc tạo ra các chiến dịch quảng cáo lan tỏa.",
+    "storySetting": "Bạn là giám đốc marketing tại một công ty khởi nghiệp đang tìm cách đưa sản phẩm mới ra thị trường.",
+    "trophyName": "Marketing Guru",
+    "stages": [
+      {
+        "id": "unit12-selling-and-advertising-1",
+        "journeyId": "journey-unit12-selling-and-advertising",
+        "order": 1,
+        "title": "Mastering Sales and Advertising Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Unit12 Selling and Advertising.",
+        "vocabIds": [
+          "v-business-resul-4-promote",
+          "v-business-resul-3-revenue",
+          "v-unit12-selling-3-billboard",
+          "v-selling-and-ad-2-go-viral",
+          "v-selling-and-ad-1-target-audie"
+        ]
+      },
+      {
+        "id": "unit12-selling-and-advertising-2",
+        "journeyId": "journey-unit12-selling-and-advertising",
+        "order": 2,
+        "title": "Mastering Sales and Advertising Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-unit12-selling-1",
+            "sentence": "The company uses social media to promote its new product.",
+            "meaningVi": "Công ty sử dụng mạng xã hội để quảng bá sản phẩm mới của mình.",
+            "speaker": "Manager",
+            "accent": "en-US",
+            "blankWord": "promote",
+            "options": [
+              "promote",
+              "revenue",
+              "billboard",
+              "viral"
+            ],
+            "hint": "Từ này có nghĩa là quảng bá hoặc thúc đẩy."
+          },
+          {
+            "id": "l-unit12-selling-2",
+            "sentence": "We need to reach our target audience effectively.",
+            "meaningVi": "Chúng ta cần tiếp cận khách hàng mục tiêu một cách hiệu quả.",
+            "speaker": "Colleague",
+            "accent": "en-US",
+            "blankWord": "target audience",
+            "options": [
+              "target audience",
+              "free publicity",
+              "latest range",
+              "word of mouth"
+            ],
+            "hint": "Nhóm khách hàng mà công ty muốn hướng tới."
+          },
+          {
+            "id": "l-unit12-selling-3",
+            "sentence": "The advertisement on the billboard is very colorful.",
+            "meaningVi": "Quảng cáo trên tấm biển ngoài trời rất nhiều màu sắc.",
+            "speaker": "Manager",
+            "accent": "en-US",
+            "blankWord": "billboard",
+            "options": [
+              "billboard",
+              "campaign",
+              "consumer",
+              "start-up"
+            ],
+            "hint": "Một tấm bảng quảng cáo lớn ngoài trời."
+          }
+        ]
+      },
+      {
+        "id": "unit12-selling-and-advertising-3",
+        "journeyId": "journey-unit12-selling-and-advertising",
+        "order": 3,
+        "title": "Mastering Sales and Advertising Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-unit12-selling-1",
+            "promptVi": "Công ty muốn tăng doanh thu bằng cách chạy chiến dịch.",
+            "targetSentence": "The company wants to boost sales by conducting a campaign.",
+            "chunks": [
+              "The company wants to",
+              "boost sales",
+              "by conducting",
+              "a campaign."
+            ],
+            "grammarNote": "Sử dụng 'by + V-ing' để chỉ phương thức thực hiện."
+          },
+          {
+            "id": "s-unit12-selling-2",
+            "promptVi": "Video của họ đã trở nên phổ biến trên mạng.",
+            "targetSentence": "Their video went viral on social media.",
+            "chunks": [
+              "Their video",
+              "went viral",
+              "on",
+              "social media."
+            ],
+            "grammarNote": "Quá khứ của 'go viral' là 'went viral'."
+          },
+          {
+            "id": "s-unit12-selling-3",
+            "promptVi": "Chúng tôi cần thu hút khách hàng mới.",
+            "targetSentence": "We need to attract new customers.",
+            "chunks": [
+              "We need",
+              "to attract",
+              "new",
+              "customers."
+            ],
+            "grammarNote": "Động từ 'attract' thường đi với tân ngữ là 'customers'."
+          }
+        ]
+      },
+      {
+        "id": "unit12-selling-and-advertising-4",
+        "journeyId": "journey-unit12-selling-and-advertising",
+        "order": 4,
+        "title": "Mastering Sales and Advertising Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-unit12-selling-1",
+            "question": "What does 'revenue' mean?",
+            "options": [
+              "Money spent",
+              "Money received from sales",
+              "A discount",
+              "A type of billboard"
+            ],
+            "correctIndex": 1,
+            "explanation": "Revenue là tổng số tiền công ty thu được từ việc bán hàng.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-unit12-selling-2",
+            "question": "Which phrase means to increase sales?",
+            "options": [
+              "Boost sales",
+              "Conduct sales",
+              "Target sales",
+              "Reach sales"
+            ],
+            "correctIndex": 0,
+            "explanation": "Boost sales là cụm từ cố định (collocation) phổ biến trong kinh doanh.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-unit12-selling-3",
+            "question": "If a video is 'shareable', it is...",
+            "options": [
+              "Hard to watch",
+              "Easy to share online",
+              "Too long",
+              "Very expensive"
+            ],
+            "correctIndex": 1,
+            "explanation": "Shareable nghĩa là nội dung dễ dàng và đáng để chia sẻ.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-unit12-selling-4",
+            "question": "Which word describes a new business?",
+            "options": [
+              "Consumer",
+              "Start-up",
+              "Billboard",
+              "Campaign"
+            ],
+            "correctIndex": 1,
+            "explanation": "Start-up là thuật ngữ chỉ các công ty mới thành lập.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "unit12-selling-and-advertising-5",
+        "journeyId": "journey-unit12-selling-and-advertising",
+        "order": 5,
+        "title": "Boss: Marketing Master",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Marketing Guru!",
+        "bossName": "Marketing Master",
+        "bossRole": "Giám đốc Marketing",
+        "bossEmoji": "👔",
+        "bossTaunt": "Can you prove your marketing skills to me?",
+        "listeningItems": [
+          {
+            "id": "b-unit12-selling-l1",
+            "sentence": "Our latest campaign helped us boost sales significantly.",
+            "meaningVi": "Chiến dịch mới nhất của chúng tôi đã giúp chúng tôi tăng doanh số đáng kể.",
+            "speaker": "Director",
+            "accent": "en-US",
+            "blankWord": "boost",
+            "options": [
+              "boost",
+              "promote",
+              "reach",
+              "attract"
+            ],
+            "hint": "Từ này có nghĩa là làm tăng lên."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-unit12-selling-s1",
+            "promptVi": "Chúng tôi đang thực hiện một chiến dịch để quảng bá thương hiệu.",
+            "targetSentence": "We are conducting a campaign to promote our brand.",
+            "chunks": [
+              "We are conducting",
+              "a campaign",
+              "to promote",
+              "our brand."
+            ],
+            "grammarNote": "Sử dụng 'to + V' để chỉ mục đích."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-unit12-selling-q1",
+            "question": "What is the primary goal of a 'target audience'?",
+            "options": [
+              "To increase costs",
+              "To reach the right people",
+              "To make videos viral",
+              "To offer discounts"
+            ],
+            "correctIndex": 1,
+            "explanation": "Target audience giúp công ty tập trung vào nhóm khách hàng tiềm năng nhất.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-unit12-selling-1",
+            "promptVi": "Hãy nói: Chúng ta cần tăng doanh thu.",
+            "targetPhrase": "We need to increase revenue.",
+            "ipa": "/wiː niːd tuː ɪnˈkriːs ˈrevənjuː/",
+            "tip": "Nhấn mạnh vào âm tiết đầu của 'revenue'."
+          },
+          {
+            "id": "sp-unit12-selling-2",
+            "promptVi": "Hãy nói: Chiến dịch này đã trở nên phổ biến.",
+            "targetPhrase": "This campaign went viral.",
+            "ipa": "/ðɪs kæmˈpeɪn wɛnt ˈvaɪrəl/",
+            "tip": "Nối âm giữa 'went' và 'viral'."
+          }
+        ]
+      }
+    ]
+  }
+}

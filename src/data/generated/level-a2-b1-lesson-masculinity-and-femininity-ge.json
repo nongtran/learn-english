@@ -1,0 +1,344 @@
+{
+  "meta": {
+    "sourceFile": "Level A2-B1 Lesson Masculinity and Femininity – Gender Roles, Identity & Society",
+    "generatedAt": "2026-12-16T15:15:57.514Z"
+  },
+  "vocab": [
+    {
+      "id": "v-level-a2-b1-le-1-breadwinner",
+      "word": "breadwinner",
+      "ipa": "/ˈbredˌwɪnər/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trụ cột gia đình",
+      "definitionEn": "A person who earns the money to support their family.",
+      "example": "In many cultures, men are traditionally expected to be the main breadwinner.",
+      "exampleVi": "Trong nhiều nền văn hóa, nam giới thường được kỳ vọng là trụ cột chính trong gia đình.",
+      "usageTip": "Nhấn âm tiết đầu tiên: BREAD-winner.",
+      "level": "B1",
+      "topic": "Sociology and Relationships",
+      "source": "Level A2-B1 Lesson Masculinity and Femininity – Gender Roles, Identity & Society"
+    },
+    {
+      "id": "v-level-a2-b1-le-2-nurturing",
+      "word": "nurturing",
+      "ipa": "/ˈnɜːrtʃərɪŋ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "biết chăm sóc, nuôi dưỡng",
+      "definitionEn": "Helping someone or something to develop and grow.",
+      "example": "She has a very nurturing personality, which makes her a great teacher.",
+      "exampleVi": "Cô ấy có tính cách rất biết chăm sóc, điều đó khiến cô ấy trở thành một giáo viên tuyệt vời.",
+      "usageTip": "Dùng để chỉ sự quan tâm, chăm sóc tận tình.",
+      "level": "B1",
+      "topic": "Sociology and Relationships",
+      "source": "Level A2-B1 Lesson Masculinity and Femininity – Gender Roles, Identity & Society"
+    },
+    {
+      "id": "v-level-a2-b1-le-3-vulnerabilit",
+      "word": "vulnerability",
+      "ipa": "/ˌvʌlnərəˈbɪləti/",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự dễ bị tổn thương",
+      "definitionEn": "The quality of being easily hurt or showing one's true emotions.",
+      "example": "Showing vulnerability is often seen as a sign of courage, not weakness.",
+      "exampleVi": "Thể hiện sự dễ bị tổn thương thường được coi là dấu hiệu của lòng can đảm, không phải sự yếu đuối.",
+      "usageTip": "Nhấn âm tiết thứ tư: vul-ner-a-BIL-i-ty.",
+      "level": "B1",
+      "topic": "Sociology and Relationships",
+      "source": "Level A2-B1 Lesson Masculinity and Femininity – Gender Roles, Identity & Society"
+    },
+    {
+      "id": "v-level-a2-b1-le-5-independent-",
+      "word": "independent-minded",
+      "ipa": "/ˌɪndɪpendənt ˈmaɪndɪd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có tư tưởng độc lập",
+      "definitionEn": "Thinking for yourself and not influenced by others.",
+      "example": "She is an independent-minded woman who makes her own career choices.",
+      "exampleVi": "Cô ấy là một người phụ nữ có tư tưởng độc lập, tự đưa ra các lựa chọn nghề nghiệp cho riêng mình.",
+      "usageTip": "Dùng để khen ngợi sự tự chủ trong suy nghĩ.",
+      "level": "B1",
+      "topic": "Sociology and Relationships",
+      "source": "Level A2-B1 Lesson Masculinity and Femininity – Gender Roles, Identity & Society"
+    }
+  ],
+  "journey": {
+    "id": "journey-level-a2-b1-lesson-masculinity-and-femininity-ge",
+    "slug": "level-a2-b1-lesson-masculinity-and-femininity-ge",
+    "title": "Exploring Modern Gender Roles",
+    "subtitle": "Khám phá các quan điểm về giới tính và vai trò trong xã hội hiện đại",
+    "levelRange": "B1",
+    "primaryLevel": "B1",
+    "theme": "sky",
+    "emoji": "⚖️",
+    "sourceInspiration": "Level A2-B1 Lesson Masculinity and Femininity – Gender Roles, Identity & Society",
+    "description": "Tìm hiểu về các định kiến giới, sự bình đẳng và cách xây dựng các mối quan hệ dựa trên sự tôn trọng lẫn nhau.",
+    "storySetting": "Bạn đang tham gia một buổi thảo luận cởi mở về cách xã hội định nghĩa về nam tính và nữ tính.",
+    "trophyName": "Gender Equality Champion",
+    "stages": [
+      {
+        "id": "level-a2-b1-lesson-masculinity-and-femininity-ge-1",
+        "journeyId": "journey-level-a2-b1-lesson-masculinity-and-femininity-ge",
+        "order": 1,
+        "title": "Exploring Modern Gender Roles Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Level A2-B1 Lesson Masculinity and Femininity – Gender Roles, Identity & Society.",
+        "vocabIds": [
+          "v-level-a2-b1-le-1-breadwinner",
+          "v-level-a2-b1-le-2-nurturing",
+          "v-level-a2-b1-le-3-vulnerabilit",
+          "v-9-types-of-int-4-empathy",
+          "v-level-a2-b1-le-5-independent-"
+        ]
+      },
+      {
+        "id": "level-a2-b1-lesson-masculinity-and-femininity-ge-2",
+        "journeyId": "journey-level-a2-b1-lesson-masculinity-and-femininity-ge",
+        "order": 2,
+        "title": "Exploring Modern Gender Roles Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-level-a2-b1-le-1",
+            "sentence": "Some people believe men should be the main breadwinner in their families.",
+            "meaningVi": "Một số người tin rằng nam giới nên là trụ cột chính trong gia đình.",
+            "speaker": "Sociologist (US)",
+            "accent": "en-US",
+            "blankWord": "breadwinner",
+            "options": [
+              "breadwinner",
+              "leader",
+              "provider",
+              "worker"
+            ],
+            "hint": "Người kiếm tiền chính trong nhà."
+          },
+          {
+            "id": "l-level-a2-b1-le-2",
+            "sentence": "Women are often expected to be gentle, caring, and nurturing.",
+            "meaningVi": "Phụ nữ thường được kỳ vọng là dịu dàng, quan tâm và biết chăm sóc.",
+            "speaker": "Teacher (UK)",
+            "accent": "en-US",
+            "blankWord": "nurturing",
+            "options": [
+              "nurturing",
+              "nursing",
+              "nature",
+              "natural"
+            ],
+            "hint": "Tính từ chỉ sự chăm sóc, nuôi dưỡng."
+          },
+          {
+            "id": "l-level-a2-b1-le-3",
+            "sentence": "Some men avoid showing vulnerability because they are afraid of appearing weak.",
+            "meaningVi": "Một số người đàn ông tránh thể hiện sự dễ bị tổn thương vì họ sợ trông có vẻ yếu đuối.",
+            "speaker": "Psychologist (US)",
+            "accent": "en-US",
+            "blankWord": "vulnerability",
+            "options": [
+              "vulnerability",
+              "vulnerable",
+              "visibility",
+              "volatility"
+            ],
+            "hint": "Danh từ chỉ trạng thái dễ bị tổn thương."
+          }
+        ]
+      },
+      {
+        "id": "level-a2-b1-lesson-masculinity-and-femininity-ge-3",
+        "journeyId": "journey-level-a2-b1-lesson-masculinity-and-femininity-ge",
+        "order": 3,
+        "title": "Exploring Modern Gender Roles Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-level-a2-b1-le-1",
+            "promptVi": "Sắp xếp câu để nói về sự thấu cảm.",
+            "targetSentence": "Being able to understand other people's feelings shows empathy.",
+            "chunks": [
+              "Being able to",
+              "understand other people's",
+              "feelings shows empathy."
+            ],
+            "grammarNote": "Cấu trúc V-ing làm chủ ngữ."
+          },
+          {
+            "id": "s-level-a2-b1-le-2",
+            "promptVi": "Sắp xếp câu về sự bình đẳng trong quan hệ.",
+            "targetSentence": "Modern couples often prefer an equal partnership.",
+            "chunks": [
+              "Modern couples",
+              "often prefer",
+              "an equal",
+              "partnership."
+            ],
+            "grammarNote": "Cụm danh từ 'equal partnership' chỉ sự bình đẳng."
+          },
+          {
+            "id": "s-level-a2-b1-le-3",
+            "promptVi": "Sắp xếp câu về quyền tự do lựa chọn.",
+            "targetSentence": "People should have the freedom to choose their careers.",
+            "chunks": [
+              "People should have",
+              "the freedom to",
+              "choose their careers."
+            ],
+            "grammarNote": "Cấu trúc 'freedom to + V' chỉ quyền tự do làm gì."
+          }
+        ]
+      },
+      {
+        "id": "level-a2-b1-lesson-masculinity-and-femininity-ge-4",
+        "journeyId": "journey-level-a2-b1-lesson-masculinity-and-femininity-ge",
+        "order": 4,
+        "title": "Exploring Modern Gender Roles Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-level-a2-b1-le-1",
+            "question": "Từ nào mô tả một người có suy nghĩ riêng và không bị ảnh hưởng bởi người khác?",
+            "options": [
+              "Arrogant",
+              "Independent-minded",
+              "Conservative",
+              "Aggressive"
+            ],
+            "correctIndex": 1,
+            "explanation": "Independent-minded nghĩa là có tư tưởng độc lập.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-level-a2-b1-le-2",
+            "question": "Sự khác biệt giữa empathy và sympathize là gì?",
+            "options": [
+              "Empathy là thương hại, sympathize là thấu cảm",
+              "Empathy là thấu cảm, sympathize là thương cảm",
+              "Cả hai đều giống nhau",
+              "Không có từ nào đúng"
+            ],
+            "correctIndex": 1,
+            "explanation": "Empathy là khả năng thấu hiểu cảm xúc, sympathize là sự thương cảm.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-level-a2-b1-le-3",
+            "question": "Cấu trúc nào đúng để nói về áp lực xã hội?",
+            "options": [
+              "Experience pressure to appear confident",
+              "Experience pressure for appear confident",
+              "Experience pressure of appear confident",
+              "Experience pressure with appear confident"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cấu trúc 'pressure to + V' là chính xác.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-level-a2-b1-le-4",
+            "question": "Từ nào trái nghĩa với 'humble' (khiêm tốn)?",
+            "options": [
+              "Gentle",
+              "Arrogant",
+              "Nurturing",
+              "Empathetic"
+            ],
+            "correctIndex": 1,
+            "explanation": "Arrogant (kiêu ngạo) là trái nghĩa của humble.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "level-a2-b1-lesson-masculinity-and-femininity-ge-5",
+        "journeyId": "journey-level-a2-b1-lesson-masculinity-and-femininity-ge",
+        "order": 5,
+        "title": "Boss: Professor Gender",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Gender Equality Champion!",
+        "bossName": "Professor Gender",
+        "bossRole": "Giáo sư Xã hội học",
+        "bossEmoji": "🎓",
+        "bossTaunt": "Can you challenge traditional stereotypes with your own words?",
+        "listeningItems": [
+          {
+            "id": "b-level-a2-b1-le-l1",
+            "sentence": "A person who is willing to challenge traditional expectations is considered independent-minded.",
+            "meaningVi": "Một người sẵn sàng thách thức những kỳ vọng truyền thống được coi là có tư tưởng độc lập.",
+            "speaker": "Professor",
+            "accent": "en-US",
+            "blankWord": "independent-minded",
+            "options": [
+              "independent-minded",
+              "independent-thinking",
+              "mind-independent",
+              "minded-independent"
+            ],
+            "hint": "Tính từ chỉ người có tư tưởng độc lập."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-level-a2-b1-le-s1",
+            "promptVi": "Sắp xếp câu về việc chia sẻ trách nhiệm.",
+            "targetSentence": "Household responsibilities should be shared equally.",
+            "chunks": [
+              "Household responsibilities",
+              "should be",
+              "shared equally."
+            ],
+            "grammarNote": "Câu bị động với 'should be + V3'."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-level-a2-b1-le-q1",
+            "question": "Tại sao việc thể hiện sự dễ bị tổn thương (vulnerability) lại quan trọng?",
+            "options": [
+              "Vì nó làm bạn trông yếu đuối",
+              "Vì nó là dấu hiệu của sự can đảm và kết nối cảm xúc",
+              "Vì nó giúp bạn kiếm được nhiều tiền hơn",
+              "Vì xã hội bắt buộc phải làm vậy"
+            ],
+            "correctIndex": 1,
+            "explanation": "Thể hiện sự dễ bị tổn thương giúp xây dựng sự kết nối chân thành.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-level-a2-b1-le-1",
+            "promptVi": "Nói câu: 'Từ quan điểm của tôi, bình đẳng là quan trọng nhất.'",
+            "targetPhrase": "From my perspective, equality is the most important.",
+            "ipa": "/frəm maɪ pərˈspektɪv, ɪˈkwɒləti ɪz ðə məʊst ɪmˈpɔːrtnt/",
+            "tip": "Nhấn mạnh vào từ 'perspective' và 'equality'."
+          },
+          {
+            "id": "sp-level-a2-b1-le-2",
+            "promptVi": "Nói câu: 'Tôi không đồng ý với định kiến này.'",
+            "targetPhrase": "I disagree with this stereotype.",
+            "ipa": "/aɪ ˌdɪsəˈɡriː wɪð ðɪs ˈsteriətaɪp/",
+            "tip": "Phát âm rõ âm 'st' trong stereotype."
+          }
+        ]
+      }
+    ]
+  }
+}

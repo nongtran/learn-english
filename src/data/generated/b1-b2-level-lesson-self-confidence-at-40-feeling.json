@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "sourceFile": "B1-B2 LEVEL Lesson Self-Confidence at 40 ( Feeling Behind )",
+    "generatedAt": "2026-12-16T15:15:46.236Z"
+  },
+  "vocab": [
+    {
+      "id": "v-b1-b2-level-le-1-peers",
+      "word": "peers",
+      "ipa": "/pɪərz/",
+      "partOfSpeech": "noun",
+      "meaningVi": "bạn đồng trang lứa",
+      "definitionEn": "people of the same age or position",
+      "example": "My peers are earning more than me.",
+      "exampleVi": "Bạn bè đồng trang lứa của tôi đang kiếm được nhiều tiền hơn tôi.",
+      "usageTip": "Dùng để chỉ những người cùng nhóm tuổi hoặc cùng vị trí công việc.",
+      "level": "B2",
+      "topic": "Personal Development",
+      "source": "B1-B2 LEVEL Lesson Self-Confidence at 40 ( Feeling Behind )"
+    },
+    {
+      "id": "v-b1-b2-level-le-2-insecure",
+      "word": "insecure",
+      "ipa": "/ˌɪnsɪˈkjʊr/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thiếu tự tin, bất an",
+      "definitionEn": "worried about yourself",
+      "example": "He feels insecure about his career.",
+      "exampleVi": "Anh ấy cảm thấy bất an về sự nghiệp của mình.",
+      "usageTip": "Nhấn âm vào âm tiết thứ hai.",
+      "level": "B2",
+      "topic": "Personal Development",
+      "source": "B1-B2 LEVEL Lesson Self-Confidence at 40 ( Feeling Behind )"
+    },
+    {
+      "id": "v-b1-b2-level-le-3-highlight-re",
+      "word": "highlight reel",
+      "ipa": "/ˈhaɪlaɪt riːl/",
+      "partOfSpeech": "noun phrase",
+      "meaningVi": "khoảnh khắc đẹp nhất (được chọn lọc)",
+      "definitionEn": "the best moments of someone's life",
+      "example": "Social media is a highlight reel.",
+      "exampleVi": "Mạng xã hội chỉ là những khoảnh khắc đẹp nhất được chọn lọc.",
+      "usageTip": "Thường dùng để nói về sự khác biệt giữa mạng xã hội và thực tế.",
+      "level": "B2",
+      "topic": "Personal Development",
+      "source": "B1-B2 LEVEL Lesson Self-Confidence at 40 ( Feeling Behind )"
+    },
+    {
+      "id": "v-b1-b2-level-le-4-milestone",
+      "word": "milestone",
+      "ipa": "/ˈmaɪlstəʊn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "cột mốc quan trọng",
+      "definitionEn": "an important event in life or a project",
+      "example": "Buying a house is a milestone for many.",
+      "exampleVi": "Mua nhà là một cột mốc quan trọng đối với nhiều người.",
+      "usageTip": "Phát âm rõ âm 't' ở giữa.",
+      "level": "B2",
+      "topic": "Personal Development",
+      "source": "B1-B2 LEVEL Lesson Self-Confidence at 40 ( Feeling Behind )"
+    },
+    {
+      "id": "v-b1-b2-level-le-5-boost",
+      "word": "boost",
+      "ipa": "/buːst/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thúc đẩy, tăng cường",
+      "definitionEn": "to increase or improve something",
+      "example": "Exercise boosts my mood.",
+      "exampleVi": "Tập thể dục giúp cải thiện tâm trạng của tôi.",
+      "usageTip": "Dùng để nói về việc cải thiện sự tự tin hoặc hiệu suất.",
+      "level": "B2",
+      "topic": "Personal Development",
+      "source": "B1-B2 LEVEL Lesson Self-Confidence at 40 ( Feeling Behind )"
+    }
+  ],
+  "journey": {
+    "id": "journey-b1-b2-level-lesson-self-confidence-at-40-feeling",
+    "slug": "b1-b2-level-lesson-self-confidence-at-40-feeling",
+    "title": "Overcoming Feeling Behind at 40",
+    "subtitle": "Làm chủ sự tự tin và tư duy phát triển",
+    "levelRange": "B2",
+    "primaryLevel": "B2",
+    "theme": "amber",
+    "emoji": "🚀",
+    "sourceInspiration": "B1-B2 LEVEL Lesson Self-Confidence at 40 ( Feeling Behind )",
+    "description": "Khám phá cách vượt qua áp lực đồng trang lứa và xây dựng lòng tự trọng bền vững trong sự nghiệp.",
+    "storySetting": "Bạn đang ngồi cùng một người bạn cũ sau buổi họp lớp và cảm thấy áp lực khi nghe về thành công của họ.",
+    "trophyName": "Confidence Builder",
+    "stages": [
+      {
+        "id": "b1-b2-level-lesson-self-confidence-at-40-feeling-1",
+        "journeyId": "journey-b1-b2-level-lesson-self-confidence-at-40-feeling",
+        "order": 1,
+        "title": "Overcoming Feeling Behind at 40 Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ B1-B2 LEVEL Lesson Self-Confidence at 40 ( Feeling Behind ).",
+        "vocabIds": [
+          "v-b1-b2-level-le-1-peers",
+          "v-b1-b2-level-le-2-insecure",
+          "v-b1-b2-level-le-3-highlight-re",
+          "v-b1-b2-level-le-4-milestone",
+          "v-b1-b2-level-le-5-boost"
+        ]
+      },
+      {
+        "id": "b1-b2-level-lesson-self-confidence-at-40-feeling-2",
+        "journeyId": "journey-b1-b2-level-lesson-self-confidence-at-40-feeling",
+        "order": 2,
+        "title": "Overcoming Feeling Behind at 40 Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-b1-b2-level-le-1",
+            "sentence": "I often feel behind when my peers get promoted.",
+            "meaningVi": "Tôi thường cảm thấy tụt hậu khi bạn bè đồng trang lứa được thăng chức.",
+            "speaker": "Developer",
+            "accent": "en-US",
+            "blankWord": "peers",
+            "options": [
+              "peers",
+              "jobs",
+              "tasks",
+              "goals"
+            ],
+            "hint": "Chỉ những người cùng nhóm tuổi hoặc vị trí."
+          },
+          {
+            "id": "l-b1-b2-level-le-2",
+            "sentence": "Praise from my manager can boost my confidence.",
+            "meaningVi": "Lời khen từ quản lý có thể thúc đẩy sự tự tin của tôi.",
+            "speaker": "Manager",
+            "accent": "en-US",
+            "blankWord": "boost",
+            "options": [
+              "boost",
+              "lower",
+              "break",
+              "stop"
+            ],
+            "hint": "Có nghĩa là tăng cường hoặc cải thiện."
+          },
+          {
+            "id": "l-b1-b2-level-le-3",
+            "sentence": "He felt insecure about speaking English in meetings.",
+            "meaningVi": "Anh ấy cảm thấy thiếu tự tin khi nói tiếng Anh trong các cuộc họp.",
+            "speaker": "Colleague",
+            "accent": "en-US",
+            "blankWord": "insecure",
+            "options": [
+              "insecure",
+              "confident",
+              "happy",
+              "proud"
+            ],
+            "hint": "Trạng thái lo lắng về bản thân."
+          }
+        ]
+      },
+      {
+        "id": "b1-b2-level-lesson-self-confidence-at-40-feeling-3",
+        "journeyId": "journey-b1-b2-level-lesson-self-confidence-at-40-feeling",
+        "order": 3,
+        "title": "Overcoming Feeling Behind at 40 Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-b1-b2-level-le-1",
+            "promptVi": "Đừng so sánh bản thân với người khác.",
+            "targetSentence": "Don't compare yourself with others.",
+            "chunks": [
+              "Don't",
+              "compare",
+              "yourself",
+              "with",
+              "others."
+            ],
+            "grammarNote": "Cấu trúc 'compare A with B' dùng để so sánh hai đối tượng."
+          },
+          {
+            "id": "s-b1-b2-level-le-2",
+            "promptVi": "Tôi thích học theo tốc độ của riêng mình.",
+            "targetSentence": "I prefer to learn at my own pace.",
+            "chunks": [
+              "I prefer",
+              "to learn",
+              "at my",
+              "own pace."
+            ],
+            "grammarNote": "'At one's own pace' là cụm từ cố định chỉ tốc độ cá nhân."
+          },
+          {
+            "id": "s-b1-b2-level-le-3",
+            "promptVi": "Tư duy tích cực giúp bạn tiến bộ nhanh hơn.",
+            "targetSentence": "A positive mindset helps you learn faster.",
+            "chunks": [
+              "A positive",
+              "mindset",
+              "helps you",
+              "learn faster."
+            ],
+            "grammarNote": "Mindset là danh từ ghép chỉ thái độ và cách suy nghĩ."
+          }
+        ]
+      },
+      {
+        "id": "b1-b2-level-lesson-self-confidence-at-40-feeling-4",
+        "journeyId": "journey-b1-b2-level-lesson-self-confidence-at-40-feeling",
+        "order": 4,
+        "title": "Overcoming Feeling Behind at 40 Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-b1-b2-level-le-1",
+            "question": "Từ nào mô tả tốt nhất việc chỉ đăng những khoảnh khắc đẹp lên mạng?",
+            "options": [
+              "Milestone",
+              "Highlight reel",
+              "Self-doubt",
+              "Peer pressure"
+            ],
+            "correctIndex": 1,
+            "explanation": "Highlight reel ám chỉ những khoảnh khắc đẹp nhất được chọn lọc.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-b1-b2-level-le-2",
+            "question": "Chọn từ trái nghĩa với 'boost'.",
+            "options": [
+              "Improve",
+              "Increase",
+              "Lower",
+              "Enhance"
+            ],
+            "correctIndex": 2,
+            "explanation": "Boost nghĩa là tăng cường, nên 'lower' (làm giảm) là từ trái nghĩa.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-b1-b2-level-le-3",
+            "question": "Cấu trúc nào đúng để nói về việc so sánh?",
+            "options": [
+              "Compare to others",
+              "Compare with others",
+              "Compare for others",
+              "Compare at others"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cụm từ chuẩn là 'compare with' hoặc 'compare to'.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-b1-b2-level-le-4",
+            "question": "Cảm giác 'insecure' có nghĩa là gì?",
+            "options": [
+              "Rất tự tin",
+              "Cảm thấy bất an",
+              "Rất hạnh phúc",
+              "Rất thành công"
+            ],
+            "correctIndex": 1,
+            "explanation": "Insecure nghĩa là thiếu tự tin hoặc lo lắng về bản thân.",
+            "category": "Nuance"
+          }
+        ]
+      },
+      {
+        "id": "b1-b2-level-lesson-self-confidence-at-40-feeling-5",
+        "journeyId": "journey-b1-b2-level-lesson-self-confidence-at-40-feeling",
+        "order": 5,
+        "title": "Boss: Career Mentor",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Confidence Builder!",
+        "bossName": "Career Mentor",
+        "bossRole": "Người hướng dẫn sự nghiệp",
+        "bossEmoji": "👔",
+        "bossTaunt": "Are you ready to stop comparing and start growing?",
+        "listeningItems": [
+          {
+            "id": "b-b1-b2-level-le-l1",
+            "sentence": "Everyone reaches life milestones at different times.",
+            "meaningVi": "Mỗi người đạt đến các cột mốc cuộc đời vào những thời điểm khác nhau.",
+            "speaker": "Mentor",
+            "accent": "en-US",
+            "blankWord": "milestones",
+            "options": [
+              "milestones",
+              "projects",
+              "careers",
+              "strengths"
+            ],
+            "hint": "Các sự kiện quan trọng trong đời."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-b1-b2-level-le-s1",
+            "promptVi": "Hãy tập trung vào những điểm mạnh của bạn.",
+            "targetSentence": "Focus on your strengths.",
+            "chunks": [
+              "Focus",
+              "on",
+              "your",
+              "strengths."
+            ],
+            "grammarNote": "Sử dụng động từ nguyên mẫu ở đầu câu để đưa ra lời khuyên."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-b1-b2-level-le-q1",
+            "question": "Tại sao Minh cảm thấy 'behind'?",
+            "options": [
+              "Vì anh ấy không có việc làm",
+              "Vì bạn bè anh ấy thành công hơn",
+              "Vì anh ấy ghét công việc của mình",
+              "Vì anh ấy bị ốm"
+            ],
+            "correctIndex": 1,
+            "explanation": "Minh cảm thấy tụt hậu sau khi thấy bạn bè đạt được nhiều thành tựu.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-b1-b2-level-le-1",
+            "promptVi": "Nói về việc bạn không nên so sánh bản thân.",
+            "targetPhrase": "I realize that life is not a race.",
+            "ipa": "/aɪ ˈriːəlaɪz ðæt laɪf ɪz nɒt ə reɪs/",
+            "tip": "Nhấn mạnh vào từ 'race' để thể hiện sự quyết tâm."
+          },
+          {
+            "id": "sp-b1-b2-level-le-2",
+            "promptVi": "Nói về việc tập trung vào điểm mạnh.",
+            "targetPhrase": "I choose to focus on my strengths.",
+            "ipa": "/aɪ tʃuːz tu ˈfəʊkəs ɒn maɪ streŋθs/",
+            "tip": "Phát âm rõ âm 'th' ở cuối từ 'strengths'."
+          }
+        ]
+      }
+    ]
+  }
+}
