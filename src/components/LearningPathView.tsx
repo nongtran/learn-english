@@ -6,6 +6,7 @@ import {
   BookOpen,
   Brain,
   CheckCircle2,
+  ChevronDown,
   Clock,
   Compass,
   Gamepad2,
@@ -114,6 +115,25 @@ export default function LearningPathView({
   const activeLevel: CEFRLevel =
     progress.cefrLevel ||
     (progress.xp >= 900 ? 'C1' : progress.xp >= 500 ? 'B2' : progress.xp >= 200 ? 'B1' : 'A2');
+
+  const [selectedTierFilter, setSelectedTierFilter] = useState<'ALL' | string>('ALL');
+  const [expandedTiers, setExpandedTiers] = useState<Record<string, boolean>>(() => {
+    const matched = ROADMAP_TIERS.find((t) => t.targetLevel === activeLevel) || ROADMAP_TIERS[0];
+    return { [matched.id]: true };
+  });
+
+  const toggleTier = (tierId: string) => {
+    sfx('click');
+    setExpandedTiers((prev) => ({ ...prev, [tierId]: !prev[tierId] }));
+  };
+
+  const visibleTiers = useMemo(
+    () =>
+      selectedTierFilter === 'ALL'
+        ? ROADMAP_TIERS
+        : ROADMAP_TIERS.filter((t) => t.id === selectedTierFilter),
+    [selectedTierFilter]
+  );
 
   const dueSrsCount = useMemo(
     () => Object.values(progress.srsDeck).filter((c) => c.nextReviewAt <= Date.now()).length,
@@ -566,8 +586,66 @@ export default function LearningPathView({
           </button>
         </div>
 
-        <div className="space-y-5 relative">
-          {ROADMAP_TIERS.map((tier) => {
+        {/* Sticky CEFR Level Quick-Nav Menu + Expand/Collapse All */}
+        <div className="sticky top-2 z-20 flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 rounded-2xl bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-2 border-slate-200 dark:border-slate-800 shadow-sm">
+          <div className="flex flex-wrap items-center gap-1.5">
+            <button
+              onClick={() => {
+                sfx('click');
+                setSelectedTierFilter('ALL');
+              }}
+              className={`px-3 py-1.5 rounded-xl text-xs font-extrabold transition-all border-2 ${
+                selectedTierFilter === 'ALL'
+                  ? 'bg-slate-900 text-white border-slate-900 dark:bg-emerald-500 dark:border-emerald-500 dark:text-slate-950 shadow-sm'
+                  : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-slate-300'
+              }`}
+            >
+              {tr(lang, 'Tất cả (A1–C1)', 'All (A1–C1)')}
+            </button>
+            {ROADMAP_TIERS.map((tier) => {
+              const active = selectedTierFilter === tier.id;
+              return (
+                <button
+                  key={tier.id}
+                  onClick={() => {
+                    sfx('click');
+                    setSelectedTierFilter(tier.id);
+                    setExpandedTiers((prev) => ({ ...prev, [tier.id]: true }));
+                  }}
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-extrabold transition-all border-2 ${
+                    active
+                      ? 'bg-slate-900 text-white border-slate-900 dark:bg-emerald-500 dark:border-emerald-500 dark:text-slate-950 shadow-sm'
+                      : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-slate-300'
+                  }`}
+                >
+                  <span>{tier.emoji}</span>
+                  <span>{tier.levelLabel}</span>
+                  <span className="opacity-75">({tier.journeyIds.length})</span>
+                </button>
+              );
+            })}
+          </div>
+
+          {selectedTierFilter === 'ALL' && (
+            <button
+              onClick={() => {
+                sfx('click');
+                const allOpen = visibleTiers.every((t) => expandedTiers[t.id]);
+                const next: Record<string, boolean> = {};
+                for (const t of visibleTiers) next[t.id] = !allOpen;
+                setExpandedTiers(next);
+              }}
+              className="text-xs font-bold text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 underline underline-offset-2 shrink-0"
+            >
+              {visibleTiers.every((t) => expandedTiers[t.id])
+                ? tr(lang, 'Thu gọn tất cả', 'Collapse all')
+                : tr(lang, 'Mở rộng tất cả', 'Expand all')}
+            </button>
+          )}
+        </div>
+
+        <div className="space-y-4 relative">
+          {visibleTiers.map((tier) => {
             const theme = JOURNEY_THEMES[tier.theme];
             const enTier = ROADMAP_TIERS_EN[tier.id];
             const tierJourneys = tier.journeyIds
@@ -582,18 +660,24 @@ export default function LearningPathView({
             const tierPct = totalStages > 0 ? Math.round((completedStages / totalStages) * 100) : 0;
             const isRecommendedTier = tier.targetLevel === activeLevel;
             const canDos = lang === 'en' && enTier ? enTier.canDoStatements : tier.canDoStatements;
+            const isOpen = selectedTierFilter !== 'ALL' || Boolean(expandedTiers[tier.id]);
 
             return (
               <div
                 key={tier.id}
-                className={`card-surface p-5 sm:p-6 transition-all ${
+                className={`card-surface overflow-hidden transition-all ${
                   isRecommendedTier
                     ? 'ring-2 ring-emerald-500 border-emerald-400 dark:border-emerald-700 shadow-md'
                     : ''
                 }`}
               >
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
-                  <div className="space-y-1">
+                <button
+                  type="button"
+                  onClick={() => toggleTier(tier.id)}
+                  aria-expanded={isOpen}
+                  className="w-full text-left p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-slate-50/70 dark:hover:bg-slate-800/40 transition-colors"
+                >
+                  <div className="space-y-1 min-w-0">
                     <div className="flex flex-wrap items-center gap-2">
                       <span className={`px-2.5 py-0.5 rounded-lg text-xs font-black ${theme.badgeBg}`}>
                         CEFR {tier.levelLabel}
@@ -601,6 +685,9 @@ export default function LearningPathView({
                       <span className="inline-flex items-center gap-1 text-xs font-bold text-slate-400">
                         <Clock className="w-3.5 h-3.5" />
                         {lang === 'en' && enTier ? enTier.estimatedHours : tier.estimatedHours}
+                      </span>
+                      <span className="text-xs font-bold text-slate-500 dark:text-slate-400">
+                        • {tierJourneys.length} {tr(lang, 'Journey', 'Journeys')}
                       </span>
                       {isRecommendedTier && (
                         <span className="px-2.5 py-0.5 rounded-full bg-emerald-500 text-white text-[11px] font-black">
@@ -617,102 +704,113 @@ export default function LearningPathView({
                     </p>
                   </div>
 
-                  <div className="sm:text-right shrink-0 min-w-[140px]">
-                    <div className="text-xs font-extrabold text-slate-500">
-                      {tr(lang, 'Hoàn thành', 'Completed')}: {completedStages}/{totalStages} ({tierPct}%)
-                    </div>
-                    <div className="h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden mt-1.5">
-                      <div
-                        className={`h-full rounded-full transition-all duration-500 ${theme.progressBar}`}
-                        style={{ width: `${tierPct}%` }}
-                      />
-                    </div>
-                  </div>
-                </div>
-
-                {/* Can-Do Outcomes */}
-                <div className={`mt-4 rounded-2xl p-4 ${theme.softBg} space-y-1.5`}>
-                  <div className={`text-xs font-extrabold uppercase tracking-wider ${theme.textAccent}`}>
-                    🎯{' '}
-                    {tr(
-                      lang,
-                      'Kết quả đạt được sau chặng này (Can-Do Milestones):',
-                      'Real-World "Can-Do" Outcomes:'
-                    )}
-                  </div>
-                  <ul className="space-y-1">
-                    {canDos.map((stmt, idx) => (
-                      <li
-                        key={idx}
-                        className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 flex items-start gap-2"
-                      >
-                        <CheckCircle2
-                          className={`w-4 h-4 shrink-0 mt-0.5 ${
-                            tierPct === 100 ? 'text-emerald-500' : 'text-slate-400'
-                          }`}
-                        />
-                        <span>{stmt}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                {/* Journeys inside this Tier */}
-                <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-                  {tierJourneys.map((journey) => {
-                    const jStats = getJourneyCompletion(journey, progress);
-                    const enMeta = JOURNEY_EN_META[journey.id];
-                    const nextStage =
-                      journey.stages.find((s) => !progress.completedStages[s.id]) ||
-                      journey.stages[0];
-
-                    return (
-                      <div
-                        key={journey.id}
-                        className="rounded-2xl border-2 border-slate-200 dark:border-slate-800 p-4 flex flex-col justify-between gap-3 bg-white dark:bg-slate-900 hover:border-slate-400 dark:hover:border-slate-600 transition"
-                      >
-                        <div>
-                          <div className="flex items-center justify-between gap-2">
-                            <span className="text-2xl">{journey.emoji}</span>
-                            <span className="text-xs font-bold text-amber-500 flex items-center gap-0.5">
-                              <Star className="w-3.5 h-3.5 fill-amber-400" />
-                              {jStats.stars}/{jStats.maxStars}
-                            </span>
-                          </div>
-                          <h4 className="font-extrabold text-sm text-slate-900 dark:text-white mt-1.5">
-                            {journey.title}
-                          </h4>
-                          <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5 line-clamp-2">
-                            {lang === 'en' && enMeta ? enMeta.subtitle : journey.subtitle}
-                          </p>
-                        </div>
-
-                        <div className="space-y-2">
-                          <div className="flex items-center justify-between text-[11px] font-bold text-slate-400">
-                            <span>
-                              {jStats.completed}/{jStats.total} {tr(lang, 'chặng', 'stages')}
-                            </span>
-                            <span>{jStats.percent}%</span>
-                          </div>
-                          <button
-                            onClick={() => {
-                              sfx('click');
-                              onPlayStage(journey, nextStage);
-                            }}
-                            className="btn-3d w-full py-2 rounded-xl bg-slate-900 dark:bg-emerald-500 border-slate-700 dark:border-emerald-700 text-white dark:text-slate-950 text-xs font-extrabold hover:opacity-95 flex items-center justify-center gap-1.5"
-                          >
-                            <Play className="w-3 h-3 fill-current" />
-                            {jStats.completed === 0
-                              ? tr(lang, 'Bắt đầu Journey', 'Start Journey')
-                              : jStats.completed === jStats.total
-                              ? tr(lang, 'Ôn lại Journey', 'Replay Journey')
-                              : tr(lang, `Tiếp: Chặng ${nextStage.order}`, `Next: Stage ${nextStage.order}`)}
-                          </button>
-                        </div>
+                  <div className="flex items-center justify-between sm:justify-end gap-4 shrink-0">
+                    <div className="sm:text-right min-w-[140px]">
+                      <div className="text-xs font-extrabold text-slate-500">
+                        {tr(lang, 'Hoàn thành', 'Completed')}: {completedStages}/{totalStages} ({tierPct}%)
                       </div>
-                    );
-                  })}
-                </div>
+                      <div className="h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden mt-1.5">
+                        <div
+                          className={`h-full rounded-full transition-all duration-500 ${theme.progressBar}`}
+                          style={{ width: `${tierPct}%` }}
+                        />
+                      </div>
+                    </div>
+                    <ChevronDown
+                      className={`w-5 h-5 text-slate-400 shrink-0 transition-transform duration-200 ${
+                        isOpen ? 'rotate-180' : ''
+                      }`}
+                    />
+                  </div>
+                </button>
+
+                {isOpen && (
+                  <div className="px-5 pb-5 sm:px-6 sm:pb-6 pt-4 border-t border-slate-100 dark:border-slate-800">
+                    {/* Can-Do Outcomes */}
+                    <div className={`rounded-2xl p-4 ${theme.softBg} space-y-1.5`}>
+                      <div className={`text-xs font-extrabold uppercase tracking-wider ${theme.textAccent}`}>
+                        🎯{' '}
+                        {tr(
+                          lang,
+                          'Kết quả đạt được sau chặng này (Can-Do Milestones):',
+                          'Real-World "Can-Do" Outcomes:'
+                        )}
+                      </div>
+                      <ul className="space-y-1">
+                        {canDos.map((stmt, idx) => (
+                          <li
+                            key={idx}
+                            className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 flex items-start gap-2"
+                          >
+                            <CheckCircle2
+                              className={`w-4 h-4 shrink-0 mt-0.5 ${
+                                tierPct === 100 ? 'text-emerald-500' : 'text-slate-400'
+                              }`}
+                            />
+                            <span>{stmt}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+
+                    {/* Journeys inside this Tier */}
+                    <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                      {tierJourneys.map((journey) => {
+                        const jStats = getJourneyCompletion(journey, progress);
+                        const enMeta = JOURNEY_EN_META[journey.id];
+                        const nextStage =
+                          journey.stages.find((s) => !progress.completedStages[s.id]) ||
+                          journey.stages[0];
+
+                        return (
+                          <div
+                            key={journey.id}
+                            className="rounded-2xl border-2 border-slate-200 dark:border-slate-800 p-4 flex flex-col justify-between gap-3 bg-white dark:bg-slate-900 hover:border-slate-400 dark:hover:border-slate-600 transition"
+                          >
+                            <div>
+                              <div className="flex items-center justify-between gap-2">
+                                <span className="text-2xl">{journey.emoji}</span>
+                                <span className="text-xs font-bold text-amber-500 flex items-center gap-0.5">
+                                  <Star className="w-3.5 h-3.5 fill-amber-400" />
+                                  {jStats.stars}/{jStats.maxStars}
+                                </span>
+                              </div>
+                              <h4 className="font-extrabold text-sm text-slate-900 dark:text-white mt-1.5">
+                                {journey.title}
+                              </h4>
+                              <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5 line-clamp-2">
+                                {lang === 'en' && enMeta ? enMeta.subtitle : journey.subtitle}
+                              </p>
+                            </div>
+
+                            <div className="space-y-2">
+                              <div className="flex items-center justify-between text-[11px] font-bold text-slate-400">
+                                <span>
+                                  {jStats.completed}/{jStats.total} {tr(lang, 'chặng', 'stages')}
+                                </span>
+                                <span>{jStats.percent}%</span>
+                              </div>
+                              <button
+                                onClick={() => {
+                                  sfx('click');
+                                  onPlayStage(journey, nextStage);
+                                }}
+                                className="btn-3d w-full py-2 rounded-xl bg-slate-900 dark:bg-emerald-500 border-slate-700 dark:border-emerald-700 text-white dark:text-slate-950 text-xs font-extrabold hover:opacity-95 flex items-center justify-center gap-1.5"
+                              >
+                                <Play className="w-3 h-3 fill-current" />
+                                {jStats.completed === 0
+                                  ? tr(lang, 'Bắt đầu Journey', 'Start Journey')
+                                  : jStats.completed === jStats.total
+                                  ? tr(lang, 'Ôn lại Journey', 'Replay Journey')
+                                  : tr(lang, `Tiếp: Chặng ${nextStage.order}`, `Next: Stage ${nextStage.order}`)}
+                              </button>
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
               </div>
             );
           })}
