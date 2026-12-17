@@ -67,6 +67,7 @@ function parseArgs(argv) {
     pages: null,
     units: null,
     level: null,
+    slug: null,
     model: process.env.GEMINI_MODEL || DEFAULT_MODEL,
     maxChars: DEFAULT_MAX_CHARS,
     minChars: DEFAULT_MIN_CHARS,
@@ -97,6 +98,8 @@ function parseArgs(argv) {
     } else if (arg === '--level' && argv[i + 1]) {
       const lv = argv[++i].toUpperCase();
       if (['A1', 'A2', 'B1', 'B2', 'C1'].includes(lv)) opts.level = lv;
+    } else if (arg === '--slug' && argv[i + 1]) {
+      opts.slug = slugify(argv[++i]);
     } else if (arg === '--model' && argv[i + 1]) {
       opts.model = argv[++i];
     } else if (arg === '--max-chars' && argv[i + 1]) {
@@ -661,7 +664,7 @@ async function generateWithRetry(params, maxAttempts = 4) {
     } catch (err) {
       lastErr = err;
       const msg = String(err?.message || err);
-      const isRetryable = /429|503|500|quota|rate|temporarily|ECONNRESET|ETIMEDOUT/i.test(msg);
+      const isRetryable = /429|503|500|quota|rate|temporarily|ECONNRESET|ETIMEDOUT|fetch failed/i.test(msg);
       if (!isRetryable || attempt === maxAttempts) throw err;
       const waitMs = Math.min(30000, 2000 * Math.pow(2, attempt - 1));
       console.warn(`    [Retry ${attempt}/${maxAttempts - 1}] ${msg.slice(0, 120)} — waiting ${waitMs / 1000}s...`);
@@ -1064,8 +1067,9 @@ async function main() {
         }
       }
 
-      const unitSlug =
-        selectedUnits.length === 1 && units.length === 1
+      const unitSlug = opts.slug
+        ? (selectedUnits.length === 1 ? opts.slug : `${opts.slug}-u${unit.index}`)
+        : selectedUnits.length === 1 && units.length === 1
           ? pdfSlug
           : `${pdfSlug.slice(0, 28)}-u${unit.index}-${slugify(compact.title || unit.title).slice(0, 16)}`;
 

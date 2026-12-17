@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "sourceFile": "Complete IELTS Bands 6.5-7.5",
+    "generatedAt": "2026-12-17T14:16:34.126Z"
+  },
+  "vocab": [
+    {
+      "id": "v-complete-ielts-1-high-achieve",
+      "word": "high achiever",
+      "ipa": "/ˌhaɪ əˈtʃiːvə(r)/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Người đạt thành tích cao",
+      "definitionEn": "A very successful person who achieves a lot in their life.",
+      "example": "The company is looking for high achievers to join their team.",
+      "exampleVi": "Công ty đang tìm kiếm những người đạt thành tích cao để gia nhập đội ngũ.",
+      "usageTip": "Thường dùng để chỉ những người có tham vọng và năng lực vượt trội.",
+      "level": "C1",
+      "topic": "Academic and Career Development",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-2-vocational-t",
+      "word": "vocational training",
+      "ipa": "/vəʊˈkeɪʃənl ˈtreɪnɪŋ/",
+      "partOfSpeech": "noun",
+      "meaningVi": "Đào tạo nghề",
+      "definitionEn": "The learning of skills that prepare you for a job.",
+      "example": "Vocational training is essential for many technical roles.",
+      "exampleVi": "Đào tạo nghề là cần thiết cho nhiều vai trò kỹ thuật.",
+      "usageTip": "Phân biệt với 'academic education' (giáo dục hàn lâm).",
+      "level": "C1",
+      "topic": "Academic and Career Development",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-3-concentrate-",
+      "word": "concentrate on",
+      "ipa": "/ˈkɒnsntreɪt ɒn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "Tập trung vào",
+      "definitionEn": "To use most of your time and effort to do something.",
+      "example": "I need to concentrate on my studies to get a good degree.",
+      "exampleVi": "Tôi cần tập trung vào việc học để đạt bằng cấp tốt.",
+      "usageTip": "Luôn đi kèm với giới từ 'on'.",
+      "level": "C1",
+      "topic": "Academic and Career Development",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-4-take-for-gra",
+      "word": "take for granted",
+      "ipa": "/teɪk fɔː ˈɡrɑːntɪd/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "Coi là điều hiển nhiên",
+      "definitionEn": "To use something all the time, without thinking how useful it is.",
+      "example": "We often take modern technology for granted.",
+      "exampleVi": "Chúng ta thường coi công nghệ hiện đại là điều hiển nhiên.",
+      "usageTip": "Dùng để chỉ việc không trân trọng giá trị của thứ gì đó.",
+      "level": "C1",
+      "topic": "Academic and Career Development",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-5-down-to-eart",
+      "word": "down-to-earth",
+      "ipa": "/ˌdaʊn tu ˈɜːθ/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "Thực tế, không viển vông",
+      "definitionEn": "Practical and realistic.",
+      "example": "She is a down-to-earth person who handles problems well.",
+      "exampleVi": "Cô ấy là người thực tế, xử lý vấn đề rất tốt.",
+      "usageTip": "Một tính từ rất tích cực để mô tả tính cách.",
+      "level": "C1",
+      "topic": "Academic and Career Development",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    }
+  ],
+  "journey": {
+    "id": "journey-complete-ielts-u1-higher-qualifications",
+    "slug": "complete-ielts-u1-higher-qualifications",
+    "title": "Mastering Academic and Career Success",
+    "subtitle": "Làm chủ kỹ năng học thuật và phát triển sự nghiệp",
+    "levelRange": "C1",
+    "primaryLevel": "C1",
+    "theme": "violet",
+    "emoji": "🎓",
+    "sourceInspiration": "Complete IELTS Bands 6.5-7.5",
+    "description": "Khám phá các kỹ năng cần thiết cho môi trường đại học và nghề nghiệp, đồng thời luyện tập chiến thuật làm bài IELTS hiệu quả.",
+    "storySetting": "Bạn đang tham gia một hội chợ việc làm dành cho sinh viên tốt nghiệp để tìm kiếm cơ hội nghề nghiệp tương lai.",
+    "trophyName": "Career Path Master",
+    "stages": [
+      {
+        "id": "complete-ielts-u1-higher-qualifications-1",
+        "journeyId": "journey-complete-ielts-u1-higher-qualifications",
+        "order": 1,
+        "title": "Mastering Academic and Career Success Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Complete IELTS Bands 6.5-7.5.",
+        "vocabIds": [
+          "v-complete-ielts-1-high-achieve",
+          "v-complete-ielts-2-vocational-t",
+          "v-complete-ielts-3-concentrate-",
+          "v-complete-ielts-4-take-for-gra",
+          "v-complete-ielts-5-down-to-eart"
+        ]
+      },
+      {
+        "id": "complete-ielts-u1-higher-qualifications-2",
+        "journeyId": "journey-complete-ielts-u1-higher-qualifications",
+        "order": 2,
+        "title": "Mastering Academic and Career Success Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-complete-ielts-1",
+            "sentence": "The company is looking for a high achiever to join their new department.",
+            "meaningVi": "Công ty đang tìm kiếm một người đạt thành tích cao để gia nhập phòng ban mới.",
+            "speaker": "Recruiter (UK)",
+            "accent": "en-GB",
+            "blankWord": "high achiever",
+            "options": [
+              "high achiever",
+              "high performer",
+              "high learner",
+              "high worker"
+            ],
+            "hint": "Người có thành tích xuất sắc."
+          },
+          {
+            "id": "l-complete-ielts-2",
+            "sentence": "You should concentrate on your core subjects this semester.",
+            "meaningVi": "Bạn nên tập trung vào các môn học chính trong học kỳ này.",
+            "speaker": "Professor (UK)",
+            "accent": "en-GB",
+            "blankWord": "concentrate on",
+            "options": [
+              "concentrate on",
+              "focus at",
+              "attend to",
+              "work on"
+            ],
+            "hint": "Dành toàn bộ thời gian và nỗ lực cho việc gì."
+          },
+          {
+            "id": "l-complete-ielts-3",
+            "sentence": "Many students take for granted the facilities provided by the university.",
+            "meaningVi": "Nhiều sinh viên coi các cơ sở vật chất mà trường cung cấp là điều hiển nhiên.",
+            "speaker": "Student (UK)",
+            "accent": "en-GB",
+            "blankWord": "take for granted",
+            "options": [
+              "take for granted",
+              "take for sure",
+              "take for real",
+              "take for given"
+            ],
+            "hint": "Không trân trọng giá trị của thứ gì đó."
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u1-higher-qualifications-3",
+        "journeyId": "journey-complete-ielts-u1-higher-qualifications",
+        "order": 3,
+        "title": "Mastering Academic and Career Success Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-complete-ielts-1",
+            "promptVi": "Tôi cần tập trung vào việc học của mình.",
+            "targetSentence": "I need to concentrate on my studies.",
+            "chunks": [
+              "I need",
+              "to concentrate",
+              "on",
+              "my studies."
+            ],
+            "grammarNote": "Động từ 'concentrate' luôn đi với giới từ 'on'."
+          },
+          {
+            "id": "s-complete-ielts-2",
+            "promptVi": "Cô ấy là một người rất thực tế.",
+            "targetSentence": "She is a very down-to-earth person.",
+            "chunks": [
+              "She is",
+              "a very",
+              "down-to-earth",
+              "person."
+            ],
+            "grammarNote": "Tính từ ghép 'down-to-earth' đứng trước danh từ."
+          },
+          {
+            "id": "s-complete-ielts-3",
+            "promptVi": "Đừng coi sự giúp đỡ của tôi là hiển nhiên.",
+            "targetSentence": "Do not take my help for granted.",
+            "chunks": [
+              "Do not",
+              "take",
+              "my help",
+              "for granted."
+            ],
+            "grammarNote": "Cấu trúc 'take something for granted' là một cụm cố định."
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u1-higher-qualifications-4",
+        "journeyId": "journey-complete-ielts-u1-higher-qualifications",
+        "order": 4,
+        "title": "Mastering Academic and Career Success Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-complete-ielts-1",
+            "question": "Chọn giới từ đúng: 'He is responsible ___ the project.'",
+            "options": [
+              "for",
+              "to",
+              "with",
+              "in"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cấu trúc 'responsible for' có nghĩa là chịu trách nhiệm cho việc gì.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-complete-ielts-2",
+            "question": "Từ nào đồng nghĩa với 'practical and realistic'?",
+            "options": [
+              "extraordinary",
+              "down-to-earth",
+              "highly gifted",
+              "automated"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Down-to-earth' mô tả tính cách thực tế.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-complete-ielts-3",
+            "question": "Chọn từ đúng: 'She has a reputation ___ being a hard worker.'",
+            "options": [
+              "in",
+              "of",
+              "for",
+              "to"
+            ],
+            "correctIndex": 2,
+            "explanation": "Cấu trúc 'reputation for' là chính xác.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-complete-ielts-4",
+            "question": "Chọn từ đúng: 'Students should participate ___ the fair.'",
+            "options": [
+              "on",
+              "in",
+              "at",
+              "to"
+            ],
+            "correctIndex": 1,
+            "explanation": "Động từ 'participate' luôn đi với giới từ 'in'.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u1-higher-qualifications-5",
+        "journeyId": "journey-complete-ielts-u1-higher-qualifications",
+        "order": 5,
+        "title": "Boss: Professor Miller",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Career Path Master!",
+        "bossName": "Professor Miller",
+        "bossRole": "Giáo sư hướng nghiệp",
+        "bossEmoji": "👨‍🏫",
+        "bossTaunt": "Prove that you have the skills to succeed in the real world!",
+        "listeningItems": [
+          {
+            "id": "b-complete-ielts-l1",
+            "sentence": "Vocational training is a great way to gain practical skills.",
+            "meaningVi": "Đào tạo nghề là một cách tuyệt vời để đạt được các kỹ năng thực tế.",
+            "speaker": "Professor (UK)",
+            "accent": "en-GB",
+            "blankWord": "Vocational training",
+            "options": [
+              "Vocational training",
+              "Academic training",
+              "Practical learning",
+              "Technical school"
+            ],
+            "hint": "Đào tạo kỹ năng làm việc."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-complete-ielts-s1",
+            "promptVi": "Bạn có tự tin vào khả năng của mình không?",
+            "targetSentence": "Do you have confidence in your abilities?",
+            "chunks": [
+              "Do you have",
+              "confidence",
+              "in",
+              "your abilities?"
+            ],
+            "grammarNote": "Cấu trúc 'confidence in' là cụm từ cố định."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-complete-ielts-q1",
+            "question": "Chọn từ thay thế phù hợp cho 'highly gifted'?",
+            "options": [
+              "extremely intelligent",
+              "very hardworking",
+              "highly motivated",
+              "well educated"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Highly gifted' nghĩa là cực kỳ thông minh hoặc có năng khiếu thiên bẩm.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-complete-ielts-1",
+            "promptVi": "Tôi muốn tập trung vào sự nghiệp của mình.",
+            "targetPhrase": "I want to concentrate on my career.",
+            "ipa": "/aɪ wɒnt tu ˈkɒnsntreɪt ɒn maɪ kəˈrɪə(r)/",
+            "tip": "Nhấn mạnh vào từ 'concentrate' để thể hiện quyết tâm."
+          },
+          {
+            "id": "sp-complete-ielts-2",
+            "promptVi": "Tôi có một cái nhìn thực tế về công việc.",
+            "targetPhrase": "I have a down-to-earth view of work.",
+            "ipa": "/aɪ həv ə ˌdaʊn tu ˈɜːθ vjuː əv wɜːk/",
+            "tip": "Nối âm 'have a' thành 'hav-a' để nghe tự nhiên hơn."
+          }
+        ]
+      }
+    ]
+  }
+}

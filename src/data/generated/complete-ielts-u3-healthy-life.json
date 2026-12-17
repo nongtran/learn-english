@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "sourceFile": "Complete IELTS Bands 6.5-7.5",
+    "generatedAt": "2026-12-17T14:22:10.700Z"
+  },
+  "vocab": [
+    {
+      "id": "v-complete-ielts-1-inoculate",
+      "word": "inoculate",
+      "ipa": "/ɪˈnɒkjuleɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "tiêm chủng",
+      "definitionEn": "to give a weak form of a disease to a person as a protection against that disease",
+      "example": "They were inoculated against the flu.",
+      "exampleVi": "Họ đã được tiêm chủng chống lại bệnh cúm.",
+      "usageTip": "Thường dùng trong ngữ cảnh y tế công cộng.",
+      "level": "C1",
+      "topic": "Medical Science and Research",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-2-therapeutic",
+      "word": "therapeutic",
+      "ipa": "/ˌθerəˈpjuːtɪk/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có tính trị liệu",
+      "definitionEn": "helping to cure a disease or improve your health",
+      "example": "The massage had a therapeutic effect.",
+      "exampleVi": "Việc mát-xa có tác dụng trị liệu.",
+      "usageTip": "Nhấn mạnh vào khả năng chữa lành hoặc cải thiện sức khỏe.",
+      "level": "C1",
+      "topic": "Medical Science and Research",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-3-hinge-on",
+      "word": "hinge on",
+      "ipa": "/hɪndʒ ɒn/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "phụ thuộc hoàn toàn vào",
+      "definitionEn": "to depend completely on something",
+      "example": "The success of the project hinges on your support.",
+      "exampleVi": "Sự thành công của dự án phụ thuộc vào sự hỗ trợ của bạn.",
+      "usageTip": "Dùng để nhấn mạnh yếu tố quyết định.",
+      "level": "C1",
+      "topic": "Medical Science and Research",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-4-medication",
+      "word": "medication",
+      "ipa": "/ˌmedɪˈkeɪʃn/",
+      "partOfSpeech": "noun",
+      "meaningVi": "thuốc men",
+      "definitionEn": "medicine that is used to treat an illness",
+      "example": "Are you currently taking any medication?",
+      "exampleVi": "Bạn hiện có đang dùng loại thuốc nào không?",
+      "usageTip": "Từ trang trọng hơn 'medicine'.",
+      "level": "C1",
+      "topic": "Medical Science and Research",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-5-evaluate",
+      "word": "evaluate",
+      "ipa": "/ɪˈvæljueɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đánh giá",
+      "definitionEn": "to consider something carefully and decide how good or important it is",
+      "example": "We need to evaluate the results of the study.",
+      "exampleVi": "Chúng ta cần đánh giá kết quả của nghiên cứu.",
+      "usageTip": "Dùng trong ngữ cảnh phân tích chuyên môn.",
+      "level": "C1",
+      "topic": "Medical Science and Research",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    }
+  ],
+  "journey": {
+    "id": "journey-complete-ielts-u3-healthy-life",
+    "slug": "complete-ielts-u3-healthy-life",
+    "title": "Mastering Medical English and Research",
+    "subtitle": "Làm chủ từ vựng y khoa và kỹ năng phân tích nghiên cứu",
+    "levelRange": "C1",
+    "primaryLevel": "C1",
+    "theme": "violet",
+    "emoji": "🏥",
+    "sourceInspiration": "Complete IELTS Bands 6.5-7.5",
+    "description": "Khám phá ngôn ngữ chuyên ngành y tế và cách hiểu các nghiên cứu lâm sàng phức tạp. Nâng cao khả năng đọc hiểu và từ vựng học thuật của bạn.",
+    "storySetting": "Bạn đang tham gia một hội thảo y khoa quốc tế về các phương pháp điều trị hiện đại.",
+    "trophyName": "Clinical Research Expert",
+    "stages": [
+      {
+        "id": "complete-ielts-u3-healthy-life-1",
+        "journeyId": "journey-complete-ielts-u3-healthy-life",
+        "order": 1,
+        "title": "Mastering Medical English and Research Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Complete IELTS Bands 6.5-7.5.",
+        "vocabIds": [
+          "v-complete-ielts-1-inoculate",
+          "v-complete-ielts-2-therapeutic",
+          "v-complete-ielts-3-hinge-on",
+          "v-complete-ielts-4-medication",
+          "v-complete-ielts-5-evaluate"
+        ]
+      },
+      {
+        "id": "complete-ielts-u3-healthy-life-2",
+        "journeyId": "journey-complete-ielts-u3-healthy-life",
+        "order": 2,
+        "title": "Mastering Medical English and Research Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-complete-ielts-1",
+            "sentence": "The doctor decided to inoculate the patient against the virus.",
+            "meaningVi": "Bác sĩ quyết định tiêm chủng cho bệnh nhân để chống lại virus.",
+            "speaker": "Doctor (UK)",
+            "accent": "en-GB",
+            "blankWord": "inoculate",
+            "options": [
+              "inoculate",
+              "evaluate",
+              "medication",
+              "therapeutic"
+            ],
+            "hint": "Từ này có nghĩa là tiêm phòng bệnh."
+          },
+          {
+            "id": "l-complete-ielts-2",
+            "sentence": "The success of the trial will hinge on the accuracy of the data.",
+            "meaningVi": "Sự thành công của thử nghiệm sẽ phụ thuộc vào độ chính xác của dữ liệu.",
+            "speaker": "Researcher (UK)",
+            "accent": "en-GB",
+            "blankWord": "hinge on",
+            "options": [
+              "hinge on",
+              "fall behind",
+              "open the door",
+              "make matters worse"
+            ],
+            "hint": "Cụm từ này có nghĩa là phụ thuộc vào."
+          },
+          {
+            "id": "l-complete-ielts-3",
+            "sentence": "We need to evaluate the patient's progress after the treatment.",
+            "meaningVi": "Chúng ta cần đánh giá sự tiến triển của bệnh nhân sau khi điều trị.",
+            "speaker": "Physiotherapist (UK)",
+            "accent": "en-GB",
+            "blankWord": "evaluate",
+            "options": [
+              "evaluate",
+              "inoculate",
+              "treat",
+              "cure"
+            ],
+            "hint": "Từ này có nghĩa là xem xét và đánh giá."
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u3-healthy-life-3",
+        "journeyId": "journey-complete-ielts-u3-healthy-life",
+        "order": 3,
+        "title": "Mastering Medical English and Research Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-complete-ielts-1",
+            "promptVi": "Việc điều trị phụ thuộc vào kết quả xét nghiệm.",
+            "targetSentence": "The treatment hinges on the test results.",
+            "chunks": [
+              "The treatment",
+              "hinges on",
+              "the test",
+              "results."
+            ],
+            "grammarNote": "Cấu trúc 'hinge on' đi với danh từ để chỉ sự phụ thuộc."
+          },
+          {
+            "id": "s-complete-ielts-2",
+            "promptVi": "Cô ấy cần tiêm chủng để phòng bệnh.",
+            "targetSentence": "She needs to inoculate against disease.",
+            "chunks": [
+              "She needs",
+              "to inoculate",
+              "against",
+              "disease."
+            ],
+            "grammarNote": "Inoculate thường đi với giới từ 'against'."
+          },
+          {
+            "id": "s-complete-ielts-3",
+            "promptVi": "Chúng tôi đang đánh giá hiệu quả của thuốc.",
+            "targetSentence": "We are evaluating the medication effectiveness.",
+            "chunks": [
+              "We are",
+              "evaluating",
+              "the medication",
+              "effectiveness."
+            ],
+            "grammarNote": "Sử dụng danh từ ghép 'medication effectiveness'."
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u3-healthy-life-4",
+        "journeyId": "journey-complete-ielts-u3-healthy-life",
+        "order": 4,
+        "title": "Mastering Medical English and Research Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-complete-ielts-1",
+            "question": "What does 'hinge on' mean in a medical context?",
+            "options": [
+              "To ignore",
+              "To depend on",
+              "To improve",
+              "To reject"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Hinge on' có nghĩa là phụ thuộc vào một yếu tố quyết định.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-complete-ielts-2",
+            "question": "Which word is a synonym for 'medicine'?",
+            "options": [
+              "Therapeutic",
+              "Inoculate",
+              "Medication",
+              "Evaluate"
+            ],
+            "correctIndex": 2,
+            "explanation": "Medication là từ đồng nghĩa trang trọng của medicine.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-complete-ielts-3",
+            "question": "Choose the correct preposition for 'inoculate'.",
+            "options": [
+              "for",
+              "with",
+              "against",
+              "to"
+            ],
+            "correctIndex": 2,
+            "explanation": "Chúng ta tiêm chủng để chống lại bệnh tật (inoculate against).",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-complete-ielts-4",
+            "question": "What is the primary meaning of 'therapeutic'?",
+            "options": [
+              "Harmful",
+              "Healing",
+              "Expensive",
+              "Routine"
+            ],
+            "correctIndex": 1,
+            "explanation": "Therapeutic có nghĩa là có tính chất chữa lành hoặc cải thiện sức khỏe.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u3-healthy-life-5",
+        "journeyId": "journey-complete-ielts-u3-healthy-life",
+        "order": 5,
+        "title": "Boss: Dr. Aris",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Clinical Research Expert!",
+        "bossName": "Dr. Aris",
+        "bossRole": "Chuyên gia nghiên cứu lâm sàng",
+        "bossEmoji": "👨‍🔬",
+        "bossTaunt": "Can you handle the complexity of clinical trial data?",
+        "listeningItems": [
+          {
+            "id": "b-complete-ielts-l1",
+            "sentence": "The therapeutic benefits are clear.",
+            "meaningVi": "Những lợi ích trị liệu là rất rõ ràng.",
+            "speaker": "Dr. Aris",
+            "accent": "en-GB",
+            "blankWord": "therapeutic",
+            "options": [
+              "therapeutic",
+              "clinical",
+              "medical",
+              "physical"
+            ],
+            "hint": "Từ này chỉ tính chất giúp chữa bệnh."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-complete-ielts-s1",
+            "promptVi": "Kết quả nghiên cứu phụ thuộc vào sự chính xác.",
+            "targetSentence": "The research results hinge on accuracy.",
+            "chunks": [
+              "The research",
+              "results",
+              "hinge on",
+              "accuracy."
+            ],
+            "grammarNote": "Hinge on là cụm động từ quan trọng trong văn phong học thuật."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-complete-ielts-q1",
+            "question": "What is the main goal of a clinical trial?",
+            "options": [
+              "To sell drugs",
+              "To test medicine safety and efficacy",
+              "To increase company sales",
+              "To ignore side effects"
+            ],
+            "correctIndex": 1,
+            "explanation": "Thử nghiệm lâm sàng nhằm kiểm tra tính an toàn và hiệu quả của thuốc.",
+            "category": "Nuance"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-complete-ielts-1",
+            "promptVi": "Nói: 'Việc này phụ thuộc vào kết quả.'",
+            "targetPhrase": "This hinges on the results.",
+            "ipa": "/ðɪs ˈhɪndʒɪz ɒn ðə rɪˈzʌlts/",
+            "tip": "Nhấn mạnh vào từ 'hinges' để thể hiện sự quan trọng."
+          },
+          {
+            "id": "sp-complete-ielts-2",
+            "promptVi": "Nói: 'Chúng tôi cần đánh giá phương pháp này.'",
+            "targetPhrase": "We need to evaluate this method.",
+            "ipa": "/wiː niːd tuː ɪˈvæljueɪt ðɪs ˈmeθəd/",
+            "tip": "Phát âm rõ âm 'v' trong evaluate."
+          }
+        ]
+      }
+    ]
+  }
+}

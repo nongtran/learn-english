@@ -1,0 +1,358 @@
+{
+  "meta": {
+    "sourceFile": "Complete IELTS Bands 6.5-7.5",
+    "generatedAt": "2026-12-17T14:22:36.883Z"
+  },
+  "vocab": [
+    {
+      "id": "v-complete-ielts-1-gloss-over",
+      "word": "gloss over",
+      "ipa": "/ɡlɒs ˈəʊvə(r)/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "lờ đi, bỏ qua (không giải thích kỹ)",
+      "definitionEn": "to avoid discussing something, or to discuss something without any details",
+      "example": "Teachers often gloss over the small steps in math problems.",
+      "exampleVi": "Giáo viên thường bỏ qua các bước nhỏ trong các bài toán.",
+      "usageTip": "Dùng khi ai đó cố tình làm cho một vấn đề có vẻ ít quan trọng hơn thực tế.",
+      "level": "C1",
+      "topic": "Educational Technology",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-2-enamoured-wi",
+      "word": "enamoured with",
+      "ipa": "/ɪˈnæməd wɪð/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "say mê, yêu thích",
+      "definitionEn": "liking or approving of someone or something very much",
+      "example": "Not all educators are enamoured with Khan and his site.",
+      "exampleVi": "Không phải tất cả các nhà giáo dục đều say mê Khan và trang web của ông ấy.",
+      "usageTip": "Thường dùng trong cấu trúc 'be enamoured with something'.",
+      "level": "C1",
+      "topic": "Educational Technology",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-3-rote",
+      "word": "rote",
+      "ipa": "/rəʊt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "học vẹt, học thuộc lòng",
+      "definitionEn": "a way of learning something by repeating it many times, rather than understanding it",
+      "example": "The things they're doing today are really just rote.",
+      "exampleVi": "Những gì họ đang làm hôm nay thực sự chỉ là học vẹt.",
+      "usageTip": "Thường mang nghĩa tiêu cực, ám chỉ việc học thiếu tư duy.",
+      "level": "C1",
+      "topic": "Educational Technology",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-4-cater-to",
+      "word": "cater to",
+      "ipa": "/ˈkeɪtə(r) tuː/",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "phục vụ, đáp ứng nhu cầu",
+      "definitionEn": "to give people what they want, usually something that people think is wrong",
+      "example": "Khan Academy caters to this dismal trend.",
+      "exampleVi": "Khan Academy phục vụ cho xu hướng ảm đạm này.",
+      "usageTip": "Dùng khi đáp ứng nhu cầu của một nhóm người cụ thể.",
+      "level": "C1",
+      "topic": "Educational Technology",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-5-in-vain",
+      "word": "in vain",
+      "ipa": "/ɪn veɪn/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "vô ích, không thành công",
+      "definitionEn": "without any success",
+      "example": "Schools have spent millions on technology, but the effort has been in vain.",
+      "exampleVi": "Các trường học đã chi hàng triệu đô cho công nghệ, nhưng nỗ lực đó đều vô ích.",
+      "usageTip": "Thường đứng cuối câu để nhấn mạnh sự thất bại của một nỗ lực.",
+      "level": "C1",
+      "topic": "Educational Technology",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    }
+  ],
+  "journey": {
+    "id": "journey-complete-ielts-u6-it-society",
+    "slug": "complete-ielts-u6-it-society",
+    "title": "Revolutionizing Education with Khan Academy",
+    "subtitle": "Làm chủ từ vựng và kỹ năng đọc hiểu về công nghệ giáo dục",
+    "levelRange": "C1",
+    "primaryLevel": "C1",
+    "theme": "violet",
+    "emoji": "🎓",
+    "sourceInspiration": "Complete IELTS Bands 6.5-7.5",
+    "description": "Khám phá cách Khan Academy thay đổi phương pháp giảng dạy truyền thống thông qua việc 'đảo ngược' lớp học.",
+    "storySetting": "Bạn đang nghiên cứu về những đổi mới trong giáo dục tại một hội thảo công nghệ quốc tế.",
+    "trophyName": "Tech Education Pioneer",
+    "stages": [
+      {
+        "id": "complete-ielts-u6-it-society-1",
+        "journeyId": "journey-complete-ielts-u6-it-society",
+        "order": 1,
+        "title": "Revolutionizing Education with Khan Academy Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Complete IELTS Bands 6.5-7.5.",
+        "vocabIds": [
+          "v-complete-ielts-1-gloss-over",
+          "v-complete-ielts-2-enamoured-wi",
+          "v-complete-ielts-3-rote",
+          "v-complete-ielts-4-cater-to",
+          "v-complete-ielts-5-in-vain"
+        ]
+      },
+      {
+        "id": "complete-ielts-u6-it-society-2",
+        "journeyId": "journey-complete-ielts-u6-it-society",
+        "order": 2,
+        "title": "Revolutionizing Education with Khan Academy Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-complete-ielts-1",
+            "sentence": "Teachers often gloss over the small steps in math problems.",
+            "meaningVi": "Giáo viên thường bỏ qua các bước nhỏ trong các bài toán.",
+            "speaker": "Educational Consultant",
+            "accent": "en-US",
+            "blankWord": "gloss over",
+            "options": [
+              "gloss over",
+              "gloss up",
+              "gloss in",
+              "gloss out"
+            ],
+            "hint": "Cụm từ có nghĩa là tránh thảo luận chi tiết."
+          },
+          {
+            "id": "l-complete-ielts-2",
+            "sentence": "Not all educators are enamoured with Khan and his site.",
+            "meaningVi": "Không phải tất cả các nhà giáo dục đều say mê Khan và trang web của ông ấy.",
+            "speaker": "Researcher",
+            "accent": "en-US",
+            "blankWord": "enamoured with",
+            "options": [
+              "enamoured with",
+              "enamoured for",
+              "enamoured by",
+              "enamoured at"
+            ],
+            "hint": "Tính từ chỉ sự yêu thích, say mê."
+          },
+          {
+            "id": "l-complete-ielts-3",
+            "sentence": "The efforts to improve classroom technology have been in vain.",
+            "meaningVi": "Những nỗ lực cải thiện công nghệ lớp học đều vô ích.",
+            "speaker": "School Principal",
+            "accent": "en-US",
+            "blankWord": "in vain",
+            "options": [
+              "in vain",
+              "in loss",
+              "in fail",
+              "in void"
+            ],
+            "hint": "Cụm từ chỉ sự thất bại, không có kết quả."
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u6-it-society-3",
+        "journeyId": "journey-complete-ielts-u6-it-society",
+        "order": 3,
+        "title": "Revolutionizing Education with Khan Academy Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-complete-ielts-1",
+            "promptVi": "Việc học vẹt không giúp học sinh hiểu sâu vấn đề.",
+            "targetSentence": "Learning by rote does not help students understand deeply.",
+            "chunks": [
+              "Learning by rote",
+              "does not help",
+              "students understand deeply."
+            ],
+            "grammarNote": "Cấu trúc 'Learning by rote' đóng vai trò là chủ ngữ."
+          },
+          {
+            "id": "s-complete-ielts-2",
+            "promptVi": "Họ đã cố gắng thay đổi hệ thống nhưng vô ích.",
+            "targetSentence": "They tried to change the system but in vain.",
+            "chunks": [
+              "They tried to",
+              "change the system",
+              "but in vain."
+            ],
+            "grammarNote": "'In vain' là một trạng ngữ chỉ kết quả."
+          },
+          {
+            "id": "s-complete-ielts-3",
+            "promptVi": "Trang web này đáp ứng nhu cầu của học sinh hiện đại.",
+            "targetSentence": "This website caters to the needs of modern students.",
+            "chunks": [
+              "This website caters",
+              "to the needs",
+              "of modern students."
+            ],
+            "grammarNote": "Cấu trúc 'cater to' đi với danh từ chỉ đối tượng."
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u6-it-society-4",
+        "journeyId": "journey-complete-ielts-u6-it-society",
+        "order": 4,
+        "title": "Revolutionizing Education with Khan Academy Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-complete-ielts-1",
+            "question": "Tại sao một số nhà giáo dục chỉ trích Khan Academy?",
+            "options": [
+              "Vì nó quá đắt đỏ",
+              "Vì nó dựa trên các kỹ thuật giảng dạy cũ",
+              "Vì nó không có video toán học",
+              "Vì nó chỉ dành cho học sinh giỏi"
+            ],
+            "correctIndex": 1,
+            "explanation": "Gary Stager cho rằng nó chỉ là phiên bản công nghệ cao của việc giảng dạy và luyện tập cũ kỹ.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-complete-ielts-2",
+            "question": "Cụm từ 'in essence' trong bài có nghĩa là gì?",
+            "options": [
+              "Thực tế là",
+              "Về cơ bản",
+              "Có lẽ là",
+              "Đáng tiếc là"
+            ],
+            "correctIndex": 1,
+            "explanation": "In essence dùng để chỉ những đặc điểm quan trọng nhất của một vấn đề.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-complete-ielts-3",
+            "question": "Việc 'đảo ngược' lớp học (flipping) có nghĩa là gì?",
+            "options": [
+              "Học sinh dạy giáo viên",
+              "Học ở nhà, làm bài tập ở lớp",
+              "Học ở lớp, làm bài tập ở nhà",
+              "Không cần giáo viên"
+            ],
+            "correctIndex": 1,
+            "explanation": "Đảo ngược lớp học là xem bài giảng ở nhà và làm bài tập tại lớp.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-complete-ielts-4",
+            "question": "Tại sao Khan Academy khó áp dụng cho môn lịch sử?",
+            "options": [
+              "Vì thiếu video",
+              "Vì nó quá khó",
+              "Vì các câu hỏi không có đáp án đúng/sai rõ ràng",
+              "Vì học sinh không thích lịch sử"
+            ],
+            "correctIndex": 2,
+            "explanation": "Phần mềm của Khan chỉ xử lý tốt các câu hỏi có đáp án rõ ràng như toán học.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u6-it-society-5",
+        "journeyId": "journey-complete-ielts-u6-it-society",
+        "order": 5,
+        "title": "Boss: The Education Reformer",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Tech Education Pioneer!",
+        "bossName": "The Education Reformer",
+        "bossRole": "Chuyên gia cải cách giáo dục",
+        "bossEmoji": "👩‍🏫",
+        "bossTaunt": "Can you master the logic behind the flipped classroom?",
+        "listeningItems": [
+          {
+            "id": "b-complete-ielts-l1",
+            "sentence": "The idea is to invert the normal rhythms of school.",
+            "meaningVi": "Ý tưởng là đảo ngược nhịp độ bình thường của trường học.",
+            "speaker": "Teacher",
+            "accent": "en-US",
+            "blankWord": "invert",
+            "options": [
+              "invert",
+              "insert",
+              "invest",
+              "invent"
+            ],
+            "hint": "Động từ có nghĩa là đảo ngược."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-complete-ielts-s1",
+            "promptVi": "Họ đang cố gắng thay đổi cách mọi người học tập.",
+            "targetSentence": "They are trying to change how people learn.",
+            "chunks": [
+              "They are",
+              "trying to",
+              "change how",
+              "people learn."
+            ],
+            "grammarNote": "Sử dụng mệnh đề danh từ 'how people learn' làm tân ngữ."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-complete-ielts-q1",
+            "question": "Từ 'dismal' trong 'dismal trend' mang nghĩa gì?",
+            "options": [
+              "Tươi sáng",
+              "Ảm đạm, buồn chán",
+              "Phức tạp",
+              "Tiến bộ"
+            ],
+            "correctIndex": 1,
+            "explanation": "Dismal mô tả một tình trạng tiêu cực hoặc thiếu hy vọng.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-complete-ielts-1",
+            "promptVi": "Nói về việc thay đổi phương pháp học.",
+            "targetPhrase": "We need to invert the normal rhythms.",
+            "ipa": "/wiː niːd tuː ɪnˈvɜːt ðə ˈnɔːml ˈrɪðəmz/",
+            "tip": "Nhấn mạnh vào từ 'invert' để làm nổi bật sự thay đổi."
+          },
+          {
+            "id": "sp-complete-ielts-2",
+            "promptVi": "Nói về sự nỗ lực vô ích.",
+            "targetPhrase": "The effort was in vain.",
+            "ipa": "/ði ˈefət wɒz ɪn veɪn/",
+            "tip": "Đọc chậm ở cụm 'in vain' để thể hiện cảm xúc thất vọng."
+          }
+        ]
+      }
+    ]
+  }
+}

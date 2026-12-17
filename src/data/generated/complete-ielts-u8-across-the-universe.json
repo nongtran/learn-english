@@ -1,0 +1,359 @@
+{
+  "meta": {
+    "sourceFile": "Complete IELTS Bands 6.5-7.5",
+    "generatedAt": "2026-12-17T14:22:54.252Z"
+  },
+  "vocab": [
+    {
+      "id": "v-complete-ielts-1-chiefly",
+      "word": "chiefly",
+      "ipa": "/ˈtʃiːfli/",
+      "partOfSpeech": "adv",
+      "meaningVi": "chủ yếu",
+      "definitionEn": "mainly; mostly",
+      "example": "The problem is chiefly historical.",
+      "exampleVi": "Vấn đề này chủ yếu mang tính lịch sử.",
+      "usageTip": "Dùng để nhấn mạnh nguyên nhân hoặc lý do chính.",
+      "level": "C1",
+      "topic": "Scientific Collaboration",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-2-domain",
+      "word": "domain",
+      "ipa": "/dəʊˈmeɪn/",
+      "partOfSpeech": "n",
+      "meaningVi": "lĩnh vực",
+      "definitionEn": "a particular subject or activity that someone controls or deals with",
+      "example": "This is a domain heavily populated by biologists.",
+      "exampleVi": "Đây là lĩnh vực tập trung đông đảo các nhà sinh học.",
+      "usageTip": "Thường dùng trong văn phong học thuật hoặc chuyên môn.",
+      "level": "C1",
+      "topic": "Scientific Collaboration",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-3-evolve",
+      "word": "evolve",
+      "ipa": "/ɪˈvɒlv/",
+      "partOfSpeech": "v",
+      "meaningVi": "phát triển, tiến hóa",
+      "definitionEn": "to develop gradually",
+      "example": "The two communities have evolved in different ways.",
+      "exampleVi": "Hai cộng đồng đã phát triển theo những cách khác nhau.",
+      "usageTip": "Dùng cho sự thay đổi chậm rãi theo thời gian.",
+      "level": "C1",
+      "topic": "Scientific Collaboration",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-4-undertake",
+      "word": "undertake",
+      "ipa": "/ˌʌndəˈteɪk/",
+      "partOfSpeech": "v",
+      "meaningVi": "đảm nhận, thực hiện",
+      "definitionEn": "to be responsible for a project or task that will take a long time or be difficult",
+      "example": "They will undertake an overland expedition to the South Pole.",
+      "exampleVi": "Họ sẽ thực hiện một chuyến thám hiểm đường bộ tới Nam Cực.",
+      "usageTip": "Dùng cho các dự án lớn hoặc công việc khó khăn.",
+      "level": "C1",
+      "topic": "Scientific Collaboration",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-5-in-collabora",
+      "word": "in collaboration with",
+      "ipa": "/ɪn kəˌlæbəˈreɪʃn wɪð/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "hợp tác với",
+      "definitionEn": "working together with someone",
+      "example": "The project was done in collaboration with the local government.",
+      "exampleVi": "Dự án được thực hiện với sự hợp tác của chính quyền địa phương.",
+      "usageTip": "Cụm từ trang trọng dùng trong công việc và nghiên cứu.",
+      "level": "C1",
+      "topic": "Scientific Collaboration",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    }
+  ],
+  "journey": {
+    "id": "journey-complete-ielts-u8-across-the-universe",
+    "slug": "complete-ielts-u8-across-the-universe",
+    "title": "Exploring Earth and Space Together",
+    "subtitle": "Khám phá sự kết nối giữa bảo tồn môi trường và thám hiểm vũ trụ",
+    "levelRange": "C1",
+    "primaryLevel": "C1",
+    "theme": "violet",
+    "emoji": "🚀",
+    "sourceInspiration": "Complete IELTS Bands 6.5-7.5",
+    "description": "Tìm hiểu cách các tổ chức từ thiện kết nối việc nghiên cứu Trái Đất với các dự án thám hiểm không gian đầy tham vọng.",
+    "storySetting": "Bạn đang tham gia một buổi hội thảo về sự hợp tác quốc tế trong nghiên cứu khoa học tại một tổ chức từ thiện không gian.",
+    "trophyName": "Space Exploration Pioneer",
+    "stages": [
+      {
+        "id": "complete-ielts-u8-across-the-universe-1",
+        "journeyId": "journey-complete-ielts-u8-across-the-universe",
+        "order": 1,
+        "title": "Exploring Earth and Space Together Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Complete IELTS Bands 6.5-7.5.",
+        "vocabIds": [
+          "v-complete-ielts-1-chiefly",
+          "v-complete-ielts-2-domain",
+          "v-complete-ielts-3-evolve",
+          "v-complete-ielts-4-undertake",
+          "v-complete-ielts-5-in-collabora"
+        ]
+      },
+      {
+        "id": "complete-ielts-u8-across-the-universe-2",
+        "journeyId": "journey-complete-ielts-u8-across-the-universe",
+        "order": 2,
+        "title": "Exploring Earth and Space Together Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-complete-ielts-1",
+            "sentence": "The reason for this dichotomous existence is chiefly historical.",
+            "meaningVi": "Lý do cho sự tồn tại phân đôi này chủ yếu là do lịch sử.",
+            "speaker": "Researcher (UK)",
+            "accent": "en-GB",
+            "blankWord": "chiefly",
+            "options": [
+              "chiefly",
+              "mainly",
+              "primarily",
+              "mostly"
+            ],
+            "hint": "Từ này có nghĩa là 'chủ yếu'."
+          },
+          {
+            "id": "l-complete-ielts-2",
+            "sentence": "The study of Earth and its environment is a domain heavily populated by biologists.",
+            "meaningVi": "Việc nghiên cứu Trái Đất và môi trường là một lĩnh vực tập trung nhiều nhà sinh học.",
+            "speaker": "Professor (UK)",
+            "accent": "en-GB",
+            "blankWord": "domain",
+            "options": [
+              "domain",
+              "field",
+              "area",
+              "sector"
+            ],
+            "hint": "Từ này chỉ một lĩnh vực chuyên môn."
+          },
+          {
+            "id": "l-complete-ielts-3",
+            "sentence": "The Foundation helped fund a large archaeology project in collaboration with the Syrian government.",
+            "meaningVi": "Tổ chức đã giúp tài trợ một dự án khảo cổ lớn với sự hợp tác của chính phủ Syria.",
+            "speaker": "Coordinator (UK)",
+            "accent": "en-GB",
+            "blankWord": "collaboration",
+            "options": [
+              "collaboration",
+              "cooperation",
+              "partnership",
+              "alliance"
+            ],
+            "hint": "Cụm từ chỉ việc làm việc cùng nhau."
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u8-across-the-universe-3",
+        "journeyId": "journey-complete-ielts-u8-across-the-universe",
+        "order": 3,
+        "title": "Exploring Earth and Space Together Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-complete-ielts-1",
+            "promptVi": "Việc bảo vệ rừng có thể trở thành một quyết định kinh tế hợp lý.",
+            "targetSentence": "Protecting the forests can become a sensible economic decision.",
+            "chunks": [
+              "Protecting the forests",
+              "can become a",
+              "sensible economic decision."
+            ],
+            "grammarNote": "Sử dụng danh động từ (Gerund) làm chủ ngữ."
+          },
+          {
+            "id": "s-complete-ielts-2",
+            "promptVi": "Họ đã thực hiện một chuyến thám hiểm tới Nam Cực.",
+            "targetSentence": "They will undertake an overland expedition to the South Pole.",
+            "chunks": [
+              "They will undertake",
+              "an overland expedition",
+              "to the South",
+              "Pole."
+            ],
+            "grammarNote": "Động từ 'undertake' thường đi với các dự án dài hạn."
+          },
+          {
+            "id": "s-complete-ielts-3",
+            "promptVi": "Hai lĩnh vực này có nhiều mối liên kết cùng có lợi.",
+            "targetSentence": "The two fields have many mutually beneficial links.",
+            "chunks": [
+              "The two",
+              "fields have",
+              "many mutually",
+              "beneficial links."
+            ],
+            "grammarNote": "Trạng từ 'mutually' bổ nghĩa cho tính từ 'beneficial'."
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u8-across-the-universe-4",
+        "journeyId": "journey-complete-ielts-u8-across-the-universe",
+        "order": 4,
+        "title": "Exploring Earth and Space Together Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-complete-ielts-1",
+            "question": "Tại sao tác giả cho rằng sự tách biệt giữa hai cộng đồng là không cần thiết?",
+            "options": [
+              "Vì chúng có chung nguồn gốc từ khát khao hiểu biết của con người.",
+              "Vì chúng cùng sử dụng chung một ngân sách.",
+              "Vì chúng không có sự khác biệt về chuyên môn.",
+              "Vì chúng đều tập trung vào việc bảo vệ Trái Đất."
+            ],
+            "correctIndex": 0,
+            "explanation": "Tác giả nhấn mạnh cả hai đều xuất phát từ khát khao hiểu biết về môi trường và vị trí của chúng ta.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-complete-ielts-2",
+            "question": "Từ 'dichotomous' trong bài có nghĩa là gì?",
+            "options": [
+              "Phân đôi, chia rẽ",
+              "Hợp nhất",
+              "Tương đồng",
+              "Phức tạp"
+            ],
+            "correctIndex": 0,
+            "explanation": "Dichotomous ám chỉ sự chia tách thành hai phần đối lập.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-complete-ielts-3",
+            "question": "Dự án ở Guatemala đã thành công nhờ cách tiếp cận nào?",
+            "options": [
+              "Tăng cường giá trị kinh tế của rừng thông qua du lịch.",
+              "Ngăn cản hoàn toàn hoạt động của con người.",
+              "Sử dụng công nghệ để phá hủy rừng.",
+              "Chỉ tập trung vào nghiên cứu sinh học."
+            ],
+            "correctIndex": 0,
+            "explanation": "Dự án biến việc bảo vệ rừng thành một quyết định kinh tế có lợi cho cộng đồng địa phương.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-complete-ielts-4",
+            "question": "Cấu trúc 'it is not uncommon for' có nghĩa là gì?",
+            "options": [
+              "Rất hiếm khi xảy ra",
+              "Thường xuyên xảy ra",
+              "Không bao giờ xảy ra",
+              "Chắc chắn sẽ xảy ra"
+            ],
+            "correctIndex": 1,
+            "explanation": "Đây là cách nói giảm nói tránh để chỉ một việc xảy ra khá thường xuyên.",
+            "category": "Idiom"
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u8-across-the-universe-5",
+        "journeyId": "journey-complete-ielts-u8-across-the-universe",
+        "order": 5,
+        "title": "Boss: The Foundation Director",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Space Exploration Pioneer!",
+        "bossName": "The Foundation Director",
+        "bossRole": "Giám đốc Tổ chức",
+        "bossEmoji": "🏛️",
+        "bossTaunt": "Can you prove that environmental science and space exploration are truly linked?",
+        "listeningItems": [
+          {
+            "id": "b-complete-ielts-l1",
+            "sentence": "The Foundation was established for the purposes of fostering such links.",
+            "meaningVi": "Tổ chức được thành lập với mục đích thúc đẩy những mối liên kết như vậy.",
+            "speaker": "Director (UK)",
+            "accent": "en-GB",
+            "blankWord": "fostering",
+            "options": [
+              "fostering",
+              "encouraging",
+              "promoting",
+              "developing"
+            ],
+            "hint": "Từ này có nghĩa là thúc đẩy hoặc nuôi dưỡng."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-complete-ielts-s1",
+            "promptVi": "Chúng ta nên xem chúng như một chuỗi liên tục của sự khám phá.",
+            "targetSentence": "We should see them as a continuum of exploration.",
+            "chunks": [
+              "We should see",
+              "them as a",
+              "continuum of exploration."
+            ],
+            "grammarNote": "Continuum chỉ một chuỗi liên tục không đứt đoạn."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-complete-ielts-q1",
+            "question": "Mục đích chính của việc tài trợ cho các dự án như thám hiểm hang động là gì?",
+            "options": [
+              "Để giải trí cho các nhà khoa học.",
+              "Để nâng cao tiêu chuẩn chọn lựa phi hành gia.",
+              "Để tìm kiếm kho báu trong hang.",
+              "Để chứng minh hang động là nơi sống tốt."
+            ],
+            "correctIndex": 1,
+            "explanation": "Nghiên cứu tâm lý trong hang động giúp NASA cải thiện tiêu chuẩn chọn lựa phi hành gia.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-complete-ielts-1",
+            "promptVi": "Nói: 'Chúng tôi đang hợp tác với chính phủ.'",
+            "targetPhrase": "We are working in collaboration with the government.",
+            "ipa": "/wiː ɑː ˈwɜːkɪŋ ɪn kəˌlæbəˈreɪʃn wɪð ðə ˈɡʌvənmənt/",
+            "tip": "Nhấn mạnh vào từ 'collaboration' để thể hiện sự chuyên nghiệp."
+          },
+          {
+            "id": "sp-complete-ielts-2",
+            "promptVi": "Nói: 'Đó là một cách tiếp cận mới lạ.'",
+            "targetPhrase": "That is a novel approach.",
+            "ipa": "/ðæt ɪz ə ˈnɒvl əˈprəʊtʃ/",
+            "tip": "Phát âm rõ âm 'v' trong 'novel'."
+          }
+        ]
+      }
+    ]
+  }
+}

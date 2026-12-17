@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "sourceFile": "Complete IELTS Bands 6.5-7.5",
+    "generatedAt": "2026-12-17T14:22:00.394Z"
+  },
+  "vocab": [
+    {
+      "id": "v-complete-ielts-1-master",
+      "word": "master",
+      "ipa": "/ˈmæstər/",
+      "partOfSpeech": "verb",
+      "meaningVi": "thông thạo, nắm vững",
+      "definitionEn": "to learn how to do something well",
+      "example": "She managed to master the complex grammar rules.",
+      "exampleVi": "Cô ấy đã xoay xở để nắm vững các quy tắc ngữ pháp phức tạp.",
+      "usageTip": "Thường dùng khi nói về việc học một kỹ năng khó.",
+      "level": "C1",
+      "topic": "Cognitive Linguistics",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-2-haphazard",
+      "word": "haphazard",
+      "ipa": "/hæpˈhæzərd/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "bừa bãi, thiếu kế hoạch",
+      "definitionEn": "not having an obvious order or plan",
+      "example": "The books were arranged in a haphazard way.",
+      "exampleVi": "Những cuốn sách được sắp xếp một cách bừa bãi.",
+      "usageTip": "Dùng để mô tả sự thiếu tổ chức.",
+      "level": "C1",
+      "topic": "Cognitive Linguistics",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-3-hypothesise",
+      "word": "hypothesise",
+      "ipa": "/haɪˈpɒθəsaɪz/",
+      "partOfSpeech": "verb",
+      "meaningVi": "đưa ra giả thuyết",
+      "definitionEn": "to suggest an explanation for something not yet proved",
+      "example": "Scientists hypothesise that climate change is accelerating.",
+      "exampleVi": "Các nhà khoa học đưa ra giả thuyết rằng biến đổi khí hậu đang tăng tốc.",
+      "usageTip": "Thường dùng trong văn phong học thuật.",
+      "level": "C1",
+      "topic": "Cognitive Linguistics",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-4-consistent",
+      "word": "consistent",
+      "ipa": "/kənˈsɪstənt/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "nhất quán, kiên định",
+      "definitionEn": "always behaving or happening in a similar way",
+      "example": "His performance has been consistent throughout the year.",
+      "exampleVi": "Hiệu suất của anh ấy rất nhất quán trong suốt cả năm.",
+      "usageTip": "Nhấn mạnh sự ổn định.",
+      "level": "C1",
+      "topic": "Cognitive Linguistics",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-5-overwhelming",
+      "word": "overwhelmingly",
+      "ipa": "/ˌəʊvəˈwelmɪŋli/",
+      "partOfSpeech": "adverb",
+      "meaningVi": "một cách áp đảo",
+      "definitionEn": "very strongly or completely",
+      "example": "The proposal was overwhelmingly accepted.",
+      "exampleVi": "Đề xuất đã được chấp nhận một cách áp đảo.",
+      "usageTip": "Dùng để nhấn mạnh mức độ cao.",
+      "level": "C1",
+      "topic": "Cognitive Linguistics",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    }
+  ],
+  "journey": {
+    "id": "journey-complete-ielts-u2-colour-my-world",
+    "slug": "complete-ielts-u2-colour-my-world",
+    "title": "Mastering English Colour Concepts",
+    "subtitle": "Nắm vững từ vựng và cấu trúc về màu sắc",
+    "levelRange": "C1",
+    "primaryLevel": "C1",
+    "theme": "violet",
+    "emoji": "🎨",
+    "sourceInspiration": "Complete IELTS Bands 6.5-7.5",
+    "description": "Khám phá cách trẻ em học từ vựng về màu sắc và cải thiện kỹ năng đọc hiểu chuyên sâu.",
+    "storySetting": "Bạn đang tham gia một nghiên cứu khoa học tại Đại học Stanford về cách ngôn ngữ ảnh hưởng đến tư duy.",
+    "trophyName": "Language Insight Expert",
+    "stages": [
+      {
+        "id": "complete-ielts-u2-colour-my-world-1",
+        "journeyId": "journey-complete-ielts-u2-colour-my-world",
+        "order": 1,
+        "title": "Mastering English Colour Concepts Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Complete IELTS Bands 6.5-7.5.",
+        "vocabIds": [
+          "v-complete-ielts-1-master",
+          "v-complete-ielts-2-haphazard",
+          "v-complete-ielts-3-hypothesise",
+          "v-complete-ielts-4-consistent",
+          "v-complete-ielts-5-overwhelming"
+        ]
+      },
+      {
+        "id": "complete-ielts-u2-colour-my-world-2",
+        "journeyId": "journey-complete-ielts-u2-colour-my-world",
+        "order": 2,
+        "title": "Mastering English Colour Concepts Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng US",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-complete-ielts-1",
+            "sentence": "Children who are brought up in English speaking homes successfully master the use of hundreds of words.",
+            "meaningVi": "Trẻ em lớn lên trong các gia đình nói tiếng Anh thành công trong việc nắm vững hàng trăm từ vựng.",
+            "speaker": "Researcher",
+            "accent": "en-US",
+            "blankWord": "master",
+            "options": [
+              "master",
+              "mastery",
+              "masters",
+              "mastered"
+            ],
+            "hint": "Từ này có nghĩa là học thành thạo một kỹ năng."
+          },
+          {
+            "id": "l-complete-ielts-2",
+            "sentence": "Their mapping of objects to individual colors is haphazard and interchangeable.",
+            "meaningVi": "Việc liên kết đồ vật với các màu sắc riêng lẻ của chúng rất bừa bãi và có thể thay thế cho nhau.",
+            "speaker": "Scientist",
+            "accent": "en-US",
+            "blankWord": "haphazard",
+            "options": [
+              "haphazard",
+              "systematic",
+              "consistent",
+              "unique"
+            ],
+            "hint": "Từ này mô tả sự thiếu trật tự."
+          },
+          {
+            "id": "l-complete-ielts-3",
+            "sentence": "Performance was at its most consistent when children were both trained and tested on post-nominal adjectives.",
+            "meaningVi": "Hiệu suất đạt mức nhất quán nhất khi trẻ được huấn luyện và kiểm tra với các tính từ đứng sau danh từ.",
+            "speaker": "Professor",
+            "accent": "en-US",
+            "blankWord": "consistent",
+            "options": [
+              "consistent",
+              "haphazard",
+              "unique",
+              "novel"
+            ],
+            "hint": "Từ này có nghĩa là ổn định, không thay đổi."
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u2-colour-my-world-3",
+        "journeyId": "journey-complete-ielts-u2-colour-my-world",
+        "order": 3,
+        "title": "Mastering English Colour Concepts Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-complete-ielts-1",
+            "promptVi": "Các nhà khoa học đã đưa ra giả thuyết rằng sự kém cỏi của trẻ em có thể liên quan đến cách sử dụng từ ngữ.",
+            "targetSentence": "Scientists hypothesise that children's incompetence may be linked to the way words are used.",
+            "chunks": [
+              "Scientists hypothesise that",
+              "children's incompetence",
+              "may be linked to",
+              "the way words are used."
+            ],
+            "grammarNote": "Cấu trúc bị động 'be linked to' dùng để chỉ mối quan hệ nguyên nhân - kết quả."
+          },
+          {
+            "id": "s-complete-ielts-2",
+            "promptVi": "Hầu hết những gì trẻ nghe được từ người lớn thực tế sẽ không giúp ích cho việc học màu sắc.",
+            "targetSentence": "Most of what children hear from adults will in fact be unhelpful in learning.",
+            "chunks": [
+              "Most of what children hear",
+              "from adults",
+              "will in fact be",
+              "unhelpful in learning."
+            ],
+            "grammarNote": "Cụm 'in fact' dùng để nhấn mạnh sự thật trái ngược với mong đợi."
+          },
+          {
+            "id": "s-complete-ielts-3",
+            "promptVi": "Trẻ em được nuôi dạy trong các gia đình nói tiếng Anh đã nắm vững hàng trăm từ vựng.",
+            "targetSentence": "Children brought up in English speaking homes successfully master hundreds of words.",
+            "chunks": [
+              "Children brought up",
+              "in English speaking homes",
+              "successfully master",
+              "hundreds of words."
+            ],
+            "grammarNote": "Mệnh đề quan hệ rút gọn 'brought up' thay thế cho 'who are brought up'."
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u2-colour-my-world-4",
+        "journeyId": "journey-complete-ielts-u2-colour-my-world",
+        "order": 4,
+        "title": "Mastering English Colour Concepts Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-complete-ielts-1",
+            "question": "Từ 'haphazard' trong bài đọc có nghĩa gần nhất với từ nào?",
+            "options": [
+              "Organized",
+              "Random",
+              "Systematic",
+              "Consistent"
+            ],
+            "correctIndex": 1,
+            "explanation": "Haphazard có nghĩa là bừa bãi, không có kế hoạch, tương đương với random.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-complete-ielts-2",
+            "question": "Tại sao trẻ em gặp khó khăn với từ chỉ màu sắc theo nghiên cứu?",
+            "options": [
+              "Vì màu sắc quá phức tạp",
+              "Vì tính từ màu sắc thường đứng trước danh từ",
+              "Vì trẻ không thích màu sắc",
+              "Vì trẻ không nghe người lớn nói"
+            ],
+            "correctIndex": 1,
+            "explanation": "Bài đọc chỉ ra rằng vị trí của tính từ màu sắc (trước danh từ) gây khó khăn cho trẻ.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-complete-ielts-3",
+            "question": "Cấu trúc 'post-nominal' có nghĩa là gì?",
+            "options": [
+              "Tính từ đứng trước danh từ",
+              "Tính từ đứng sau danh từ",
+              "Danh từ đứng sau động từ",
+              "Trạng từ đứng đầu câu"
+            ],
+            "correctIndex": 1,
+            "explanation": "Post-nominal nghĩa là đứng sau danh từ (ví dụ: The cup is blue).",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-complete-ielts-4",
+            "question": "Chọn từ phù hợp để hoàn thành câu: 'The team _____ that the new method would work.'",
+            "options": [
+              "hypothesised",
+              "mastered",
+              "haphazard",
+              "consistent"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cần một động từ để chỉ việc đưa ra giả thuyết.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u2-colour-my-world-5",
+        "journeyId": "journey-complete-ielts-u2-colour-my-world",
+        "order": 5,
+        "title": "Boss: Professor Lexicon",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Language Insight Expert!",
+        "bossName": "Professor Lexicon",
+        "bossRole": "Giáo sư Ngôn ngữ học",
+        "bossEmoji": "👨‍🏫",
+        "bossTaunt": "Can you master the complexities of English word order?",
+        "listeningItems": [
+          {
+            "id": "b-complete-ielts-l1",
+            "sentence": "The researchers were looking for inconsistencies in children's knowledge of word order.",
+            "meaningVi": "Các nhà nghiên cứu đang tìm kiếm những sự thiếu nhất quán trong kiến thức của trẻ về trật tự từ.",
+            "speaker": "Professor",
+            "accent": "en-US",
+            "blankWord": "inconsistencies",
+            "options": [
+              "inconsistencies",
+              "consistencies",
+              "competence",
+              "hypotheses"
+            ],
+            "hint": "Đây là danh từ chỉ sự không nhất quán."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-complete-ielts-s1",
+            "promptVi": "Trẻ em học từ vựng về màu sắc chậm hơn dự kiến.",
+            "targetSentence": "Children learn colour words slower than expected.",
+            "chunks": [
+              "Children learn",
+              "colour words",
+              "slower than",
+              "expected."
+            ],
+            "grammarNote": "Sử dụng so sánh hơn với trạng từ 'slower'."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-complete-ielts-q1",
+            "question": "Từ nào trái nghĩa với 'consistent'?",
+            "options": [
+              "Steady",
+              "Reliable",
+              "Erratic",
+              "Constant"
+            ],
+            "correctIndex": 2,
+            "explanation": "Erratic có nghĩa là thất thường, trái ngược với sự nhất quán.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-complete-ielts-1",
+            "promptVi": "Hãy nói: 'Tôi đã nắm vững kiến thức này.'",
+            "targetPhrase": "I have mastered this knowledge.",
+            "ipa": "/aɪ həv ˈmæstərd ðɪs ˈnɒlɪdʒ/",
+            "tip": "Nhấn mạnh vào từ 'mastered' để thể hiện sự tự tin."
+          },
+          {
+            "id": "sp-complete-ielts-2",
+            "promptVi": "Hãy nói: 'Đó là một giả thuyết thú vị.'",
+            "targetPhrase": "That is an interesting hypothesis.",
+            "ipa": "/ðæt ɪz ən ˈɪntrəstɪŋ haɪˈpɒθəsɪs/",
+            "tip": "Lên giọng ở cuối câu để thể hiện sự quan tâm."
+          }
+        ]
+      }
+    ]
+  }
+}

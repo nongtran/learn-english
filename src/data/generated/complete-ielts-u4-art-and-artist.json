@@ -1,0 +1,360 @@
+{
+  "meta": {
+    "sourceFile": "Complete IELTS Bands 6.5-7.5",
+    "generatedAt": "2026-12-17T14:22:19.378Z"
+  },
+  "vocab": [
+    {
+      "id": "v-complete-ielts-1-remarkable",
+      "word": "remarkable",
+      "ipa": "/rɪˈmɑːkəbl/",
+      "partOfSpeech": "adj",
+      "meaningVi": "đáng chú ý, xuất sắc",
+      "definitionEn": "Very unusual or noticeable in a way that you admire",
+      "example": "The result was remarkable, with nuances of colour impossible in other media.",
+      "exampleVi": "Kết quả thật đáng kinh ngạc, với những sắc thái màu sắc không thể có ở các phương tiện khác.",
+      "usageTip": "Dùng để khen ngợi một thành tựu hoặc kết quả vượt trội.",
+      "level": "C1",
+      "topic": "Art History and Design",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-2-clarity",
+      "word": "clarity",
+      "ipa": "/ˈklærəti/",
+      "partOfSpeech": "n",
+      "meaningVi": "sự rõ ràng",
+      "definitionEn": "The quality of being clear and easy to understand",
+      "example": "There was a strong demand for clarity in the post-war marketplace.",
+      "exampleVi": "Có một nhu cầu mạnh mẽ về sự rõ ràng trên thị trường thời hậu chiến.",
+      "usageTip": "Thường dùng trong ngữ cảnh giao tiếp hoặc thiết kế.",
+      "level": "C1",
+      "topic": "Art History and Design",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-3-dominant",
+      "word": "dominant",
+      "ipa": "/ˈdɒmɪnənt/",
+      "partOfSpeech": "adj",
+      "meaningVi": "thống trị, chiếm ưu thế",
+      "definitionEn": "Main or most important",
+      "example": "Posters became the dominant means of mass communication.",
+      "exampleVi": "Áp phích đã trở thành phương tiện truyền thông đại chúng chiếm ưu thế.",
+      "usageTip": "Dùng để chỉ thứ gì đó quan trọng hơn hoặc mạnh hơn những thứ khác.",
+      "level": "C1",
+      "topic": "Art History and Design",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-4-exert-an-inf",
+      "word": "exert an influence",
+      "ipa": "/ɪɡˈzɜːt ən ˈɪnfluəns/",
+      "partOfSpeech": "phrase",
+      "meaningVi": "gây ảnh hưởng",
+      "definitionEn": "To have an effect",
+      "example": "The Typographic Style continues to exert its influence today.",
+      "exampleVi": "Phong cách Typographic vẫn tiếp tục gây ảnh hưởng đến ngày nay.",
+      "usageTip": "Cụm từ trang trọng, thường dùng trong văn viết học thuật.",
+      "level": "C1",
+      "topic": "Art History and Design",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-5-call-for",
+      "word": "call for",
+      "ipa": "/kɔːl fɔː(r)/",
+      "partOfSpeech": "vp",
+      "meaningVi": "đòi hỏi, cần đến",
+      "definitionEn": "To need or deserve a particular action or quality",
+      "example": "Events such as the Olympics called for universal solutions.",
+      "exampleVi": "Các sự kiện như Thế vận hội đòi hỏi những giải pháp mang tính toàn cầu.",
+      "usageTip": "Dùng khi một tình huống yêu cầu một hành động cụ thể.",
+      "level": "C1",
+      "topic": "Art History and Design",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    }
+  ],
+  "journey": {
+    "id": "journey-complete-ielts-u4-art-and-artist",
+    "slug": "complete-ielts-u4-art-and-artist",
+    "title": "The Evolution of Poster Art",
+    "subtitle": "Khám phá lịch sử và kỹ thuật thiết kế áp phích",
+    "levelRange": "C1",
+    "primaryLevel": "C1",
+    "theme": "violet",
+    "emoji": "🎨",
+    "sourceInspiration": "Complete IELTS Bands 6.5-7.5",
+    "description": "Khám phá hành trình phát triển của nghệ thuật áp phích từ những bản in thô sơ đến phong cách Typographic hiện đại.",
+    "storySetting": "Bạn đang nghiên cứu tài liệu lưu trữ tại một bảo tàng nghệ thuật lịch sử ở Paris.",
+    "trophyName": "Poster Design Historian",
+    "stages": [
+      {
+        "id": "complete-ielts-u4-art-and-artist-1",
+        "journeyId": "journey-complete-ielts-u4-art-and-artist",
+        "order": 1,
+        "title": "The Evolution of Poster Art Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Complete IELTS Bands 6.5-7.5.",
+        "vocabIds": [
+          "v-complete-ielts-1-remarkable",
+          "v-complete-ielts-2-clarity",
+          "v-complete-ielts-3-dominant",
+          "v-complete-ielts-4-exert-an-inf",
+          "v-complete-ielts-5-call-for"
+        ]
+      },
+      {
+        "id": "complete-ielts-u4-art-and-artist-2",
+        "journeyId": "journey-complete-ielts-u4-art-and-artist",
+        "order": 2,
+        "title": "The Evolution of Poster Art Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-complete-ielts-1",
+            "sentence": "The result was remarkable, with nuances of colour impossible in other media.",
+            "meaningVi": "Kết quả thật đáng kinh ngạc, với những sắc thái màu sắc không thể có ở các phương tiện khác.",
+            "speaker": "Art Historian",
+            "accent": "en-GB",
+            "blankWord": "remarkable",
+            "options": [
+              "remarkable",
+              "dominant",
+              "clarity",
+              "decorative"
+            ],
+            "hint": "Tính từ mô tả một kết quả rất ấn tượng."
+          },
+          {
+            "id": "l-complete-ielts-2",
+            "sentence": "Posters became the dominant means of mass communication in the rapidly growing cities.",
+            "meaningVi": "Áp phích trở thành phương tiện truyền thông đại chúng chiếm ưu thế tại các thành phố đang phát triển nhanh chóng.",
+            "speaker": "Narrator",
+            "accent": "en-GB",
+            "blankWord": "dominant",
+            "options": [
+              "dominant",
+              "remarkable",
+              "dogmatic",
+              "durable"
+            ],
+            "hint": "Tính từ chỉ thứ gì đó quan trọng nhất."
+          },
+          {
+            "id": "l-complete-ielts-3",
+            "sentence": "There was a strong demand for clarity in the international post-war marketplace.",
+            "meaningVi": "Có một nhu cầu mạnh mẽ về sự rõ ràng trên thị trường quốc tế thời hậu chiến.",
+            "speaker": "Professor",
+            "accent": "en-GB",
+            "blankWord": "clarity",
+            "options": [
+              "clarity",
+              "spectrum",
+              "format",
+              "palette"
+            ],
+            "hint": "Danh từ chỉ sự dễ hiểu, mạch lạc."
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u4-art-and-artist-3",
+        "journeyId": "journey-complete-ielts-u4-art-and-artist",
+        "order": 3,
+        "title": "The Evolution of Poster Art Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-complete-ielts-1",
+            "promptVi": "Phong cách này vẫn tiếp tục gây ảnh hưởng đến ngày nay.",
+            "targetSentence": "The style continues to exert its influence today.",
+            "chunks": [
+              "The style",
+              "continues to",
+              "exert its influence",
+              "today."
+            ],
+            "grammarNote": "Cấu trúc 'exert an influence' là cụm từ cố định mang tính học thuật cao."
+          },
+          {
+            "id": "s-complete-ielts-2",
+            "promptVi": "Các sự kiện lớn đòi hỏi những giải pháp mang tính toàn cầu.",
+            "targetSentence": "Major events called for universal solutions.",
+            "chunks": [
+              "Major events",
+              "called for",
+              "universal solutions."
+            ],
+            "grammarNote": "Cụm động từ 'call for' có nghĩa là yêu cầu hoặc đòi hỏi."
+          },
+          {
+            "id": "s-complete-ielts-3",
+            "promptVi": "Nghệ thuật áp phích đã thay đổi liên tục trong hai thế kỷ qua.",
+            "targetSentence": "Poster art has changed continuously over the past two centuries.",
+            "chunks": [
+              "Poster art",
+              "has changed continuously",
+              "over the past",
+              "two centuries."
+            ],
+            "grammarNote": "Sử dụng thì hiện tại hoàn thành để diễn tả hành động kéo dài đến hiện tại."
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u4-art-and-artist-4",
+        "journeyId": "journey-complete-ielts-u4-art-and-artist",
+        "order": 4,
+        "title": "The Evolution of Poster Art Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-complete-ielts-1",
+            "question": "Tại sao phương pháp in thạch bản (lithography) lại là một bước tiến quan trọng?",
+            "options": [
+              "Nó rẻ hơn metal type",
+              "Nó cho phép nghệ sĩ vẽ tay các chữ cái",
+              "Nó không cần dùng màu",
+              "Nó giúp tiết kiệm không gian lưu trữ"
+            ],
+            "correctIndex": 1,
+            "explanation": "Văn bản nêu rằng lithography cho phép nghệ sĩ vẽ tay các chữ cái, mở ra nhiều phong cách thiết kế.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-complete-ielts-2",
+            "question": "Từ 'dogmatic' trong bài đọc có nghĩa là gì?",
+            "options": [
+              "Sáng tạo",
+              "Cởi mở",
+              "Cứng nhắc, giáo điều",
+              "Phức tạp"
+            ],
+            "correctIndex": 2,
+            "explanation": "Dogmatic có nghĩa là không sẵn sàng chấp nhận ý kiến khác vì tin rằng mình đúng.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-complete-ielts-3",
+            "question": "Phong cách Typographic Style sử dụng yếu tố nào để tạo cấu trúc?",
+            "options": [
+              "Màu sắc rực rỡ",
+              "Lưới toán học (mathematical grid)",
+              "Hình ảnh trừu tượng",
+              "Chữ viết tay"
+            ],
+            "correctIndex": 1,
+            "explanation": "Bài đọc chỉ rõ phong cách này sử dụng lưới toán học và các quy tắc đồ họa nghiêm ngặt.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-complete-ielts-4",
+            "question": "Điều gì xảy ra với các áp phích ở Paris, Milan và Berlin vào cuối thế kỷ 19?",
+            "options": [
+              "Chúng bị cấm",
+              "Chúng bị đánh cắp khỏi tường",
+              "Chúng không được ưa chuộng",
+              "Chúng được in bằng máy tính"
+            ],
+            "correctIndex": 1,
+            "explanation": "Văn bản ghi rằng chúng phổ biến đến mức bị đánh cắp khỏi tường ngay khi vừa được treo lên.",
+            "category": "Vocabulary"
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u4-art-and-artist-5",
+        "journeyId": "journey-complete-ielts-u4-art-and-artist",
+        "order": 5,
+        "title": "Boss: The Curator",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Poster Design Historian!",
+        "bossName": "The Curator",
+        "bossRole": "Giám tuyển nghệ thuật",
+        "bossEmoji": "🖼️",
+        "bossTaunt": "Can you master the history of design as well as the masters themselves?",
+        "listeningItems": [
+          {
+            "id": "b-complete-ielts-l1",
+            "sentence": "Weingart's liberation of typography was an important foundation for several new styles.",
+            "meaningVi": "Sự giải phóng kiểu chữ của Weingart là nền tảng quan trọng cho một số phong cách mới.",
+            "speaker": "Curator",
+            "accent": "en-GB",
+            "blankWord": "foundation",
+            "options": [
+              "foundation",
+              "spectrum",
+              "format",
+              "clarity"
+            ],
+            "hint": "Danh từ chỉ nền tảng hoặc cơ sở."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-complete-ielts-s1",
+            "promptVi": "Nhiều nhà phê bình cho rằng phong cách này quá lạnh lùng và cứng nhắc.",
+            "targetSentence": "Many critics argued that the style was cold and dogmatic.",
+            "chunks": [
+              "Many critics",
+              "argued that",
+              "the style was",
+              "cold and dogmatic."
+            ],
+            "grammarNote": "Sử dụng tính từ để mô tả đặc điểm của một phong cách nghệ thuật."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-complete-ielts-q1",
+            "question": "Mục đích chính của các áp phích 'broadsides' ban đầu là gì?",
+            "options": [
+              "Trang trí nhà cửa",
+              "Thông báo công cộng và thương mại",
+              "Triển lãm nghệ thuật",
+              "Giảng dạy trong trường học"
+            ],
+            "correctIndex": 1,
+            "explanation": "Văn bản nêu rõ chúng được sử dụng cho các thông báo công cộng và thương mại.",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-complete-ielts-1",
+            "promptVi": "Hãy nói: 'Phong cách này gây ảnh hưởng lớn đến thiết kế hiện đại.'",
+            "targetPhrase": "This style exerts a major influence on modern design.",
+            "ipa": "/ðɪs staɪl ɪɡˈzɜːts ə ˈmeɪdʒə ˈɪnfluəns ɒn ˈmɒdn dɪˈzaɪn/",
+            "tip": "Nhấn mạnh vào từ 'exerts' và 'influence' để thể hiện sự trang trọng."
+          },
+          {
+            "id": "sp-complete-ielts-2",
+            "promptVi": "Hãy nói: 'Chúng ta cần sự rõ ràng trong giao tiếp.'",
+            "targetPhrase": "We need clarity in our communication.",
+            "ipa": "/wiː niːd ˈklærəti ɪn ˈaʊə kəˌmjuːnɪˈkeɪʃn/",
+            "tip": "Phát âm rõ âm 't' ở cuối từ 'clarity'."
+          }
+        ]
+      }
+    ]
+  }
+}

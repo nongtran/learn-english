@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "sourceFile": "Complete IELTS Bands 6.5-7.5",
+    "generatedAt": "2026-12-17T14:22:27.589Z"
+  },
+  "vocab": [
+    {
+      "id": "v-complete-ielts-1-sediment",
+      "word": "sediment",
+      "ipa": "/ˈsed.ɪ.mənt/",
+      "partOfSpeech": "noun",
+      "meaningVi": "trầm tích",
+      "definitionEn": "a layer of sand, stones, etc. that eventually forms a layer of rock",
+      "example": "The fossils were found in deep layers of sediment.",
+      "exampleVi": "Các hóa thạch được tìm thấy trong các lớp trầm tích sâu.",
+      "usageTip": "Thường dùng trong ngữ cảnh địa chất hoặc khảo cổ.",
+      "level": "C1",
+      "topic": "Archaeology and Evolution",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-2-plummet",
+      "word": "plummet",
+      "ipa": "/ˈplʌm.ɪt/",
+      "partOfSpeech": "verb",
+      "meaningVi": "giảm mạnh, tụt dốc",
+      "definitionEn": "to fall suddenly and quickly",
+      "example": "Their population began to plummet after the climate changed.",
+      "exampleVi": "Dân số của họ bắt đầu giảm mạnh sau khi khí hậu thay đổi.",
+      "usageTip": "Dùng để mô tả sự sụt giảm đột ngột về số lượng hoặc giá trị.",
+      "level": "C1",
+      "topic": "Archaeology and Evolution",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-3-widespread",
+      "word": "widespread",
+      "ipa": "/ˈwaɪd.spred/",
+      "partOfSpeech": "adjective",
+      "meaningVi": "phổ biến, lan rộng",
+      "definitionEn": "existing or happening in many places",
+      "example": "The species was widespread across the continent.",
+      "exampleVi": "Loài này đã lan rộng khắp lục địa.",
+      "usageTip": "Nhấn mạnh sự phân bố rộng rãi.",
+      "level": "C1",
+      "topic": "Archaeology and Evolution",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-5-erode",
+      "word": "erode",
+      "ipa": "/ɪˈrəʊd/",
+      "partOfSpeech": "verb",
+      "meaningVi": "xói mòn",
+      "definitionEn": "to gradually damage or remove by water, wind, or rain",
+      "example": "The cliffs are being eroded by the sea.",
+      "exampleVi": "Các vách đá đang bị biển xói mòn.",
+      "usageTip": "Thường dùng cho tác động của thiên nhiên lên bề mặt đất đá.",
+      "level": "C1",
+      "topic": "Archaeology and Evolution",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    }
+  ],
+  "journey": {
+    "id": "journey-complete-ielts-u5-stepping-back-in-time",
+    "slug": "complete-ielts-u5-stepping-back-in-time",
+    "title": "Uncovering Secrets of the Past",
+    "subtitle": "Làm chủ từ vựng khảo cổ và kỹ năng nghe hiểu",
+    "levelRange": "C1",
+    "primaryLevel": "C1",
+    "theme": "violet",
+    "emoji": "🏺",
+    "sourceInspiration": "Complete IELTS Bands 6.5-7.5",
+    "description": "Khám phá thế giới khảo cổ học, tìm hiểu về quá trình hình thành hóa thạch và sự sinh tồn của loài người cổ đại.",
+    "storySetting": "Bạn đang tham gia một buổi hội thảo chuyên sâu cùng các nhà khảo cổ học tại một di chỉ cổ đại.",
+    "trophyName": "Archaeology Expert",
+    "stages": [
+      {
+        "id": "complete-ielts-u5-stepping-back-in-time-1",
+        "journeyId": "journey-complete-ielts-u5-stepping-back-in-time",
+        "order": 1,
+        "title": "Uncovering Secrets of the Past Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Complete IELTS Bands 6.5-7.5.",
+        "vocabIds": [
+          "v-complete-ielts-1-sediment",
+          "v-complete-ielts-2-plummet",
+          "v-complete-ielts-3-widespread",
+          "v-global-culture-3-heritage",
+          "v-complete-ielts-5-erode"
+        ]
+      },
+      {
+        "id": "complete-ielts-u5-stepping-back-in-time-2",
+        "journeyId": "journey-complete-ielts-u5-stepping-back-in-time",
+        "order": 2,
+        "title": "Uncovering Secrets of the Past Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-complete-ielts-1",
+            "sentence": "The fossils were buried deep within the layers of sediment.",
+            "meaningVi": "Các hóa thạch đã bị chôn vùi sâu bên trong các lớp trầm tích.",
+            "speaker": "Lecturer (UK)",
+            "accent": "en-GB",
+            "blankWord": "sediment",
+            "options": [
+              "sediment",
+              "silt",
+              "sand",
+              "rock"
+            ],
+            "hint": "Lớp vật chất lắng đọng tạo thành đá."
+          },
+          {
+            "id": "l-complete-ielts-2",
+            "sentence": "The Neanderthal population began to plummet rapidly.",
+            "meaningVi": "Dân số người Neanderthal bắt đầu giảm mạnh một cách nhanh chóng.",
+            "speaker": "Archaeologist (UK)",
+            "accent": "en-GB",
+            "blankWord": "plummet",
+            "options": [
+              "plummet",
+              "drop",
+              "fall",
+              "decline"
+            ],
+            "hint": "Từ vựng chỉ sự sụt giảm đột ngột."
+          },
+          {
+            "id": "l-complete-ielts-3",
+            "sentence": "These ancient tools were widespread across the region.",
+            "meaningVi": "Những công cụ cổ đại này đã phổ biến khắp khu vực.",
+            "speaker": "Researcher (UK)",
+            "accent": "en-GB",
+            "blankWord": "widespread",
+            "options": [
+              "widespread",
+              "common",
+              "broad",
+              "vast"
+            ],
+            "hint": "Từ chỉ sự phân bố rộng khắp."
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u5-stepping-back-in-time-3",
+        "journeyId": "journey-complete-ielts-u5-stepping-back-in-time",
+        "order": 3,
+        "title": "Uncovering Secrets of the Past Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-complete-ielts-1",
+            "promptVi": "Sắp xếp các từ để tạo thành câu về di sản.",
+            "targetSentence": "We must protect our national heritage for future generations.",
+            "chunks": [
+              "We must protect",
+              "our national heritage",
+              "for future",
+              "generations."
+            ],
+            "grammarNote": "Cấu trúc 'must + V' dùng để diễn tả sự cần thiết."
+          },
+          {
+            "id": "s-complete-ielts-2",
+            "promptVi": "Sắp xếp câu về sự xói mòn.",
+            "targetSentence": "The cliffs are being eroded by the sea.",
+            "chunks": [
+              "The cliffs",
+              "are being eroded",
+              "by",
+              "the sea."
+            ],
+            "grammarNote": "Sử dụng bị động tiếp diễn (are being + V3)."
+          },
+          {
+            "id": "s-complete-ielts-3",
+            "promptVi": "Sắp xếp câu về sự sụt giảm dân số.",
+            "targetSentence": "Their numbers began to plummet after the eruption.",
+            "chunks": [
+              "Their numbers",
+              "began to plummet",
+              "after",
+              "the eruption."
+            ],
+            "grammarNote": "Began to + V nguyên thể diễn tả hành động bắt đầu."
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u5-stepping-back-in-time-4",
+        "journeyId": "journey-complete-ielts-u5-stepping-back-in-time",
+        "order": 4,
+        "title": "Uncovering Secrets of the Past Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-complete-ielts-1",
+            "question": "Từ nào đồng nghĩa với 'heritage' trong ngữ cảnh bảo tồn?",
+            "options": [
+              "Legacy",
+              "Ruins",
+              "Artifacts",
+              "Remains"
+            ],
+            "correctIndex": 0,
+            "explanation": "Legacy (di sản/tài sản để lại) gần nghĩa nhất với heritage.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-complete-ielts-2",
+            "question": "Cấu trúc nào đúng để mô tả quá trình đang diễn ra?",
+            "options": [
+              "The rock is erode",
+              "The rock is being eroded",
+              "The rock erodes being",
+              "The rock has eroded"
+            ],
+            "correctIndex": 1,
+            "explanation": "Cấu trúc bị động tiếp diễn: is/are being + V3.",
+            "category": "Grammar"
+          },
+          {
+            "id": "q-complete-ielts-3",
+            "question": "Từ 'plummet' thường được dùng để mô tả điều gì?",
+            "options": [
+              "Sự tăng trưởng chậm",
+              "Sự sụt giảm đột ngột",
+              "Sự ổn định",
+              "Sự thay đổi dần dần"
+            ],
+            "correctIndex": 1,
+            "explanation": "Plummet mang sắc thái giảm rất nhanh và mạnh.",
+            "category": "Nuance"
+          },
+          {
+            "id": "q-complete-ielts-4",
+            "question": "Chọn từ phù hợp: 'The ancient tools were ___ across the continent.'",
+            "options": [
+              "widespread",
+              "narrow",
+              "limited",
+              "rare"
+            ],
+            "correctIndex": 0,
+            "explanation": "Widespread phù hợp nhất để mô tả sự phân bố rộng khắp.",
+            "category": "Collocation"
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u5-stepping-back-in-time-5",
+        "journeyId": "journey-complete-ielts-u5-stepping-back-in-time",
+        "order": 5,
+        "title": "Boss: Professor Stone",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Archaeology Expert!",
+        "bossName": "Professor Stone",
+        "bossRole": "Giáo sư Khảo cổ học",
+        "bossEmoji": "👨‍🏫",
+        "bossTaunt": "Can you prove your knowledge of ancient history?",
+        "listeningItems": [
+          {
+            "id": "b-complete-ielts-l1",
+            "sentence": "The ancient ruins were preserved in the sediment.",
+            "meaningVi": "Các tàn tích cổ đại đã được bảo tồn trong lớp trầm tích.",
+            "speaker": "Professor (UK)",
+            "accent": "en-GB",
+            "blankWord": "preserved",
+            "options": [
+              "preserved",
+              "kept",
+              "saved",
+              "maintained"
+            ],
+            "hint": "Từ chỉ việc giữ gìn nguyên vẹn."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-complete-ielts-s1",
+            "promptVi": "Sắp xếp câu về việc bảo tồn di sản.",
+            "targetSentence": "We should preserve our cultural heritage for the future.",
+            "chunks": [
+              "We should preserve",
+              "our cultural heritage",
+              "for",
+              "the future."
+            ],
+            "grammarNote": "Should dùng để đưa ra lời khuyên."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-complete-ielts-q1",
+            "question": "Từ nào trái nghĩa với 'widespread'?",
+            "options": [
+              "Common",
+              "Localised",
+              "Extensive",
+              "Global"
+            ],
+            "correctIndex": 1,
+            "explanation": "Localised (khu trú/hẹp) trái nghĩa với widespread (lan rộng).",
+            "category": "Vocabulary"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-complete-ielts-1",
+            "promptVi": "Nói về di sản văn hóa.",
+            "targetPhrase": "Protect our cultural heritage.",
+            "ipa": "/prəˈtekt ˈaʊə ˈkʌl.tʃər.əl ˈher.ɪ.tɪdʒ/",
+            "tip": "Nhấn mạnh vào từ 'heritage'."
+          },
+          {
+            "id": "sp-complete-ielts-2",
+            "promptVi": "Nói về sự sụt giảm số lượng.",
+            "targetPhrase": "Numbers began to plummet.",
+            "ipa": "/ˈnʌm.bəz bɪˈɡæn tuː ˈplʌm.ɪt/",
+            "tip": "Đọc nối âm 'began to'."
+          }
+        ]
+      }
+    ]
+  }
+}

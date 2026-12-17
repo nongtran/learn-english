@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "sourceFile": "Complete IELTS Bands 6.5-7.5",
+    "generatedAt": "2026-12-17T14:22:44.833Z"
+  },
+  "vocab": [
+    {
+      "id": "v-complete-ielts-1-stunning",
+      "word": "stunning",
+      "ipa": "/ˈstʌnɪŋ/",
+      "partOfSpeech": "adj",
+      "meaningVi": "tuyệt đẹp, gây kinh ngạc",
+      "definitionEn": "extremely impressive or attractive",
+      "example": "The landscape offered a stunning view of the valley.",
+      "exampleVi": "Phong cảnh mang đến một tầm nhìn tuyệt đẹp về thung lũng.",
+      "usageTip": "Dùng để mô tả vẻ đẹp gây ấn tượng mạnh.",
+      "level": "C1",
+      "topic": "Environmental Studies",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-2-cultivate",
+      "word": "cultivate",
+      "ipa": "/ˈkʌltɪveɪt/",
+      "partOfSpeech": "v",
+      "meaningVi": "trồng trọt, nuôi dưỡng",
+      "definitionEn": "to prepare and use land for growing plants",
+      "example": "Farmers cultivate the flora surrounding their farmland.",
+      "exampleVi": "Nông dân trồng trọt các loại thực vật xung quanh đất canh tác của họ.",
+      "usageTip": "Có thể dùng theo nghĩa bóng là trau dồi kỹ năng.",
+      "level": "C1",
+      "topic": "Environmental Studies",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-3-diversity",
+      "word": "diversity",
+      "ipa": "/daɪˈvɜːsəti/",
+      "partOfSpeech": "n",
+      "meaningVi": "sự đa dạng",
+      "definitionEn": "the state of being diverse; variety",
+      "example": "The forest is known for its rich biological diversity.",
+      "exampleVi": "Khu rừng nổi tiếng với sự đa dạng sinh học phong phú.",
+      "usageTip": "Thường đi với tính từ 'rich' hoặc 'great'.",
+      "level": "C1",
+      "topic": "Environmental Studies",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    },
+    {
+      "id": "v-complete-ielts-5-forage",
+      "word": "forage",
+      "ipa": "/ˈfɒrɪdʒ/",
+      "partOfSpeech": "v",
+      "meaningVi": "tìm kiếm thức ăn",
+      "definitionEn": "to search for food",
+      "example": "Many animals forage in the vicinity of the river.",
+      "exampleVi": "Nhiều loài động vật tìm kiếm thức ăn ở khu vực gần con sông.",
+      "usageTip": "Thường dùng cho động vật hoang dã.",
+      "level": "C1",
+      "topic": "Environmental Studies",
+      "source": "Complete IELTS Bands 6.5-7.5"
+    }
+  ],
+  "journey": {
+    "id": "journey-complete-ielts-u7-relationship-with-nature",
+    "slug": "complete-ielts-u7-relationship-with-nature",
+    "title": "Mastering Nature and Wildlife Photography",
+    "subtitle": "Làm chủ từ vựng và kỹ năng nghe về thiên nhiên",
+    "levelRange": "C1",
+    "primaryLevel": "C1",
+    "theme": "violet",
+    "emoji": "📸",
+    "sourceInspiration": "Complete IELTS Bands 6.5-7.5",
+    "description": "Khám phá thế giới nhiếp ảnh thiên nhiên và các loài thụ phấn thông qua các bài tập chuyên sâu.",
+    "storySetting": "Bạn đang tham gia một khóa học về môi trường và chuẩn bị cho bài tập nhiếp ảnh thực địa.",
+    "trophyName": "Nature Lens Master",
+    "stages": [
+      {
+        "id": "complete-ielts-u7-relationship-with-nature-1",
+        "journeyId": "journey-complete-ielts-u7-relationship-with-nature",
+        "order": 1,
+        "title": "Mastering Nature and Wildlife Photography Vocab",
+        "subtitle": "Flashcard Forge • 5 từ cốt lõi",
+        "type": "flashcards",
+        "xpReward": 40,
+        "estimatedMinutes": 3,
+        "storyIntro": "Làm chủ 5 từ/cụm từ quan trọng nhất trích từ Complete IELTS Bands 6.5-7.5.",
+        "vocabIds": [
+          "v-complete-ielts-1-stunning",
+          "v-complete-ielts-2-cultivate",
+          "v-complete-ielts-3-diversity",
+          "v-success-and-fa-3-setback",
+          "v-complete-ielts-5-forage"
+        ]
+      },
+      {
+        "id": "complete-ielts-u7-relationship-with-nature-2",
+        "journeyId": "journey-complete-ielts-u7-relationship-with-nature",
+        "order": 2,
+        "title": "Mastering Nature and Wildlife Photography Listening",
+        "subtitle": "Nghe & điền từ chuẩn giọng UK",
+        "type": "listening",
+        "xpReward": 50,
+        "estimatedMinutes": 3,
+        "storyIntro": "Lắng nghe kỹ ngữ cảnh thực tế và chọn từ còn thiếu chính xác.",
+        "listeningItems": [
+          {
+            "id": "l-complete-ielts-1",
+            "sentence": "I want to make the most of all the stunning reflections in the water.",
+            "meaningVi": "Tôi muốn tận dụng tối đa những hình ảnh phản chiếu tuyệt đẹp dưới nước.",
+            "speaker": "Student",
+            "accent": "en-GB",
+            "blankWord": "stunning",
+            "options": [
+              "stunning",
+              "stunted",
+              "standing",
+              "starting"
+            ],
+            "hint": "Từ này có nghĩa là rất đẹp, gây kinh ngạc."
+          },
+          {
+            "id": "l-complete-ielts-2",
+            "sentence": "It does mean that you need to take the landscape into account.",
+            "meaningVi": "Điều đó có nghĩa là bạn cần cân nhắc đến cảnh quan.",
+            "speaker": "Tutor",
+            "accent": "en-GB",
+            "blankWord": "account",
+            "options": [
+              "account",
+              "amount",
+              "access",
+              "action"
+            ],
+            "hint": "Cụm từ 'take into...' có nghĩa là cân nhắc."
+          },
+          {
+            "id": "l-complete-ielts-3",
+            "sentence": "Just take your time and you might capture an amazing reflection.",
+            "meaningVi": "Cứ từ từ thôi và bạn có thể sẽ bắt được một hình ảnh phản chiếu tuyệt vời.",
+            "speaker": "Tutor",
+            "accent": "en-GB",
+            "blankWord": "time",
+            "options": [
+              "time",
+              "turn",
+              "task",
+              "trip"
+            ],
+            "hint": "Cụm từ 'take your...' có nghĩa là không cần vội vàng."
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u7-relationship-with-nature-3",
+        "journeyId": "journey-complete-ielts-u7-relationship-with-nature",
+        "order": 3,
+        "title": "Mastering Nature and Wildlife Photography Sentence Builder",
+        "subtitle": "Ghép câu đúng cấu trúc & ngữ cảnh",
+        "type": "sentence",
+        "xpReward": 55,
+        "estimatedMinutes": 3,
+        "storyIntro": "Sắp xếp các mảnh ghép thành câu tiếng Anh tự nhiên như trong giáo trình.",
+        "sentenceItems": [
+          {
+            "id": "s-complete-ielts-1",
+            "promptVi": "Bạn phải cân nhắc các yếu tố thời tiết.",
+            "targetSentence": "You must take the weather into account.",
+            "chunks": [
+              "You must",
+              "take the weather",
+              "into",
+              "account."
+            ],
+            "grammarNote": "Cấu trúc 'take something into account' nghĩa là cân nhắc điều gì."
+          },
+          {
+            "id": "s-complete-ielts-2",
+            "promptVi": "Chúng tôi cần trồng thêm nhiều loại cây.",
+            "targetSentence": "We need to cultivate more plants.",
+            "chunks": [
+              "We need",
+              "to cultivate",
+              "more",
+              "plants."
+            ],
+            "grammarNote": "Cultivate là ngoại động từ, theo sau là tân ngữ."
+          },
+          {
+            "id": "s-complete-ielts-3",
+            "promptVi": "Sự đa dạng sinh học rất quan trọng.",
+            "targetSentence": "Biological diversity is very important.",
+            "chunks": [
+              "Biological diversity",
+              "is",
+              "very",
+              "important."
+            ],
+            "grammarNote": "Diversity là danh từ không đếm được."
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u7-relationship-with-nature-4",
+        "journeyId": "journey-complete-ielts-u7-relationship-with-nature",
+        "order": 4,
+        "title": "Mastering Nature and Wildlife Photography Speed Quiz",
+        "subtitle": "Đấu trí tốc độ • Nhân điểm Combo",
+        "type": "speed_quiz",
+        "xpReward": 65,
+        "estimatedMinutes": 2,
+        "storyIntro": "Kiểm tra phản xạ từ vựng và ngữ pháp thật nhanh để ăn Combo XP!",
+        "quizItems": [
+          {
+            "id": "q-complete-ielts-1",
+            "question": "Từ nào đồng nghĩa với 'setback'?",
+            "options": [
+              "Success",
+              "Obstacle",
+              "Advantage",
+              "Progress"
+            ],
+            "correctIndex": 1,
+            "explanation": "Setback có nghĩa là trở ngại, tương đương với obstacle.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-complete-ielts-2",
+            "question": "Cấu trúc nào đúng để diễn tả việc cân nhắc?",
+            "options": [
+              "Take account of",
+              "Take in account",
+              "Take on account",
+              "Take for account"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cụm từ đúng là 'take into account' hoặc 'take account of'.",
+            "category": "Collocation"
+          },
+          {
+            "id": "q-complete-ielts-3",
+            "question": "Động từ 'forage' thường được dùng trong ngữ cảnh nào?",
+            "options": [
+              "Cooking",
+              "Searching for food",
+              "Building houses",
+              "Writing reports"
+            ],
+            "correctIndex": 1,
+            "explanation": "Forage nghĩa là tìm kiếm thức ăn, thường dùng cho động vật.",
+            "category": "Vocabulary"
+          },
+          {
+            "id": "q-complete-ielts-4",
+            "question": "Chọn từ phù hợp: 'The project faced a major ___ due to rain.'",
+            "options": [
+              "setback",
+              "stunning",
+              "diversity",
+              "cultivate"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cần một danh từ chỉ trở ngại, đó là 'setback'.",
+            "category": "Grammar"
+          }
+        ]
+      },
+      {
+        "id": "complete-ielts-u7-relationship-with-nature-5",
+        "journeyId": "journey-complete-ielts-u7-relationship-with-nature",
+        "order": 5,
+        "title": "Boss: Professor Nature",
+        "subtitle": "Thử thách tổng hợp & Phát âm",
+        "type": "boss",
+        "xpReward": 100,
+        "estimatedMinutes": 4,
+        "storyIntro": "Vượt qua thử thách tổng hợp để giành huy hiệu Nature Lens Master!",
+        "bossName": "Professor Nature",
+        "bossRole": "Giáo sư sinh thái học",
+        "bossEmoji": "👨‍🏫",
+        "bossTaunt": "Can you handle the complexity of nature's design?",
+        "listeningItems": [
+          {
+            "id": "b-complete-ielts-l1",
+            "sentence": "The diversity of species is under threat.",
+            "meaningVi": "Sự đa dạng của các loài đang bị đe dọa.",
+            "speaker": "Professor",
+            "accent": "en-GB",
+            "blankWord": "diversity",
+            "options": [
+              "diversity",
+              "divert",
+              "diverse",
+              "diversion"
+            ],
+            "hint": "Danh từ chỉ sự đa dạng."
+          }
+        ],
+        "sentenceItems": [
+          {
+            "id": "b-complete-ielts-s1",
+            "promptVi": "Bạn nên cân nhắc lời khuyên của bạn bè.",
+            "targetSentence": "You should bear a friend's preferences in mind.",
+            "chunks": [
+              "You should",
+              "bear a friend's preferences",
+              "in",
+              "mind."
+            ],
+            "grammarNote": "Cấu trúc 'bear in mind' nghĩa là ghi nhớ hoặc cân nhắc."
+          }
+        ],
+        "quizItems": [
+          {
+            "id": "b-complete-ielts-q1",
+            "question": "Cụm từ 'take your breath away' nghĩa là gì?",
+            "options": [
+              "Làm bạn sợ hãi",
+              "Làm bạn ngạc nhiên/kinh ngạc",
+              "Làm bạn mệt mỏi",
+              "Làm bạn buồn"
+            ],
+            "correctIndex": 1,
+            "explanation": "Nghĩa là khiến ai đó ngạc nhiên vì vẻ đẹp hoặc sự ấn tượng.",
+            "category": "Idiom"
+          }
+        ],
+        "speakingItems": [
+          {
+            "id": "sp-complete-ielts-1",
+            "promptVi": "Nói: 'Điều đó làm tôi kinh ngạc.'",
+            "targetPhrase": "That takes my breath away.",
+            "ipa": "/ðæt teɪks maɪ breθ əˈweɪ/",
+            "tip": "Nhấn mạnh vào từ 'breath' để thể hiện cảm xúc."
+          },
+          {
+            "id": "sp-complete-ielts-2",
+            "promptVi": "Nói: 'Hãy ghi nhớ điều đó.'",
+            "targetPhrase": "Bear that in mind.",
+            "ipa": "/beə ðæt ɪn maɪnd/",
+            "tip": "Nối âm giữa 'bear' và 'that'."
+          }
+        ]
+      }
+    ]
+  }
+}

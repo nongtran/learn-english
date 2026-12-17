@@ -51,49 +51,57 @@ import bundle_46 from './com2-coursebook-2024-u6-comparing-busine.json';
 import bundle_47 from './com2-coursebook-2024-u7-asking-for-and-g.json';
 import bundle_48 from './com2-coursebook-2024-u8-asking-and-reque.json';
 import bundle_49 from './com2-coursebook-2024-u9-mastering-busine.json';
-import bundle_50 from './culture-globalization-vocab.json';
-import bundle_51 from './ec-3-full-version-2-0-u1-voice-and-body-l.json';
-import bundle_52 from './ec-3-full-version-2-0-u10-mastering-group-.json';
-import bundle_53 from './ec-3-full-version-2-0-u11-mastering-career.json';
-import bundle_54 from './ec-3-full-version-2-0-u12-mastering-presen.json';
-import bundle_55 from './ec-3-full-version-2-0-u13-mastering-group-.json';
-import bundle_56 from './ec-3-full-version-2-0-u14-study-abroad-deb.json';
-import bundle_57 from './ec-3-full-version-2-0-u15-mastering-debate.json';
-import bundle_58 from './ec-3-full-version-2-0-u16-mastering-modern.json';
-import bundle_59 from './ec-3-full-version-2-0-u17-mastering-the-ar.json';
-import bundle_60 from './ec-3-full-version-2-0-u2-exploring-social.json';
-import bundle_61 from './ec-3-full-version-2-0-u3-mastering-social.json';
-import bundle_62 from './ec-3-full-version-2-0-u4-mastering-group-.json';
-import bundle_63 from './ec-3-full-version-2-0-u5-vietnamese-youth.json';
-import bundle_64 from './ec-3-full-version-2-0-u6-mastering-discus.json';
-import bundle_65 from './ec-3-full-version-2-0-u7-mastering-group-.json';
-import bundle_66 from './ec-3-full-version-2-0-u8-ai-in-the-workpl.json';
-import bundle_67 from './ec-3-full-version-2-0-u9-mastering-presen.json';
-import bundle_68 from './global-culture-globalization.json';
-import bundle_69 from './level-a2-b1-lesson-masculinity-and-femininity-ge.json';
-import bundle_70 from './net-zero-vocabulary.json';
-import bundle_71 from './orderings-payment-methods.json';
-import bundle_72 from './pronunciation-exercises.json';
-import bundle_73 from './ready-for-work-t3-2024-u1-first-day-at-wor.json';
-import bundle_74 from './ready-for-work-t3-2024-u10-emailing-a-clien.json';
-import bundle_75 from './ready-for-work-t3-2024-u11-mastering-busine.json';
-import bundle_76 from './ready-for-work-t3-2024-u12-mastering-trend-.json';
-import bundle_77 from './ready-for-work-t3-2024-u13-at-the-meeting-e.json';
-import bundle_78 from './ready-for-work-t3-2024-u14-mastering-workpl.json';
-import bundle_79 from './ready-for-work-t3-2024-u15-ready-for-work-u.json';
-import bundle_80 from './ready-for-work-t3-2024-u2-getting-to-know-.json';
-import bundle_81 from './ready-for-work-t3-2024-u3-applying-for-a-j.json';
-import bundle_82 from './ready-for-work-t3-2024-u4-mastering-job-in.json';
-import bundle_83 from './ready-for-work-t3-2024-u5-delegating-tasks.json';
-import bundle_84 from './ready-for-work-t3-2024-u6-giving-advice-an.json';
-import bundle_85 from './ready-for-work-t3-2024-u7-talking-about-wo.json';
-import bundle_86 from './ready-for-work-t3-2024-u8-workplace-review.json';
-import bundle_87 from './ready-for-work-t3-2024-u9-mastering-event-.json';
-import bundle_88 from './selling-and-advertising-vocabulary-masterclass.json';
-import bundle_89 from './skill-development-professional-growth.json';
-import bundle_90 from './success-and-failure-vocabulary-guide.json';
-import bundle_91 from './unit12-selling-and-advertising.json';
-import bundle_92 from './work-life-balance.json';
+import bundle_50 from './complete-ielts-u1-higher-qualifications.json';
+import bundle_51 from './complete-ielts-u2-colour-my-world.json';
+import bundle_52 from './complete-ielts-u3-healthy-life.json';
+import bundle_53 from './complete-ielts-u4-art-and-artist.json';
+import bundle_54 from './complete-ielts-u5-stepping-back-in-time.json';
+import bundle_55 from './complete-ielts-u6-it-society.json';
+import bundle_56 from './complete-ielts-u7-relationship-with-nature.json';
+import bundle_57 from './complete-ielts-u8-across-the-universe.json';
+import bundle_58 from './culture-globalization-vocab.json';
+import bundle_59 from './ec-3-full-version-2-0-u1-voice-and-body-l.json';
+import bundle_60 from './ec-3-full-version-2-0-u10-mastering-group-.json';
+import bundle_61 from './ec-3-full-version-2-0-u11-mastering-career.json';
+import bundle_62 from './ec-3-full-version-2-0-u12-mastering-presen.json';
+import bundle_63 from './ec-3-full-version-2-0-u13-mastering-group-.json';
+import bundle_64 from './ec-3-full-version-2-0-u14-study-abroad-deb.json';
+import bundle_65 from './ec-3-full-version-2-0-u15-mastering-debate.json';
+import bundle_66 from './ec-3-full-version-2-0-u16-mastering-modern.json';
+import bundle_67 from './ec-3-full-version-2-0-u17-mastering-the-ar.json';
+import bundle_68 from './ec-3-full-version-2-0-u2-exploring-social.json';
+import bundle_69 from './ec-3-full-version-2-0-u3-mastering-social.json';
+import bundle_70 from './ec-3-full-version-2-0-u4-mastering-group-.json';
+import bundle_71 from './ec-3-full-version-2-0-u5-vietnamese-youth.json';
+import bundle_72 from './ec-3-full-version-2-0-u6-mastering-discus.json';
+import bundle_73 from './ec-3-full-version-2-0-u7-mastering-group-.json';
+import bundle_74 from './ec-3-full-version-2-0-u8-ai-in-the-workpl.json';
+import bundle_75 from './ec-3-full-version-2-0-u9-mastering-presen.json';
+import bundle_76 from './global-culture-globalization.json';
+import bundle_77 from './level-a2-b1-lesson-masculinity-and-femininity-ge.json';
+import bundle_78 from './net-zero-vocabulary.json';
+import bundle_79 from './orderings-payment-methods.json';
+import bundle_80 from './pronunciation-exercises.json';
+import bundle_81 from './ready-for-work-t3-2024-u1-first-day-at-wor.json';
+import bundle_82 from './ready-for-work-t3-2024-u10-emailing-a-clien.json';
+import bundle_83 from './ready-for-work-t3-2024-u11-mastering-busine.json';
+import bundle_84 from './ready-for-work-t3-2024-u12-mastering-trend-.json';
+import bundle_85 from './ready-for-work-t3-2024-u13-at-the-meeting-e.json';
+import bundle_86 from './ready-for-work-t3-2024-u14-mastering-workpl.json';
+import bundle_87 from './ready-for-work-t3-2024-u15-ready-for-work-u.json';
+import bundle_88 from './ready-for-work-t3-2024-u2-getting-to-know-.json';
+import bundle_89 from './ready-for-work-t3-2024-u3-applying-for-a-j.json';
+import bundle_90 from './ready-for-work-t3-2024-u4-mastering-job-in.json';
+import bundle_91 from './ready-for-work-t3-2024-u5-delegating-tasks.json';
+import bundle_92 from './ready-for-work-t3-2024-u6-giving-advice-an.json';
+import bundle_93 from './ready-for-work-t3-2024-u7-talking-about-wo.json';
+import bundle_94 from './ready-for-work-t3-2024-u8-workplace-review.json';
+import bundle_95 from './ready-for-work-t3-2024-u9-mastering-event-.json';
+import bundle_96 from './selling-and-advertising-vocabulary-masterclass.json';
+import bundle_97 from './skill-development-professional-growth.json';
+import bundle_98 from './success-and-failure-vocabulary-guide.json';
+import bundle_99 from './unit12-selling-and-advertising.json';
+import bundle_100 from './work-life-balance.json';
 
 export const GENERATED_VOCAB: VocabItem[] = [
   ...(bundle_1.vocab as VocabItem[]),
@@ -188,6 +196,14 @@ export const GENERATED_VOCAB: VocabItem[] = [
   ...(bundle_90.vocab as VocabItem[]),
   ...(bundle_91.vocab as VocabItem[]),
   ...(bundle_92.vocab as VocabItem[]),
+  ...(bundle_93.vocab as VocabItem[]),
+  ...(bundle_94.vocab as VocabItem[]),
+  ...(bundle_95.vocab as VocabItem[]),
+  ...(bundle_96.vocab as VocabItem[]),
+  ...(bundle_97.vocab as VocabItem[]),
+  ...(bundle_98.vocab as VocabItem[]),
+  ...(bundle_99.vocab as VocabItem[]),
+  ...(bundle_100.vocab as VocabItem[]),
 ];
 
 export const GENERATED_JOURNEYS: Journey[] = [
@@ -283,4 +299,12 @@ export const GENERATED_JOURNEYS: Journey[] = [
   bundle_90.journey as Journey,
   bundle_91.journey as Journey,
   bundle_92.journey as Journey,
+  bundle_93.journey as Journey,
+  bundle_94.journey as Journey,
+  bundle_95.journey as Journey,
+  bundle_96.journey as Journey,
+  bundle_97.journey as Journey,
+  bundle_98.journey as Journey,
+  bundle_99.journey as Journey,
+  bundle_100.journey as Journey,
 ];
