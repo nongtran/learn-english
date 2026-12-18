@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   BookOpen,
   Brain,
@@ -13,6 +13,10 @@ import {
   Heart,
   Map,
   Moon,
+  PanelLeftClose,
+  PanelLeftOpen,
+  PanelRightClose,
+  PanelRightOpen,
   Shield,
   Sun,
   Target,
@@ -39,6 +43,47 @@ export default function AppShell() {
     journey: Journey;
     stage: JourneyStage;
   } | null>(null);
+  const [showLeftSidebar, setShowLeftSidebar] = useState(true);
+  const [showRightSidebar, setShowRightSidebar] = useState(true);
+
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem('lingoquest-sidebars');
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (typeof parsed.left === 'boolean') setShowLeftSidebar(parsed.left);
+        if (typeof parsed.right === 'boolean') setShowRightSidebar(parsed.right);
+      }
+    } catch {
+      // ignore storage errors
+    }
+  }, []);
+
+  const toggleLeftSidebar = () => {
+    sfx('click');
+    setShowLeftSidebar((prev) => {
+      const next = !prev;
+      try {
+        localStorage.setItem('lingoquest-sidebars', JSON.stringify({ left: next, right: showRightSidebar }));
+      } catch {
+        // ignore
+      }
+      return next;
+    });
+  };
+
+  const toggleRightSidebar = () => {
+    sfx('click');
+    setShowRightSidebar((prev) => {
+      const next = !prev;
+      try {
+        localStorage.setItem('lingoquest-sidebars', JSON.stringify({ left: showLeftSidebar, right: next }));
+      } catch {
+        // ignore
+      }
+      return next;
+    });
+  };
 
   const lang = progress.settings.uiLang || 'vi';
 
@@ -122,7 +167,8 @@ export default function AppShell() {
       {/* ================================================================= */}
       {/* DESKTOP LEFT SIDEBAR                                              */}
       {/* ================================================================= */}
-      <aside className="hidden lg:flex lg:flex-col w-64 shrink-0 border-r-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sticky top-0 h-screen justify-between">
+      {showLeftSidebar && (
+        <aside className="hidden lg:flex lg:flex-col w-64 shrink-0 border-r-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sticky top-0 h-screen justify-between">
         <div className="space-y-6">
           {/* Brand */}
           <div className="flex items-center gap-2.5 px-2">
@@ -245,6 +291,7 @@ export default function AppShell() {
           </p>
         </div>
       </aside>
+      )}
 
       {/* ================================================================= */}
       {/* MOBILE TOP HUD                                                    */}
@@ -281,6 +328,105 @@ export default function AppShell() {
       {/* MAIN CONTENT AREA                                                 */}
       {/* ================================================================= */}
       <main className="flex-1 min-w-0 p-4 sm:p-6 lg:p-8 pb-24 lg:pb-10">
+        {/* Desktop Sidebar Toggle Bar */}
+        <div className="hidden lg:flex items-center justify-between gap-3 mb-5 pb-3 border-b border-slate-200/80 dark:border-slate-800">
+          <div className="flex items-center gap-2 min-w-0">
+            <button
+              onClick={toggleLeftSidebar}
+              title={
+                showLeftSidebar
+                  ? tr(lang, 'Ẩn thanh menu trái', 'Hide left sidebar')
+                  : tr(lang, 'Hiện thanh menu trái', 'Show left sidebar')
+              }
+              aria-label={
+                showLeftSidebar
+                  ? tr(lang, 'Ẩn thanh menu trái', 'Hide left sidebar')
+                  : tr(lang, 'Hiện thanh menu trái', 'Show left sidebar')
+              }
+              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-slate-400 dark:hover:border-slate-600 hover:text-slate-900 dark:hover:text-white text-xs font-bold transition-all shrink-0"
+            >
+              {showLeftSidebar ? (
+                <PanelLeftClose className="w-4 h-4" />
+              ) : (
+                <PanelLeftOpen className="w-4 h-4 text-emerald-500" />
+              )}
+              <span>{showLeftSidebar ? tr(lang, 'Ẩn menu', 'Hide menu') : tr(lang, 'Hiện menu', 'Show menu')}</span>
+            </button>
+
+            {/* Compact inline nav pills when left sidebar is hidden */}
+            {!showLeftSidebar && (
+              <nav className="flex items-center gap-1 overflow-x-auto" aria-label={tr(lang, 'Điều hướng nhanh', 'Quick navigation')}>
+                {navItems.map((item) => {
+                  const active = activeTab === item.id;
+                  return (
+                    <button
+                      key={item.id}
+                      onClick={() => {
+                        sfx('click');
+                        setActiveTab(item.id);
+                      }}
+                      className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-extrabold transition-all shrink-0 ${
+                        active
+                          ? 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-400 dark:border-emerald-700'
+                          : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 border border-transparent'
+                      }`}
+                    >
+                      {item.shortLabel}
+                      {item.badge !== undefined && (
+                        <span className="px-1.5 py-0.2 rounded-full bg-rose-500 text-white text-[10px] font-black">
+                          {item.badge}
+                        </span>
+                      )}
+                    </button>
+                  );
+                })}
+              </nav>
+            )}
+          </div>
+
+          <div className="hidden xl:flex items-center gap-2 shrink-0">
+            {/* Compact inline stats when right sidebar is hidden */}
+            {!showRightSidebar && (
+              <div className="flex items-center gap-3 px-3 py-1.5 rounded-xl bg-slate-100/80 dark:bg-slate-800/70 text-xs font-extrabold">
+                <span className="flex items-center gap-1 text-orange-500">
+                  <Flame className="w-3.5 h-3.5 fill-orange-500" /> {progress.streak}
+                </span>
+                <span className="flex items-center gap-1 text-amber-500">
+                  <Zap className="w-3.5 h-3.5 fill-amber-400" /> {progress.xp} XP
+                </span>
+                <span className="flex items-center gap-1 text-rose-500">
+                  <Heart className="w-3.5 h-3.5 fill-rose-500" /> {progress.hearts}
+                </span>
+                <span className="flex items-center gap-1 text-cyan-500">
+                  <Gem className="w-3.5 h-3.5" /> {progress.gems}
+                </span>
+              </div>
+            )}
+
+            <button
+              onClick={toggleRightSidebar}
+              title={
+                showRightSidebar
+                  ? tr(lang, 'Ẩn thanh tiến độ phải', 'Hide right sidebar')
+                  : tr(lang, 'Hiện thanh tiến độ phải', 'Show right sidebar')
+              }
+              aria-label={
+                showRightSidebar
+                  ? tr(lang, 'Ẩn thanh tiến độ phải', 'Hide right sidebar')
+                  : tr(lang, 'Hiện thanh tiến độ phải', 'Show right sidebar')
+              }
+              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-slate-400 dark:hover:border-slate-600 hover:text-slate-900 dark:hover:text-white text-xs font-bold transition-all"
+            >
+              <span>{showRightSidebar ? tr(lang, 'Ẩn tiến độ', 'Hide stats') : tr(lang, 'Hiện tiến độ', 'Show stats')}</span>
+              {showRightSidebar ? (
+                <PanelRightClose className="w-4 h-4" />
+              ) : (
+                <PanelRightOpen className="w-4 h-4 text-emerald-500" />
+              )}
+            </button>
+          </div>
+        </div>
+
         {activeTab === 'path' && (
           <LearningPathView
             onPlayStage={(journey, stage) => setPlayingSession({ journey, stage })}
@@ -304,7 +450,8 @@ export default function AppShell() {
       {/* ================================================================= */}
       {/* DESKTOP RIGHT GAMIFICATION RAIL                                   */}
       {/* ================================================================= */}
-      <aside className="hidden xl:block w-80 shrink-0 p-6 space-y-5 border-l-2 border-slate-200 dark:border-slate-800 bg-white/50 dark:bg-slate-900/40">
+      {showRightSidebar && (
+        <aside className="hidden xl:block w-80 shrink-0 p-6 space-y-5 border-l-2 border-slate-200 dark:border-slate-800 bg-white/50 dark:bg-slate-900/40">
         {/* Top Stats Bar */}
         <div className="grid grid-cols-2 gap-2.5">
           <div className="card-surface p-3 flex items-center gap-2.5">
@@ -455,6 +602,7 @@ export default function AppShell() {
           </div>
         </div>
       </aside>
+      )}
 
       {/* ================================================================= */}
       {/* MOBILE BOTTOM NAVIGATION                                          */}
